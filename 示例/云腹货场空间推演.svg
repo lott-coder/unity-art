@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="856" viewBox="0 0 1360 856" role="img" aria-labelledby="title desc">
+  <title id="title">云腹货场 · 主路和取票支路的平面与剖面</title>
+  <desc id="desc">左侧为主路及三处平台的俯视图，右侧在 Z 等于 52.5 米处横切。蓝色为已有走面，赭色为设想中的货仓、挑梁和桁架。主路和取票台之间保留五米水平空隙。</desc>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse" x="27" y="240">
+      <path d="M22 0H0V22" fill="none" stroke="#dfe6e5" stroke-width="1"/>
+    </pattern>
+    <pattern id="wall" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <rect width="10" height="10" fill="#f6e5ce"/>
+      <path d="M0 0V10" stroke="#dfb17d" stroke-width="2"/>
+    </pattern>
+    <pattern id="truss" width="55" height="32" x="795" y="548" patternUnits="userSpaceOnUse">
+      <path d="M0 0L27.5 32 55 0" fill="none" stroke="#ae5a30" stroke-width="3"/>
+    </pattern>
+    <marker id="tip" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="10" refY="6" orient="auto">
+      <path d="M0 0L12 6 0 12 3 6Z" fill="#173844"/>
+    </marker>
+    <g id="crate" stroke="#a65a2f" stroke-width="2">
+      <rect width="39" height="34" fill="#f3ce94"/><path d="M4 5L35 29M35 5L4 29M0 4H39M0 30H39"/>
+    </g>
+    <g id="person" fill="#153644">
+      <circle cy="-33" r="4.5"/><path d="M-4-27Q0-30 4-27L7-14H4L3-2H8V0H0L-1-14-6 0H-10L-5-16Z"/>
+    </g>
+  </defs>
+  <style>
+    text{font:18px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#173844}
+    .head{font-size:32px;font-weight:700;fill:#fffaf0}.over{font-size:16px;letter-spacing:2px;fill:#bde1df}
+    .section{font-size:22px;font-weight:700}.meta{font-size:16px;fill:#4b666c}.accent{fill:#934820}
+    .mid{text-anchor:middle}.end{text-anchor:end}.label{font-weight:600}.dim{stroke:#577478;stroke-width:1.5;fill:none}
+    .walk{stroke:#197482;stroke-width:2.4;fill:#c6e6e4}.build{stroke:#a65a2f;stroke-width:2.6;fill:#f8e1bf}
+    .path{stroke:#173844;stroke-width:3;stroke-dasharray:8 6;marker-end:url(#tip);fill:none}
+  </style>
+  <rect width="1360" height="856" fill="#fbfaf5"/>
+  <path d="M0 0H1360V113H0Z" fill="#143643"/>
+  <path d="M41 24V87" stroke="#e9ad68" stroke-width="5"/>
+  <text class="over" x="61" y="39">逆晓列车　/　03　空间研究</text>
+  <text class="head" x="60" y="84">云腹货场　让取票台成为卸货口</text>
+  <g transform="translate(893 40)">
+    <rect class="walk" width="26" height="15"/><text x="37" y="15" style="fill:#e5f6f3">既有走面</text>
+    <rect x="151" width="26" height="15" fill="url(#wall)"/><text x="188" y="15" style="fill:#ffdbab">建筑设想</text>
+    <text class="over" x="0" y="46">单位 m　·　示意图，未接入 Unity</text>
+  </g>
+  <path d="M678 147V744M41 766H1318" stroke="#becfce" stroke-width="1.5"/>
+  <text class="section" x="42" y="164">01　俯视　/　从下向上行进</text>
+  <text class="meta" x="42" y="196">虚线只标取票顺序。箭头不代表实际抛物线。</text>
+  <rect x="49" y="218" width="594" height="484" fill="url(#grid)"/>
+  <rect x="478" y="240" width="132" height="418" stroke="#a65a2f" stroke-width="2" fill="url(#wall)"/>
+  <path d="M478 240V383M478 515V658M478 383H610M478 515H610" fill="none" stroke="#a65a2f" stroke-width="5"/>
+  <rect x="478" y="386" width="130" height="126" fill="#f8e8d1"/>
+  <text class="mid label accent" x="545" y="300">货仓</text>
+  <text class="mid accent" x="544" y="476">卸货口</text>
+  <g stroke="#b57446" stroke-width="2" stroke-dasharray="7 5" fill="none">
+    <path d="M354 255H478M354 356H478M348 544H478M348 633H478"/>
+  </g>
+  <text class="meta mid accent" x="544" y="591">下方托架</text>
+  <path d="M504 599L452 633" class="dim"/>
+  <g class="walk">
+    <rect x="104" y="240" width="110" height="440"/>
+    <rect x="214" y="526" width="154" height="132"/>
+    <rect x="324" y="383" width="154" height="132"/>
+    <rect x="219.5" y="240" width="154" height="132"/>
+  </g>
+  <path d="M112 677V244M206 677V244M104 460H214" stroke="#76b5b9" stroke-width="2" fill="none"/>
+  <path class="path" d="M159 653V555"/><path class="path" d="M159 512V339"/><path class="path" d="M159 275V246"/>
+  <path class="path" d="M191 592H259"/><path class="path" d="M315 561L372 491"/>
+  <path class="path" d="M373 406L325 346"/><path class="path" d="M249 306L171 286"/>
+  <circle cx="118.3" cy="284" r="7" fill="#173844" stroke="#fbfaf5" stroke-width="2"/>
+  <text class="mid label" x="159" y="538">主路</text>
+  <text x="54" y="277">站钟</text><path class="dim" d="M72 284H108"/>
+  <g class="mid">
+    <text class="label" x="291" y="596">风台</text><text x="291" y="622">±0.0</text>
+    <text class="label" x="401" y="433">取票台</text><text x="401" y="480">+3.5</text>
+    <text class="label" x="296" y="294">回落台</text><text x="296" y="321">+2.3</text>
+  </g>
+  <path d="M70 449H619" fill="none" stroke="#a34b33" stroke-width="2" stroke-dasharray="16 5 3 5"/>
+  <text class="accent label" x="48" y="455">A</text><text class="accent label" x="623" y="455">A</text>
+  <path d="M57 678V626M57 678H92" stroke="#173844" stroke-width="2" fill="none" marker-end="url(#tip)"/>
+  <text class="meta" x="47" y="617">+Z</text><text class="meta" x="98" y="698">+X</text>
+  <path class="dim" d="M478 723H588M478 716V729M588 716V729"/>
+  <text class="meta" x="597" y="729">5 m</text>
+  <text class="meta" x="48" y="730">从站钟旁回到主路，保留三处平台的原有高差。</text>
+  <text class="section" x="711" y="164">02　A—A 横剖　/　Z = 52.5 m</text>
+  <text class="meta" x="711" y="196">切过主路与取票台。风台和回落台在剖面前后。</text>
+  <path class="dim" d="M728 496H1310" stroke-dasharray="6 6"/>
+  <path d="M1169 278H1301V580H1169V420H1285V313H1169Z" fill="url(#wall)" stroke="#a65a2f" stroke-width="2.6"/>
+  <path class="build" d="M1070 291H1304V305H1070ZM1083 305L1169 305V359H1159L1159 350 1083 313ZM1107 312L1159 338V312Z" fill-rule="evenodd"/>
+  <path class="build" d="M1169 419V518L1024 430V419L1169 500V419ZM1021 428H1169V437H1021Z"/>
+  <path d="M1184 434H1284V538H1184Z" fill="#e9c598" stroke="#ae5a30" stroke-width="2"/>
+  <path class="build" d="M1184 434L1284 538M1284 434L1184 538"/>
+  <use href="#crate" x="1180" y="385"/><use href="#crate" x="1223" y="385"/><use href="#crate" x="1223" y="351"/>
+  <rect class="walk" x="795" y="496" width="110" height="10"/>
+  <rect class="walk" x="1015" y="419" width="154" height="10"/>
+  <use href="#person" x="845" y="496"/><use href="#person" x="1092" y="419"/>
+  <g stroke="#ae5a30" stroke-width="3">
+    <path d="M801 506V548H816V506ZM884 506V548H899V506Z" fill="#f1d4ac"/>
+    <path d="M795 548H1290V580H795Z" fill="url(#truss)"/>
+  </g>
+  <text class="accent label" x="1101" y="253">仓檐与卸货口</text>
+  <path class="dim" d="M1147 263V287M976 335H1013L1071 303"/>
+  <text class="meta end" x="966" y="340">复核跳跃和镜头净空</text>
+  <text class="label" x="1022" y="372">取票台 +3.5</text>
+  <text class="label" x="796" y="443">主路 ±0.0</text>
+  <path class="dim" d="M905 486V460M905 470H1015M1015 460V486"/>
+  <text class="mid" x="960" y="460">5 m</text>
+  <text class="meta mid" x="960" y="522">无走面</text>
+  <text class="accent" x="1050" y="529">挑梁</text><path class="dim" d="M1074 510L1106 474"/>
+  <path class="dim" d="M1015 585V608H938"/>
+  <text class="accent end" x="929" y="614">桥腹桁架</text>
+  <text class="meta" x="711" y="667">同一组梁架从下方连接主路和货仓，中央仍然留空。</text>
+  <text class="meta" x="711" y="698">用斜撑代替可站立的平板，减少玩家误判捷径的风险。</text>
+  <text class="meta" x="711" y="729">人形仅供尺度参照。梁高、檐深和相机避让均待灰模验证。</text>
+  <text class="section" x="43" y="816">沿路复查</text>
+  <text x="205" y="815">起跳前看到仓口</text><text class="accent" x="383" y="815">→</text>
+  <text x="428" y="815">腾空时看清边缘</text><text class="accent" x="611" y="815">→</text>
+  <text x="656" y="815">取票后看见回落台</text><text class="accent" x="848" y="815">→</text>
+  <text x="895" y="815">回望能认出同一座货仓</text>
+  <text class="meta end" x="1314" y="815">设计推演　/　01</text>
+</svg>

@@ -1,0 +1,12 @@
+# 复制为 config.toml 后，将下面两处路径替换为本机的实际安装路径。
+[mcp_servers.blender]
+command = 'C:\Users\YOUR_NAME\AppData\Local\CodexBlenderMCP\.venv\Scripts\python.exe'
+args = ['C:\Users\YOUR_NAME\AppData\Local\CodexBlenderMCP\manager.py']
+startup_timeout_sec = 30
+tool_timeout_sec = 300
+
+[mcp_servers.blender.env]
+DISABLE_TELEMETRY = "true"
+
+[mcp_servers.unityMCP]
+url = "http://127.0.0.1:8081/mcp"

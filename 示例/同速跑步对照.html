@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同速跑步对照 · 动作练习</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101925;color:#edf5f8;font:16px/1.6 "Microsoft YaHei",sans-serif}
+main{margin:auto;width:min(100% - 32px,1060px);padding:4vh 0}h1{font-size:clamp(24px,4vw,36px);margin:0}
+small{color:#91b4ca;letter-spacing:.12em}header,nav,.controls,.caption{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header,.caption{justify-content:space-between}nav{gap:4px}p{margin:.6em 0;color:#bfd1dc}
+button,select{font:inherit;color:inherit;border:1px solid #405264;background:#1d2c3d;cursor:pointer;border-radius:7px;padding:8px 13px}
+button:hover,select:hover{border-color:#8ca7bf}button[aria-pressed=true],#play{background:#a2edd4;color:#142b2c;border-color:transparent}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
+article{background:#182635;border-radius:14px;overflow:hidden}article:first-child{--tone:#ffb481}article+article{--tone:#7ff0d0}
+.caption,output{padding:12px 16px}strong{color:var(--tone)}output{display:block;font-size:14px;color:#c6d6df}
+canvas{width:100%;display:block}input{accent-color:#8de5cc;min-width:120px;flex:1;cursor:pointer}
+label{display:flex;align-items:center;gap:8px;flex:1;white-space:nowrap}
+#steps{margin-top:16px;gap:8px}#steps button{font-size:14px}#idx{font-variant-numeric:tabular-nums}
+@media(max-width:630px){.pair{gap:5px;margin:12px 0}main{width:calc(100% - 18px)}.caption,output{padding:8px;font-size:13px}
+button,select{font-size:14px;padding:9px}.caption{gap:1px}.controls label{flex-basis:100%}p{font-size:14px}}
+</style>
+<main>
+<small>动作工作台　 /　 01　运动节奏</small>
+<header><h1>同样快，为什么跑感不同？</h1>
+<nav aria-label="对照条件"><button data-mode="hip" aria-pressed="true">骨盆起伏</button><button data-mode="slide" aria-pressed="false">脚底滑动</button><button data-mode="arm" aria-pressed="false">摆臂跟随</button></nav></header>
+<p id="hint"></p>
+<div class="pair">
+<article><div class="caption"><strong id="a"></strong><span> A </span></div><canvas width="960" height="800" aria-label="对照 A 的跑步侧影"></canvas><output></output></article>
+<article><div class="caption"><strong id="b"></strong><span> B </span></div><canvas width="960" height="800" aria-label="对照 B 的跑步侧影"></canvas><output></output></article>
+</div>
+<div class="controls"><button id="play">播放</button><select aria-label="播放倍率" id="rate"><option value="1">原速</option><option value="0.25">慢放 ¼×</option></select>
+<button id="prev" aria-label="上一帧">−1 帧</button><button id="next" aria-label="下一帧">+1 帧</button>
+<label><span id="idx"></span><input type="range" min="0" max="19" value="2" aria-label="循环帧"></label></div>
+<nav id="steps" aria-label="定位到指定时点"><button data-f="0">00　着地</button><button data-f="2">02　承重</button><button data-f="5">05　蹬离</button><button data-f="8">08　腾空</button><button data-f="10">10　换脚</button></nav>
+<p>原创侧视练习 · 30 帧/秒 · 每周期 20 帧 · 地面速度 4.2 米/秒。两侧使用相同体型、机位和步频。帧号从 0 开始，定位按钮按 B 的动作标记。</p>
+</main>
+<script>
+'use strict'
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)]
+const modes={
+ hip:['着地后仍上升','着地后先下沉','看腰间圆点与横线。两边脚的轨迹相同，比较着地后哪一边更早屈膝，蹬地时身体往哪走。'],
+ slide:['脚回撤偏慢','接触点留在原地','看支撑脚前掌和地面短竖线。竖线随地面走，彩色线段表示前掌偏离落点的距离。'],
+ arm:['上臂、前臂同拍','前臂晚些换向','看腕部圆点和最近四帧的轨迹。在第 0 帧前后逐帧走，比较肘和腕的转折。']
+}
+const {sin,cos,PI,hypot,atan2,acos}=Math
+const rad=PI/180, smooth=x=>x*x*(3-2*x), cyc=t=>(t%20+20)%20,landing=33
+const polar=(p,l,a)=>[p[0]+l*cos(a),p[1]+l*sin(a)]
+// 每帧以厘米记录向前、向上的坐标。支撑时绕前掌抬跟，摆动时用带切线的关键姿势回收脚。
+function foot(t,slide){
+ const v=slide?9:14
+ const contact=f=>{
+  const angle=-32*rad*smooth(Math.max(0,(f-2)/3)), ball=[landing-v*f,0]
+  return [ball[0]-13*cos(angle)-8*sin(angle),-13*sin(angle)+8*cos(angle),angle]
+ }
+ if(t<=5)return contact(t)
+ const keys=[[5,contact(5),[-v,0,0]],[7,[-53,28,-65*rad],[-3,9,-.08]],
+ [10,[-41,43,-69*rad],[9,4,.05]],[13,[-8,45,-43*rad],[11,-3,.2]],
+ [16,[21,28,-9*rad],[8,-7,.17]],[18.5,[30,12,3*rad],[0,-4,0]],[20,contact(0),[-v,0,0]]]
+ const j=keys.findIndex(k=>k[0]>=t),[lo,a,da]=keys[j-1],[hi,b,db]=keys[j],d=hi-lo,u=(t-lo)/d
+ return a.map((x,i)=>x+(b[i]-x)*smooth(u)+d*u*(1-u)*((1-u)*da[i]-u*db[i]))
+}
+function pose(frame,mode,variant){
+ const f=cyc(frame), wrong=variant===0,lag=wrong&&mode==='hip'?6:2.5
+ const h=86-4.6*cos((f-lag)*PI/5),hip=[0,h], shoulder=[12,h+48]
+ const limbs=[0,10].map(offset=>{
+  const t=cyc(f+offset), [x,y,r]=foot(t,wrong&&mode==='slide')
+  const ankle=[x,y],dist=hypot(x,y-h)
+  const knee=polar(hip,44,atan2(y-h,x)+acos(Math.min(1,dist/88)))
+  const ball=[x+13*cos(r)+8*sin(r),y+13*sin(r)-8*cos(r)]
+  const swing=t*PI/10,delay=wrong&&mode==='arm'?0:1.5
+  const elbow=polar(shoulder,29,(-94-48*cos(swing))*rad)
+  const fore=(-2-44*cos(swing-delay*PI/10))*rad
+  return {t,knee,ankle,r,ball,dist,elbow,wrist:polar(elbow,26,fore),fore}
+ })
+ return {h,hip,shoulder,limbs}
+}
+function draw(canvas,frame,mode,i){
+ const c=canvas.getContext('2d'), {hip,h,shoulder,limbs}=pose(frame,mode,i)
+ const tone=i?'#7ff0d0':'#ffb481', ink='#eef6f8', deep='#405e77',shadow='#658499'
+ const line=(a,b,w,col)=>{c.beginPath();c.moveTo(...a);c.lineTo(...b);c.lineWidth=w;c.strokeStyle=col;c.stroke()}
+ const dot=(p,r,col)=>{c.fillStyle=col;c.beginPath();c.arc(...p,r,0,PI*2);c.fill()}
+ const poly=(p,col)=>{c.fillStyle=col;c.beginPath();p.forEach(v=>c.lineTo(...v));c.closePath();c.fill()}
+ c.resetTransform();c.clearRect(0,0,960,800);c.translate(480,738);c.scale(4,-4);c.lineCap='round'
+ for(let y=0;y<=180;y+=20)line([-120,y],[120,y],.35,'#2b4052')
+ for(let x=-120;x<=120;x+=20)line([x,0],[x,185],.35,'#2b4052')
+ line([-120,0],[120,0],.9,'#8fa8b6')
+ for(let x=landing-frame*14-280;x<=120;x+=20)line([x,0],[x,-4],1,'#7893ac')
+ function leg(l,near){
+  const {knee,ankle,r}=l,color=near?ink:shadow
+  line(hip,knee,13,near?'#94b2cb':deep);line(knee,ankle,8,color)
+  line(knee,polar(knee,20,atan2(ankle[1]-knee[1],ankle[0]-knee[0])),10,color)
+  c.save();c.translate(...ankle);c.rotate(r)
+  poly([[-6,-8],[-6,2],[3,3],[7,-2],[13,-5],[13,-8]],near?tone:shadow)
+  line([-4,-6.8],[12,-6.8],1.3,'#162a3d');c.restore()
+ }
+ function arm(l,near){
+  const col=near?'#bdd2e3':shadow
+  line(shoulder,l.elbow,8,near?tone:deep);line(l.elbow,l.wrist,6,col)
+  line(l.wrist,polar(l.wrist,6,l.fore+.08),6.8,col)
+ }
+ arm(limbs[1],false);leg(limbs[1],false)
+ line(hip,shoulder,19,ink)
+ poly([[-9,h],[10,h],[15,h+24],[24,h+43],[18,h+55],[4,h+55],[-2,h+30]],ink)
+ line([13,h+51],[16,h+63],9,ink)
+ dot([18,h+70],10,ink);poly([[23,h+75],[30,h+68],[26,h+67],[25,h+61],[17,h+61]],ink)
+ line([19,h+72],[27,h+72],2.5,deep)
+ poly([[6,h+71],[10,h+80],[21,h+82],[28,h+77],[33,h+76],[9,h+75]],tone)
+ poly([[-10,h+2],[10,h+5],[12,h+13],[-10,h+10]],deep)
+ leg(limbs[0],true);arm(limbs[0],true)
+ const step=frame%10,planted=limbs[Number(frame>=10)]
+ let note
+ if(mode==='hip'){
+  line([-120,86],[120,86],.6,'#84a0b9');line([-80,h],hip,1,tone)
+  dot(hip,4,'#182635');dot(hip,2.8,tone)
+  note='骨盆高度　'+h.toFixed(1)+' cm'
+ }else if(mode==='slide'){
+  const x=landing-14*step
+  line([x,1],[x,-12],2,tone)
+  if(step<=5){
+   const dx=planted.ball[0]-x
+   line([x,-8],[x+dx,-8],2,tone);dot([x+dx,-8],2.5,tone)
+   note='前掌偏移　'+Math.abs(dx).toFixed(1)+' cm'
+  }else note='双脚离地'
+ }else{
+  for(let k=4;k>=0;k--){
+   const p=pose(frame-k,mode,i).limbs[0].wrist
+   c.globalAlpha=1-k*.17;dot(p,k?1.7:3.5,k?tone:deep)
+  }
+  note='近侧前臂角度　'+Math.round(limbs[0].fore/rad)+'°'
+ }
+ c.globalAlpha=1
+ all('output')[i].textContent=note
+}
+let mode='hip',frame=2,running=false,last=0,elapsed=0,id
+function paint(){
+ const [a,b,hint]=modes[mode]
+ $('#a').textContent=a;$('#b').textContent=b;$('#hint').textContent=hint
+ $('input').value=frame;$('#idx').textContent='第 '+String(frame).padStart(2,'0')+' 帧'
+ all('canvas').forEach((c,i)=>draw(c,frame,mode,i))
+}
+function tick(now){
+ elapsed+=(now-last)*Number($('#rate').value)*.03;last=now
+ if(elapsed>=1){frame=cyc(frame+Math.floor(elapsed));elapsed%=1;paint()}
+ id=requestAnimationFrame(tick)
+}
+function play(on){
+ running=on;cancelAnimationFrame(id);$('#play').textContent=on?'暂停':'播放'
+ if(on){last=performance.now();elapsed=0;id=requestAnimationFrame(tick)}
+}
+function seek(n){play(false);frame=cyc(n);paint()}
+$('#play').onclick=()=>play(!running)
+$('#prev').onclick=()=>seek(frame-1);$('#next').onclick=()=>seek(frame+1)
+$('input').oninput=e=>seek(Number(e.target.value))
+all('[data-f]').forEach(btn=>btn.onclick=()=>seek(+btn.dataset.f))
+all('[data-mode]').forEach(btn=>btn.onclick=()=>{
+ mode=btn.dataset.mode
+ all('[data-mode]').forEach(el=>el.setAttribute('aria-pressed',String(btn===el)))
+ paint()
+})
+document.addEventListener('visibilitychange',()=>{if(document.hidden)play(false)})
+paint()
+</script>
+</html>
