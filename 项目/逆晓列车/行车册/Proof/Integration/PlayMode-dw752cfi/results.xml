@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="7" result="Passed" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-13 13:13:37Z" end-time="2026-12-13 13:13:39Z" duration="2.2219126">
+  <test-suite type="TestSuite" id="1000" name="3DTest" fullname="3DTest" runstate="Runnable" testcasecount="118" result="Passed" start-time="2026-12-13 13:13:37Z" end-time="2026-12-13 13:13:39Z" duration="2.221913" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1156" name="DawnRail.UI.PlayModeTests.dll" fullname="D:/Learning/Unity/3DTest_clone_4/Library/ScriptAssemblies/DawnRail.UI.PlayModeTests.dll" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-13 13:13:37Z" end-time="2026-12-13 13:13:39Z" duration="2.215460" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="34456" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1157" name="DawnRail" fullname="DawnRail" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-13 13:13:37Z" end-time="2026-12-13 13:13:39Z" duration="2.214843" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1158" name="UI" fullname="DawnRail.UI" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-13 13:13:37Z" end-time="2026-12-13 13:13:39Z" duration="2.214638" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1159" name="Tests" fullname="DawnRail.UI.Tests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-13 13:13:37Z" end-time="2026-12-13 13:13:39Z" duration="2.214441" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1148" name="RailUITests" fullname="DawnRail.UI.Tests.RailUITests" classname="DawnRail.UI.Tests.RailUITests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-13 13:13:37Z" end-time="2026-12-13 13:13:39Z" duration="2.213436" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1149" name="ActualPlayerAndEncounterDriveHudAndTutorial" fullname="DawnRail.UI.Tests.RailUITests.ActualPlayerAndEncounterDriveHudAndTutorial" methodname="ActualPlayerAndEncounterDriveHudAndTutorial" classname="DawnRail.UI.Tests.RailUITests" runstate="Runnable" seed="512084628" result="Passed" start-time="2026-12-13 13:13:37Z" end-time="2026-12-13 13:13:37Z" duration="0.601925" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1150" name="BossTransitionAndOffscreenDangerClearWithTheEncounter" fullname="DawnRail.UI.Tests.RailUITests.BossTransitionAndOffscreenDangerClearWithTheEncounter" methodname="BossTransitionAndOffscreenDangerClearWithTheEncounter" classname="DawnRail.UI.Tests.RailUITests" runstate="Runnable" seed="144257207" result="Passed" start-time="2026-12-13 13:13:37Z" end-time="2026-12-13 13:13:38Z" duration="0.081662" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1154" name="MapGrowthTicketsAndBranchCommands" fullname="DawnRail.UI.Tests.RailUITests.MapGrowthTicketsAndBranchCommands" methodname="MapGrowthTicketsAndBranchCommands" classname="DawnRail.UI.Tests.RailUITests" runstate="Runnable" seed="1593511326" result="Passed" start-time="2026-12-13 13:13:38Z" end-time="2026-12-13 13:13:38Z" duration="0.442599" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1152" name="MenuControlsAreReachableThroughGraphicRaycaster" fullname="DawnRail.UI.Tests.RailUITests.MenuControlsAreReachableThroughGraphicRaycaster" methodname="MenuControlsAreReachableThroughGraphicRaycaster" classname="DawnRail.UI.Tests.RailUITests" runstate="Runnable" seed="1520389363" result="Passed" start-time="2026-12-13 13:13:38Z" end-time="2026-12-13 13:13:38Z" duration="0.422155" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1151" name="PauseResumeRetryAndAbandonAreSeparateFromCombat" fullname="DawnRail.UI.Tests.RailUITests.PauseResumeRetryAndAbandonAreSeparateFromCombat" methodname="PauseResumeRetryAndAbandonAreSeparateFromCombat" classname="DawnRail.UI.Tests.RailUITests" runstate="Runnable" seed="246907280" result="Passed" start-time="2026-12-13 13:13:38Z" end-time="2026-12-13 13:13:38Z" duration="0.058169" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1155" name="ResultShowsRealGradeAndLateTicketBroadcastWithoutGrantingAgain" fullname="DawnRail.UI.Tests.RailUITests.ResultShowsRealGradeAndLateTicketBroadcastWithoutGrantingAgain" methodname="ResultShowsRealGradeAndLateTicketBroadcastWithoutGrantingAgain" classname="DawnRail.UI.Tests.RailUITests" runstate="Runnable" seed="1763380878" result="Passed" start-time="2026-12-13 13:13:38Z" end-time="2026-12-13 13:13:39Z" duration="0.501923" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1153" name="TitleAndSettingsRequireExplicitOverwrite" fullname="DawnRail.UI.Tests.RailUITests.TitleAndSettingsRequireExplicitOverwrite" methodname="TitleAndSettingsRequireExplicitOverwrite" classname="DawnRail.UI.Tests.RailUITests" runstate="Runnable" seed="108272880" result="Passed" start-time="2026-12-13 13:13:39Z" end-time="2026-12-13 13:13:39Z" duration="0.092853" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

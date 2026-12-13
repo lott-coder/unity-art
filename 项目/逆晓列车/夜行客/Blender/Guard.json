@@ -1,0 +1,151 @@
+{
+  "actor": "Guard",
+  "clips": [
+    {
+      "name": "Idle",
+      "start": 0,
+      "end": 128,
+      "loop": true
+    },
+    {
+      "name": "Move",
+      "start": 131,
+      "end": 155,
+      "loop": true
+    },
+    {
+      "name": "Stagger",
+      "start": 158,
+      "end": 169,
+      "loop": false
+    },
+    {
+      "name": "Airborne",
+      "start": 172,
+      "end": 198,
+      "loop": false
+    },
+    {
+      "name": "Parried",
+      "start": 201,
+      "end": 231,
+      "loop": false
+    },
+    {
+      "name": "Broken",
+      "start": 234,
+      "end": 295,
+      "loop": false
+    },
+    {
+      "name": "Dead",
+      "start": 298,
+      "end": 342,
+      "loop": false
+    },
+    {
+      "name": "Guard",
+      "start": 345,
+      "end": 355,
+      "loop": false
+    },
+    {
+      "name": "ShoulderWindup",
+      "start": 358,
+      "end": 378,
+      "loop": false
+    },
+    {
+      "name": "ShoulderActive",
+      "start": 381,
+      "end": 392,
+      "loop": false
+    },
+    {
+      "name": "ShoulderRecovery",
+      "start": 395,
+      "end": 411,
+      "loop": false
+    },
+    {
+      "name": "SlamWindup",
+      "start": 414,
+      "end": 441,
+      "loop": false
+    },
+    {
+      "name": "SlamActive",
+      "start": 444,
+      "end": 455,
+      "loop": false
+    },
+    {
+      "name": "SlamRecovery",
+      "start": 458,
+      "end": 474,
+      "loop": false
+    }
+  ],
+  "palette": [
+    {
+      "name": "NX_Sumi",
+      "color": "13122b",
+      "metallic": 0.18,
+      "roughness": 0.39
+    },
+    {
+      "name": "NX_Night",
+      "color": "292650",
+      "metallic": 0.22,
+      "roughness": 0.41
+    },
+    {
+      "name": "NX_Iris",
+      "color": "4c5283",
+      "metallic": 0.34,
+      "roughness": 0.34
+    },
+    {
+      "name": "NX_Wine",
+      "color": "861c38",
+      "metallic": 0.24,
+      "roughness": 0.34
+    },
+    {
+      "name": "NX_Lacquer",
+      "color": "e33827",
+      "metallic": 0.24,
+      "roughness": 0.26
+    },
+    {
+      "name": "NX_Bone",
+      "color": "fff1d5",
+      "metallic": 0.22,
+      "roughness": 0.31
+    },
+    {
+      "name": "NX_Sun",
+      "color": "ffbe55",
+      "metallic": 0.63,
+      "roughness": 0.25
+    },
+    {
+      "name": "NX_Flare",
+      "color": "fff087",
+      "metallic": 0.15,
+      "roughness": 0.24
+    },
+    {
+      "name": "NX_Signal",
+      "color": "ff3a19",
+      "metallic": 0.24,
+      "roughness": 0.24
+    },
+    {
+      "name": "NX_Brass",
+      "color": "a75829",
+      "metallic": 0.58,
+      "roughness": 0.36
+    }
+  ]
+}

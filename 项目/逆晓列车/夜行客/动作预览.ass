@@ -1,0 +1,64 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ID,Microsoft YaHei,21,&H005EC0FF,&H00FFFFFF,&H0030261B,&H60000000,-1,0,0,0,100,100,3,0,1,0,0,7,48,48,43,1
+Style: Name,Microsoft YaHei,48,&H00DEEEFF,&H00FFFFFF,&H0030261B,&H60000000,-1,0,0,0,100,100,2,0,1,0,0,7,45,48,75,1
+Style: Act,Microsoft YaHei,24,&H00DEEEFF,&H00FFFFFF,&H0030261B,&H60000000,0,0,0,0,100,100,2,0,1,1,0,1,48,48,48,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:04.45,ID,,0,0,0,,夜行客  01
+Dialogue: 0,0:00:00.00,0:00:04.45,Name,,0,0,0,,检票傀
+Dialogue: 0,0:00:00.00,0:00:01.85,Act,,0,0,0,,巡望
+Dialogue: 0,0:00:01.85,0:00:03.30,Act,,0,0,0,,交叉剪击
+Dialogue: 0,0:00:03.30,0:00:04.45,Act,,0,0,0,,弹反失衡
+Dialogue: 0,0:00:04.45,0:00:09.10,ID,,0,0,0,,夜行客  02
+Dialogue: 0,0:00:04.45,0:00:09.10,Name,,0,0,0,,信鸦
+Dialogue: 0,0:00:04.45,0:00:06.55,Act,,0,0,0,,悬停
+Dialogue: 0,0:00:06.55,0:00:08.05,Act,,0,0,0,,直线音波
+Dialogue: 0,0:00:08.05,0:00:09.10,Act,,0,0,0,,弹反翻翼
+Dialogue: 0,0:00:09.10,0:00:14.45,ID,,0,0,0,,夜行客  03
+Dialogue: 0,0:00:09.10,0:00:14.45,Name,,0,0,0,,闸卫
+Dialogue: 0,0:00:09.10,0:00:10.90,Act,,0,0,0,,戒备
+Dialogue: 0,0:00:10.90,0:00:11.30,Act,,0,0,0,,正面格挡
+Dialogue: 0,0:00:11.30,0:00:12.85,Act,,0,0,0,,肩撞
+Dialogue: 0,0:00:12.85,0:00:14.45,Act,,0,0,0,,砸地
+Dialogue: 0,0:00:14.45,0:00:19.25,ID,,0,0,0,,夜行客  04
+Dialogue: 0,0:00:14.45,0:00:19.25,Name,,0,0,0,,奔兽
+Dialogue: 0,0:00:14.45,0:00:16.25,Act,,0,0,0,,巡望
+Dialogue: 0,0:00:16.25,0:00:17.65,Act,,0,0,0,,奔跑
+Dialogue: 0,0:00:17.65,0:00:19.25,Act,,0,0,0,,俯身直扑
+Dialogue: 0,0:00:19.25,0:00:24.55,ID,,0,0,0,,夜行客  05
+Dialogue: 0,0:00:19.25,0:00:24.55,Name,,0,0,0,,司刻官
+Dialogue: 0,0:00:19.25,0:00:21.15,Act,,0,0,0,,巡望
+Dialogue: 0,0:00:21.15,0:00:23.00,Act,,0,0,0,,延迟横扫
+Dialogue: 0,0:00:23.00,0:00:24.55,Act,,0,0,0,,压地波
+Dialogue: 0,0:00:24.55,0:00:32.50,ID,,0,0,0,,首领  01
+Dialogue: 0,0:00:24.55,0:00:32.50,Name,,0,0,0,,断桥鹿
+Dialogue: 0,0:00:24.55,0:00:26.45,Act,,0,0,0,,巡望
+Dialogue: 0,0:00:26.45,0:00:28.15,Act,,0,0,0,,前蹄踏地
+Dialogue: 0,0:00:28.15,0:00:29.65,Act,,0,0,0,,信号灯点亮
+Dialogue: 0,0:00:29.65,0:00:31.15,Act,,0,0,0,,俯身冲锋
+Dialogue: 0,0:00:31.15,0:00:32.50,Act,,0,0,0,,折返
+Dialogue: 0,0:00:32.50,0:00:42.35,ID,,0,0,0,,首领  02
+Dialogue: 0,0:00:32.50,0:00:42.35,Name,,0,0,0,,风眼鳐
+Dialogue: 0,0:00:32.50,0:00:34.40,Act,,0,0,0,,悬停
+Dialogue: 0,0:00:34.40,0:00:35.90,Act,,0,0,0,,侧翼扫掠
+Dialogue: 0,0:00:35.90,0:00:37.45,Act,,0,0,0,,尾翼分开
+Dialogue: 0,0:00:37.45,0:00:39.20,Act,,0,0,0,,二阶段悬停
+Dialogue: 0,0:00:39.20,0:00:40.80,Act,,0,0,0,,俯冲
+Dialogue: 0,0:00:40.80,0:00:42.35,Act,,0,0,0,,展翅放风道
+Dialogue: 0,0:00:42.35,0:00:54.85,ID,,0,0,0,,首领  03
+Dialogue: 0,0:00:42.35,0:00:54.85,Name,,0,0,0,,末班长
+Dialogue: 0,0:00:42.35,0:00:44.15,Act,,0,0,0,,巡望
+Dialogue: 0,0:00:44.15,0:00:45.50,Act,,0,0,0,,指挥挥击
+Dialogue: 0,0:00:45.50,0:00:47.20,Act,,0,0,0,,延迟回身
+Dialogue: 0,0:00:47.20,0:00:48.75,Act,,0,0,0,,披风展开
+Dialogue: 0,0:00:48.75,0:00:50.55,Act,,0,0,0,,胸口晨光
+Dialogue: 0,0:00:50.55,0:00:52.30,Act,,0,0,0,,跃起压地
+Dialogue: 0,0:00:52.30,0:00:53.80,Act,,0,0,0,,划出封轨区
+Dialogue: 0,0:00:53.80,0:00:54.85,Act,,0,0,0,,弹反失衡
+

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逆晓列车 · 特效复盘</title>
+<style>
+*{box-sizing:border-box}
+body{background:#0c1020;color:#f4f4fc;font:16px/1.65 "Microsoft YaHei",sans-serif;margin:0 auto;padding:32px 5vw 64px;max-width:1200px}
+header,nav,.row,article{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between;border-top:3px solid #fdbe61;padding:22px 0}
+small,output,b{font:600 14px/1.6 Consolas,monospace;letter-spacing:.05em;color:#ffbd60}
+h1{font-size:clamp(23px,4vw,34px);line-height:1.2;margin:.25em 0}
+nav{border-bottom:1px solid #39405a;padding-bottom:14px;margin-bottom:20px}
+button,select{font:inherit;font-size:14px;color:#dae1f9;cursor:pointer;background:#1a2038;border:1px solid #404966;padding:7px 14px;border-radius:6px}
+button:hover,select:hover{border-color:#ffd499}
+[aria-pressed=true],#play{background:#ffbf62;border-color:#ffbf62;color:#161626;font-weight:bold}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+figure{background:#151733;margin:0;position:relative;overflow:hidden;border-radius:8px}
+figcaption{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;background:#1b213b;color:#7beaff;font-weight:bold}
+figure+figure figcaption{color:#ffbf62}
+img,svg{display:block;width:100%}
+.gray img{filter:grayscale(1)}
+p,aside{color:#b6c1d8;margin:15px 0}
+a{color:#82e6fc;text-underline-offset:4px}
+#dawn figcaption{color:#f4f4fc}
+aside{font-size:14px;line-height:1.8}
+h2{font-size:19px;margin:18px 0 8px}
+[hidden]{display:none!important}
+.row{margin:16px 0}
+input{min-width:100px;flex:1;accent-color:#ffbe62;cursor:pointer}
+output{min-width:80px;text-align:right}
+#still{height:auto;position:relative;aspect-ratio:16/9}
+#still.zoom{aspect-ratio:2}
+#still.zoom img{position:absolute;width:300%;left:-90.625%;top:-124%}
+article{justify-content:space-between}
+@media(max-width:660px){body{padding:16px}figcaption{font-size:13px;display:block;padding:8px}b{font-size:12px;display:block}button,select{padding:7px 10px}input{flex-basis:55%}.grid{gap:6px}#hit .grid{grid-template-columns:1fr}#hit img{max-height:155px;object-fit:contain}}
+</style>
+<header><div><small>逆晓列车　 /　VFX STUDY　 01</small><h1>看清出手、命中与弹反</h1></div><button id="gray" aria-pressed="false">灰度检查</button></header>
+<nav id="tabs"><button>01　挥击节奏</button><button>02　命中分层</button><button>03　弹反现场</button><button>04　天明的层次</button></nav>
+<main>
+<section id="swing">
+<div class="grid">
+<figure><figcaption>流弧 · 双刃细弧 <b id="a"></b></figcaption><img alt="流弧轨迹" width="516" height="344" style="height:auto"></figure>
+<figure><figcaption>坠日 · 厚弧 <b id="s"></b></figcaption><img alt="坠日轨迹" width="516" height="344" style="height:auto"></figure>
+</div>
+<div class="row"><button id="play">播放</button><select id="speed" aria-label="播放速度"><option value="1">原片长 1×</option><option value=".25">慢放 ¼×</option><option value=".1">慢放 ⅒×</option></select><input aria-label="片段时间" id="slider" type="range" min="0" max="410" value="135"><output id="time"></output></div>
+<div class="row"><button id="at">跳到 300 ms</button><button id="sync" aria-pressed="false">对齐进度</button></div>
+<h2>同一时刻，哪一招已经收干净？</h2>
+<p>从头播放看轻重，再停在 300 ms。流弧已经消失，坠日仍在收势。切到「对齐进度」比较弧线粗细和方向，这时两招会同时结束。</p>
+<aside>每招使用 36 张 Unity 正交渲染帧，取最近采样，末尾切到原尾帧。对齐进度时以 410 ms 为一轮。循环间留空 0.5 秒。仅比较原片段，未模拟出招时点、顿帧或实际镜头。</aside>
+</section>
+<section id="hit" hidden>
+<article><h2>中心切痕和碎片何时消退？</h2><button id="norm" aria-pressed="false">对齐进度</button></article>
+<div class="grid">
+<figure><figcaption>流弧 · 飞针 <b>190 ms</b></figcaption><img src="../../VFX/Build/Renders/ArcHit_Play.png" alt="飞针单件定帧"><svg viewBox="0 0 480 150"></svg></figure>
+<figure><figcaption>坠日 · 裂星 <b>320 ms</b></figcaption><img src="../../VFX/Build/Renders/SunHit_Play.png" alt="裂星单件定帧"><svg viewBox="0 0 480 150"></svg></figure>
+</div>
+<aside>实线为中心切痕、碎片共用的透明度曲线，虚线为闪光层。竖线标出创建时的 20 ms 采样点。上方为片段进度 28% 的静帧，单件取景不同。</aside>
+<p>两招的主体都在片长的 12% 达到最高不透明度。切换「对齐进度」看曲线如何重合。要让坠日有沉下去的感觉，我会试着让中心先收，外围的金色碎片随后下落。</p>
+</section>
+<section id="contact" hidden>
+<article><div class="row" id="states"><button>普通</button><button>减闪</button><button>仅关弹反</button></div><button id="zoom" aria-pressed="false">放大接触点</button></article>
+<figure id="still"><img alt="近身弹反对照"></figure>
+<h2>先看两人之间，再看脚下和背后的圆环</h2>
+<p>切换三张同机位截图，找出被追光双线、浮环和钟盘夹住的青金截弧。试试缩回全景、去掉颜色后，能不能一眼看出弹开的方向。</p>
+<aside>历史 Unity 测试场景，1920 × 1080。普通和减闪采样在弹反片段的 18%（约 64 ms）。仅关弹反时保留追光及预警。三张均为静帧。</aside>
+</section>
+<section id="dawn" hidden>
+<div class="grid">
+<figure><figcaption>双轮靠拢 <b>约 53 ms</b></figcaption><img src="../../VFX/Build/Renders/Seq_Dawn_04.png" alt="青金双轮靠拢"></figure>
+<figure><figcaption>向前穿行 <b>约 181 ms</b></figcaption><img src="../../VFX/Build/Renders/Seq_Dawn_14.png" alt="双轮后方出现交叉轨迹"></figure>
+<figure><figcaption>抵达远端 <b>约 321 ms</b></figcaption><img src="../../VFX/Build/Renders/Seq_Dawn_25.png" alt="金色短芒向外张开"></figure>
+<figure><figcaption>余光淡出 <b>约 411 ms</b></figcaption><img src="../../VFX/Build/Renders/Seq_Dawn_32.png" alt="轮与弧线逐渐淡出"></figure>
+</div>
+<aside>既有 Unity 单件渲染，按 460 ms 片长估算。以下是学习后的设计提案，尚未制作。</aside>
+<h2>第三张为什么还显得单薄？</h2>
+<p>注意看轮心。即使到了远端，照亮的仍主要是轮缘和几根线。看 <a href="https://80.lv/articles/trail-impact-vfx-production" target="_blank" rel="noopener">Rossell 的冲击分解图</a>，竖向亮面被暗块切开，蓝色细纹贴住地面。你能看出光从哪里冒出来，又把什么带了起来。</p>
+<h2>让双轮合鸣看起来像列车穿过清晨的雾</h2>
+<p>先试一处变化。在远端让一道窄金光从轮心向两侧推开背光的雾，保留暗缝。青色双轨仍指向前方。到第四张时让雾先断开，只剩几粒沿轨减速的余光。参考 <a href="https://realtimevfx.com/t/stylized-frag-launcher-explosion-overwatch-inspiration-breakdown-posted/1894?page=2" target="_blank" rel="noopener">Atif 的外环和火星分层</a>，比较各层结束的顺序。</p>
+<p>远端只表达行进方向。若像新增的范围判定，或挡住地面预警，就撤去横向铺开的部分，保留轮内明暗变化。</p>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id), press=(el,on)=>el.setAttribute('aria-pressed',String(on));
+function flip(el){const v=el.getAttribute('aria-pressed')!=='true';press(el,v);return v}
+$('gray').onclick=e=>document.body.classList.toggle('gray',flip(e.currentTarget));
+function options(id,fn){
+ const buttons=Array.from($(id).children);
+ buttons.forEach((b,i)=>b.onclick=()=>{buttons.forEach(t=>press(t,b===t));fn(i)});
+ buttons[0].click();
+}
+const root='../../VFX/Build/', range=$('slider'),preview=[...document.querySelectorAll('#swing img')];
+const frames=['ArcTrail','SunTrail'].map(name=>Array.from({length:37},(_,i)=>{
+ const el=new Image();el.src=root+'Renders/'+(i===36?name+'_End':'Seq_'+name+'_'+String(i).padStart(2,'0'))+'.png';return el;
+}));
+let sync=false,playing=false,last=0,t=135,raf;
+function show(ms){
+ range.value=Math.min(410,ms);
+ $('time').textContent=sync?Math.round(range.value/4.1)+' %':range.value+' ms';
+ [265,410].forEach((d,i)=>{
+   const u=ms/(sync?410:d), idx=u>=1?36:Math.min(35,Math.max(0,Math.round(u*36-.15)));
+   if(preview[i].src!==frames[i][idx].src)preview[i].src=frames[i][idx].src;
+   $(i?'s':'a').textContent=(u>=1?'结束':Math.round(u*d)+' ms')+' / '+d+' ms';
+ });
+}
+function stop(){playing=false;cancelAnimationFrame(raf);$('play').textContent='播放'}
+function loop(now){
+ const rate=Number($('speed').value);
+ t+=(now-last)*(t>=410?1:rate);last=now;
+ if(t>=910)t=0;show(t);raf=requestAnimationFrame(loop);
+}
+$('play').onclick=()=>{if(playing)return stop();if(t>=410||t===135)t=0;
+ playing=true;$('play').textContent='暂停';last=performance.now();raf=requestAnimationFrame(loop)};
+range.oninput=()=>{stop();show(t=Number(range.value))};
+$('at').onclick=()=>{stop();sync=false;press($('sync'),false);show(t=300)};
+$('sync').onclick=e=>{sync=flip(e.currentTarget);show(t)};
+function plot(norm){
+ document.querySelectorAll('svg').forEach((g,i)=>{
+ const d=i?320:190, span=norm?d:320, x=u=>36+416*u*(d/span);
+ const line=(points,style)=>'<polyline fill="none" stroke-width="3" '+style+' points="'+points.map(([u,y])=>x(u)+','+(117-90*y)).join(' ')+'"/>';
+ g.innerHTML='<path d="M36 27H452M36 72H452M36 117H452" stroke="#414663"/><path stroke="#ffca85" d="M'+x(20/d)+' 16v101"/>'+
+ line([[0,.84],[.12,1],[.28,.95],[.66,.42],[1,0]],'stroke="'+(i?'#ffbe62':'#7beaff')+'"')+
+ line([[0,.08],[.07,.75],[.19,.41],[.48,0],[1,0]],'stroke="#b9c2e0" stroke-dasharray="5 5"')+
+ '<g font-family="Consolas,monospace" fill="#ced7ef" font-size="14"><text x="12" y="31">1</text><text x="12" y="121">0</text><text x="36" y="138">0</text><text x="452" y="138" text-anchor="end">'+(norm?'100%':'320 ms')+'</text><text x="'+(x(.12)+10)+'" y="21">'+(norm?'12%':(d*.12).toFixed(1)+' ms')+'</text></g>';
+ });
+}
+$('norm').onclick=e=>plot(flip(e.currentTarget));plot(false);
+options('states',i=>document.querySelector('#still img').src=root+'Check/Melee-'+['Normal','Reduced','Track'][i]+'.png');
+$('zoom').onclick=e=>{const v=flip(e.currentTarget);$('still').classList.toggle('zoom',v);e.currentTarget.textContent=v?'返回全景':'放大接触点'};
+options('tabs',i=>{stop();document.querySelectorAll('section').forEach((el,n)=>el.hidden=n!==i)});
+show(t);
+</script>
+</html>

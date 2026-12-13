@@ -1,0 +1,56 @@
+{
+  "glb": {
+    "meshes": 17,
+    "boneCount": [
+      57
+    ],
+    "tris": 467250,
+    "materials": 31,
+    "vtx": 252833,
+    "textureUV": [
+      "Eira_Face_Complexion",
+      "Eira_Face_Dawn",
+      "Eira_Ponytail_Silk",
+      "Eira_Hair_Silk"
+    ],
+    "unweighted": 0,
+    "badweights": 0,
+    "min": [
+      -0.3544122576713562,
+      -0.16569030284881592,
+      -1.1139955091721276e-07
+    ],
+    "max": [
+      0.3543408513069153,
+      0.35450479388237,
+      1.7664836645126343
+    ]
+  },
+  "fbx": {
+    "meshes": 17,
+    "boneCount": [
+      57
+    ],
+    "tris": 467250,
+    "materials": 31,
+    "vtx": 234499,
+    "textureUV": [
+      "Eira_Ponytail_Silk",
+      "Eira_Hair_Silk",
+      "Eira_Face_Complexion",
+      "Eira_Face_Dawn"
+    ],
+    "unweighted": 0,
+    "badweights": 0,
+    "min": [
+      -0.3544125556945801,
+      -0.16569042205810547,
+      3.5940911402576603e-07
+    ],
+    "max": [
+      0.3543412983417511,
+      0.3545048236846924,
+      1.7664833068847656
+    ]
+  }
+}

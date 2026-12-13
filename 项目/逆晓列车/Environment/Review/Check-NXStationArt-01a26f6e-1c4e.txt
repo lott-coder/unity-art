@@ -1,0 +1,38 @@
+Unity 2021.3.29f1 C:/Users/33661/AppData/Local/Temp/NXStationArt-01a26f6e-1c4e/Assets
+TrainRoof  Body / Runway  triangles=8268 boxes=1
+Coupler  Body  triangles=1528 boxes=1
+Skywalk  Body  triangles=3888 boxes=1
+ForkPad  Body  triangles=2424 boxes=1
+Guardrail  Body  triangles=588 boxes=1
+Rail  Body  triangles=1896 boxes=0
+BrokenRail  Body  triangles=1704 boxes=0
+Arena  Body / Marquetry  triangles=9848 boxes=1
+BossArena  Body / Marquetry  triangles=17672 boxes=1
+CheckpointClock  Body  triangles=2288 boxes=0
+StationLamp  Body / On / Off  triangles=936 boxes=0
+SwitchLever  Body / Handle  triangles=1032 boxes=0
+ShutterGate  Body / Left / Right  triangles=1888 boxes=2
+SouvenirTicket  Body  triangles=176 boxes=0
+WindPad  Body / Rotor  triangles=1468 boxes=0
+LightBridge  Span  triangles=2096 boxes=1
+FinishBell  Body / Bell  triangles=2288 boxes=0
+SkyHarbor  Horizon  triangles=9216 boxes=0
+SkyCloud  Horizon  triangles=9216 boxes=0
+SkyCorona  Horizon  triangles=9216 boxes=0
+SkySunrise  Horizon  triangles=9216 boxes=0
+HarborArch  Body  triangles=4756 boxes=0
+NightMarket  Body / Arcades / Wharf  triangles=65548 boxes=0
+StagSignal  Body / Crown  triangles=5228 boxes=0
+Suitcases  Body  triangles=1050 boxes=0
+FreightRack  Body  triangles=6416 boxes=0
+WindVane  Body / Arrow / Rotor  triangles=3144 boxes=0
+WindRail  Body  triangles=3824 boxes=0
+SkyIsland  Body  triangles=4932 boxes=0
+CloudBank  Body  triangles=6504 boxes=0
+ReverseDial  Body / Hands / Escapement  triangles=9884 boxes=0
+RibArch  Body  triangles=6564 boxes=0
+SolarFurnace  Body / Crucible / Heliostats  triangles=14488 boxes=0
+HeavenGate  Body  triangles=10140 boxes=0
+Cab  Body / Console / Controls / Dispatcher / Pilot  triangles=15008 boxes=0
+OK 5 continuous clips, 8 sampled phases per clip
+OK 35 prefabs

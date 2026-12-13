@@ -1,0 +1,20 @@
+Unity 2021.3.29f1 / Assets/DawnRail/Art/UI/Resources/DawnRail/UI/RailUI.prefab
+Missing sprites, font references or scripts: 0
+External dependencies besides UGUI: 
+Title 4 controls, 6 text
+Cabin 15 controls, 45 text
+Loadout 3 controls, 28 text
+Growth 12 controls, 40 text
+Album 1 controls, 29 text
+Practice 2 controls, 11 text
+BossRush 2 controls, 11 text
+Pause 5 controls, 8 text
+Settings 8 controls, 19 text
+Confirm 2 controls, 4 text
+Story 2 controls, 4 text
+Defeat 2 controls, 5 text
+Result 3 controls, 13 text
+Ending 1 controls, 4 text
+Toast 0 controls, 1 text
+HUD 0 controls, 38 text
+Tutorial 1 controls, 4 text

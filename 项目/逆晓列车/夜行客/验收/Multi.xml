@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="5" result="Passed" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-13 13:14:23Z" end-time="2026-12-13 13:14:23Z" duration="0.5150284">
+  <test-suite type="TestSuite" id="1000" name="3DTest" fullname="3DTest" runstate="Runnable" testcasecount="96" result="Passed" start-time="2026-12-13 13:14:23Z" end-time="2026-12-13 13:14:23Z" duration="0.515028" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1119" name="DawnRail.Enemies.PlayModeTests.dll" fullname="C:/Users/33661/AppData/Local/CodexBlenderMCP/sessions/01a26f6e-1b44-7351-8770-c54af677a38b/tmp/NightImport/Library/ScriptAssemblies/DawnRail.Enemies.PlayModeTests.dll" runstate="Runnable" testcasecount="52" result="Passed" start-time="2026-12-13 13:14:23Z" end-time="2026-12-13 13:14:23Z" duration="0.505077" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="36848" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1120" name="DawnRail" fullname="DawnRail" runstate="Runnable" testcasecount="52" result="Passed" start-time="2026-12-13 13:14:23Z" end-time="2026-12-13 13:14:23Z" duration="0.504115" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1121" name="Enemies" fullname="DawnRail.Enemies" runstate="Runnable" testcasecount="52" result="Passed" start-time="2026-12-13 13:14:23Z" end-time="2026-12-13 13:14:23Z" duration="0.503407" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1122" name="Tests" fullname="DawnRail.Enemies.Tests" runstate="Runnable" testcasecount="52" result="Passed" start-time="2026-12-13 13:14:23Z" end-time="2026-12-13 13:14:23Z" duration="0.502556" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1060" name="EnemyBattleTests" fullname="DawnRail.Enemies.Tests.EnemyBattleTests" classname="DawnRail.Enemies.Tests.EnemyBattleTests" runstate="Runnable" testcasecount="52" result="Passed" start-time="2026-12-13 13:14:23Z" end-time="2026-12-13 13:14:23Z" duration="0.500876" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1108" name="NightConductorFrames" fullname="DawnRail.Enemies.Tests.EnemyBattleTests.NightConductorFrames" methodname="NightConductorFrames" classname="DawnRail.Enemies.Tests.EnemyBattleTests" runstate="Runnable" seed="810038059" result="Passed" start-time="2026-12-13 13:14:23Z" end-time="2026-12-13 13:14:23Z" duration="0.230886" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+                <output><![CDATA[CUE Conductor MantleR angle 56.76725 scale change 5.960464E-08
+]]></output>
+              </test-case>
+              <test-case id="1110" name="NightCrowFrames" fullname="DawnRail.Enemies.Tests.EnemyBattleTests.NightCrowFrames" methodname="NightCrowFrames" classname="DawnRail.Enemies.Tests.EnemyBattleTests" runstate="Runnable" seed="1225794964" result="Passed" start-time="2026-12-13 13:14:23Z" end-time="2026-12-13 13:14:23Z" duration="0.060926" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+                <output><![CDATA[CUE Crow WingR angle 89.48841 scale change 8.42937E-08
+]]></output>
+              </test-case>
+              <test-case id="1109" name="NightPuppetFrames" fullname="DawnRail.Enemies.Tests.EnemyBattleTests.NightPuppetFrames" methodname="NightPuppetFrames" classname="DawnRail.Enemies.Tests.EnemyBattleTests" runstate="Runnable" seed="334403864" result="Passed" start-time="2026-12-13 13:14:23Z" end-time="2026-12-13 13:14:23Z" duration="0.054635" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+                <output><![CDATA[CUE Puppet ArmR angle 49.63208 scale change 8.42937E-08
+]]></output>
+              </test-case>
+              <test-case id="1107" name="NightRayFrames" fullname="DawnRail.Enemies.Tests.EnemyBattleTests.NightRayFrames" methodname="NightRayFrames" classname="DawnRail.Enemies.Tests.EnemyBattleTests" runstate="Runnable" seed="1565472618" result="Passed" start-time="2026-12-13 13:14:23Z" end-time="2026-12-13 13:14:23Z" duration="0.066075" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+                <output><![CDATA[CUE Ray FanR angle 46.70428 scale change 1.032383E-07
+]]></output>
+              </test-case>
+              <test-case id="1106" name="NightStagFrames" fullname="DawnRail.Enemies.Tests.EnemyBattleTests.NightStagFrames" methodname="NightStagFrames" classname="DawnRail.Enemies.Tests.EnemyBattleTests" runstate="Runnable" seed="560090988" result="Passed" start-time="2026-12-13 13:14:23Z" end-time="2026-12-13 13:14:23Z" duration="0.071549" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+                <output><![CDATA[CUE Stag BeaconR angle 0 scale change 1.716462
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

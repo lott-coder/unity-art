@@ -1,0 +1,301 @@
+{
+  "actor": "Conductor",
+  "clips": [
+    {
+      "name": "Idle",
+      "start": 0,
+      "end": 128,
+      "loop": true
+    },
+    {
+      "name": "Move",
+      "start": 131,
+      "end": 155,
+      "loop": true
+    },
+    {
+      "name": "Stagger",
+      "start": 158,
+      "end": 169,
+      "loop": false
+    },
+    {
+      "name": "Airborne",
+      "start": 172,
+      "end": 198,
+      "loop": false
+    },
+    {
+      "name": "Parried",
+      "start": 201,
+      "end": 231,
+      "loop": false
+    },
+    {
+      "name": "Broken",
+      "start": 234,
+      "end": 295,
+      "loop": false
+    },
+    {
+      "name": "Dead",
+      "start": 298,
+      "end": 342,
+      "loop": false
+    },
+    {
+      "name": "LeapWindup",
+      "start": 345,
+      "end": 372,
+      "loop": false
+    },
+    {
+      "name": "LeapActive",
+      "start": 375,
+      "end": 386,
+      "loop": false
+    },
+    {
+      "name": "LeapRecovery",
+      "start": 389,
+      "end": 405,
+      "loop": false
+    },
+    {
+      "name": "BatonWindup",
+      "start": 408,
+      "end": 426,
+      "loop": false
+    },
+    {
+      "name": "BatonActive",
+      "start": 429,
+      "end": 440,
+      "loop": false
+    },
+    {
+      "name": "BatonRecovery",
+      "start": 443,
+      "end": 459,
+      "loop": false
+    },
+    {
+      "name": "TurnWindup",
+      "start": 462,
+      "end": 495,
+      "loop": false
+    },
+    {
+      "name": "TurnActive",
+      "start": 498,
+      "end": 509,
+      "loop": false
+    },
+    {
+      "name": "TurnRecovery",
+      "start": 512,
+      "end": 528,
+      "loop": false
+    },
+    {
+      "name": "SealWindup",
+      "start": 531,
+      "end": 551,
+      "loop": false
+    },
+    {
+      "name": "SealActive",
+      "start": 554,
+      "end": 565,
+      "loop": false
+    },
+    {
+      "name": "SealRecovery",
+      "start": 568,
+      "end": 584,
+      "loop": false
+    },
+    {
+      "name": "Transition",
+      "start": 587,
+      "end": 638,
+      "loop": false
+    },
+    {
+      "name": "P2Idle",
+      "start": 641,
+      "end": 769,
+      "loop": true
+    },
+    {
+      "name": "P2Move",
+      "start": 772,
+      "end": 796,
+      "loop": true
+    },
+    {
+      "name": "P2Stagger",
+      "start": 799,
+      "end": 810,
+      "loop": false
+    },
+    {
+      "name": "P2Airborne",
+      "start": 813,
+      "end": 839,
+      "loop": false
+    },
+    {
+      "name": "P2Parried",
+      "start": 842,
+      "end": 872,
+      "loop": false
+    },
+    {
+      "name": "P2Broken",
+      "start": 875,
+      "end": 936,
+      "loop": false
+    },
+    {
+      "name": "P2Dead",
+      "start": 939,
+      "end": 983,
+      "loop": false
+    },
+    {
+      "name": "P2LeapWindup",
+      "start": 986,
+      "end": 1013,
+      "loop": false
+    },
+    {
+      "name": "P2LeapActive",
+      "start": 1016,
+      "end": 1027,
+      "loop": false
+    },
+    {
+      "name": "P2LeapRecovery",
+      "start": 1030,
+      "end": 1046,
+      "loop": false
+    },
+    {
+      "name": "P2BatonWindup",
+      "start": 1049,
+      "end": 1067,
+      "loop": false
+    },
+    {
+      "name": "P2BatonActive",
+      "start": 1070,
+      "end": 1081,
+      "loop": false
+    },
+    {
+      "name": "P2BatonRecovery",
+      "start": 1084,
+      "end": 1100,
+      "loop": false
+    },
+    {
+      "name": "P2TurnWindup",
+      "start": 1103,
+      "end": 1136,
+      "loop": false
+    },
+    {
+      "name": "P2TurnActive",
+      "start": 1139,
+      "end": 1150,
+      "loop": false
+    },
+    {
+      "name": "P2TurnRecovery",
+      "start": 1153,
+      "end": 1169,
+      "loop": false
+    },
+    {
+      "name": "P2SealWindup",
+      "start": 1172,
+      "end": 1192,
+      "loop": false
+    },
+    {
+      "name": "P2SealActive",
+      "start": 1195,
+      "end": 1206,
+      "loop": false
+    },
+    {
+      "name": "P2SealRecovery",
+      "start": 1209,
+      "end": 1225,
+      "loop": false
+    }
+  ],
+  "palette": [
+    {
+      "name": "NX_Sumi",
+      "color": "13122b",
+      "metallic": 0.18,
+      "roughness": 0.39
+    },
+    {
+      "name": "NX_Night",
+      "color": "292650",
+      "metallic": 0.22,
+      "roughness": 0.41
+    },
+    {
+      "name": "NX_Iris",
+      "color": "4c5283",
+      "metallic": 0.34,
+      "roughness": 0.34
+    },
+    {
+      "name": "NX_Wine",
+      "color": "861c38",
+      "metallic": 0.24,
+      "roughness": 0.34
+    },
+    {
+      "name": "NX_Lacquer",
+      "color": "e33827",
+      "metallic": 0.24,
+      "roughness": 0.26
+    },
+    {
+      "name": "NX_Bone",
+      "color": "fff1d5",
+      "metallic": 0.22,
+      "roughness": 0.31
+    },
+    {
+      "name": "NX_Sun",
+      "color": "ffbe55",
+      "metallic": 0.63,
+      "roughness": 0.25
+    },
+    {
+      "name": "NX_Flare",
+      "color": "fff087",
+      "metallic": 0.15,
+      "roughness": 0.24
+    },
+    {
+      "name": "NX_Signal",
+      "color": "ff3a19",
+      "metallic": 0.24,
+      "roughness": 0.24
+    },
+    {
+      "name": "NX_Brass",
+      "color": "a75829",
+      "metallic": 0.58,
+      "roughness": 0.36
+    }
+  ]
+}

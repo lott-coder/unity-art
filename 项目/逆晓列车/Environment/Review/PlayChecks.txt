@@ -1,0 +1,6 @@
+1 | 11 landings, 2 gates, 7 lamps, 1 switches, 0 rotors
+2 | 15 landings, 3 gates, 9 lamps, 0 switches, 0 rotors
+3 | 14 landings, 3 gates, 7 lamps, 2 switches, 1 rotors
+4 | 17 landings, 3 gates, 8 lamps, 0 switches, 2 rotors
+5 | 15 landings, 3 gates, 8 lamps, 0 switches, 4 rotors
+6 | 18 landings, 3 gates, 12 lamps, 0 switches, 1 rotors

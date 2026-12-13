@@ -1,0 +1,554 @@
+[
+  {
+    "folder": "Combat",
+    "name": "ArcTrail",
+    "label": "流弧 · 双刃细弧",
+    "usage": "腰胸，+Z 朝被攻击方，反手可镜像 X",
+    "clips": [
+      {
+        "name": "Play",
+        "duration": 0.265,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Combat",
+    "name": "ArcHit",
+    "label": "流弧 · 飞针",
+    "usage": "接触点，XY 朝相机，仅实际命中",
+    "clips": [
+      {
+        "name": "Play",
+        "duration": 0.19,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Combat",
+    "name": "SunTrail",
+    "label": "坠日 · 厚弧",
+    "usage": "腰胸，+Z 朝被攻击方，反手可镜像 X",
+    "clips": [
+      {
+        "name": "Play",
+        "duration": 0.41,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Combat",
+    "name": "SunHit",
+    "label": "坠日 · 裂星",
+    "usage": "接触点，XY 朝相机，仅实际命中",
+    "clips": [
+      {
+        "name": "Play",
+        "duration": 0.32,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Combat",
+    "name": "Hurt",
+    "label": "受伤 · 朱羽",
+    "usage": "受击处，XY 朝相机",
+    "clips": [
+      {
+        "name": "Play",
+        "duration": 0.235,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Combat",
+    "name": "Block",
+    "label": "格挡 · 盾痕",
+    "usage": "挡住时，XY 朝相机",
+    "clips": [
+      {
+        "name": "Play",
+        "duration": 0.255,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Combat",
+    "name": "Break",
+    "label": "破势 · 崩裂",
+    "usage": "胸前，XY 朝相机",
+    "clips": [
+      {
+        "name": "Play",
+        "duration": 0.48,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Combat",
+    "name": "Finish",
+    "label": "终结 · 斩线收束",
+    "usage": "胸前，XY 朝相机",
+    "clips": [
+      {
+        "name": "Play",
+        "duration": 0.66,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Combat",
+    "name": "Dissolve",
+    "label": "消散 · 余烬上浮",
+    "usage": "敌人脚底，搭配实体淡出",
+    "clips": [
+      {
+        "name": "Play",
+        "duration": 0.91,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Combat",
+    "name": "Parry",
+    "label": "弹反 · 截弧",
+    "usage": "接触处，XY 朝相机，截口沿弹开方向",
+    "clips": [
+      {
+        "name": "Play",
+        "duration": 0.355,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Combat",
+    "name": "PerfectDodge",
+    "label": "精准闪避 · 蝉翼",
+    "usage": "原脚底位置，+Z 指向闪避方向",
+    "clips": [
+      {
+        "name": "Play",
+        "duration": 0.42,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Combat",
+    "name": "Pursuit",
+    "label": "追光 · 双轨",
+    "usage": "起点至目标，根 Z 缩放为距离，终点 z=1",
+    "clips": [
+      {
+        "name": "Play",
+        "duration": 1.5,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Combat",
+    "name": "Switch",
+    "label": "换武 · 穿越",
+    "usage": "留在穿越起点，根 Z 缩放为实际距离",
+    "clips": [
+      {
+        "name": "Play",
+        "duration": 0.32,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Combat",
+    "name": "Swallow",
+    "label": "回燕 · 双环折返",
+    "usage": "脚底起播，含 0.055 秒前后余量，往返各 0.30 秒，+Z 8.5 m",
+    "clips": [
+      {
+        "name": "Play",
+        "duration": 0.71,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Combat",
+    "name": "WindStep",
+    "label": "风梯 · 上旋",
+    "usage": "角色脚底，有效段 0.28 秒，外圈半径 3.6 m",
+    "clips": [
+      {
+        "name": "Play",
+        "duration": 0.39,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Combat",
+    "name": "Daybreak",
+    "label": "破晓 · 前撞",
+    "usage": "脚底固定起点，有效段 0.26 秒撞向 +Z 6 m",
+    "clips": [
+      {
+        "name": "Play",
+        "duration": 0.37,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Combat",
+    "name": "Sunset",
+    "label": "落日 · 震圈",
+    "usage": "脚底，外缘 4.65 m",
+    "clips": [
+      {
+        "name": "Play",
+        "duration": 0.29,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Combat",
+    "name": "Dawn",
+    "label": "天明 · 双轮合鸣",
+    "usage": "有效段前 55 毫秒起播，双轮合鸣，向 +Z 11 m",
+    "clips": [
+      {
+        "name": "Play",
+        "duration": 0.46,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Enemies",
+    "name": "Parryable",
+    "label": "金菱 · 可弹",
+    "usage": "敌方头顶挂点，XY 面朝镜头",
+    "clips": [
+      {
+        "name": "Tell",
+        "duration": 0.65,
+        "loop": false
+      },
+      {
+        "name": "Lock",
+        "duration": 0.26,
+        "loop": false
+      },
+      {
+        "name": "Active",
+        "duration": 0.34,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Enemies",
+    "name": "Danger",
+    "label": "洋红交叉 · 不可弹",
+    "usage": "敌方头顶挂点，XY 面朝镜头",
+    "clips": [
+      {
+        "name": "Tell",
+        "duration": 0.65,
+        "loop": false
+      },
+      {
+        "name": "Lock",
+        "duration": 0.26,
+        "loop": false
+      },
+      {
+        "name": "Active",
+        "duration": 0.34,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Enemies",
+    "name": "Dash",
+    "label": "直冲 · 矢道",
+    "usage": "近端中点，根 X=全宽，Z=长度",
+    "clips": [
+      {
+        "name": "Tell",
+        "duration": 0.65,
+        "loop": false
+      },
+      {
+        "name": "Lock",
+        "duration": 0.26,
+        "loop": false
+      },
+      {
+        "name": "Active",
+        "duration": 0.48,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Enemies",
+    "name": "Raven",
+    "label": "信鸦 · 音波",
+    "usage": "近端中点，根 X=全宽，Z=长度",
+    "clips": [
+      {
+        "name": "Tell",
+        "duration": 0.65,
+        "loop": false
+      },
+      {
+        "name": "Lock",
+        "duration": 0.26,
+        "loop": false
+      },
+      {
+        "name": "Active",
+        "duration": 0.25,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Enemies",
+    "name": "Fan",
+    "label": "近身 · 扇区",
+    "usage": "+Z 张角 120°，XZ 同缩放为半径",
+    "clips": [
+      {
+        "name": "Tell",
+        "duration": 0.65,
+        "loop": false
+      },
+      {
+        "name": "Lock",
+        "duration": 0.26,
+        "loop": false
+      },
+      {
+        "name": "Active",
+        "duration": 0.23,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Enemies",
+    "name": "Landing",
+    "label": "落点 · 冲击斑",
+    "usage": "圆心，XZ 同缩放为半径",
+    "clips": [
+      {
+        "name": "Tell",
+        "duration": 0.65,
+        "loop": false
+      },
+      {
+        "name": "Lock",
+        "duration": 0.26,
+        "loop": false
+      },
+      {
+        "name": "Active",
+        "duration": 0.23,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Enemies",
+    "name": "Ring",
+    "label": "压地 · 扩张环",
+    "usage": "圆心，XZ 同缩放为半径",
+    "clips": [
+      {
+        "name": "Tell",
+        "duration": 0.65,
+        "loop": false
+      },
+      {
+        "name": "Lock",
+        "duration": 0.26,
+        "loop": false
+      },
+      {
+        "name": "Active",
+        "duration": 0.62,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Enemies",
+    "name": "WindLanes",
+    "label": "风眼 · 三风道",
+    "usage": "X 保持 1，Z=30，中心距 5 m，各宽 2.24 m",
+    "clips": [
+      {
+        "name": "Tell",
+        "duration": 0.65,
+        "loop": false
+      },
+      {
+        "name": "Lock",
+        "duration": 0.26,
+        "loop": false
+      },
+      {
+        "name": "Active",
+        "duration": 0.58,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Enemies",
+    "name": "RailSeal",
+    "label": "封轨 · 双侧禁区",
+    "usage": "X 保持 1，Z=30，近端中点。两侧禁区内沿 ±2.7 m",
+    "clips": [
+      {
+        "name": "Tell",
+        "duration": 0.65,
+        "loop": false
+      },
+      {
+        "name": "Lock",
+        "duration": 0.26,
+        "loop": false
+      },
+      {
+        "name": "Active",
+        "duration": 2.46,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Stage",
+    "name": "SideWind",
+    "label": "侧风 · 右推",
+    "usage": "区域中心，5.3 × 19 m，风向 +X",
+    "clips": [
+      {
+        "name": "Tell",
+        "duration": 1.2,
+        "loop": false
+      },
+      {
+        "name": "Lock",
+        "duration": 0.35,
+        "loop": false
+      },
+      {
+        "name": "Active",
+        "duration": 1.6,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Stage",
+    "name": "Pendulum",
+    "label": "钟摆 · 扫带",
+    "usage": "区域中心，5.4 × 6 m",
+    "clips": [
+      {
+        "name": "Tell",
+        "duration": 1.2,
+        "loop": false
+      },
+      {
+        "name": "Lock",
+        "duration": 0.35,
+        "loop": false
+      },
+      {
+        "name": "Active",
+        "duration": 1.1,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Stage",
+    "name": "Checkpoint",
+    "label": "站钟 · 待记录",
+    "usage": "钟脚，常驻，触发后回收",
+    "clips": [
+      {
+        "name": "Loop",
+        "duration": 3.6,
+        "loop": true
+      }
+    ]
+  },
+  {
+    "folder": "Stage",
+    "name": "Saved",
+    "label": "站钟 · 记录完成",
+    "usage": "钟脚，一次",
+    "clips": [
+      {
+        "name": "Play",
+        "duration": 0.92,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Stage",
+    "name": "Ticket",
+    "label": "纪念票 · 待领取",
+    "usage": "票据地面根，光圈已抬高至票面",
+    "clips": [
+      {
+        "name": "Loop",
+        "duration": 2.51,
+        "loop": true
+      }
+    ]
+  },
+  {
+    "folder": "Stage",
+    "name": "Pickup",
+    "label": "纪念票 · 拾取",
+    "usage": "票据地面根，光屑从原票面升起",
+    "clips": [
+      {
+        "name": "Play",
+        "duration": 0.63,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "folder": "Stage",
+    "name": "Power",
+    "label": "通电 · 导通",
+    "usage": "闸门、扳杆、光桥或车铃根，一次",
+    "clips": [
+      {
+        "name": "Play",
+        "duration": 0.69,
+        "loop": false
+      }
+    ]
+  }
+]

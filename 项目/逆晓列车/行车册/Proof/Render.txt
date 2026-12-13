@@ -1,0 +1,19 @@
+RailCheck font RailSans Ink (UnityEngine.Material) True
+RailCheck (x:-960.00, y:-540.00, width:1920.00, height:1080.00) scale 1 page count 17 / Title
+RailCheck 270 texts 56 buttons 433 images
+RailCheck (x:-960.00, y:-540.00, width:1920.00, height:1080.00) scale 0.6666667 page count 17 / Title
+RailCheck 270 texts 56 buttons 433 images
+RailCheck (x:-960.00, y:-540.00, width:1920.00, height:1080.00) scale 1 page count 17 / Title
+RailCheck 270 texts 56 buttons 436 images
+RailCheck (x:-960.00, y:-720.00, width:1920.00, height:1440.00) scale 0.3333333 page count 17 / Title
+RailCheck 270 texts 56 buttons 433 images
+RailCheck (x:-960.00, y:-540.00, width:1920.00, height:1080.00) scale 1 page count 17 / Title
+RailCheck 270 texts 56 buttons 433 images
+RailCheck (x:-960.00, y:-540.00, width:1920.00, height:1080.00) scale 1 page count 17 / Title
+RailCheck 270 texts 56 buttons 433 images
+RailCheck (x:-960.00, y:-540.00, width:1920.00, height:1080.00) scale 0.6666667 page count 17 / Title
+RailCheck 270 texts 56 buttons 433 images
+RailCheck (x:-960.00, y:-540.00, width:1920.00, height:1080.00) scale 1 page count 17 / Title
+RailCheck 270 texts 56 buttons 436 images
+RailCheck (x:-960.00, y:-540.00, width:1920.00, height:1080.00) scale 1 page count 17 / Title
+RailCheck 270 texts 56 buttons 433 images

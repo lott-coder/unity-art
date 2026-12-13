@@ -1,0 +1,265 @@
+{
+  "actor": "Stag",
+  "clips": [
+    {
+      "name": "Idle",
+      "start": 0,
+      "end": 128,
+      "loop": true
+    },
+    {
+      "name": "Move",
+      "start": 131,
+      "end": 155,
+      "loop": true
+    },
+    {
+      "name": "Stagger",
+      "start": 158,
+      "end": 169,
+      "loop": false
+    },
+    {
+      "name": "Airborne",
+      "start": 172,
+      "end": 198,
+      "loop": false
+    },
+    {
+      "name": "Parried",
+      "start": 201,
+      "end": 231,
+      "loop": false
+    },
+    {
+      "name": "Broken",
+      "start": 234,
+      "end": 295,
+      "loop": false
+    },
+    {
+      "name": "Dead",
+      "start": 298,
+      "end": 342,
+      "loop": false
+    },
+    {
+      "name": "StompWindup",
+      "start": 345,
+      "end": 373,
+      "loop": false
+    },
+    {
+      "name": "StompActive",
+      "start": 376,
+      "end": 387,
+      "loop": false
+    },
+    {
+      "name": "StompRecovery",
+      "start": 390,
+      "end": 406,
+      "loop": false
+    },
+    {
+      "name": "ChargeWindup",
+      "start": 409,
+      "end": 433,
+      "loop": false
+    },
+    {
+      "name": "ChargeActive",
+      "start": 436,
+      "end": 447,
+      "loop": false
+    },
+    {
+      "name": "ChargeRecovery",
+      "start": 450,
+      "end": 466,
+      "loop": false
+    },
+    {
+      "name": "ReturnChargeWindup",
+      "start": 469,
+      "end": 484,
+      "loop": false
+    },
+    {
+      "name": "ReturnChargeActive",
+      "start": 487,
+      "end": 498,
+      "loop": false
+    },
+    {
+      "name": "ReturnChargeRecovery",
+      "start": 501,
+      "end": 517,
+      "loop": false
+    },
+    {
+      "name": "Transition",
+      "start": 520,
+      "end": 571,
+      "loop": false
+    },
+    {
+      "name": "P2Idle",
+      "start": 574,
+      "end": 702,
+      "loop": true
+    },
+    {
+      "name": "P2Move",
+      "start": 705,
+      "end": 729,
+      "loop": true
+    },
+    {
+      "name": "P2Stagger",
+      "start": 732,
+      "end": 743,
+      "loop": false
+    },
+    {
+      "name": "P2Airborne",
+      "start": 746,
+      "end": 772,
+      "loop": false
+    },
+    {
+      "name": "P2Parried",
+      "start": 775,
+      "end": 805,
+      "loop": false
+    },
+    {
+      "name": "P2Broken",
+      "start": 808,
+      "end": 869,
+      "loop": false
+    },
+    {
+      "name": "P2Dead",
+      "start": 872,
+      "end": 916,
+      "loop": false
+    },
+    {
+      "name": "P2StompWindup",
+      "start": 919,
+      "end": 947,
+      "loop": false
+    },
+    {
+      "name": "P2StompActive",
+      "start": 950,
+      "end": 961,
+      "loop": false
+    },
+    {
+      "name": "P2StompRecovery",
+      "start": 964,
+      "end": 980,
+      "loop": false
+    },
+    {
+      "name": "P2ChargeWindup",
+      "start": 983,
+      "end": 1007,
+      "loop": false
+    },
+    {
+      "name": "P2ChargeActive",
+      "start": 1010,
+      "end": 1021,
+      "loop": false
+    },
+    {
+      "name": "P2ChargeRecovery",
+      "start": 1024,
+      "end": 1040,
+      "loop": false
+    },
+    {
+      "name": "P2ReturnChargeWindup",
+      "start": 1043,
+      "end": 1058,
+      "loop": false
+    },
+    {
+      "name": "P2ReturnChargeActive",
+      "start": 1061,
+      "end": 1072,
+      "loop": false
+    },
+    {
+      "name": "P2ReturnChargeRecovery",
+      "start": 1075,
+      "end": 1091,
+      "loop": false
+    }
+  ],
+  "palette": [
+    {
+      "name": "NX_Sumi",
+      "color": "13122b",
+      "metallic": 0.18,
+      "roughness": 0.39
+    },
+    {
+      "name": "NX_Night",
+      "color": "292650",
+      "metallic": 0.22,
+      "roughness": 0.41
+    },
+    {
+      "name": "NX_Iris",
+      "color": "4c5283",
+      "metallic": 0.34,
+      "roughness": 0.34
+    },
+    {
+      "name": "NX_Wine",
+      "color": "861c38",
+      "metallic": 0.24,
+      "roughness": 0.34
+    },
+    {
+      "name": "NX_Lacquer",
+      "color": "e33827",
+      "metallic": 0.24,
+      "roughness": 0.26
+    },
+    {
+      "name": "NX_Bone",
+      "color": "fff1d5",
+      "metallic": 0.22,
+      "roughness": 0.31
+    },
+    {
+      "name": "NX_Sun",
+      "color": "ffbe55",
+      "metallic": 0.63,
+      "roughness": 0.25
+    },
+    {
+      "name": "NX_Flare",
+      "color": "fff087",
+      "metallic": 0.15,
+      "roughness": 0.24
+    },
+    {
+      "name": "NX_Signal",
+      "color": "ff3a19",
+      "metallic": 0.24,
+      "roughness": 0.24
+    },
+    {
+      "name": "NX_Brass",
+      "color": "a75829",
+      "metallic": 0.58,
+      "roughness": 0.36
+    }
+  ]
+}

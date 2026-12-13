@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="8" result="Passed" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-13 13:14:35Z" end-time="2026-12-13 13:14:35Z" duration="0.8728979">
+  <test-suite type="TestSuite" id="1000" name="3DTest" fullname="3DTest" runstate="Runnable" testcasecount="118" result="Passed" start-time="2026-12-13 13:14:35Z" end-time="2026-12-13 13:14:35Z" duration="0.872898" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1133" name="DawnRail.Enemies.PlayModeTests.dll" fullname="D:/Learning/Unity/3DTest_clone_1/Library/ScriptAssemblies/DawnRail.Enemies.PlayModeTests.dll" runstate="Runnable" testcasecount="47" result="Passed" start-time="2026-12-13 13:14:35Z" end-time="2026-12-13 13:14:35Z" duration="0.866066" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="2368" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1134" name="DawnRail" fullname="DawnRail" runstate="Runnable" testcasecount="47" result="Passed" start-time="2026-12-13 13:14:35Z" end-time="2026-12-13 13:14:35Z" duration="0.859350" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1135" name="Enemies" fullname="DawnRail.Enemies" runstate="Runnable" testcasecount="47" result="Passed" start-time="2026-12-13 13:14:35Z" end-time="2026-12-13 13:14:35Z" duration="0.858703" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1136" name="Tests" fullname="DawnRail.Enemies.Tests" runstate="Runnable" testcasecount="47" result="Passed" start-time="2026-12-13 13:14:35Z" end-time="2026-12-13 13:14:35Z" duration="0.858158" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1079" name="EnemyBattleTests" fullname="DawnRail.Enemies.Tests.EnemyBattleTests" classname="DawnRail.Enemies.Tests.EnemyBattleTests" runstate="Runnable" testcasecount="47" result="Passed" start-time="2026-12-13 13:14:35Z" end-time="2026-12-13 13:14:35Z" duration="0.857141" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="ParameterizedMethod" id="1088" name="ProductionSkinsAndMoveClipsAreBoundToTheEncounter" fullname="DawnRail.Enemies.Tests.EnemyBattleTests.ProductionSkinsAndMoveClipsAreBoundToTheEncounter" classname="DawnRail.Enemies.Tests.EnemyBattleTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-12-13 13:14:35Z" end-time="2026-12-13 13:14:35Z" duration="0.854384" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+                <test-case id="1080" name="ProductionSkinsAndMoveClipsAreBoundToTheEncounter(Puppet)" fullname="DawnRail.Enemies.Tests.EnemyBattleTests.ProductionSkinsAndMoveClipsAreBoundToTheEncounter(Puppet)" methodname="ProductionSkinsAndMoveClipsAreBoundToTheEncounter" classname="DawnRail.Enemies.Tests.EnemyBattleTests" runstate="Runnable" seed="1189856878" result="Passed" start-time="2026-12-13 13:14:35Z" end-time="2026-12-13 13:14:35Z" duration="0.235408" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1081" name="ProductionSkinsAndMoveClipsAreBoundToTheEncounter(Crow)" fullname="DawnRail.Enemies.Tests.EnemyBattleTests.ProductionSkinsAndMoveClipsAreBoundToTheEncounter(Crow)" methodname="ProductionSkinsAndMoveClipsAreBoundToTheEncounter" classname="DawnRail.Enemies.Tests.EnemyBattleTests" runstate="Runnable" seed="13741063" result="Passed" start-time="2026-12-13 13:14:35Z" end-time="2026-12-13 13:14:35Z" duration="0.063341" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1082" name="ProductionSkinsAndMoveClipsAreBoundToTheEncounter(Guard)" fullname="DawnRail.Enemies.Tests.EnemyBattleTests.ProductionSkinsAndMoveClipsAreBoundToTheEncounter(Guard)" methodname="ProductionSkinsAndMoveClipsAreBoundToTheEncounter" classname="DawnRail.Enemies.Tests.EnemyBattleTests" runstate="Runnable" seed="844617494" result="Passed" start-time="2026-12-13 13:14:35Z" end-time="2026-12-13 13:14:35Z" duration="0.096022" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1083" name="ProductionSkinsAndMoveClipsAreBoundToTheEncounter(Beast)" fullname="DawnRail.Enemies.Tests.EnemyBattleTests.ProductionSkinsAndMoveClipsAreBoundToTheEncounter(Beast)" methodname="ProductionSkinsAndMoveClipsAreBoundToTheEncounter" classname="DawnRail.Enemies.Tests.EnemyBattleTests" runstate="Runnable" seed="1315935779" result="Passed" start-time="2026-12-13 13:14:35Z" end-time="2026-12-13 13:14:35Z" duration="0.065449" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1084" name="ProductionSkinsAndMoveClipsAreBoundToTheEncounter(Keeper)" fullname="DawnRail.Enemies.Tests.EnemyBattleTests.ProductionSkinsAndMoveClipsAreBoundToTheEncounter(Keeper)" methodname="ProductionSkinsAndMoveClipsAreBoundToTheEncounter" classname="DawnRail.Enemies.Tests.EnemyBattleTests" runstate="Runnable" seed="271607417" result="Passed" start-time="2026-12-13 13:14:35Z" end-time="2026-12-13 13:14:35Z" duration="0.059643" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1085" name="ProductionSkinsAndMoveClipsAreBoundToTheEncounter(Stag)" fullname="DawnRail.Enemies.Tests.EnemyBattleTests.ProductionSkinsAndMoveClipsAreBoundToTheEncounter(Stag)" methodname="ProductionSkinsAndMoveClipsAreBoundToTheEncounter" classname="DawnRail.Enemies.Tests.EnemyBattleTests" runstate="Runnable" seed="743444918" result="Passed" start-time="2026-12-13 13:14:35Z" end-time="2026-12-13 13:14:35Z" duration="0.113555" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1086" name="ProductionSkinsAndMoveClipsAreBoundToTheEncounter(Ray)" fullname="DawnRail.Enemies.Tests.EnemyBattleTests.ProductionSkinsAndMoveClipsAreBoundToTheEncounter(Ray)" methodname="ProductionSkinsAndMoveClipsAreBoundToTheEncounter" classname="DawnRail.Enemies.Tests.EnemyBattleTests" runstate="Runnable" seed="2133392777" result="Passed" start-time="2026-12-13 13:14:35Z" end-time="2026-12-13 13:14:35Z" duration="0.107487" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1087" name="ProductionSkinsAndMoveClipsAreBoundToTheEncounter(Conductor)" fullname="DawnRail.Enemies.Tests.EnemyBattleTests.ProductionSkinsAndMoveClipsAreBoundToTheEncounter(Conductor)" methodname="ProductionSkinsAndMoveClipsAreBoundToTheEncounter" classname="DawnRail.Enemies.Tests.EnemyBattleTests" runstate="Runnable" seed="1729397205" result="Passed" start-time="2026-12-13 13:14:35Z" end-time="2026-12-13 13:14:35Z" duration="0.101671" asserts="0">
+                  <properties />
+                </test-case>
+              </test-suite>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

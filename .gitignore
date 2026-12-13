@@ -1,0 +1,23 @@
+# 可重建的检索缓存和本机临时文件
+.vector-index/
+.task-index/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+~$*
+
+# 旧预览路径的本机联接，源件归入项目目录
+/逆晓列车
+
+# 本机服务配置、凭据和运行日志
+/.codex/config.toml
+.env
+.env.*
+!.env.example
+*.log
+/项目/逆晓列车/VFX/Build/out.txt
+/项目/逆晓列车/VFX/Build/err.txt
+/项目/逆晓列车/VFX/Build/reel.txt
+/项目/逆晓列车/VFX/Build/reelerr.txt
+/项目/逆晓列车/VFX/Build/test.txt
+/项目/逆晓列车/VFX/Build/testerr.txt

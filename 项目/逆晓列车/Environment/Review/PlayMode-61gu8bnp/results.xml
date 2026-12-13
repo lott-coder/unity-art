@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="2" result="Passed" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-13 13:12:17Z" end-time="2026-12-13 13:12:20Z" duration="2.7993215">
+  <test-suite type="TestSuite" id="1000" name="3DTest" fullname="3DTest" runstate="Runnable" testcasecount="118" result="Passed" start-time="2026-12-13 13:12:17Z" end-time="2026-12-13 13:12:20Z" duration="2.799322" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1004" name="DawnRail.Art.Environment.Checks.dll" fullname="D:/Learning/Unity/3DTest_clone_1/Library/ScriptAssemblies/DawnRail.Art.Environment.Checks.dll" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-13 13:12:17Z" end-time="2026-12-13 13:12:20Z" duration="2.791132" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="39260" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="StationArtChecks" fullname="StationArtChecks" classname="StationArtChecks" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-13 13:12:17Z" end-time="2026-12-13 13:12:20Z" duration="2.789455" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1002" name="AllDependenciesAndSockets" fullname="StationArtChecks.AllDependenciesAndSockets" methodname="AllDependenciesAndSockets" classname="StationArtChecks" runstate="Runnable" seed="1088047710" result="Passed" start-time="2026-12-13 13:12:17Z" end-time="2026-12-13 13:12:17Z" duration="0.393338" asserts="0">
+          <properties />
+        </test-case>
+        <test-case id="1003" name="RealStationPrefabs" fullname="StationArtChecks.RealStationPrefabs" methodname="RealStationPrefabs" classname="StationArtChecks" runstate="Runnable" seed="789213149" result="Passed" start-time="2026-12-13 13:12:17Z" end-time="2026-12-13 13:12:20Z" duration="2.382194" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

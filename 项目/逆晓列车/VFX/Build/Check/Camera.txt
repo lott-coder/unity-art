@@ -1,0 +1,28 @@
+Contact pixels above background threshold 6914 reduced 5156 / 2073600
+Parry tail pixels 0
+Dash Tell pixels 89225
+Dash Lock pixels 218684
+Dash Active pixels 98879
+Raven Tell pixels 54840
+Raven Lock pixels 143369
+Raven Active pixels 125832
+WindLanes Tell pixels 470409
+WindLanes Lock pixels 482150
+WindLanes Active pixels 490597
+RailSeal Tell pixels 648365
+RailSeal Lock pixels 653383
+RailSeal Active pixels 654927
+Ring Tell pixels 57482
+Ring Lock pixels 61126
+Ring Active pixels 46315
+Fan Tell pixels 55913
+Fan Lock pixels 135394
+Fan Active pixels 134690
+Landing Tell pixels 81593
+Landing Lock pixels 224844
+Landing Active pixels 224086
+Arena loaded
+Player/Mingxia loaded
+Enemies/Puppet loaded
+Enemies/Keeper loaded
+Ticket y=1.180 Orbit y=1.180

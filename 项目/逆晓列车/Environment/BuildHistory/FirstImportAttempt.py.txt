@@ -1,0 +1,51 @@
+"""Lease a background ParrelSync clone. The temporary import extension lives in that clone only."""
+import os,json,sys,shutil,subprocess,argparse,hashlib
+from pathlib import Path
+here=Path(__file__).resolve().parent
+project=here.parents[2]/'3DTest'
+editor=Path(r'D:\Unity\UnityApp\2021.3.29f1\Editor\Unity.exe')
+sys.path.insert(0,str(project/'.unity-tools/脚手架/验收'))
+sys.dont_write_bytecode=True
+import run_unity_tests as runner
+assert runner.check_editor(project,editor)=='2021.3.29f1'
+cmd=sys.argv[1]
+args=argparse.Namespace(editor=editor,timeout=360,output=here/'Review',parrelsync=None)
+root=project/'Assets/DawnRail/Art/Environment'
+def update(file,to):
+    if not to.exists() or file.read_bytes()!=to.read_bytes():shutil.copyfile(file,to)
+print('Lease',flush=True)
+with runner.test_project(project,args) as clone:
+    print('Project',clone,flush=True)
+    assert (clone/'Assets').samefile(project/'Assets') and not (clone/'Packages').samefile(project/'Packages')
+    if cmd=='Make':
+        for sub in ['Models','Prefabs','Paint','Materials']:(root/sub).mkdir(exist_ok=True)
+        for sub,ext in [('Models','*.fbx'),('Paint','*.png')]:
+            for f in (here/sub).glob(ext):update(f,root/sub/f.name)
+    package='com.nx.artbench.environment'
+    pkg=clone/'Packages'/package
+    lock=clone/'Packages/packages-lock.json'
+    old=lock.read_bytes()
+    pkg.mkdir(exist_ok=False)
+    try:
+        (pkg/'package.json').write_text(json.dumps({'name':package,'version':'1.0.0','displayName':'NX Private Environment Import'}))
+        (pkg/'Editor').mkdir()
+        (pkg/'Editor/NXDepot.Editor.asmdef').write_text(json.dumps({'name':'NXDepot.Editor','includePlatforms':['Editor']}))
+        shutil.copyfile(here/'Depot.cs',pkg/'Editor/Depot.cs')
+        log=here/'Review'/('Editor-'+cmd+'.log')
+        proc=subprocess.run([str(editor),'-batchmode','-forgetProjectPath','-projectPath',str(clone),'-executeMethod','NXDepot.'+cmd,'-quit','-logFile',str(log)],env=dict(os.environ,NX_SOURCE=str(here)),creationflags=subprocess.CREATE_NO_WINDOW)
+        print(proc.returncode,log)
+        for line in log.read_text(encoding='utf8',errors='replace').splitlines():
+            if any(k in line for k in ['NX VERIFIED','NXSIZE','error CS','Exception:','executeMethod method','Aborting batchmode']):print(line)
+        sys.exit(proc.returncode)
+    finally:
+        assert pkg.resolve().parent==(clone/'Packages').resolve() and pkg.name==package
+        for entry in sorted(pkg.rglob('*'),reverse=True):
+            if entry.is_file():entry.unlink()
+            elif entry.is_dir():entry.rmdir()
+        pkg.rmdir()
+        new=json.loads(lock.read_bytes())
+        if package in new['dependencies']:
+            new['dependencies'].pop(package)
+            if new==json.loads(old):lock.write_bytes(old)
+            else:lock.write_text(json.dumps(new,indent=2)+'\n',encoding='utf8')
+

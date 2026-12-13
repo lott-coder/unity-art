@@ -1,0 +1,17 @@
+Ring t=0.12 inner=0.173 outer=1.129
+Ring t=0.25 inner=0.874 outer=1.831
+Ring t=0.50 inner=2.222 outer=3.181
+Ring t=0.75 inner=3.571 outer=4.531
+Ring t=1.00 inner=4.919 outer=5.881
+WindLanes Tell gap pass
+WindLanes Lock gap pass
+WindLanes Active gap pass
+RailSeal Tell gap pass
+RailSeal Lock gap pass
+RailSeal Active gap pass
+Swallow 0.078 z=0.23
+Swallow 0.289 z=4.365
+Swallow 0.5 z=8.5
+Swallow 0.711 z=4.365
+Swallow 0.922 z=0.23
+Pursuit 1.5 s, target z=6.80 m

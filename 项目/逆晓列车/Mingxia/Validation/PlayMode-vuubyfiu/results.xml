@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-13 13:10:42Z" end-time="2026-12-13 13:10:43Z" duration="0.1704722">
+  <test-suite type="TestSuite" id="1000" name="3DTest" fullname="3DTest" runstate="Runnable" testcasecount="119" result="Passed" start-time="2026-12-13 13:10:42Z" end-time="2026-12-13 13:10:43Z" duration="0.170472" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1003" name="DawnRail.Art.MxPlayback.dll" fullname="D:/Learning/Unity/3DTest_clone_3/Library/ScriptAssemblies/DawnRail.Art.MxPlayback.dll" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-13 13:10:42Z" end-time="2026-12-13 13:10:43Z" duration="0.163503" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="45232" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="MxPlayback" fullname="MxPlayback" classname="MxPlayback" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-13 13:10:42Z" end-time="2026-12-13 13:10:43Z" duration="0.162106" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1002" name="VerifyMingxia" fullname="MxPlayback.VerifyMingxia" methodname="VerifyMingxia" classname="MxPlayback" runstate="Runnable" seed="223173152" result="Passed" start-time="2026-12-13 13:10:42Z" end-time="2026-12-13 13:10:43Z" duration="0.143039" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+          <output><![CDATA[MX PLANTED SunRiposte 4.185609E-07 m
+MX PLANTED SunIdle 4.341841E-07 m
+MX PLANTED StationIdle 4.341841E-07 m
+MX PLANTED ArcRiposte 4.185609E-07 m
+MX PLANTED ArcIdle 4.341841E-07 m
+MX PLAY clips=63 frames=2428 boots=-2.298504E-06
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="3" result="Passed" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-13 13:10:58Z" end-time="2026-12-13 13:11:02Z" duration="3.6325175">
+  <test-suite type="TestSuite" id="1000" name="3DTest" fullname="3DTest" runstate="Runnable" testcasecount="119" result="Passed" start-time="2026-12-13 13:10:58Z" end-time="2026-12-13 13:11:02Z" duration="3.632518" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1164" name="DawnRail.VFX.ArtCheck.dll" fullname="D:/Learning/Unity/3DTest_clone_5/Library/ScriptAssemblies/DawnRail.VFX.ArtCheck.dll" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-13 13:10:58Z" end-time="2026-12-13 13:11:02Z" duration="3.625955" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="42544" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1165" name="DawnRail" fullname="DawnRail" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-13 13:10:58Z" end-time="2026-12-13 13:11:02Z" duration="3.625382" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1166" name="VFX" fullname="DawnRail.VFX" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-13 13:10:58Z" end-time="2026-12-13 13:11:02Z" duration="3.625179" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1167" name="Tests" fullname="DawnRail.VFX.Tests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-13 13:10:58Z" end-time="2026-12-13 13:11:02Z" duration="3.624990" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1160" name="ArtCheck" fullname="DawnRail.VFX.Tests.ArtCheck" classname="DawnRail.VFX.Tests.ArtCheck" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-13 13:10:58Z" end-time="2026-12-13 13:11:02Z" duration="3.623952" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1163" name="ContactAndReduced" fullname="DawnRail.VFX.Tests.ArtCheck.ContactAndReduced" methodname="ContactAndReduced" classname="DawnRail.VFX.Tests.ArtCheck" runstate="Runnable" seed="161457706" result="Passed" start-time="2026-12-13 13:10:59Z" end-time="2026-12-13 13:11:02Z" duration="3.131333" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1161" name="LoadAndSampleAll" fullname="DawnRail.VFX.Tests.ArtCheck.LoadAndSampleAll" methodname="LoadAndSampleAll" classname="DawnRail.VFX.Tests.ArtCheck" runstate="Runnable" seed="1026800980" result="Passed" start-time="2026-12-13 13:11:02Z" end-time="2026-12-13 13:11:02Z" duration="0.408635" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1162" name="TimingAndGaps" fullname="DawnRail.VFX.Tests.ArtCheck.TimingAndGaps" methodname="TimingAndGaps" classname="DawnRail.VFX.Tests.ArtCheck" runstate="Runnable" seed="1816246908" result="Passed" start-time="2026-12-13 13:11:02Z" end-time="2026-12-13 13:11:02Z" duration="0.061193" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
