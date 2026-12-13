@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>潮痕放映社 ─ 听映室</title>
+<style>
+:root{--ink:#103248;--light:#fff7e1;--water:#237878;--fire:#c8442d}
+*{box-sizing:border-box}
+body{margin:0;background:#f4efdf;color:var(--ink);font:15px/1.6 "Microsoft Yahei",sans-serif}
+main{max-width:1060px;margin:auto;padding:4vh 4vw}
+header,footer,.row,nav,.meta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{font-size:12px;font-weight:700;letter-spacing:.18em;padding-bottom:17px}
+header b{padding:.1em .6em;background:var(--fire);color:white;margin-right:10px}
+.hero{position:relative;isolation:isolate;background:var(--ink);color:var(--light);padding:30px 38px 26px;overflow:hidden;border:solid 1px var(--ink)}
+.hero:before,.hero:after{content:"";position:absolute;left:0;right:0;top:6px;height:5px;background:repeating-linear-gradient(90deg,transparent 0 7px,#f4efdf 7px 15px,transparent 15px 22px);opacity:.7}
+.hero:after{bottom:6px;top:auto}
+h1,h2,p{margin:0}
+h1{font:600 clamp(28px,5vw,49px)/1.5 SimSun,serif;letter-spacing:.1em;margin:7px 0}
+small,.stamp{font:12px/1.7 Consolas,monospace;letter-spacing:.17em}
+.stamp{color:#92d7c7}
+svg{position:absolute;right:0;top:10px;width:49%;height:100%;z-index:-1}
+#desc{font-size:14px;color:#ceeee2;min-height:29px;max-width:65%;margin-bottom:22px}
+audio{display:block;width:100%;height:40px}
+.meta{margin:12px 0 2px;color:#c5dbdc;font-size:13px}
+nav{justify-content:flex-start;padding:23px 0 12px;gap:6px;border-bottom:1px solid #aab4ae}
+button{font:inherit;color:inherit;border:none;background:none;cursor:pointer}
+nav button,.blind button{padding:7px 16px;border-radius:2px;border:1px solid transparent;font-weight:600}
+button:hover{color:var(--fire);background:#fff8e8}
+button:focus-visible{outline:3px solid #e46b44}
+button[aria-pressed=true],.blind .primary{background:var(--water);color:white}
+#tracks{display:grid;grid-template-columns:1fr 1fr;gap:0 25px}
+#tracks button{padding:14px 8px 14px 0;text-align:left;border-bottom:1px solid #bec2b4;display:grid;align-items:center;grid-template-columns:40px 1fr 58px}
+i{font:italic 16px Georgia;text-align:center;color:var(--fire)}
+strong{font-size:16px;letter-spacing:.02em}
+time{font:13px Consolas,monospace;text-align:right}
+#tracks button.sel{color:var(--fire);background:#fff8e8}
+#tracks em{display:block;color:#516366;font:12px/1.7 "Microsoft Yahei",sans-serif}
+.blind{margin-top:27px;border-top:3px double var(--ink);border-bottom:1px solid #769185;padding:18px 0}
+h2{font-size:19px}
+.blind button{border:1px solid #78978e;padding:6px 14px;margin:6px 5px 2px 0}
+.blind p{font-size:13px;margin:4px 0;color:#49636b}
+#status{color:#af3927;font-weight:bold}
+footer{font:12px/2 Consolas,monospace;letter-spacing:.1em;padding:14px 0}
+@media(max-width:730px){#tracks{grid-template-columns:1fr}.hero{padding:26px 18px}nav button{padding:5px 9px}svg{opacity:.3;width:85%}#desc{max-width:100%}header{font-size:10px}.stamp{font-size:10px}}
+</style>
+<main>
+<header><span><b>潮</b>潮痕放映社　／　听映室</span><span>STEREO　·　48 kHz　·　PCM</span></header>
+<section class="hero">
+<svg viewBox="0 0 420 255" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+<defs><linearGradient id="sky" x2="1" y2="0"><stop stop-color="#103248"/><stop offset="1" stop-color="#417f8a"/></linearGradient></defs>
+<rect width="420" height="250" fill="url(#sky)"/><circle cx="306" cy="86" r="51" fill="#ff875b"/>
+<path d="M45 126L166 104 185 105 213 94 232 109 293 118 345 111 390 88 420 94V150H45" fill="#1e5065"/>
+<path d="M350 110L354 58H364L368 110M350 56L359 48L368 56Z" fill="#112f46"/><rect x="355" y="58" width="8" height="5" fill="#fff3c5"/>
+<path d="M0 127H420V255H0Z" fill="#103248"/><path d="M122 131H420 M222 135H341M363 136H419M127 153H183M189 147H255M328 149H405M226 166H373M303 175H420" stroke="#489b99" fill="none" stroke-width="2"/>
+<path d="M252 129H354 M288 134H326 M268 140H338M284 146H312 M295 151H331M275 158H316M289 163H303M293 171H312" stroke="#ffad72" fill="none" stroke-width="2"/>
+</svg>
+<div class="stamp" id="reel"></div><h1 id="title"></h1><p id="desc"></p>
+<audio controls preload="metadata" id="player"></audio>
+<div class="meta"><span id="info"></span><label><input type="checkbox" id="repeat"> 循环当前声音</label></div>
+</section>
+<nav id="nav"></nav><section id="tracks"></section>
+<section class="blind"><div class="row"><h2>闭眼听一拍</h2><span id="score">0 / 0</span></div>
+<p>随机播放一种防御结果，不带提示音。选答案后揭晓，可重听同一拍。</p>
+<div id="answers"><button class="primary" id="random">随机出声</button><button id="again">重听</button></div>
+<p id="status" aria-live="polite">开声前请调好音量。</p></section>
+<footer><span>程澄的夏日修复日志　·　38 条原声</span><span>离线试听　／　非游戏实录</span></footer>
+</main>
+<script>
+const groups=[
+ ['试听','',[
+ ['鲸落三叠','鲸落三叠','16″','弹反、闪避、挨打、格挡、抽击、破势，最后听错拍三连弹。'],
+ ['四幕配乐','四幕配乐','64″','0 秒放映室　12 秒常规战　24 秒首领战　36 秒片尾　48 秒海风'],
+ ['剪片与放映','剪片与放映','16″','界面、剪片、治疗、红蓝黄放映、放映机启停和首领转场。'],
+ ['四处底声','四处底声','24″','每六秒一处。放映室、放映机、积水影厅、海风。'],
+ ['不压低配乐_单声道','单声道对照','16″','保留首领战混音音量，复查同一段连弹。'],
+ ['循环接缝','循环接缝','21″','八个循环各截前后 1.31 秒，每段正中为接缝。']]],
+ ['配乐','Music',[
+ ['ProjectionRoom','窗边十四座','96″','放映室　·　80 BPM　·　32 小节'],
+ ['Battle','抢在落潮前','75″','常规战　·　128 BPM　·　40 小节'],
+ ['Boss','深水回声','80″','首领战　·　144 BPM　·　48 小节'],
+ ['LastScreening','最后一场夏天','80″','片尾　·　72 BPM　·　24 小节'],
+ ['SeaCoda','风把字幕吹远','30″','尾奏含海风　·　64 BPM'],
+ ['Victory','显影','7.5″','胜利'],['Defeat','空下的座位','9″','失败'],['SceneClose','换卷','5″','过场收束']]],
+ ['底声','Ambience',[['BoothRoom','放映室','24″'],['ProjectorRun','放映机运转','8″'],['FloodedHall','积水影厅','32″'],['SeaWind','海风与潮水','36″']]],
+ ['战斗','SFX/Combat',[['EnemyCharge','敌人蓄力'],['CueParry','可以弹反'],['CueDodge','只能闪避'],['Parry','单次弹反'],['ParryShortA','短弹反 A'],['ParryShortB','短弹反 B'],['ParryShortC','短弹反 C'],['ParryFinal','末段弹反'],['Dodge','闪开'],['Guard','格挡'],['Hurt','受伤'],['Whip','普通抽击'],['WhipHeavy','重击'],['Stagger','破势']]],
+ ['放映','SFX/Film',[['Heal','治疗'],['RedSingle','红片 · 单体'],['BlueShield','蓝片 · 护盾'],['YellowAll','黄片 · 全体']]],
+ ['界面','SFX/UI',[['Move','移动'],['Confirm','确定'],['Back','返回'],['Reject','指令不可用'],['Splice','剪入胶片']]],
+ ['机械与转场','SFX/Cinema',[['ProjectorOn','开机'],['ProjectorOff','停机'],['BossTransition','首领转场']]]
+];
+const $=id=>document.getElementById(id),player=$('player'),other=new Audio();
+let pos=[0,0],current=0,trial=null,hit=0,attempt=0,answered=true;
+const path=(g,f)=>(g?'../母版/'+groups[g][1]+'/':'')+f+'.wav';
+function add(host,label,fn){let b=document.createElement('button');b.textContent=label;b.onclick=fn;$(host).append(b);return b}
+async function play(el){try{await el.play()}catch(e){if(e.name!='AbortError')$('status').textContent='未能播放。请保留试听和母版目录的相对位置。'}}
+function choose(g,i,autoplay=true){
+ pos=[g,i];const [f,label,tm,desc]=groups[g][2][i],loop=g===2||g===1&&i<4;
+ $('title').textContent=label;$('reel').textContent='TIDE　/　'+groups[g][0]+'　—　'+String(i+1).padStart(2,'0');
+ $('desc').textContent=desc||f;$('info').textContent=g===0?'试听剪辑　·　'+tm:(loop?'整段可循环':'单次播放')+'　·　'+f;
+ other.pause();player.src=path(g,f);player.loop=$('repeat').checked=loop;show(g);if(autoplay)play(player)
+}
+function show(g){
+ current=g;[...$('nav').children].forEach((b,k)=>b.setAttribute('aria-pressed',k===g));
+ $('tracks').replaceChildren();groups[g][2].forEach(([file,label,tm],i)=>{
+ const b=add('tracks','',()=>choose(g,i));let selected=pos[0]===g&&pos[1]===i;
+ b.classList.toggle('sel',selected);
+ b.innerHTML='<i>'+(selected?'▶':String(i+1).padStart(2,'0'))+'</i><div><strong>'+label+'</strong>'+(g?'<em>'+file+'</em>':'')+'</div><time>'+(tm||'试听')+'</time>';
+ })
+}
+$('repeat').onchange=e=>player.loop=e.target.checked;player.onplay=()=>other.pause();
+groups.forEach(([title],g)=>add('nav',title,()=>show(g)));choose(0,0,false);
+const tests=[['Parry','弹反'],['Dodge','闪开'],['Guard','格挡'],['Hurt','挨打']];
+function replay(){if(!trial)return;player.pause();other.volume=player.volume*.7;other.muted=player.muted;other.currentTime=0;play(other)}
+$('random').onclick=()=>{trial=tests[Math.floor(Math.random()*tests.length)];answered=false;$('status').textContent='刚才听到了什么？';other.src=path(3,trial[0]);replay()};
+$('again').onclick=replay;
+tests.forEach(t=>add('answers',t[1],()=>{
+ if(answered)return;answered=true;attempt++;if(t===trial)hit++;
+ $('score').textContent=hit+' / '+attempt;
+ $('status').textContent=(t===trial?'答对了。':'这次是')+trial[1]+'。可重听或继续随机出声。';
+}));
+</script></html>

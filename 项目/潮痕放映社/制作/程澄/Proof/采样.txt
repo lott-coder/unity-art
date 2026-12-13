@@ -1,0 +1,34 @@
+RoomIdle ankles 0.0 max step ReelSpin 3.9 2283.3333333333335
+  0 ReelFace[ 26.4 -24.7 104.2] FilmOut[-21.8 -24.3  81. ] Hand.R[-24.3 -15.8  86.1] Hand.L[ 21.3 -18.   90. ] Hips[ 4.   1.  87.7] FilmTip[-24.7 -31.3  42.1]
+  2166 ReelFace[ 12.8 -40.2 115.9] FilmOut[  8.9 -46.5 107.5] Hand.R[  1.9 -39.4 105.5] Hand.L[ 1.000e-01 -2.970e+01  1.175e+02] Hips[-3.   0.  86.5] FilmTip[ -0.4 -59.1  71.1]
+  2466 ReelFace[ 12.8 -40.2 115.9] FilmOut[ 10.9 -44.1 121.1] Hand.R[  3.4 -39.2 116.2] Hand.L[ 1.000e-01 -2.980e+01  1.174e+02] Hips[-3.   0.  86.5] FilmTip[  4.1 -54.3  83.5]
+  2716 ReelFace[ 13.5 -39.9 116.2] FilmOut[ 10. -44. 126.] Hand.R[  2.8 -39.7 120.4] Hand.L[  0.8 -29.4 117.8] Hips[-2.3 -0.  86.7] FilmTip[  2.7 -53.   88.2]
+BattleIdle ankles 0.0 max step ReelSpin 1.5 3333.3333333333335
+  0 ReelFace[ 13.7 -40.3 105.9] FilmOut[-25.5 -36.5 100.5] Hand.R[-28.8 -26.9  99.5] Hand.L[  0.  -32.4 101.2] Hips[-1.   2.  83.7] FilmTip[-34.2 -59.1  69.4]
+  2000 ReelFace[ 19.4 -45.2 111.1] FilmOut[-15.7 -38.8 104.4] Hand.R[-19.8 -29.7 102.4] Hand.L[  5.5 -36.4 109.9] Hips[ 3.   1.  83.4] FilmTip[-24.4 -61.4  73.2]
+Guard ankles 0.0 max step ReelSpin 20.3 166.66666666666669
+  266 ReelFace[  5.4 -51.  123.7] FilmOut[-17.1 -34.1 107.4] Hand.R[-22.5 -26.6 103.3] Hand.L[ -5.9 -39.9 128.2] Hips[ 3.  -1.  79.9] FilmTip[-26.9 -55.5  76. ]
+Parry ankles 0.0 max step ReelSpin 29.7 166.66666666666669
+  33 ReelFace[  5.4 -51.1 123.9] FilmOut[-17.5 -34.4 107.8] Hand.R[-22.5 -26.6 103.6] Hand.L[ -5.8 -39.9 128.5] Hips[ 3. -1. 80.] FilmTip[-26.8 -54.4  75. ]
+  116 ReelFace[ 22.5 -53.2 128.2] FilmOut[-30.7 -36.8 103.5] Hand.R[-32.  -26.9 101.3] Hand.L[ 12.  -44.6 137.7] Hips[ 4.2 -0.7 78.8] FilmTip[-40.5 -57.6  71.7]
+  166 ReelFace[ 36.9 -50.6 139.1] FilmOut[-28.2 -36.4  96. ] Hand.R[-28.7 -26.3  97.4] Hand.L[ 33.9 -45.5 154.5] Hips[ 6.  -2.5 83.5] FilmTip[-38.  -58.8  65.1]
+  233 ReelFace[ 39.3 -44.9 140.6] FilmOut[-25.8 -35.6  96. ] Hand.R[-27.2 -25.6  97.3] Hand.L[ 40.2 -39.9 156.3] Hips[ 5.5 -0.5 84.8] FilmTip[-35.  -59.4  66.1]
+Dodge ankles 0.0 max step Leader01 20.4 183.33333333333334
+Hit ankles 0.0 max step Leader03 20.8 100.0
+HeavyHit ankles 0.0 max step Arm.L 13.1 0.0
+Down ankles 40.0 max step Bob.R 12.7 33.333333333333336
+  566 ReelFace[25.  23.5 30.1] FilmOut[-30.9  61.8   7.6] Hand.R[-34.5  67.4  15.4] Hand.L[14.8 28.5 18.1] Hips[-3.2 32.6 11.9] FilmTip[-56.7  33.    9.8]
+  800 ReelFace[21.9 18.7 36.7] FilmOut[-28.4  60.1   7.5] Hand.R[-32.3  65.3  15.4] Hand.L[ 8.5 25.3 29.6] Hips[-2.1 34.9 12.9] FilmTip[-66.1  50.4  13. ]
+  1500 ReelFace[25.  34.5 26. ] FilmOut[-28.2  65.8   8.6] Hand.R[-33.   71.7  15.4] Hand.L[16.2 41.3 13.9] Hips[-4.  34.  10.5] FilmTip[-64.6  51.8  14.1]
+Tailor 0.29 433.33333333333337 [0.3 0.3 0.3 0.3 0.3 0.3 0.3 0.3 0.3 0.3]
+Stride -0.0 433.33333333333337 [0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+Insignia 6.33 1500.0 [80.  70.9 57.8 18.8  8.2  8.1  6.9  6.6  6.6  6.3]
+Portrait 57.52 1500.0 [141.1 130.5 118.3  76.6  65.1  65.4  61.2  58.7  57.9  57.5]
+Bob 51.69 1466.6666666666667 [138.8 120.8 112.9  70.1  61.6  63.5  55.7  52.8  51.9  51.7]
+Reel 8.98 1500.0 [89.6 77.8 74.1 26.7 17.7 18.7 12.1 10.5  9.7  9. ]
+Leader 4.55 533.3333333333334 [69.4 62.9 39.8  7.1  5.9  5.7  6.1  6.5  6.9  6.8]
+Victory ankles 0.0 max step Arm.R 11.1 366.6666666666667
+Draw ankles 0.0 max step Leader02 37.0 133.33333333333334
+Heavy ankles 0.0 max step Leader04 28.3 183.33333333333334
+Project ankles 0.0 max step ReelSpin 23.0 583.3333333333334
+Heal ankles 0.0 max step ReelSpin 14.2 383.33333333333337

@@ -1,0 +1,34 @@
+{
+  "ProjectionRoom": {
+    "deltaMedian": 0.7785192418981481,
+    "deltaMax": 0.9910633680555555,
+    "deltaWrap": 0.8419458912037037,
+    "endPointMAD": 0.0,
+    "changedPercentMax": 9.222222222222221,
+    "maxFrameLumaShift": 0.08665798611110631
+  },
+  "FloodedBoxOffice": {
+    "deltaMedian": 0.17727502893518518,
+    "deltaMax": 0.2123119212962963,
+    "deltaWrap": 0.19179398148148147,
+    "endPointMAD": 0.0,
+    "changedPercentMax": 5.309461805555555,
+    "maxFrameLumaShift": 0.008736979166670267
+  },
+  "MoonGallery": {
+    "deltaMedian": 0.6742947048611111,
+    "deltaMax": 0.7762225115740741,
+    "deltaWrap": 0.7464279513888888,
+    "endPointMAD": 0.0,
+    "changedPercentMax": 13.786458333333334,
+    "maxFrameLumaShift": 0.020203993055545766
+  },
+  "DawnScreen": {
+    "deltaMedian": 0.04428240740740741,
+    "deltaMax": 0.06059172453703704,
+    "deltaWrap": 0.05418113425925926,
+    "endPointMAD": 0.0,
+    "changedPercentMax": 0.912326388888889,
+    "maxFrameLumaShift": 0.012300347222236496
+  }
+}

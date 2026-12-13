@@ -1,0 +1,25 @@
+CHECK TicketGull take Scene 0-356
+CHECK TicketGull TicketGull_Paint 15 bones 16218 v 24812 tri 11 clips. Bounds Center: (0.00, 0.18, -0.08), Extents: (1.33, 1.91, 1.20) base (0.000, 0.000, 0.000)
+CHECK TicketGull Idle cast (0.000, 1.355, 0.634) hit (0.000, 1.055, 0.292) root (0.00, 0.00, 0.00) (0.00, 0.00, 0.00) (1.00, 1.00, 1.00)
+CHECK TicketGull ParryMid cast (-0.121, 1.705, 0.280) hit (-0.062, 1.249, 0.132) root (0.00, 0.00, 0.00) (0.00, 0.00, 0.00) (1.00, 1.00, 1.00)
+CHECK TicketGull ParryEnd cast (-0.127, 1.915, -0.136) hit (-0.106, 1.405, -0.039) root (0.00, 0.00, 0.00) (0.00, 0.00, 0.00) (1.00, 1.00, 1.00)
+CHECK ReelCrab take Scene 0-325
+CHECK ReelCrab ReelCrab_Paint 19 bones 29824 v 45192 tri 10 clips. Bounds Center: (0.04, -0.03, 0.13), Extents: (1.05, 1.68, 1.19) base (0.000, 0.000, 0.000)
+CHECK ReelCrab Idle cast (0.574, 0.210, 1.023) hit (0.000, 0.566, 0.510) root (0.00, 0.00, 0.00) (0.00, 0.00, 0.00) (1.00, 1.00, 1.00)
+CHECK ReelCrab ParryMid cast (0.622, 0.771, 1.071) hit (-0.090, 0.689, 0.440) root (0.00, 0.00, 0.00) (0.00, 0.00, 0.00) (1.00, 1.00, 1.00)
+CHECK ReelCrab ParryEnd cast (0.497, 1.218, 0.958) hit (-0.173, 0.790, 0.353) root (0.00, 0.00, 0.00) (0.00, 0.00, 0.00) (1.00, 1.00, 1.00)
+CHECK LampJelly take Scene 0-325
+CHECK LampJelly LampJelly_Paint 37 bones 15384 v 23168 tri 10 clips. Bounds Center: (0.04, 0.14, 0.14), Extents: (1.66, 2.04, 1.62) base (0.000, 0.000, 0.000)
+CHECK LampJelly Idle cast (0.000, 1.023, 0.126) hit (0.000, 1.263, 0.254) root (0.00, 0.00, 0.00) (0.00, 0.00, 0.00) (1.00, 1.00, 1.00)
+CHECK LampJelly ParryMid cast (0.008, 1.105, 0.086) hit (-0.034, 1.400, 0.152) root (0.00, 0.00, 0.00) (0.00, 0.00, 0.00) (1.00, 1.00, 1.00)
+CHECK LampJelly ParryEnd cast (0.010, 1.158, 0.017) hit (-0.077, 1.524, 0.051) root (0.00, 0.00, 0.00) (0.00, 0.00, 0.00) (1.00, 1.00, 1.00)
+CHECK TicketMaster take Scene 0-418
+CHECK TicketMaster TicketMaster_Paint 28 bones 33053 v 50504 tri 13 clips. Bounds Center: (-0.05, -0.04, 0.06), Extents: (1.29, 3.17, 1.63) base (0.000, 0.000, 0.000)
+CHECK TicketMaster Idle cast (0.723, 2.673, 0.365) hit (0.000, 2.106, 0.218) root (0.00, 0.00, 0.00) (0.00, 0.00, 0.00) (1.00, 1.00, 1.00)
+CHECK TicketMaster ParryMid cast (0.442, 2.717, -0.444) hit (0.036, 2.107, 0.043) root (0.00, 0.00, 0.00) (0.00, 0.00, 0.00) (1.00, 1.00, 1.00)
+CHECK TicketMaster ParryEnd cast (0.052, 2.489, -1.018) hit (0.017, 2.081, -0.131) root (0.00, 0.00, 0.00) (0.00, 0.00, 0.00) (1.00, 1.00, 1.00)
+CHECK ScreenWhale take Scene 0-929
+CHECK ScreenWhale ScreenWhale_Paint 13 bones 43860 v 69156 tri 29 clips. Bounds Center: (0.04, 0.26, -0.47), Extents: (2.55, 3.77, 2.68) base (0.000, 0.000, 0.000)
+CHECK ScreenWhale Idle cast (0.000, 1.632, 1.827) hit (0.000, 1.772, 1.613) root (0.00, 0.00, 0.00) (0.00, 0.00, 0.00) (1.00, 1.00, 1.00)
+CHECK ScreenWhale ParryMid cast (-0.222, 1.952, 1.633) hit (-0.172, 2.161, 1.377) root (0.00, 0.00, 0.00) (0.00, 0.00, 0.00) (1.00, 1.00, 1.00)
+CHECK ScreenWhale ParryEnd cast (-0.382, 2.224, 1.435) hit (-0.270, 2.480, 1.135) root (0.00, 0.00, 0.00) (0.00, 0.00, 0.00) (1.00, 1.00, 1.00)

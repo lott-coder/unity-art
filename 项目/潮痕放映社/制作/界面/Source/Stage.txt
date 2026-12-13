@@ -1,0 +1,112 @@
+ static GameObject set,env,hero,e1,e2;
+ static Transform reel;
+ static GameObject LoadArt(string path,Vector3 at,float yaw){
+  var src=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Tide/Art/"+path+".prefab");if(!src){Debug.LogWarning("NO ART "+path);return null;}
+  var go=Object.Instantiate(src,at,Quaternion.Euler(0,yaw,0),set.transform);
+  foreach(var an in go.GetComponentsInChildren<Animation>())an.enabled=false;
+  return go;
+ }
+ static GameObject Rival(string key,float x){
+  var p=new Vector3(x,0,2.5f);return LoadArt("Enemies/"+key,p,Quaternion.LookRotation(Vector3.back*2.5f-p).eulerAngles.y);
+ }
+ static void Pose(GameObject g,string clip,float t){
+  if(!g)return;var an=g.GetComponent<Animation>();if(!an)return;
+  var c=clip==""?an.clip:an.GetClip(clip);if(c)c.SampleAnimation(g,t%c.length);
+ }
+ static void Lens(Vector3 eye,Vector3 aim,float degrees){
+  cam.transform.position=eye;cam.transform.LookAt(aim);cam.fieldOfView=degrees;
+ }
+ static void ShowSet(string name,bool prep=false) {
+  if(set)Object.DestroyImmediate(set);set=new GameObject(name);
+  env=LoadArt("Environment/Prefabs/"+name,Vector3.zero,0);
+  bool room=name=="ProjectionRoom";
+  hero=LoadArt("Characters/ChengCheng/ChengCheng",room?new Vector3(1.27f,0,-1.25f):new Vector3(0,0,-2.5f),room?205:20);
+  reel=hero?hero.GetComponentsInChildren<Transform>().FirstOrDefault(t=>t.name=="ReelFace"):null;
+  if(room){
+   if(!prep)Lens(new Vector3(.32f,1.5f,-3.38f),new Vector3(.61f,1.34f,-1.25f),31);
+   else Lens(new Vector3(.14f,1.44f,-4.18f),new Vector3(.27f,1.13f,-1.25f),37);
+  } else if(name=="DawnScreen"){
+   Lens(new Vector3(5.46f,1.08f,-5.52f),new Vector3(.19f,1.03f,-.43f),43.5f);
+   e1=Rival("ScreenWhale",0);
+  } else {
+   Lens(new Vector3(5.46f,1.25f,-5.52f),new Vector3(.19f,.73f,-.43f),35f);
+   bool deep=name=="MoonGallery";e1=Rival(deep?"LampJelly":"ReelCrab",-1.5f);e2=Rival(deep?"ReelCrab":"TicketGull",1.5f);
+  }
+ }
+ static void View(string page,string focus=""){
+  Open(page,-1);obj.GetComponent<Canvas>().planeDistance=.14f;if(focus!="")Pick(focus);
+  if(page=="BattleHUD"){
+   ((RectTransform)RT.Find("Feedback")).anchoredPosition+=Vector2.left*140;
+   ((RectTransform)RT.Find("Number")).anchoredPosition+=new Vector2(60,154);
+   RT.Find("Tutorial/Body").GetComponent<Text>().lineSpacing=1.27f;
+  }
+ }
+ static void Act(float time){
+  Pose(env,"",time);Pose(hero,set.name=="ProjectionRoom"?"RoomIdle":"BattleIdle",time);Pose(e1,"Idle",time);Pose(e2,"Idle",time);
+  var contact=RT.Find("Defence/Contact");
+  if(reel&&contact&&contact.gameObject.activeInHierarchy){
+   var point=cam.WorldToScreenPoint(reel.position);
+   if(RectTransformUtility.ScreenPointToWorldPointInRectangle((RectTransform)contact.parent,point,cam,out var hit))contact.position=hit;
+  }
+ }
+ static void BaseStage(){
+  Init();cam.orthographic=false;cam.nearClipPlane=.05f;cam.farClipPlane=210;cam.backgroundColor=new Color(.032f,.067f,.129f);
+  RenderSettings.ambientMode=UnityEngine.Rendering.AmbientMode.Flat;RenderSettings.ambientLight=new Color(.4f,.43f,.55f);RenderSettings.fog=false;Size(1920,1080);
+ }
+ public static void ArtReview(){
+  BaseStage();
+  ShowSet("ProjectionRoom");View("Title","NewGame");Pick("Continue",1);Act(1);Sample("","TitleIdle",.125f);Render("SceneTitle",false);
+  ShowSet("ProjectionRoom",true);View("Room","Stage1");Act(3.4f);Render("SceneRoom",false);
+  View("Growth","Talent3");Act(5.2f);Render("SceneGrowth",false);
+  ShowSet("FloodedBoxOffice");View("BattleHUD","Commands/Draw");Act(1.08f);On("Enemy2/Red");Render("SceneBattle",false);
+  ShowSet("MoonGallery");View("BattleHUD");Act(1.32f);Stress();Put("Enemy1/Name","灯水母");Put("Enemy2/Name","卷壳蟹");Put("Enemy1/HP","98 / 98");Put("Enemy2/HP","132 / 132");Put("Enemy1/Poise","4 / 4");Put("Enemy2/Poise","5 / 5");Put("Enemy1/Shield","18");Put("Enemy2/Shield","12");Put("Enemy1/Intent","环潮   23 伤 × 1");Put("Enemy2/Intent","重钳   38 伤 × 1");On("Enemy1/Strike",false);On("Enemy1/Wave");On("Enemy1/Blue");On("Enemy2/Guard",false);On("Enemy2/Strike");On("Enemy2/Red");On("Enemy1/Mark",false);On("Enemy2/Mark");Render("SceneMix",false);
+  View("BattleHUD");Ring(true,.53f);On("Enemy2");Put("Enemy2/Name","卷壳蟹");Put("Enemy2/HP","132 / 132");Put("Enemy2/Intent","缩壳   自身盾 +12");Put("Enemy2/Poise","5 / 5");On("Enemy2/Strike",false);On("Enemy2/Guard");On("Enemy1/Blue");Act(2.1f);Render("SceneWave",false);
+  ShowSet("DawnScreen");View("BattleHUD");Ring(false,.47f);Act(2.56f);On("Enemy1/Yellow");Render("SceneStrike",false);
+  Ring(false,1);Act(2.99f);On("Feedback");On("Number");Put("Number/Value","−10");Render("SceneParry",false);
+  Debug.Log("PRINT STAGE hero="+(hero!=null)+" reel="+(reel!=null));Object.DestroyImmediate(set);
+ }
+ public static void FinishPass(){
+  PrintDesk.Align();Test();Real();
+ }
+ public static void Real(){
+  ArtReview();Size(1280,720);
+  frames=240;Open("Room");Pick("Stage1");var bg=RT.Find("Reference").gameObject.AddComponent<CanvasGroup>();bg.ignoreParentGroups=true;
+  for(int i=0;i<5;i++){Sample("","PageIn",i/4f);OutputFrame();}
+  Directory.CreateDirectory("StageFrames");frames=0;
+  ShowSet("ProjectionRoom");View("Title","NewGame");Pick("Continue",1);
+  for(int i=0;i<135;i++){
+   if(i==61)Pick("Settings");if(i==84)Pick("NewGame");if(i==129)Pick("NewGame",2);Act(i/30f);Sample("","TitleIdle",i/240f);StageFrame();
+  }
+  ShowSet("ProjectionRoom",true);View("Room","Stage1");
+  for(int i=0;i<52;i++){Act(4.5f+i/30f);if(i<=4)Sample("","PageIn",i/4f);if(i==38)Pick("Depart");StageFrame();}
+  View("Prepare","Depart");Put("Story","架盘能减轻伤害，还能截下来招。下一轮，选放映将它打回去。");
+  for(int i=0;i<45;i++){Act(6.23f+i/30f);StageFrame();}
+  for(int i=0;i<18;i++){Feed("Enter",i/17f);if(i==9){ShowSet("FloodedBoxOffice");View("BattleHUD","Commands/Draw");On("Enemy2/Red");}Act(i>=9?(i-9)/30f:7.73f+i/30f);StageFrame();}Unmask();
+  for(int i=0;i<78;i++){if(i==28){Pick("Commands/Heavy");On("Commands/Draw/Mark",false);On("Commands/Heavy/Mark");Put("Commands/Description","卷壳蟹 血−42 势−3     光 2 → 0");}if(i==56){Pick("Commands/Guard");On("Commands/Heavy/Mark",false);On("Commands/Guard/Mark");Put("Commands/Description","本轮只承受 35% 伤害，受击也能截片，仍可弹反或闪避");}Act(.3f+i/30f);StageFrame();}
+  for(int i=0;i<9;i++){
+   Feed("Dissolve",i/8f);
+   if(i==4){ShowSet("MoonGallery");View("BattleHUD");Ring(true,0);On("Enemy2");Put("Enemy2/Name","卷壳蟹");Put("Enemy2/HP","132 / 132");Put("Enemy2/Poise","5 / 5");Put("Enemy2/Intent","缩壳   自身盾 +12");On("Enemy2/Strike",false);On("Enemy2/Guard");On("Enemy1/Blue");}
+   Act(i/30f);StageFrame();
+  }Unmask();
+  for(int i=0;i<45;i++){Act(.3f+i/30f);Sample("Defence/Contact","Converge",Mathf.Clamp01(1-(40-i)/24f));StageFrame();}
+  for(int i=0;i<9;i++){
+   Feed("Dissolve",i/8f);
+   if(i==4){ShowSet("DawnScreen");View("BattleHUD");Ring(false,0);On("Enemy1/Yellow");Put("Defence/Cue/Count","第 3 / 3 拍");On("Defence/Cue/Beat3/Lit");}
+   Act(i/30f);StageFrame();
+  }Unmask();
+  for(int i=0;i<72;i++){
+   Act(.3f+i/30f);
+   Sample("Defence/Contact","Converge",Mathf.Clamp01(1-(39-i)/24f));
+   if(i==39){On("Feedback");On("Number");Put("Number/Value","−10");}
+   if(i>39)On("Defence/Contact",false);
+   if(i>=39){Sample("Feedback","ShowFeedback",Mathf.Clamp01((i-39)/12f));Sample("Number","ShowNumber",Mathf.Clamp01((i-39)/12f));}
+   if(i==53){On("Defence",false);On("Notice");Put("Notice/Message","截取「鲸落三叠」   黄·漏光   3 段");}
+   StageFrame();
+  }
+  for(int i=0;i<14;i++){Feed("Return",i/13f);if(i==7){ShowSet("ProjectionRoom",true);View("Room","Growth");}Act(i>=7?(i-7)/30f:2.9f+i/30f);StageFrame();}Unmask();
+  for(int i=0;i<33;i++){Act(.23f+i/30f);StageFrame();}
+  for(int i=0;i<9;i++){Feed("Dissolve",i/8f);if(i==4)View("Growth","Talent1");Act(1.33f+i/30f);StageFrame();}Unmask();
+  for(int i=0;i<59;i++){Act(1.63f+i/30f);StageFrame();}Debug.Log("PRINT STAGE FRAMES "+frames);
+ }
+ static void StageFrame(){Render("../StageFrames/F"+(frames++).ToString("0000"),false);}
+}

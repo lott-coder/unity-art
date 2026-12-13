@@ -1,0 +1,132 @@
+SAMPLE Title 1920x1080 (1920.00, 1080.00) scale 1
+TEXT Subtitle 45 21 T I D E M A R K    /    C I N E M A   C L U B
+TEXT Index 2 33 01
+TEXT Label 3 45 新游戏
+TEXT Index 2 33 02
+TEXT Label 2 45 继续
+TEXT Index 2 33 03
+TEXT Label 2 45 设置
+TEXT Index 2 33 04
+TEXT Label 2 45 退出
+TEXT Imprint 20 23 海港露天电影场    /    夏季特映
+TEXT Hint 20 22 方向键  选择      回车键  确定
+SAMPLE Room 1920x1080 (1920.00, 1080.00) scale 1
+SAMPLE Growth 1920x1080 (1920.00, 1080.00) scale 1
+SAMPLE Prepare 1920x1080 (1920.00, 1080.00) scale 1
+SAMPLE Memory 1920x1080 (1920.00, 1080.00) scale 1
+SAMPLE Memories 1920x1080 (1920.00, 1080.00) scale 1
+SAMPLE Ending 1920x1080 (1920.00, 1080.00) scale 1
+SAMPLE Result 1920x1080 (1920.00, 1080.00) scale 1
+SAMPLE Defeat 1920x1080 (1920.00, 1080.00) scale 1
+SAMPLE Settings 1920x1080 (1920.00, 1080.00) scale 1
+SAMPLE Confirm 1920x1080 (1920.00, 1080.00) scale 1
+SAMPLE Dialogue 1920x1080 (1920.00, 1080.00) scale 1
+SAMPLE Pause 1920x1080 (1920.00, 1080.00) scale 1
+SAMPLE BattleHUD 1920x1080 (1920.00, 1080.00) scale 1
+SAMPLE Mix 1920x1080 (1920.00, 1080.00) scale 1
+TEXT Name 2 37 程澄
+TEXT HP 9 31 185 / 185
+TEXT Shield 2 30 60
+TEXT Tag 1 27 光
+TEXT Value 2 67 01
+TEXT Caption 3 24 回 合
+TEXT Phase 2 29 我方
+TEXT Label 8 22 Esc   暂停
+TEXT Order 2 28 01
+TEXT Name 3 32 卷壳蟹
+TEXT HP 9 24 132 / 132
+TEXT Shield 2 26 12
+TEXT PoiseLabel 1 22 势
+TEXT Poise 5 23 5 / 5
+TEXT Intent 12 26 重钳  38 伤 × 1
+TEXT Order 2 28 02
+TEXT Name 3 32 灯水母
+TEXT HP 7 24 86 / 86
+TEXT Shield 1 26 0
+TEXT PoiseLabel 1 22 势
+TEXT Poise 5 23 4 / 4
+TEXT Intent 12 26 增亮  卷壳蟹盾 +18
+TEXT Label 2 37 抽片
+TEXT Cost 4 25 +1 光
+TEXT Label 2 37 重抽
+TEXT Cost 3 25 2 光
+TEXT Label 2 37 收片
+TEXT Cost 8 25 2 光 · 余2
+TEXT Label 2 37 架盘
+TEXT Cost 4 25 +1 光
+TEXT Label 2 37 放映
+TEXT Cost 3 25 1 光
+TEXT Name 4 27 错拍双啄
+TEXT Type 4 22 黄·漏光
+TEXT Hits 3 22 2 段
+TEXT Role 2 24 主片
+TEXT Name 2 27 重钳
+TEXT Type 4 22 红·灼印
+TEXT Hits 3 22 1 段
+TEXT Role 2 24 副片
+TEXT Description 68 23 漏光 + 灼印   灯水母 盾−18 血−28 势−1   卷壳蟹 盾−12 血−33 势−1   卷壳蟹 血−24   光 5 → 3
+TEXT Hint 42 20 左右  换片与组合    上下  换目标    Tab  叠映    Esc  返回
+TEXT Label 4 28 取消叠映
+TEXT Label 2 28 返回
+TEXT Label 4 31 确认放映
+SAMPLE Tutorial 1920x1080 (1920.00, 1080.00) scale 1
+SAMPLE Wave 1920x1080 (1920.00, 1080.00) scale 1
+SAMPLE Strike 1920x1080 (1920.00, 1080.00) scale 1
+SAMPLE Impact 1920x1080 (1920.00, 1080.00) scale 1
+SAMPLE Mix720 1280x720 (1920.00, 1080.00) scale 0.6666667
+TEXT Name 2 24 程澄
+TEXT HP 9 20 185 / 185
+TEXT Shield 2 20 60
+TEXT Tag 1 18 光
+TEXT Value 2 44 01
+TEXT Caption 3 16 回 合
+TEXT Phase 2 19 我方
+TEXT Label 8 14 Esc   暂停
+TEXT Order 2 18 01
+TEXT Name 3 21 卷壳蟹
+TEXT HP 9 16 132 / 132
+TEXT Shield 2 17 12
+TEXT PoiseLabel 1 14 势
+TEXT Poise 5 15 5 / 5
+TEXT Intent 12 17 重钳  38 伤 × 1
+TEXT Order 2 18 02
+TEXT Name 3 21 灯水母
+TEXT HP 7 16 86 / 86
+TEXT Shield 1 17 0
+TEXT PoiseLabel 1 14 势
+TEXT Poise 5 15 4 / 4
+TEXT Intent 12 17 增亮  卷壳蟹盾 +18
+TEXT Label 2 24 抽片
+TEXT Cost 4 16 +1 光
+TEXT Label 2 24 重抽
+TEXT Cost 3 16 2 光
+TEXT Label 2 24 收片
+TEXT Cost 8 16 2 光 · 余2
+TEXT Label 2 24 架盘
+TEXT Cost 4 16 +1 光
+TEXT Label 2 24 放映
+TEXT Cost 3 16 1 光
+TEXT Name 4 18 错拍双啄
+TEXT Type 4 14 黄·漏光
+TEXT Hits 3 14 2 段
+TEXT Role 2 16 主片
+TEXT Name 2 18 重钳
+TEXT Type 4 14 红·灼印
+TEXT Hits 3 14 1 段
+TEXT Role 2 16 副片
+TEXT Description 68 15 漏光 + 灼印   灯水母 盾−18 血−28 势−1   卷壳蟹 盾−12 血−33 势−1   卷壳蟹 血−24   光 5 → 3
+TEXT Hint 42 13 左右  换片与组合    上下  换目标    Tab  叠映    Esc  返回
+TEXT Label 4 18 取消叠映
+TEXT Label 2 18 返回
+TEXT Label 4 20 确认放映
+SAMPLE Room720 1280x720 (1920.00, 1080.00) scale 0.6666667
+SAMPLE Settings720 1280x720 (1920.00, 1080.00) scale 0.6666667
+SAMPLE TitleWide 2560x1080 (2560.00, 1080.00) scale 1
+SAMPLE Wide 2560x1080 (2560.00, 1080.00) scale 1
+SAMPLE Room43 1280x960 (1920.00, 1440.00) scale 0.6666667
+SAMPLE Mix43 1280x960 (1920.00, 1440.00) scale 0.6666667
+SAMPLE EndingB 1920x1080 (1920.00, 1080.00) scale 1
+SAMPLE PrepLong 1920x1080 (1920.00, 1080.00) scale 1
+SAMPLE FirstLesson 1920x1080 (1920.00, 1080.00) scale 1
+SAMPLE SingleBlue 1920x1080 (1920.00, 1080.00) scale 1
+Failures 0 | rays 202 | texts 673

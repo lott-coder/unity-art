@@ -1,0 +1,10 @@
+(1280, 720) Enter max bare pixels 0 @ half -5/0/+40ms
+(1280, 720) Return max bare pixels 0 @ half -5/0/+40ms
+(1280, 720) Dissolve max bare pixels 0 @ half -5/0/+40ms
+(1280, 960) Enter max bare pixels 0 @ half -5/0/+40ms
+(1280, 960) Return max bare pixels 0 @ half -5/0/+40ms
+(1280, 960) Dissolve max bare pixels 0 @ half -5/0/+40ms
+(2560, 1080) Enter max bare pixels 0 @ half -5/0/+40ms
+(2560, 1080) Return max bare pixels 0 @ half -5/0/+40ms
+(2560, 1080) Dissolve max bare pixels 0 @ half -5/0/+40ms
+63 mask resamples, title idle, contact closure. Failures 0

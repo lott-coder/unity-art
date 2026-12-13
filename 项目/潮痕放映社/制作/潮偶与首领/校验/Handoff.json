@@ -1,0 +1,143 @@
+{
+  "actors": {
+    "TicketGull": {
+      "id": 1,
+      "guid": "e897c2f2656464341ab40c84b96f1c49",
+      "clips": [
+        "Idle",
+        "Hit",
+        "ParryMid",
+        "ParryEnd",
+        "Break",
+        "Down",
+        "Rise",
+        "Exit",
+        "M11_1",
+        "M12_1",
+        "M12_2"
+      ],
+      "blend": "e266ffdffca508af7170d70b173b635f4a8f782c799f6d115b55a73bb9765774"
+    },
+    "ReelCrab": {
+      "id": 2,
+      "guid": "ff3e6f5a13bcb8249ad84389f5b922a4",
+      "clips": [
+        "Idle",
+        "Hit",
+        "ParryMid",
+        "ParryEnd",
+        "Break",
+        "Down",
+        "Rise",
+        "Exit",
+        "M21_1",
+        "M22_1"
+      ],
+      "blend": "1854d05de18bfa17661e285072c5b63503713c3845cc45d4b38db29602d957dc"
+    },
+    "LampJelly": {
+      "id": 3,
+      "guid": "ad20b305e3d8af9418d7174ab1a89e8b",
+      "clips": [
+        "Idle",
+        "Hit",
+        "ParryMid",
+        "ParryEnd",
+        "Break",
+        "Down",
+        "Rise",
+        "Exit",
+        "M31_1",
+        "M32_1"
+      ],
+      "blend": "26c7781e5d24136ce7539661f34282591654a5de97554fe2e2ae0e6ffbd8c7b7"
+    },
+    "TicketMaster": {
+      "id": 4,
+      "guid": "9d1363d18603e0b48b40403503ec8ec2",
+      "clips": [
+        "Idle",
+        "Hit",
+        "ParryMid",
+        "ParryEnd",
+        "Break",
+        "Down",
+        "Rise",
+        "Exit",
+        "M41_1",
+        "M41_2",
+        "M42_1",
+        "M43_1",
+        "M43_2"
+      ],
+      "blend": "406f963cad2676e9db058016ed9facc7d3c0668dd36c83df272fdca22c3402eb"
+    },
+    "ScreenWhale": {
+      "id": 5,
+      "guid": "4d7c97b0a0b881645a10db55c800da37",
+      "clips": [
+        "Idle",
+        "Hit",
+        "ParryMid",
+        "ParryEnd",
+        "Break",
+        "Down",
+        "Rise",
+        "Exit",
+        "M51_1",
+        "M51_2",
+        "M52_1",
+        "M53_1",
+        "M53_2",
+        "M53_3",
+        "IdleP2",
+        "HitP2",
+        "ParryMidP2",
+        "ParryEndP2",
+        "BreakP2",
+        "DownP2",
+        "RiseP2",
+        "ExitP2",
+        "M51_1P2",
+        "M51_2P2",
+        "M52_1P2",
+        "M53_1P2",
+        "M53_2P2",
+        "M53_3P2",
+        "OpenScreen"
+      ],
+      "blend": "5ad4fc228fdbac681f3420e1f7006cdd2e5970773edb1524d9e56972d6d0ccdf"
+    }
+  },
+  "files": {
+    "LampJelly.fbx": "6414e2e0b324b32f2bd71a573a5bec4cafa7058d98340a3ec3628529f4b4f34f",
+    "LampJelly.fbx.meta": "7fe7abe102735eafa447e0ee87edd5edeeb8d0c2ba7a949c5727cd714cae5c4d",
+    "LampJelly.prefab": "cc688f1e552ae64e469c62933bc2b9ac3e9db7566b3a17a0a1e6c40a5bb335ef",
+    "LampJelly.prefab.meta": "b002a9345149d41533243ad025fed87c37155236397d22689074732e81443cef",
+    "Patina.png": "4fb716b668846e5e634204e9866e3cb795a41747610a25de6d53a553b7c018d5",
+    "Patina.png.meta": "acead806e8cbe0dd9f48465ec7b403fc60d6c36236ee22d71c4148d28f42e3b7",
+    "ReelCrab.fbx": "f7cb77894c0905953322ff0e6d84967b43cb437e8d0973c748eb272e3dc815b7",
+    "ReelCrab.fbx.meta": "a862e91092d68a345b6d57fd7291a69dda563dcb4c51182ade9c5a5c20ca010c",
+    "ReelCrab.prefab": "ce744c202a005036888c686697ebf879f19202a37ed538933939d388393c3803",
+    "ReelCrab.prefab.meta": "cf59948e4eb919a5aacd21a221d0135e5f157c1d370e95bd7770ed41e939f0d3",
+    "SaltPrint.mat": "72cfc85846bc13a279877f48e6e9357c98811fc1ba0284d5408403222e1ea9b3",
+    "SaltPrint.mat.meta": "d1f7edc5c54b9a97c4131f9a8dbf41c2a7fb37dcb33ed31e83256affbfd57751",
+    "SaltPrint.shader": "e6cf6743533d7a7fb6c46a6a0ca88ede29993089910e1dcafeea190745380381",
+    "SaltPrint.shader.meta": "8581b1113f809a8c89671a310e858b2659d04442eca3a902da5f65b7a0a8a8cb",
+    "ScreenWhale.fbx": "536c9ec7444a9781ce1527e3825f0ac360a25822236b10ebfbc4a20e187409c7",
+    "ScreenWhale.fbx.meta": "34a5f7c63d664e505bc8714a63beedac94748429b0c39cb59b67f9338571189a",
+    "ScreenWhale.prefab": "28a4a0b8f6cf97de31c04c2fb23c7e907ce9108be17675e4ab33d6e4b3cdbfdf",
+    "ScreenWhale.prefab.meta": "3f699c1c1a53fcc7d4050cb7d999b2c2965de37db2ce88cf42bab8b0eb6eda1a",
+    "TicketGull.fbx": "366471427dc04cbc9f3d4933ca770c50200efb16782964af29ae265b90315658",
+    "TicketGull.fbx.meta": "ac57b76b0ddd0c7e42ac01422d142235673e588b004cd10c9c3f4893f2cbf8ca",
+    "TicketGull.prefab": "d31bf806e94848fd611fb6d74f539cfb91ac950929f6143e333dc887982381ad",
+    "TicketGull.prefab.meta": "f4547d7d998a77932dc61b68113181ef6c176a4c6e2992fa110fc00b861ffea3",
+    "TicketMaster.fbx": "f112e5818f0eec1953897997a55689710381f5a26b06e160231813bf6b93ebaf",
+    "TicketMaster.fbx.meta": "f8d635457e38c05933f5f9e92d352637e968ff97faba091a28b5cefc697eafee",
+    "TicketMaster.prefab": "49f32dd58dae163ae028d8bd581286dbfe17164499ee0ef1bec09b079860d088",
+    "TicketMaster.prefab.meta": "d28cc1e09ca7eda79f1b0e6b4b4aa2285558a8481ad8bca8d56d9889ef62c64f"
+  },
+  "cameraSample": "1EEBAF6B8DD5C4EBA5BF053105E16EEE2995BD7EDDB06CE71FA81B0B8EFC5886",
+  "stageCatalogAtCheck": "0da1da5538a3a48bc38e392789e3d68647c75f34c6336939a97334a8690b9a86",
+  "movelist": "1f5757fb5e4bf7a5652490eff4bb7deced4ed0815f117bd01f205d187341ea20"
+}

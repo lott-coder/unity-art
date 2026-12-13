@@ -1,0 +1,377 @@
+{
+  "TicketGull": [
+    {
+      "name": "Idle",
+      "start": 0,
+      "end": 96
+    },
+    {
+      "name": "Hit",
+      "start": 97,
+      "end": 109
+    },
+    {
+      "name": "ParryMid",
+      "start": 110,
+      "end": 115
+    },
+    {
+      "name": "ParryEnd",
+      "start": 116,
+      "end": 137
+    },
+    {
+      "name": "Break",
+      "start": 138,
+      "end": 156
+    },
+    {
+      "name": "Down",
+      "start": 157,
+      "end": 217
+    },
+    {
+      "name": "Rise",
+      "start": 218,
+      "end": 233
+    },
+    {
+      "name": "Exit",
+      "start": 234,
+      "end": 263
+    },
+    {
+      "name": "M11_1",
+      "start": 264,
+      "end": 294
+    },
+    {
+      "name": "M12_1",
+      "start": 295,
+      "end": 325
+    },
+    {
+      "name": "M12_2",
+      "start": 326,
+      "end": 356
+    }
+  ],
+  "ReelCrab": [
+    {
+      "name": "Idle",
+      "start": 0,
+      "end": 96
+    },
+    {
+      "name": "Hit",
+      "start": 97,
+      "end": 109
+    },
+    {
+      "name": "ParryMid",
+      "start": 110,
+      "end": 115
+    },
+    {
+      "name": "ParryEnd",
+      "start": 116,
+      "end": 137
+    },
+    {
+      "name": "Break",
+      "start": 138,
+      "end": 156
+    },
+    {
+      "name": "Down",
+      "start": 157,
+      "end": 217
+    },
+    {
+      "name": "Rise",
+      "start": 218,
+      "end": 233
+    },
+    {
+      "name": "Exit",
+      "start": 234,
+      "end": 263
+    },
+    {
+      "name": "M21_1",
+      "start": 264,
+      "end": 294
+    },
+    {
+      "name": "M22_1",
+      "start": 295,
+      "end": 325
+    }
+  ],
+  "LampJelly": [
+    {
+      "name": "Idle",
+      "start": 0,
+      "end": 96
+    },
+    {
+      "name": "Hit",
+      "start": 97,
+      "end": 109
+    },
+    {
+      "name": "ParryMid",
+      "start": 110,
+      "end": 115
+    },
+    {
+      "name": "ParryEnd",
+      "start": 116,
+      "end": 137
+    },
+    {
+      "name": "Break",
+      "start": 138,
+      "end": 156
+    },
+    {
+      "name": "Down",
+      "start": 157,
+      "end": 217
+    },
+    {
+      "name": "Rise",
+      "start": 218,
+      "end": 233
+    },
+    {
+      "name": "Exit",
+      "start": 234,
+      "end": 263
+    },
+    {
+      "name": "M31_1",
+      "start": 264,
+      "end": 294
+    },
+    {
+      "name": "M32_1",
+      "start": 295,
+      "end": 325
+    }
+  ],
+  "TicketMaster": [
+    {
+      "name": "Idle",
+      "start": 0,
+      "end": 96
+    },
+    {
+      "name": "Hit",
+      "start": 97,
+      "end": 109
+    },
+    {
+      "name": "ParryMid",
+      "start": 110,
+      "end": 115
+    },
+    {
+      "name": "ParryEnd",
+      "start": 116,
+      "end": 137
+    },
+    {
+      "name": "Break",
+      "start": 138,
+      "end": 156
+    },
+    {
+      "name": "Down",
+      "start": 157,
+      "end": 217
+    },
+    {
+      "name": "Rise",
+      "start": 218,
+      "end": 233
+    },
+    {
+      "name": "Exit",
+      "start": 234,
+      "end": 263
+    },
+    {
+      "name": "M41_1",
+      "start": 264,
+      "end": 294
+    },
+    {
+      "name": "M41_2",
+      "start": 295,
+      "end": 325
+    },
+    {
+      "name": "M42_1",
+      "start": 326,
+      "end": 356
+    },
+    {
+      "name": "M43_1",
+      "start": 357,
+      "end": 387
+    },
+    {
+      "name": "M43_2",
+      "start": 388,
+      "end": 418
+    }
+  ],
+  "ScreenWhale": [
+    {
+      "name": "Idle",
+      "start": 0,
+      "end": 96
+    },
+    {
+      "name": "Hit",
+      "start": 97,
+      "end": 109
+    },
+    {
+      "name": "ParryMid",
+      "start": 110,
+      "end": 115
+    },
+    {
+      "name": "ParryEnd",
+      "start": 116,
+      "end": 137
+    },
+    {
+      "name": "Break",
+      "start": 138,
+      "end": 156
+    },
+    {
+      "name": "Down",
+      "start": 157,
+      "end": 217
+    },
+    {
+      "name": "Rise",
+      "start": 218,
+      "end": 233
+    },
+    {
+      "name": "Exit",
+      "start": 234,
+      "end": 263
+    },
+    {
+      "name": "M51_1",
+      "start": 264,
+      "end": 294
+    },
+    {
+      "name": "M51_2",
+      "start": 295,
+      "end": 325
+    },
+    {
+      "name": "M52_1",
+      "start": 326,
+      "end": 356
+    },
+    {
+      "name": "M53_1",
+      "start": 357,
+      "end": 387
+    },
+    {
+      "name": "M53_2",
+      "start": 388,
+      "end": 418
+    },
+    {
+      "name": "M53_3",
+      "start": 419,
+      "end": 449
+    },
+    {
+      "name": "IdleP2",
+      "start": 450,
+      "end": 546
+    },
+    {
+      "name": "HitP2",
+      "start": 547,
+      "end": 559
+    },
+    {
+      "name": "ParryMidP2",
+      "start": 560,
+      "end": 565
+    },
+    {
+      "name": "ParryEndP2",
+      "start": 566,
+      "end": 587
+    },
+    {
+      "name": "BreakP2",
+      "start": 588,
+      "end": 606
+    },
+    {
+      "name": "DownP2",
+      "start": 607,
+      "end": 667
+    },
+    {
+      "name": "RiseP2",
+      "start": 668,
+      "end": 683
+    },
+    {
+      "name": "ExitP2",
+      "start": 684,
+      "end": 713
+    },
+    {
+      "name": "M51_1P2",
+      "start": 714,
+      "end": 744
+    },
+    {
+      "name": "M51_2P2",
+      "start": 745,
+      "end": 775
+    },
+    {
+      "name": "M52_1P2",
+      "start": 776,
+      "end": 806
+    },
+    {
+      "name": "M53_1P2",
+      "start": 807,
+      "end": 837
+    },
+    {
+      "name": "M53_2P2",
+      "start": 838,
+      "end": 868
+    },
+    {
+      "name": "M53_3P2",
+      "start": 869,
+      "end": 899
+    },
+    {
+      "name": "OpenScreen",
+      "start": 900,
+      "end": 929
+    }
+  ]
+}

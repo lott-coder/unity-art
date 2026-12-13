@@ -1,0 +1,10 @@
+STAGE HERO (0.00, 0.00, -2.50) REEL (-0.10, 1.13, -1.99) FOE (0.00, 0.00, 2.50)
+BENCH PASS 81 spans, 216 paired captures, 9 wave views
+SAMPLE FloodedBoxOffice TicketGull(Clone) cast=(-1.19, 1.02, 1.58) hit=(-1.37, 0.85, 2.09) hero=ChengCheng(Clone)
+SAMPLE MoonGallery LampJelly(Clone) cast=(-1.43, 1.10, 2.42) hit=(-1.36, 1.32, 2.28) hero=ChengCheng(Clone)
+SAMPLE DawnScreen ScreenWhale(Clone) cast=(-0.15, 1.04, 0.60) hit=(-0.14, 1.56, 0.74) hero=ChengCheng(Clone)
+SAMPLE MoonGallery ReelCrab(Clone) cast=(0.67, 0.18, 1.72) hit=(1.35, 0.58, 2.01) hero=ChengCheng(Clone)
+SAMPLE DawnScreen TicketMaster(Clone) cast=(-0.69, 2.69, 2.07) hit=(0.03, 2.11, 2.28) hero=ChengCheng(Clone)
+SAMPLE FloodedBoxOffice ReelCrab(Clone) cast=(0.67, 0.18, 1.72) hit=(1.35, 0.58, 2.01) hero=ChengCheng(Clone)
+MATCH PASS
+TRIAL PASS

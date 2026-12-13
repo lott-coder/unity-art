@@ -1,0 +1,46 @@
+DawnScreen animated=71 duration=12 autoplay=True wrap=Loop
+Signal-1 frame 0 weight 35.22399 endpoint (1.47, -0.51, -0.13)
+Quay-1_0 frame 0 weight 50 endpoint (1.44, -0.52, -0.07)
+Quay-1_2 frame 0 weight 97.90079 endpoint (1.45, -0.37, 0.18)
+Signal1 frame 0 weight 64.77601 endpoint (1.47, -0.44, 0.00)
+Quay1_0 frame 0 weight 50 endpoint (1.44, -0.52, -0.07)
+Quay1_2 frame 0 weight 97.90079 endpoint (1.45, -0.37, 0.18)
+Signal-1 frame 24 weight 86.67981 endpoint (1.50, -0.11, -0.21)
+Quay-1_0 frame 24 weight 75 endpoint (1.48, -0.16, -0.30)
+Quay-1_2 frame 24 weight 15.68458 endpoint (1.48, -0.44, -0.35)
+Signal1 frame 24 weight 61.08701 endpoint (1.51, -0.14, -0.37)
+Quay1_0 frame 24 weight 75 endpoint (1.48, -0.16, -0.30)
+Quay1_2 frame 24 weight 15.68458 endpoint (1.48, -0.44, -0.35)
+Signal-1 frame 54 weight 18.06917 endpoint (1.48, -0.53, -0.23)
+Quay-1_0 frame 54 weight 30.86583 endpoint (1.44, -0.57, -0.16)
+Quay-1_2 frame 54 weight 88.7685 endpoint (1.44, -0.45, 0.21)
+Signal1 frame 54 weight 45.37168 endpoint (1.47, -0.50, -0.07)
+Quay1_0 frame 54 weight 30.86583 endpoint (1.44, -0.57, -0.16)
+Quay1_2 frame 54 weight 88.7685 endpoint (1.44, -0.45, 0.21)
+Signal-1 frame 288 weight 35.22399 endpoint (1.47, -0.51, -0.13)
+Quay-1_0 frame 288 weight 50 endpoint (1.44, -0.52, -0.07)
+Quay-1_2 frame 288 weight 97.90079 endpoint (1.45, -0.37, 0.18)
+Signal1 frame 288 weight 64.77601 endpoint (1.47, -0.44, 0.00)
+Quay1_0 frame 288 weight 50 endpoint (1.44, -0.52, -0.07)
+Quay1_2 frame 288 weight 97.90079 endpoint (1.45, -0.37, 0.18)
+FloodedBoxOffice animated=77 duration=12 autoplay=True wrap=Loop
+MoonGallery animated=68 duration=12 autoplay=True wrap=Loop
+Manta frame 0 weight 50 endpoint (-3.45, -0.15, 2.60)
+Manta frame 24 weight 0 endpoint (-3.45, -0.11, 2.60)
+Manta frame 54 weight 69.13417 endpoint (-3.45, -0.16, 2.60)
+Manta frame 288 weight 50 endpoint (-3.45, -0.15, 2.60)
+ProjectionRoom animated=67 duration=12 autoplay=True wrap=Loop
+Curtain0 frame 0 weight 50 endpoint (0.20, -2.70, -0.54)
+Curtain1 frame 0 weight 78.80788 endpoint (-0.09, -2.61, -0.53)
+Curtain0 frame 24 weight 93 endpoint (-0.33, -2.57, -0.78)
+Curtain1 frame 24 weight 79.24448 endpoint (-0.30, -2.35, -1.02)
+Curtain0 frame 54 weight 30.86583 endpoint (0.06, -2.43, -1.05)
+Curtain1 frame 54 weight 16.95656 endpoint (0.21, -2.39, -0.94)
+Curtain0 frame 288 weight 50 endpoint (0.20, -2.70, -0.54)
+Curtain1 frame 288 weight 78.80788 endpoint (-0.09, -2.61, -0.53)
+PASS movie
+DawnScreen animated=71 duration=12 autoplay=True wrap=Loop
+FloodedBoxOffice animated=77 duration=12 autoplay=True wrap=Loop
+MoonGallery animated=68 duration=12 autoplay=True wrap=Loop
+ProjectionRoom animated=67 duration=12 autoplay=True wrap=Loop
+PASS final

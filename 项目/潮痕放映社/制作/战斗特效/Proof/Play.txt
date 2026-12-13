@@ -1,0 +1,26 @@
+Initialize engine version: 2021.3.29f1 (204d6dc9ae1c)
+    Renderer: NVIDIA GeForce RTX 4060 Laptop GPU (ID=0x28e0)
+PLAY START 2
+PLAY PASS EnemyTicket(Clone) 100
+PLAY PASS EnemySweep(Clone) 100
+PLAY PASS Rebound(Clone) 100
+PLAY PASS Parry(Clone) 100
+PLAY PASS Capture(Clone) 100
+PLAY PASS Dodge(Clone) 100
+PLAY PASS Guard(Clone) 100
+PLAY PASS Hit(Clone) 100
+PLAY PASS HeavyHit(Clone) 100
+PLAY PASS Break(Clone) 100
+PLAY PASS Whip(Clone) 100
+PLAY PASS HeavyWhip(Clone) 100
+PLAY PASS Heal(Clone) 100
+PLAY PASS RedCast(Clone) 100
+PLAY PASS RedMark(Clone) 100
+PLAY PASS BlueCast(Clone) 100
+PLAY PASS BlueReturn(Clone) 100
+PLAY PASS BlueShield(Clone) 100
+PLAY PASS YellowSweep(Clone) 100
+PLAY PASS YellowHit(Clone) 100
+PLAY PASS EnemyWard(Clone) 100
+PLAY PASS BossChange(Clone) 100
+PAUSE REUSE SEEK PASS 86

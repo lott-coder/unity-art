@@ -1,0 +1,23 @@
+BAKED EnemyTicket: 768v 384t 24 samples
+BAKED EnemySweep: 1688v 844t 20 samples
+BAKED Rebound: 280v 140t 14 samples
+BAKED Parry: 396v 198t 21 samples
+BAKED Capture: 76v 38t 18 samples
+BAKED Dodge: 328v 164t 16 samples
+BAKED Guard: 164v 82t 19 samples
+BAKED Hit: 124v 62t 15 samples
+BAKED HeavyHit: 416v 208t 16 samples
+BAKED Break: 380v 190t 22 samples
+BAKED Whip: 860v 430t 16 samples
+BAKED HeavyWhip: 1148v 574t 24 samples
+BAKED Heal: 872v 436t 23 samples
+BAKED RedCast: 820v 410t 20 samples
+BAKED RedMark: 1328v 664t 20 samples
+BAKED BlueCast: 580v 290t 20 samples
+BAKED BlueReturn: 740v 370t 23 samples
+BAKED BlueShield: 2048v 1024t 19 samples
+BAKED YellowSweep: 844v 422t 24 samples
+BAKED YellowHit: 176v 88t 23 samples
+BAKED EnemyWard: 512v 256t 27 samples
+BAKED BossChange: 1424v 712t 32 samples
+ALL SAMPLES OK

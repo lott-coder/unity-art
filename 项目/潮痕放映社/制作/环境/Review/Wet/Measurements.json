@@ -1,0 +1,78 @@
+{
+  "review": "Unity art stage. Same pose at 0.93 s. Only actor shadows disabled for control.",
+  "size": [
+    1280,
+    720
+  ],
+  "threshold": "mean RGB decrease >12, scale 0..255. Rects are x,y,width,height from top left.",
+  "prefabReloadMeanAbsoluteDifference": 3.616898148148148e-07,
+  "regions": {
+    "ChengCheng": {
+      "rect": [
+        265,
+        499,
+        190,
+        50
+      ],
+      "shadowPixels": 2330,
+      "averageDecrease": 39.9
+    },
+    "ReelCrab": {
+      "rect": [
+        593,
+        398,
+        266,
+        40
+      ],
+      "shadowPixels": 2224,
+      "averageDecrease": 52.0
+    },
+    "TicketGull": {
+      "rect": [
+        950,
+        423,
+        260,
+        50
+      ],
+      "shadowPixels": 2087,
+      "averageDecrease": 40.6
+    }
+  },
+  "floorRgbChangeWithoutShadow": {
+    "(400, 450, 500, 85)": [
+      -0.0,
+      0.0,
+      -0.4
+    ],
+    "(60, 550, 1160, 140)": [
+      -0.3,
+      -0.0,
+      -1.1
+    ],
+    "(40, 425, 220, 125)": [
+      -2.4,
+      -0.9,
+      0.5
+    ],
+    "(890, 460, 340, 75)": [
+      0.7,
+      0.4,
+      0.5
+    ]
+  },
+  "sha256": {
+    "13-heavy.png": "86a583b71619cd4dcf7f06eb2fd0acb0cddbe0890011cb7ba0e1dd7c7537c5fd",
+    "14-won.png": "06610c31d5e8d9ccccea22b34519123f692efe046f024c7b7ae78392e863b76a",
+    "15-lost.png": "0d5e1fc5b4dc22a3ae60e5b8f299fa2b81469647498711a60dee9ef85be304fa",
+    "After.png": "2a314a5f593f321e491e01fa1e046e2ff6cdfda949bcd598e1fbcf333f07aa2c",
+    "Before.png": "0f85ac5b6c07a5712bf4bc267775a931ad95c1a324b3a9e1bdb541d57e1fc1a4",
+    "deliver.png": "8b22719f28d1e18d7d40b5dbd5a626b5d1eb071f6cc261083c33abd5fd795953",
+    "deliverEmpty.png": "14e6054ade4a149b77550f1f807c6565d8f71073be7d61b36a7b01a0e0cbfe7e",
+    "deliverSolo.png": "1276d268c178adea7f62626b89f96d5c9319b293d35d9ace8a00d116c718422f",
+    "deliverUnlit.png": "993d9b5ce83200ea12672e1080289a15a30804c37fd9f4c7ecfd005993495c0e",
+    "Dry.png": "18494fde5e3a67d590a0bd3610658898717b044890afbede725dcfda1170e7bf",
+    "Low.png": "d25379393a01b9270b651b1151d2097785ffd821458d76c4cb8e8dfee1605f6b",
+    "Reload.png": "4d1440846b792c6b4e1dca745ea653ceccb10fcf9d8f5e0cc5ddf3d63eb87c8c",
+    "Side.png": "3399ea0739190d8c8718b32e4809c7a487690919739462f89180b4171c426379"
+  }
+}

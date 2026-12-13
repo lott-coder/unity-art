@@ -1,0 +1,105 @@
+ static int frames;
+ static GameObject mask;
+ static string state;
+ static void Feed(string clip,float f){
+  if(!mask){
+   mask=Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Resources/TideUI/Changeover.prefab"));
+   mask.GetComponent<CanvasScaler>().enabled=false;
+   var c=mask.GetComponent<Canvas>();c.renderMode=RenderMode.ScreenSpaceCamera;c.worldCamera=cam;c.planeDistance=.09f;c.scaleFactor=Mathf.Min(width/1920f,height/1080f);
+  }
+  mask.GetComponent<Animation>().GetClip(clip).SampleAnimation(mask,mask.GetComponent<Animation>().GetClip(clip).length*f);
+ }
+ static void Unmask(){if(mask)Object.DestroyImmediate(mask);}
+ static void OutputFrame(){Render("Frames/F"+(frames++).ToString("0000"),false);}
+ static void Take(int count){for(int f=0;f<count;f++)OutputFrame();}
+ static void Cut(string clip,int framesCount,Action change) {
+  for(int i=0;i<=framesCount;i++){
+   Feed(clip,(float)i/framesCount);if(i==(framesCount+1)/2)change();OutputFrame();
+  }
+  Unmask();
+ }
+ static Color32[] ImageData(){
+  Canvas.ForceUpdateCanvases();cam.Render();RenderTexture.active=buffer;
+  var read=new Texture2D(width,height,TextureFormat.RGB24,false);
+  read.ReadPixels(new Rect(0,0,width,height),0,0);read.Apply();RenderTexture.active=null;var arr=read.GetPixels32();Object.DestroyImmediate(read);return arr;
+ }
+ static void Verify(){
+  foreach(var sz in new[]{new Vector2Int(1280,720),new Vector2Int(1280,960),new Vector2Int(2560,1080)}){
+   Size(sz.x,sz.y);
+   foreach(var clip in new[]{"Enter","Return","Dissolve"}){
+    Open("Changeover",-1);obj.SetActive(false);
+    Feed(clip,.5f);
+    float duration=mask.GetComponent<Animation>().GetClip(clip).length;
+    int worst=0;
+    foreach(float off in new[]{-.005f,0,.04f}){
+     Feed(clip,.5f+off/duration);
+     cam.backgroundColor=Color.magenta;var a=ImageData();cam.backgroundColor=Color.green;var b=ImageData();int diff=0;
+     for(int i=0;i<a.Length;i++)if(a[i].r!=b[i].r||a[i].g!=b[i].g||a[i].b!=b[i].b)diff++;
+     worst=Math.Max(worst,diff);
+    }
+    notes.Add(sz+" "+clip+" max bare pixels "+worst+" @ half -5/0/+40ms");Require(worst==0,"uncovered "+clip);
+    var sh=(RectTransform)mask.transform.Find("Shutter");
+    var coil=(RectTransform)mask.transform.Find("Coil");
+    var cg=mask.GetComponent<CanvasGroup>();
+    foreach(float f in new[]{.15f,.35f,.49f,.5f,.51f,.74f,.93f}){
+     Feed(clip,f);var pt=sh.anchoredPosition;var rot=coil.localRotation;float a=cg.alpha;
+     Feed(clip,f+.02f);Feed(clip,f-.02f);Feed(clip,f);
+     Require((sh.anchoredPosition-pt).sqrMagnitude<.00001f&&Quaternion.Angle(rot,coil.localRotation)<.1f&&Mathf.Abs(cg.alpha-a)<.00001f,"resample "+f);
+    }
+    Feed(clip,1);Require(cg.alpha<.001f||Mathf.Abs(sh.anchoredPosition.x)>3600,"end "+clip);
+    Unmask();
+   }
+  }
+  Open("Title");Sample("","TitleIdle",0);var bird=RT.Find("Gulls").position;var l=RT.Find("FilmLeader").position;
+  Sample("","TitleIdle",.3f);Require((bird-RT.Find("Gulls").position).magnitude>.001,"bird move");
+  Sample("","TitleIdle",1);Require((bird-RT.Find("Gulls").position).magnitude<.0001&&(l-RT.Find("FilmLeader").position).magnitude<.0001,"idle");
+  Open("BattleHUD");Ring(false,0);var close=RT.Find("Defence/Contact/Closing");Require(Mathf.Abs(close.localScale.x-2.45f)<.001,"open");
+  Ring(false,1);Require(Mathf.Abs(close.localScale.x-1)<.001,"close");
+  notes.Add("63 mask resamples, title idle, contact closure. Failures "+failures);
+  File.WriteAllLines(Out+"Motion.txt",notes);
+ }
+ public static void Motion(){
+  Init();Verify();cam.backgroundColor=new Color(.035f,.11f,.17f);
+  Directory.CreateDirectory(Out+"Frames");
+  Size(1280,720);
+  Open("Title");Pick("NewGame");Pick("Continue",1);
+  for(int i=0;i<240;i++){
+   if(i==75)Pick("Settings");if(i==109)Pick("Exit");if(i==139)Pick("Settings");if(i==162)Pick("NewGame");if(i==233)Pick("NewGame",2);
+   Sample("","TitleIdle",i/240f);OutputFrame();
+  }
+  Open("Room");Pick("Stage1");
+  var refLayer=RT.Find("Reference").gameObject.AddComponent<CanvasGroup>();refLayer.ignoreParentGroups=true;
+  for(int i=0;i<5;i++){Sample("","PageIn",i/4f);OutputFrame();}
+  Take(29);Pick("Depart");Take(9);
+  Open("Prepare");Pick("Depart");Put("Story","架盘能减轻伤害，还能截下来招。下一轮，选放映将它打回去。");Take(32);
+  Cut("Enter",17,()=>{Open("BattleHUD",1);Stress();});
+  Take(49);
+  for(int i=0;i<=4;i++){Sample("Commands","Stow",i/4f);OutputFrame();}
+  Open("BattleHUD",3);Ring(false,0);Put("Defence/Cue/Count","第 1 / 3 拍");On("Defence/Cue/Beat2/Lit",false);
+  for(int i=0;i<=93;i++){
+   int n=i<30?0:i<47?1:i<75?2:3;
+   float left=(n==0?30:n==1?47:75)-i;
+   if(n<3){Put("Defence/Cue/Count","第 "+(n+1)+" / 3 拍");On("Defence/Cue/Beat2/Lit",n>0);On("Defence/Cue/Beat3/Lit",n>1);Sample("Defence/Contact","Converge",Mathf.Clamp01(1-left/24));}
+   if(i==30||i==47||i==75){Sample("Defence/Contact","Converge",1);On("Feedback");On("Number");Put("Number/Value","−10");}
+   if(i==75){On("Notice");Put("Notice/Message","截取「鲸落三叠」    黄·漏光   ·   3 段");}
+   if(i==76)On("Defence/Contact",false);
+   if(n>0){float progress=(i-(n==1?30:n==2?47:75))/12f;
+    Sample("Feedback","ShowFeedback",Mathf.Clamp01(progress));Sample("Number","ShowNumber",Mathf.Clamp01(progress));}
+   OutputFrame();
+  }
+  Open("BattleHUD",2);Ring(true,0);
+  for(int i=0;i<=53;i++){
+   Sample("Defence/Contact","Converge",Mathf.Clamp01(1-(39-i)/24f));
+   if(i==39){On("Feedback");On("Feedback/Parry",false);On("Feedback/Dodge");}
+   if(i>39)On("Defence/Contact",false);
+   if(i>=39)Sample("Feedback","ShowFeedback",(i-39)/14f);
+   OutputFrame();
+  }
+  Open("Result",1);Pick("Back");Take(28);
+  Cut("Return",13,()=>{Open("Room");Pick("Growth");});
+  Take(21);
+  Cut("Dissolve",8,()=>{Open("Growth");Pick("Talent1");});
+  Take(35);Cut("Dissolve",8,()=>{Open("Title");Pick("NewGame");});
+  Take(24);Debug.Log("PRINT motion frames "+frames);
+ }
+}

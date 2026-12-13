@@ -1,0 +1,530 @@
+﻿Path	Type	Local	Sample
+Title/Broadside	Image	on	
+Title/FilmLeader	Image	on	
+Title/LowSun	Image	on	
+Title/Gulls	Image	on	
+Title/Masthead	Image	on	
+Title/Star	Image	on	
+Title/Starlight	Image	on	
+Title/Rule	Image	on	
+Title/Subtitle	Text	on	T I D E M A R K    /    C I N E M A   C L U B
+Title/NewGame	button	on	
+Title/NewGame/Index	Text	on	01
+Title/NewGame/Label	Text	on	新游戏
+Title/Continue	button	on	
+Title/Continue/Index	Text	on	02
+Title/Continue/Label	Text	on	继续
+Title/Settings	button	on	
+Title/Settings/Index	Text	on	03
+Title/Settings/Label	Text	on	设置
+Title/Exit	button	on	
+Title/Exit/Index	Text	on	04
+Title/Exit/Label	Text	on	退出
+Title/Reel	Image	on	
+Title/Imprint	Text	on	海港露天电影场    /    夏季特映
+Title/HintBand	Image	on	
+Title/Hint	Text	on	方向键  选择      回车键  确定
+Room/Broadside	Image	on	
+Room/Leader	Image	on	
+Room/Kicker	Text	on	本 日 节 目  单    /    P R O G R A M
+Room/Headline	Text	on	放映室
+Room/Edition	Text	on	09
+Room/Rule	Image	on	
+Room/Lineup	Text	on	场 次        正 片
+Room/Record	Text	on	最佳回合
+Room/Stage1	button	on	
+Room/Stage1/Index	Text	on	01
+Room/Stage1/Label	Text	on	末场票根
+Room/Stage1/Best	Text	on	—
+Room/Stage1/Lock	Image	off	
+Room/Stage1/Mark	Image	on	
+Room/Stage2	button	on	
+Room/Stage2/Index	Text	on	02
+Room/Stage2/Label	Text	on	被剪掉的笑声
+Room/Stage2/Best	Text	on	—
+Room/Stage2/Lock	Image	on	
+Room/Stage2/Mark	Image	off	
+Room/Stage3	button	on	
+Room/Stage3/Index	Text	on	03
+Room/Stage3/Label	Text	on	玻璃另一面
+Room/Stage3/Best	Text	on	—
+Room/Stage3/Lock	Image	on	
+Room/Stage3/Mark	Image	off	
+Room/Stage4	button	on	
+Room/Stage4/Index	Text	on	04
+Room/Stage4/Label	Text	on	请出示昨天
+Room/Stage4/Best	Text	on	—
+Room/Stage4/Lock	Image	on	
+Room/Stage4/Mark	Image	off	
+Room/Stage5	button	on	
+Room/Stage5/Index	Text	on	05
+Room/Stage5/Label	Text	on	借来的日出
+Room/Stage5/Best	Text	on	—
+Room/Stage5/Lock	Image	on	
+Room/Stage5/Mark	Image	off	
+Room/Stage6	button	on	
+Room/Stage6/Index	Text	on	06
+Room/Stage6/Label	Text	on	最后一个空座
+Room/Stage6/Best	Text	on	—
+Room/Stage6/Lock	Image	on	
+Room/Stage6/Mark	Image	off	
+Room/Encores	Text	on	加 映    /    E N C O R E
+Room/Stage7	button	on	
+Room/Stage7/Index	Text	on	07
+Room/Stage7/Label	Text	on	逆光双影
+Room/Stage7/Best	Text	on	—
+Room/Stage7/Lock	Image	on	
+Room/Stage7/Mark	Image	off	
+Room/Stage8	button	on	
+Room/Stage8/Index	Text	on	08
+Room/Stage8/Label	Text	on	无票入场
+Room/Stage8/Best	Text	on	—
+Room/Stage8/Lock	Image	on	
+Room/Stage8/Mark	Image	off	
+Room/Stage9	button	on	
+Room/Stage9/Index	Text	on	09
+Room/Stage9/Label	Text	on	不散场
+Room/Stage9/Best	Text	on	—
+Room/Stage9/Lock	Image	on	
+Room/Stage9/Mark	Image	off	
+Room/Back	button	on	
+Room/Back/Label	Text	on	返回
+Room/Settings	button	on	
+Room/Settings/Label	Text	on	设置
+Room/Growth	button	on	
+Room/Growth/Label	Text	on	成长
+Room/Memories	button	on	
+Room/Memories/Label	Text	on	记忆
+Room/Hint	Text	on	等级 1    生命 110    齿孔 0    正片 0/6    F1 操作说明
+Room/Stub	Image	on	
+Room/Ticket	Text	on	本 场   /   CAST
+Room/Selection	Text	on	票鸥
+Room/Depart	button	on	
+Room/Depart/Label	Text	on	出  发
+Growth/Broadside	Image	on	
+Growth/Leader	Image	on	
+Growth/Kicker	Text	on	放 映 员 手 记    /    P R O F I L E
+Growth/Headline	Text	on	成长
+Growth/Edition	Text	on	03
+Growth/Rule	Image	on	
+Growth/LevelGlyph	Image	on	
+Growth/LevelTitle	Text	on	等级
+Growth/Level	Text	on	1
+Growth/HPGlyph	Image	on	
+Growth/HPTitle	Text	on	生命
+Growth/HP	Text	on	110
+Growth/PointsGlyph	Image	on	
+Growth/PointsTitle	Text	on	齿孔
+Growth/Points	Text	on	0
+Growth/Emblem0	Image	on	
+Growth/Route0	Text	on	冲印
+Growth/Line0	Image	on	
+Growth/Talent1	button	on	
+Growth/Talent1/Label	Text	on	冲印Ⅰ
+Growth/Talent1/Effect	Text	on	主动伤害 +5
+Growth/Talent1/Lock	Image	off	
+Growth/Talent1/Owned	Image	off	
+Growth/Talent2	button	on	
+Growth/Talent2/Label	Text	on	冲印Ⅱ
+Growth/Talent2/Effect	Text	on	弹反反击 +6
+Growth/Talent2/Lock	Image	on	
+Growth/Talent2/Owned	Image	off	
+Growth/Emblem1	Image	on	
+Growth/Route1	Text	on	留声
+Growth/Line1	Image	on	
+Growth/Talent3	button	on	
+Growth/Talent3/Label	Text	on	留声Ⅰ
+Growth/Talent3/Effect	Text	on	最大生命 +25
+Growth/Talent3/Lock	Image	off	
+Growth/Talent3/Owned	Image	off	
+Growth/Talent4	button	on	
+Growth/Talent4/Label	Text	on	留声Ⅱ
+Growth/Talent4/Effect	Text	on	收片治疗 +16
+Growth/Talent4/Lock	Image	on	
+Growth/Talent4/Owned	Image	off	
+Growth/Emblem2	Image	on	
+Growth/Route2	Text	on	剪接
+Growth/Line2	Image	on	
+Growth/Talent5	button	on	
+Growth/Talent5/Label	Text	on	剪接Ⅰ
+Growth/Talent5/Effect	Text	on	开局光 +1
+Growth/Talent5/Lock	Image	off	
+Growth/Talent5/Owned	Image	off	
+Growth/Talent6	button	on	
+Growth/Talent6/Label	Text	on	剪接Ⅱ
+Growth/Talent6/Effect	Text	on	放映后返 1 光
+Growth/Talent6/Lock	Image	on	
+Growth/Talent6/Owned	Image	off	
+Growth/Hint	Text	on	每格消耗 1 枚齿孔。重置后返还全部齿孔。
+Growth/Back	button	on	
+Growth/Back/Label	Text	on	返回
+Growth/Reset	button	on	
+Growth/Reset/Label	Text	on	重置成长
+Prepare/Broadside	Image	on	
+Prepare/Leader	Image	on	
+Prepare/Kicker	Text	on	登 船 票    /    A D M I T   O N E
+Prepare/Headline	Text	on	战前整备
+Prepare/Edition	Text	on	01
+Prepare/Rule	Image	on	
+Prepare/Fin	Image	on	
+Prepare/Stage	Text	on	末场票根
+Prepare/Story	Text	on	明早就拆。程澄在售票窗下捡到一张湿票，座号是她手写的。
+Prepare/Divider	Image	on	
+Prepare/Enemies	Text	on	售票亭     /     票鸥
+Prepare/Stats	Text	on	等级 1    生命 110    开局 2 光
+Prepare/Back	button	on	
+Prepare/Back/Label	Text	on	返回
+Prepare/Growth	button	on	
+Prepare/Growth/Label	Text	on	成长
+Prepare/Depart	button	on	
+Prepare/Depart/Label	Text	on	出  发
+Dialogue/Band	Image	on	
+Dialogue/Tab	Image	on	
+Dialogue/Speaker	Text	on	程澄
+Dialogue/Body	Text	on	明早就拆。程澄在售票窗下捡到一张湿票，座号是她手写的。
+Dialogue/Pin	Image	on	
+Dialogue/Next	button	on	
+Dialogue/Next/Label	Text	on	继续
+Dialogue/Hint	Text	on	Tab  /  空格键   快进
+Memory/Broadside	Image	on	
+Memory/Leader	Image	on	
+Memory/Kicker	Text	on	底 片 中 的 一 帧    /    R E C A L L
+Memory/Headline	Text	on	记忆
+Memory/Edition	Text	on	02
+Memory/Rule	Image	on	
+Memory/Fin	Image	on	
+Memory/Strip	Image	on	
+Memory/Title	Text	on	失焦的笑声
+Memory/Body	Text	on	姐姐说镜头糊了。我记得，那是她笑得最开心的一次。
+Memory/Keep	button	on	
+Memory/Keep/Label	Text	on	保留
+Memory/Erase	button	on	
+Memory/Erase/Label	Text	on	擦去
+Memory/Back	button	on	
+Memory/Back/Label	Text	on	返回
+Memories/Broadside	Image	on	
+Memories/Leader	Image	on	
+Memories/Kicker	Text	on	剪 辑 记 录    /    R E V I E W
+Memories/Headline	Text	on	记忆回看
+Memories/Edition	Text	on	03
+Memories/Rule	Image	on	
+Memories/Fin	Image	on	
+Memories/Memory1	button	on	
+Memories/Memory1/Index	Text	on	01
+Memories/Memory1/Label	Text	on	失焦的笑声
+Memories/Memory1/Lock	Image	off	
+Memories/Memory2	button	on	
+Memories/Memory2/Index	Text	on	02
+Memories/Memory2/Label	Text	on	争吵
+Memories/Memory2/Lock	Image	off	
+Memories/Memory3	button	on	
+Memories/Memory3/Index	Text	on	03
+Memories/Memory3/Label	Text	on	电话里的沉默
+Memories/Memory3/Lock	Image	off	
+Memories/Hint	Text	on	改变剪辑后，可重新观看片尾。
+Memories/Ending	button	on	
+Memories/Ending/Label	Text	on	回看片尾
+Memories/Back	button	on	
+Memories/Back/Label	Text	on	返回
+Ending/Broadside	Image	on	
+Ending/LowSun	Image	on	
+Ending/Gulls	Image	on	
+Ending/Kicker	Text	on	片  尾    /    F I N
+Ending/Title	Text	on	原声场
+Ending/Rule	Image	on	
+Ending/Body	Text	on	姐姐气喘吁吁地坐下。银幕上的我们又吵了起来。这次，谁也没先走。
+Ending/Strip	Image	on	
+Ending/Back	button	on	
+Ending/Back/Label	Text	on	返回放映室
+Result/Broadside	Image	on	
+Result/Tape	Image	on	
+Result/Victory	RectTransform	on	
+Result/Victory/Smear	Image	on	
+Result/Victory/Label	Text	on	胜 利
+Result/Victory/Stamp	Image	on	
+Result/Defeat	RectTransform	off	
+Result/Defeat/Smear	Image	on	
+Result/Defeat/Label	Text	on	落 败
+Result/Defeat/Stamp	Image	on	
+Result/Stage	Text	on	末场票根
+Result/Rule	Image	on	
+Result/Turns	Text	on	用时  4 回合
+Result/Best	Text	on	最佳  4 回合
+Result/Reward	Text	on	首次通过    等级 +1    齿孔 +1
+Result/Body	Text	on	票背印着两个字。再放。
+Result/Back	button	on	
+Result/Back/Label	Text	on	返回放映室
+Result/Retry	button	on	
+Result/Retry/Label	Text	on	重试
+Result/Next	button	on	
+Result/Next/Label	Text	on	继续
+Pause/Veil	blocker	on	
+Pause/Broadside	Image	on	
+Pause/Leader	Image	on	
+Pause/Kicker	Text	on	中 场 休 息    /    I N T E R V A L
+Pause/Headline	Text	on	暂停
+Pause/Edition	Text	on	00
+Pause/Rule	Image	on	
+Pause/Fin	Image	on	
+Pause/Resume	button	on	
+Pause/Resume/Label	Text	on	继续游戏
+Pause/Retry	button	on	
+Pause/Retry/Label	Text	on	重新挑战
+Pause/Settings	button	on	
+Pause/Settings/Label	Text	on	设置
+Pause/Abandon	button	on	
+Pause/Abandon/Label	Text	on	放弃本场
+Pause/Title	button	on	
+Pause/Title/Label	Text	on	返回标题
+Confirm/Veil	blocker	on	
+Confirm/Slip	group	on	
+Confirm/Title	Text	on	重新开始？
+Confirm/Body	Text	on	新游戏将覆盖当前进度。
+Confirm/Cancel	button	on	
+Confirm/Cancel/Label	Text	on	取消
+Confirm/Accept	button	on	
+Confirm/Accept/Label	Text	on	确认
+Settings/Veil	blocker	on	
+Settings/Broadside	Image	on	
+Settings/Leader	Image	on	
+Settings/Kicker	Text	on	声 画 调 整    /    S E T T I N G S
+Settings/Headline	Text	on	设置
+Settings/Edition	Text	on	05
+Settings/Rule	Image	on	
+Settings/Music	slider	on	
+Settings/Music/Label	Text	on	音乐
+Settings/Music/Track	Image	on	
+Settings/Music/Area	RectTransform	on	
+Settings/Music/Area/Fill	Image	on	
+Settings/Music/Rail	RectTransform	on	
+Settings/Music/Rail/Handle	Image	on	
+Settings/Music/Value	Text	on	75%
+Settings/Sfx	slider	on	
+Settings/Sfx/Label	Text	on	音效
+Settings/Sfx/Track	Image	on	
+Settings/Sfx/Area	RectTransform	on	
+Settings/Sfx/Area/Fill	Image	on	
+Settings/Sfx/Rail	RectTransform	on	
+Settings/Sfx/Rail/Handle	Image	on	
+Settings/Sfx/Value	Text	on	75%
+Settings/ReduceShake	toggle	on	
+Settings/ReduceShake/Label	Text	on	减弱震屏
+Settings/ReduceShake/Socket	Image	on	
+Settings/ReduceShake/Check	Image	on	
+Settings/Assist	toggle	on	
+Settings/Assist/Label	Text	on	辅助判定
+Settings/Assist/Socket	Image	on	
+Settings/Assist/Check	Image	on	
+Settings/Calibration	slider	on	
+Settings/Calibration/Label	Text	on	音画校准
+Settings/Calibration/Track	Image	on	
+Settings/Calibration/Area	RectTransform	on	
+Settings/Calibration/Area/Fill	Image	on	
+Settings/Calibration/Rail	RectTransform	on	
+Settings/Calibration/Rail/Handle	Image	on	
+Settings/Calibration/Value	Text	on	0 ms
+Settings/Hint	Text	on	正值适合习惯晚按的玩家。左右键调节数值。
+Settings/Back	button	on	
+Settings/Back/Label	Text	on	返回
+Settings/Save	button	on	
+Settings/Save/Label	Text	on	保存
+Changeover/Shutter	blocker	on	
+Changeover/Shutter/Teeth	Image	on	
+Changeover/Shutter/Feed	Image	on	
+Changeover/Coil	Image	on	
+Changeover/Guide	Image	on	
+BattleHUD/Player	RectTransform	on	
+BattleHUD/Player/Ink	Image	on	
+BattleHUD/Player/Name	Text	on	程澄
+BattleHUD/Player/HP	Text	on	110 / 110
+BattleHUD/Player/Emblem	Image	on	
+BattleHUD/Player/Shield	Text	on	0
+BattleHUD/Player/Track	Image	on	
+BattleHUD/Player/HealthFill	fill	on	
+BattleHUD/Player/Tag	Text	on	光
+BattleHUD/Player/Seat1	Image	on	
+BattleHUD/Player/Light1	Image	on	
+BattleHUD/Player/Seat2	Image	on	
+BattleHUD/Player/Light2	Image	on	
+BattleHUD/Player/Seat3	Image	on	
+BattleHUD/Player/Light3	Image	off	
+BattleHUD/Player/Seat4	Image	on	
+BattleHUD/Player/Light4	Image	off	
+BattleHUD/Player/Seat5	Image	on	
+BattleHUD/Player/Light5	Image	off	
+BattleHUD/Round	RectTransform	on	
+BattleHUD/Round/Ink	Image	on	
+BattleHUD/Round/Value	Text	on	01
+BattleHUD/Round/Caption	Text	on	回 合
+BattleHUD/Round/Phase	Text	on	我方
+BattleHUD/Round/Matte	Image	on	
+BattleHUD/Round/Pause	button	on	
+BattleHUD/Round/Pause/Label	Text	on	Esc   暂停
+BattleHUD/Enemy1	button	on	
+BattleHUD/Enemy1/Ink	Image	on	
+BattleHUD/Enemy1/Order	Text	on	01
+BattleHUD/Enemy1/Name	Text	on	卷壳蟹
+BattleHUD/Enemy1/HP	Text	on	132 / 132
+BattleHUD/Enemy1/Armor	Image	on	
+BattleHUD/Enemy1/Shield	Text	on	0
+BattleHUD/Enemy1/Blood	Image	on	
+BattleHUD/Enemy1/HealthFill	fill	on	
+BattleHUD/Enemy1/PoiseLabel	Text	on	势
+BattleHUD/Enemy1/Stance	Image	on	
+BattleHUD/Enemy1/PoiseFill	fill	on	
+BattleHUD/Enemy1/Poise	Text	on	5 / 5
+BattleHUD/Enemy1/Strike	Image	off	
+BattleHUD/Enemy1/Wave	Image	off	
+BattleHUD/Enemy1/Guard	Image	on	
+BattleHUD/Enemy1/Intent	Text	on	缩壳    护盾 +12
+BattleHUD/Enemy1/Red	Image	off	
+BattleHUD/Enemy1/Blue	Image	off	
+BattleHUD/Enemy1/Yellow	Image	off	
+BattleHUD/Enemy1/Mark	Image	on	
+BattleHUD/Enemy2	button	on	
+BattleHUD/Enemy2/Ink	Image	on	
+BattleHUD/Enemy2/Order	Text	on	02
+BattleHUD/Enemy2/Name	Text	on	票鸥
+BattleHUD/Enemy2/HP	Text	on	86 / 86
+BattleHUD/Enemy2/Armor	Image	on	
+BattleHUD/Enemy2/Shield	Text	on	0
+BattleHUD/Enemy2/Blood	Image	on	
+BattleHUD/Enemy2/HealthFill	fill	on	
+BattleHUD/Enemy2/PoiseLabel	Text	on	势
+BattleHUD/Enemy2/Stance	Image	on	
+BattleHUD/Enemy2/PoiseFill	fill	on	
+BattleHUD/Enemy2/Poise	Text	on	4 / 4
+BattleHUD/Enemy2/Strike	Image	on	
+BattleHUD/Enemy2/Wave	Image	off	
+BattleHUD/Enemy2/Guard	Image	off	
+BattleHUD/Enemy2/Intent	Text	on	单啄    1 段
+BattleHUD/Enemy2/Red	Image	off	
+BattleHUD/Enemy2/Blue	Image	off	
+BattleHUD/Enemy2/Yellow	Image	off	
+BattleHUD/Enemy2/Mark	Image	off	
+BattleHUD/Commands	RectTransform	on	
+BattleHUD/Commands/Ink	Image	on	
+BattleHUD/Commands/Draw	button	on	
+BattleHUD/Commands/Draw/Glyph	Image	on	
+BattleHUD/Commands/Draw/Label	Text	on	抽片
+BattleHUD/Commands/Draw/Cost	Text	on	+1 光
+BattleHUD/Commands/Draw/Mark	Image	on	
+BattleHUD/Commands/Heavy	button	on	
+BattleHUD/Commands/Heavy/Glyph	Image	on	
+BattleHUD/Commands/Heavy/Label	Text	on	重抽
+BattleHUD/Commands/Heavy/Cost	Text	on	2 光
+BattleHUD/Commands/Heavy/Mark	Image	off	
+BattleHUD/Commands/Heal	button	on	
+BattleHUD/Commands/Heal/Glyph	Image	on	
+BattleHUD/Commands/Heal/Label	Text	on	收片
+BattleHUD/Commands/Heal/Cost	Text	on	2 光
+BattleHUD/Commands/Heal/Mark	Image	off	
+BattleHUD/Commands/Guard	button	on	
+BattleHUD/Commands/Guard/Glyph	Image	on	
+BattleHUD/Commands/Guard/Label	Text	on	架盘
+BattleHUD/Commands/Guard/Cost	Text	on	+1 光
+BattleHUD/Commands/Guard/Mark	Image	off	
+BattleHUD/Commands/Project	button	on	
+BattleHUD/Commands/Project/Glyph	Image	on	
+BattleHUD/Commands/Project/Label	Text	on	放映
+BattleHUD/Commands/Project/Cost	Text	on	1 光
+BattleHUD/Commands/Project/Mark	Image	off	
+BattleHUD/Commands/Film1	button	on	
+BattleHUD/Commands/Film1/Paper	Image	on	
+BattleHUD/Commands/Film1/Empty	Text	on	待截片
+BattleHUD/Commands/Film1/Loaded	RectTransform	off	
+BattleHUD/Commands/Film1/Loaded/Red	Image	off	
+BattleHUD/Commands/Film1/Loaded/Blue	Image	off	
+BattleHUD/Commands/Film1/Loaded/Yellow	Image	on	
+BattleHUD/Commands/Film1/Loaded/Name	Text	on	错拍双啄
+BattleHUD/Commands/Film1/Loaded/Type	Text	on	漏光
+BattleHUD/Commands/Film1/Loaded/Hits	Text	on	2 段
+BattleHUD/Commands/Film1/Loaded/Role	Text	on	主片
+BattleHUD/Commands/Film1/Mark	Image	off	
+BattleHUD/Commands/Film2	button	on	
+BattleHUD/Commands/Film2/Paper	Image	on	
+BattleHUD/Commands/Film2/Empty	Text	on	待截片
+BattleHUD/Commands/Film2/Loaded	RectTransform	off	
+BattleHUD/Commands/Film2/Loaded/Red	Image	off	
+BattleHUD/Commands/Film2/Loaded/Blue	Image	on	
+BattleHUD/Commands/Film2/Loaded/Yellow	Image	off	
+BattleHUD/Commands/Film2/Loaded/Name	Text	on	环潮
+BattleHUD/Commands/Film2/Loaded/Type	Text	on	回流
+BattleHUD/Commands/Film2/Loaded/Hits	Text	on	1 段
+BattleHUD/Commands/Film2/Loaded/Role	Text	on	副片
+BattleHUD/Commands/Film2/Mark	Image	off	
+BattleHUD/Commands/Rule	Image	on	
+BattleHUD/Commands/Description	Text	on	瞄准单体，造成 22 点伤害，削势 1。
+BattleHUD/Commands/Reason	Text	off	光不足
+BattleHUD/Commands/Hint	Text	on	方向键  选择    回车键  确认    Esc  返回
+BattleHUD/Commands/Overlay	button	on	
+BattleHUD/Commands/Overlay/Label	Text	on	叠映
+BattleHUD/Commands/Overlay/Mark	Image	off	
+BattleHUD/Commands/Back	button	on	
+BattleHUD/Commands/Back/Label	Text	on	返回
+BattleHUD/Commands/Confirm	button	on	
+BattleHUD/Commands/Confirm/Label	Text	on	确认
+BattleHUD/Defence	RectTransform	off	
+BattleHUD/Defence/Contact	RectTransform	on	
+BattleHUD/Defence/Contact/Aim	Image	on	
+BattleHUD/Defence/Contact/Closing	Image	on	
+BattleHUD/Defence/Cue	RectTransform	on	
+BattleHUD/Defence/Cue/Ink	Image	on	
+BattleHUD/Defence/Cue/Move	Text	on	票鸥   /   错拍双啄
+BattleHUD/Defence/Cue/Count	Text	on	第 1 / 2 拍
+BattleHUD/Defence/Cue/Beat1	Image	on	
+BattleHUD/Defence/Cue/Beat1/Lit	Image	on	
+BattleHUD/Defence/Cue/Beat2	Image	on	
+BattleHUD/Defence/Cue/Beat2/Lit	Image	off	
+BattleHUD/Defence/Cue/Beat3	Image	off	
+BattleHUD/Defence/Cue/Beat3/Lit	Image	off	
+BattleHUD/Defence/Cue/Strike	RectTransform	on	
+BattleHUD/Defence/Cue/Strike/Emblem	Image	on	
+BattleHUD/Defence/Cue/Strike/Plate	Image	on	
+BattleHUD/Defence/Cue/Strike/Key	Text	on	F
+BattleHUD/Defence/Cue/Strike/Label	Text	on	弹反
+BattleHUD/Defence/Cue/Strike/Or	Text	on	或
+BattleHUD/Defence/Cue/Strike/SpaceCap	Image	on	
+BattleHUD/Defence/Cue/Strike/Space	Text	on	空格
+BattleHUD/Defence/Cue/Strike/Dodge	Text	on	闪避
+BattleHUD/Defence/Cue/Wave	RectTransform	off	
+BattleHUD/Defence/Cue/Wave/Emblem	Image	on	
+BattleHUD/Defence/Cue/Wave/Plate	Image	on	
+BattleHUD/Defence/Cue/Wave/Key	Text	on	空格
+BattleHUD/Defence/Cue/Wave/Label	Text	on	青浪  ·  只能闪避
+BattleHUD/Feedback	RectTransform	off	
+BattleHUD/Feedback/Early	Image	off	
+BattleHUD/Feedback/Early/Label	Text	on	过早
+BattleHUD/Feedback/Early/Slash	Image	on	
+BattleHUD/Feedback/Late	Image	off	
+BattleHUD/Feedback/Late/Label	Text	on	过晚
+BattleHUD/Feedback/Late/Slash	Image	on	
+BattleHUD/Feedback/Parry	Image	on	
+BattleHUD/Feedback/Parry/Label	Text	on	弹反成功
+BattleHUD/Feedback/Parry/Slash	Image	on	
+BattleHUD/Feedback/Dodge	Image	off	
+BattleHUD/Feedback/Dodge/Label	Text	on	闪避成功
+BattleHUD/Feedback/Dodge/Slash	Image	on	
+BattleHUD/Feedback/Hit	Image	off	
+BattleHUD/Feedback/Hit/Label	Text	on	受击
+BattleHUD/Feedback/Hit/Slash	Image	on	
+BattleHUD/Feedback/Break	Image	off	
+BattleHUD/Feedback/Break/Label	Text	on	破势
+BattleHUD/Feedback/Break/Slash	Image	on	
+BattleHUD/Feedback/Wrong	Image	off	
+BattleHUD/Feedback/Wrong/Label	Text	on	按键错误
+BattleHUD/Feedback/Wrong/Slash	Image	on	
+BattleHUD/Feedback/Block	Image	off	
+BattleHUD/Feedback/Block/Label	Text	on	格挡
+BattleHUD/Feedback/Block/Slash	Image	on	
+BattleHUD/Number	RectTransform	off	
+BattleHUD/Number/Value	Text	on	−38
+BattleHUD/Notice	RectTransform	off	
+BattleHUD/Notice/Ink	Image	on	
+BattleHUD/Notice/Message	Text	on	截取「单啄」    灼印  ·  1 段
+BattleHUD/Tutorial	RectTransform	off	
+BattleHUD/Tutorial/Ink	Image	on	
+BattleHUD/Tutorial/Title	Text	on	第一课  ·  截片
+BattleHUD/Tutorial/Body	Text	on	在两环重合时按 F 弹反，或按空格闪避。 / 先选「架盘」，即使没接住也能留下这招。
+BattleHUD/Tutorial/Next	button	on	
+BattleHUD/Tutorial/Next/Label	Text	on	知道了

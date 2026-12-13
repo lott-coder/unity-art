@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-13 17:10:18Z" end-time="2026-12-13 17:10:23Z" duration="5.1603051">
+  <test-suite type="TestSuite" id="1000" name="潮痕放映社" fullname="潮痕放映社" runstate="Runnable" testcasecount="85" result="Passed" start-time="2026-12-13 17:10:18Z" end-time="2026-12-13 17:10:23Z" duration="5.160305" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1121" name="Tide.Stage.PlayModeTests.dll" fullname="D:/Learning/Unity/潮痕放映社_clone_2/Library/ScriptAssemblies/Tide.Stage.PlayModeTests.dll" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-13 17:10:18Z" end-time="2026-12-13 17:10:23Z" duration="5.147624" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="36824" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1122" name="Tide" fullname="Tide" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-13 17:10:18Z" end-time="2026-12-13 17:10:23Z" duration="5.146710" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1123" name="Stage" fullname="Tide.Stage" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-13 17:10:18Z" end-time="2026-12-13 17:10:23Z" duration="5.146262" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1124" name="Tests" fullname="Tide.Stage.Tests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-13 17:10:18Z" end-time="2026-12-13 17:10:23Z" duration="5.145799" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1108" name="StagePlayTests" fullname="Tide.Stage.Tests.StagePlayTests" classname="Tide.Stage.Tests.StagePlayTests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-13 17:10:18Z" end-time="2026-12-13 17:10:23Z" duration="5.144272" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1110" name="PlayThroughOpeningActionContactRecoilAndWhale" fullname="Tide.Stage.Tests.StagePlayTests.PlayThroughOpeningActionContactRecoilAndWhale" methodname="PlayThroughOpeningActionContactRecoilAndWhale" classname="Tide.Stage.Tests.StagePlayTests" runstate="Runnable" seed="1825618916" result="Passed" start-time="2026-12-13 17:10:18Z" end-time="2026-12-13 17:10:23Z" duration="5.128420" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
