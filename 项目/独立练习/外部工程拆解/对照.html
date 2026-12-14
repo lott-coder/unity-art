@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>支撑、表情与节奏 · 外部工程拆解</title>
+<style>
+:root{--ink:#182f30;--muted:#506765;--a:#ba4e28;--b:#08776b;--rule:#d9e1dc;--paper:#fffefa}
+*{box-sizing:border-box}
+body{margin:0;background:#eeefea;color:var(--ink);font:16px/1.65 "Microsoft YaHei",system-ui,sans-serif}
+main{max-width:1090px;margin:0 auto;padding:36px 32px}
+header,.row,nav,.controls,.key{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.row{justify-content:space-between}
+header,footer{color:var(--muted);font-size:13px;letter-spacing:.06em}
+h1{font-size:clamp(29px,4vw,44px);margin:12px 0 14px;letter-spacing:-.03em}
+h2{font-size:clamp(21px,2.8vw,28px);line-height:1.38;margin:0}
+h3{font-size:17px;margin:0 0 7px}
+p{margin:8px 0 16px;max-width:56em}
+a{color:#00695c;text-underline-offset:4px;white-space:nowrap}
+nav{gap:4px;margin-bottom:15px}
+button,select{color:var(--ink);font:inherit;font-size:15px;cursor:pointer;border:1px solid #bbc9c4;border-radius:7px;background:var(--paper);padding:7px 13px}
+nav button{background:none;border-color:transparent}
+button:hover,select:hover{border-color:var(--b)}
+button[aria-pressed=true]{background:var(--ink);color:white}
+article{padding:clamp(18px,3vw,36px);background:var(--paper);border-radius:15px;border:1px solid var(--rule)}
+small,.note,footer{font-size:14px;color:var(--muted)}
+.caption{font-size:12px;color:var(--b);font-weight:700;letter-spacing:.11em;margin-bottom:7px}
+.controls{border-block:1px solid var(--rule);padding:14px 0}
+b,output,.num,.bar,td{font-variant-numeric:tabular-nums}
+.num{font-size:22px;font-weight:700}
+.a{color:var(--a)}.b{color:var(--b)}
+aside{margin:18px 0 0;padding:14px 18px;border-left:4px solid var(--b);background:#eaf4ef;font-size:15px}
+input{flex:1;min-width:100px;accent-color:var(--b)}
+#frame{min-width:88px;text-align:right}
+#footChart svg,#timeChart svg{width:100%;display:block;overflow:visible}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:10px 0}
+.grid div{padding:8px 0}
+.grid span{display:block;font-size:14px;color:var(--muted)}
+.bar{display:grid;grid-template-columns:128px 1fr 1fr;align-items:center;gap:14px;margin:17px 0;font-size:15px}
+.track{position:relative;background:#ecefe9;height:10px;border-radius:4px;overflow:hidden}
+.track i{display:block;height:100%;border-radius:4px}
+.leg{color:var(--muted);font-size:13px}
+.key{font-size:14px}.key b{margin-right:12px}
+table{border-collapse:collapse;width:100%;text-align:left;font-size:15px}
+td,th{padding:10px 5px;border-bottom:1px solid var(--rule)}
+footer{padding:17px 0}
+@media(max-width:620px){main{padding:20px 10px}nav{display:grid;grid-template-columns:1fr 1fr}nav button{padding:8px 3px}
+.bar{grid-template-columns:86px 1fr 1fr;gap:8px;font-size:13px}.grid{gap:4px}.grid span{font-size:12px}
+.num{font-size:17px}article{padding:18px 13px}.controls{gap:7px}
+td,th,button,select{font-size:13px}button,select{padding:6px 9px}p{font-size:15px}#frame{min-width:64px}}
+</style>
+<main>
+<header><b>Unity 美术工作台　/　工程研读</b><span>2026.12.14　·　离线实测</span></header>
+<h1>支撑、表情与节奏</h1>
+<nav aria-label="试验选择">
+<button aria-pressed="true">01　支撑腿</button><button>02　眼部曲面</button><button>03　动作时序</button><button>04　环境拼接</button>
+</nav>
+<article>
+<div class="caption">鸣夏　/　ArcRun · 1 至 6 帧　/　Blender 独立副本</div>
+<h2>首尾都对齐，脚掌中途仍会滑动</h2>
+<p>用前掌首尾位置反推匀速 3.0361 米/秒。原稿与试验保持同样的躯干运动和支撑时长。试验只重算左腿，每四分之一帧设键，再每八分之一帧回读。</p>
+<div class="row"><div class="controls" id="metric"><button aria-pressed="true">前掌偏移</button><button>鞋底最低点</button></div>
+<div class="key"><b class="a">━ 原稿</b><b class="b">┄ 试验</b>毫米</div></div>
+<div id="footChart"></div>
+<div class="row"><label for="seek">逐帧</label><input type="range" min="0" max="40" step="1" value="32" id="seek"><output id="frame"></output></div>
+<div class="grid" id="readout"></div>
+<aside id="footNote"></aside>
+<p class="note">这里只测了左脚一段。试验速度是让首尾相合的假设值。未改原稿，未验证实际移速、切换或整段观感。</p>
+</article>
+<article hidden>
+<div class="caption">GDQuest　/　Sophia · 眼部材质槽 1</div>
+<h2>眼睛露出来了，转头时还在原位吗？</h2>
+<p>在原曲面和四种试验方案上跟踪同一批眉眼纹理采样点。左列看能露出多少，右列看点位相对原片偏了多远。</p>
+<div class="controls"><label>观察角度 <select id="yaw"><option value="-45">−45°</option><option value="0">正面</option><option value="45">+45°</option><option value="75">+75°</option></select></label>
+<label>表情 <select id="state"><option value="open">睁眼</option><option value="closed">闭眼</option></select></label>
+<label>全身高度 <select id="scale"><option>360</option><option>180</option><option>720</option></select> px</label></div>
+<div class="bar leg"><span>几何方案</span><span>未被遮挡的点 ↑</span><span>位置偏差 P95 ↓</span></div>
+<div id="eyeChart"></div>
+<aside id="eyeNote"></aside>
+<p class="note">按有效透明度取样。P95 表示 95% 的测试点偏移不超过该值。正交投影按全身高度换算，改变高度时只换算像素。未模拟灯光、透明排序、像素过滤或引擎剔除。</p>
+</article>
+<article hidden>
+<div class="caption">GDQuest　/　GDBot　　Unity Open Project　/　Chop Chop</div>
+<h2>脚步事件和身体压低隔了多久？</h2>
+<p>绿线连起原件的骨骼高度样本，橙色竖线标记按播放倍率换算的事件。横轴按毫秒标注。每段分别缩放纵轴，只在同段内比较先后。</p>
+<div class="controls" id="clips"><button aria-pressed="true">GDBot 走</button><button>GDBot 跑</button><button>猪厨师落地</button></div>
+<div id="timeChart"></div>
+<div id="timeNote"></div>
+<aside>先看初触、压低、蹬离，再排脚步、落尘和衣摆。混合时再查真实入口。这里没有模拟控制器过渡或音频延迟。</aside>
+</article>
+<article hidden>
+<div class="caption">The Battle for Wesnoth　/　1.18.0 · 17 张水面帧</div>
+<h2>先查取景位置，再查相邻水块的时间</h2>
+<p>两个 72 × 72 裁窗相隔 54 和 36 像素。比较它们来自同一大图的 18 × 36 共同区域，每次只改一个条件。</p>
+<table><thead><tr><th>共同区取样</th><th>平均绝对差</th><th>排查方向</th></tr></thead>
+<tbody id="water"></tbody></table>
+<p class="note">对 17 帧的 RGB 通道求平均，单位为 8 位色值。共同区用于查源图连续性，实际六边形裁切、渲染和播放另验。</p>
+<h3>水草可以来回摆，水流要沿方向前进</h3>
+<p>水草原配置按 1 → 2 → 3 → 4 → 3 → 2 播放。这样跨周期也是相邻姿势。直接从 4 跳到 1 的平均差为 0.534，但 1 到 2 已有 0.488。仍需看叶尖转向，不能只看平均差。</p>
+<aside>先拼一对相邻块，再加整片随机变化。连续的水纹检查共同相位，彼此独立的浮叶可以错峰。</aside>
+</article>
+<footer>只展示数值与离线试验。　<a href="./README.md">方法与原件</a>　<a href="./读数.json">外部读数</a>　<a href="./support.csv">支撑试验 CSV</a>　<a href="./来源.json">来源与哈希</a></footer>
+</main>
+<script id="data" type="application/json">{"foot":[[1.0,0.0,0.0,4e-05,4e-05,0.0],[1.125,4.09857,0.07988,-0.5443,-0.29009,3.72008],[1.25,8.15047,-2e-05,-0.93555,-0.00588,7.44013],[1.375,12.15968,0.03779,-1.17205,-0.20883,8.58699],[1.5,16.13041,1e-05,-1.25288,-0.00804,9.73427],[1.625,20.06672,0.02005,-1.17694,-0.16915,9.24809],[1.75,23.9729,5e-05,-0.94312,-0.00624,8.76228],[1.875,27.85342,0.01173,-0.55104,-0.14202,7.05872],[2.0,31.71199,-0.00013,-8e-05,6e-05,5.35538],[2.125,28.852,0.00527,-2.04752,-0.22429,6.18354],[2.25,25.90212,0.00011,-3.51421,-0.01778,7.01162],[2.375,22.89514,-0.00752,-4.39491,-0.20016,6.49679],[2.5,19.86411,-1e-05,-4.68683,-0.02173,5.98205],[2.625,16.84273,-0.0145,-4.38978,-0.17587,4.40417],[2.75,13.86375,0.0,-3.50598,-0.01486,2.82639],[2.875,10.96069,-0.01801,-2.0404,-0.14929,0.35821],[3.0,8.16578,-0.00015,-0.0001,-0.00022,2.10997],[3.125,13.55589,-0.04163,-0.56111,-0.19033,3.38376],[3.25,18.96855,0.00017,-0.95944,-0.00315,4.65756],[3.375,24.40958,-0.0461,-1.19611,-0.17143,6.92676],[3.5,29.88433,-8e-05,-1.27186,-0.00302,9.1961],[3.625,35.39824,-0.04847,-1.18847,-0.15578,12.33228],[3.75,40.95657,0.00014,-0.94745,-0.00166,15.46847],[3.875,46.56489,-0.04888,-0.55074,-0.14334,19.38033],[4.0,52.22797,-0.00016,3e-05,2e-05,23.292],[4.125,52.70454,-0.05723,-0.95331,-0.14917,23.87279],[4.25,53.26698,-7e-05,-1.62613,-0.00794,24.45341],[4.375,53.92341,-0.05562,-2.02209,-0.14555,25.75009],[4.5,54.68172,-4e-05,-2.14552,-0.00923,27.04653],[4.625,55.54976,-0.05307,-2.00182,-0.13947,29.00369],[4.75,56.53509,5e-05,-1.59354,-0.00802,30.96074],[4.875,57.64523,-0.04972,-0.92479,-0.13038,33.53274],[5.0,58.8875,-0.00015,-3e-05,4e-05,36.10475],[5.125,51.51202,-0.02223,-2.09268,-0.1256,30.9015],[5.25,44.08359,-6e-05,-3.58812,-0.01046,25.67954],[5.375,36.63048,-0.01783,-4.48374,-0.13161,20.92971],[5.5,29.18172,-4e-05,-4.77902,-0.01145,16.17355],[5.625,21.76571,-0.01369,-4.47458,-0.13162,11.88621],[5.75,14.41122,-0.0,-3.57489,-0.00778,7.60465],[5.875,7.14667,-0.00994,-2.08167,-0.12951,3.79353],[6.0,0.0,0.0,-8e-05,-8e-05,0.0]],"eye":[{"state":"open","yaw":-45,"samples":1793,"p95_px":[0.0,3.242,5.27,0.731,1.332],"visible_pct":[91.97,33.41,91.8,79.53,91.8]},{"state":"open","yaw":0,"samples":1793,"p95_px":[0.0,1.513,2.459,0.338,0.615],"visible_pct":[97.82,33.41,97.99,85.44,97.88]},{"state":"open","yaw":45,"samples":1793,"p95_px":[0.0,1.201,1.952,0.345,0.56],"visible_pct":[100.0,33.41,100.0,87.62,100.0]},{"state":"open","yaw":75,"samples":1793,"p95_px":[0.0,2.627,4.271,0.603,1.089],"visible_pct":[100.0,33.41,100.0,87.62,100.0]},{"state":"closed","yaw":-45,"samples":813,"p95_px":[0.0,3.476,5.193,0.839,1.44],"visible_pct":[82.29,20.66,81.92,77.37,81.92]},{"state":"closed","yaw":0,"samples":813,"p95_px":[0.0,1.622,2.423,0.42,0.7],"visible_pct":[95.2,20.66,95.57,90.41,95.33]},{"state":"closed","yaw":45,"samples":813,"p95_px":[0.0,1.288,1.924,0.486,0.705],"visible_pct":[100.0,20.66,100.0,95.2,100.0]},{"state":"closed","yaw":75,"samples":813,"p95_px":[0.0,2.817,4.208,0.762,1.249],"visible_pct":[100.0,20.66,100.0,95.2,100.0]}],"steps":{"walk":{"events_ms":[100.0,500.0],"time_hip_left_right":[[0.0,0.514778,0.003694,-0.008157],[0.033333,0.503237,-0.004215,-0.010985],[0.066667,0.494358,-0.00251,-0.015581],[0.1,0.490807,0.000259,-0.016111],[0.133333,0.494358,0.000252,-0.010384],[0.166667,0.503237,0.000257,-0.001723],[0.2,0.514778,0.00026,0.002755],[0.233333,0.52632,0.007167,-0.00478],[0.266667,0.535198,0.020082,-0.007156],[0.3,0.53875,0.027851,0.023451],[0.333333,0.535198,0.022916,0.080186],[0.366667,0.52632,0.010088,0.037372],[0.4,0.514778,-0.003293,0.003694],[0.433333,0.503237,-0.011731,-0.011801],[0.466667,0.494358,-0.01389,-0.008236],[0.5,0.490807,-0.010821,0.00026],[0.533333,0.494358,-0.004992,0.000251],[0.566667,0.503237,0.000485,0.000257],[0.6,0.514778,0.002755,0.00026],[0.633333,0.52632,-0.00478,0.000443],[0.666667,0.535198,-0.007156,8.5e-05],[0.7,0.538749,0.023451,-0.001538],[0.733333,0.535198,0.074449,-0.005069],[0.766667,0.52632,0.025919,-0.007421],[0.8,0.514778,0.003694,-0.008157]]},"run":{"events_ms":[83.333,416.667],"time_hip_left_right":[[0.0,0.440568,0.003222,0.211391],[0.033333,0.397949,-0.01285,0.134027],[0.066667,0.386159,0.00024,0.052069],[0.1,0.397949,-0.053697,0.026333],[0.133333,0.440568,-0.059115,0.006704],[0.166667,0.524388,-0.005385,0.073356],[0.2,0.62292,0.163793,0.162821],[0.233333,0.660521,0.293859,0.180072],[0.266667,0.62292,0.26777,0.125594],[0.3,0.524389,0.211391,0.020359],[0.333333,0.440568,0.143714,-0.030837],[0.366667,0.397949,0.082223,-0.027556],[0.4,0.386159,0.052068,0.000239],[0.433333,0.397949,0.027076,-0.042366],[0.466667,0.440568,0.006589,-0.053854],[0.5,0.524389,0.073353,-0.005386],[0.533333,0.62292,0.162706,0.164296],[0.566667,0.660521,0.17874,0.293859],[0.6,0.62292,0.114507,0.251918],[0.633333,0.524388,0.019153,0.211391],[0.666667,0.440568,0.003222,0.211391]]}},"unity":{"Jump":{"speed":1.0,"ms":233.33,"loop":false},"InAir":{"speed":0.5,"ms":333.33,"loop":true},"Land":{"speed":1.5,"ms":422.22,"loop":false},"land_events_ms":{"PlayJumpLand":0.0,"PlayFootstep":44.44},"hips_keys_ms_y":[[0.0,0.308846],[22.22,0.282715],[44.44,0.266476],[66.67,0.256519],[88.89,0.250496],[111.11,0.247515],[155.56,0.251842],[244.44,0.311815],[400.0,0.334781],[422.22,0.334686]],"specular_0_255_pct":[55.637,3.003],"buttons":5},"water":[0.0,6.39606,1.79454]}</script>
+<script>
+const $=id=>document.getElementById(id), data=JSON.parse($('data').textContent);
+let metric=0,clip=0;
+function tabs(q,fn){
+ const btns=[...document.querySelectorAll(q+' button')];
+ btns.forEach((b,i)=>b.onclick=()=>{btns.forEach((v,k)=>v.setAttribute('aria-pressed',k===i));fn(i)});
+}
+function graph(dest,rows,lower,upper,marker,unit){
+ const width=Math.max($(dest).clientWidth,260),height=width>500?224:175;
+ const x=t=>49+(width-74)*(t-rows[0][0])/(rows.at(-1)[0]-rows[0][0]);
+ const y=n=>16+(upper-n)/(upper-lower)*(height-52);
+ let svg='<svg role="img" aria-label="'+unit+'" viewBox="0 0 '+width+' '+height+'">';
+ const line=(x1,y1,x2,y2,c)=>'<path stroke="'+c+'" d="M'+x1+','+y1+' L'+x2+','+y2+'"/>';
+ const txt=(x,y,t,a='middle')=>'<text x="'+x+'" y="'+y+'" font-size="12" fill="#506765" text-anchor="'+a+'">'+t+'</text>';
+ for(const v of (dest==='footChart'?(metric?[-5,-4,-3,-2,-1,0]:[0,15,30,45,60]):Array.from({length:5},(_,i)=>lower+(upper-lower)*i/4))){
+  svg+=line(49,y(v),width-25,y(v),'#dbe4df')+txt(41,y(v)+4,+v.toFixed(3),'end');
+ }
+ for(let i=0;i<=5;i++){
+  const t=rows[0][0]+(rows.at(-1)[0]-rows[0][0])*i/5;
+  svg+=txt(x(t),height-10,Math.round(t)+(i===5?unit:''));
+ }
+ marker.forEach(t=>svg+=line(x(t),10,x(t),height-32,dest==='timeChart'?'#c8693a':'#637774'));
+ for(let i=1;i<rows[0].length;i++){
+  const c=i===1&&dest==='footChart'?'#ba4e28':'#08776b';
+  svg+='<polyline fill="none" stroke-width="2.7" stroke="'+c+'" stroke-dasharray="'+(i===2?'7 4':'none')+'" points="'+rows.map(r=>x(r[0])+','+y(r[i])).join(' ')+'"/>';
+  for(const r of rows)if(dest==='timeChart'||r[0]===marker[0])svg+='<circle cx="'+x(r[0])+'" cy="'+y(r[i])+'" r="'+(dest==='timeChart'?2.6:4)+'" fill="'+c+'"/>';
+ }
+ $(dest).innerHTML=svg+'</svg>';
+}
+function foot(){
+ const i=+$('seek').value,rows=data.foot.map(r=>[r[0],r[1+2*metric],r[2+2*metric]]);
+ const [f,a,b]=rows[i];
+ graph('footChart',rows,metric ? -5.4 : -2,metric ? 0.6 : 62,[f],'帧');
+ $('frame').textContent=f+' 帧';
+ $('readout').innerHTML=['原稿','试验','膝位置变化'].map((s,j)=>'<div><span>'+s+' · mm</span><b class="num '+['a','b',''][j]+'">'+[a,b,data.foot[i][5]][j].toFixed(3)+'</b></div>').join('');
+ $('footNote').textContent=metric?'第 5、6 帧看起来都贴地。第 5.5 帧原稿最低点低于地面 4.779 毫米。重算后整段最大下穿为 0.290 毫米。':'第 5 帧原稿前掌已向前偏了 58.89 毫米。试验整段最大偏移 0.08 毫米，代价是膝盖最多挪动 36.10 毫米。要回看膝线和动作衔接。';
+}
+function eye(){
+ const r=data.eye.find(r=>r.yaw===+$('yaw').value&&r.state===$('state').value);
+ const bar=(value,c)=>'<div class="track"><i style="width:'+value+'%;background:'+c+'"></i></div>';
+ $('eyeChart').innerHTML=['原曲面','压平','平面外推','曲面拟合','拟合后微调'].map((n,i)=>'<div class="bar"><b>'+n+'</b><div>'+r.visible_pct[i].toFixed(2)+'%'+bar(r.visible_pct[i],'#08776b')+'</div><div>'+(r.p95_px[i]*$('scale').value/360).toFixed(2)+' px'+bar(r.p95_px[i]*100/6,'#ba4e28')+'</div></div>').join('');
+ $('eyeNote').textContent='本组 '+r.samples+' 个有效点。试着在正面和 −45° 之间切换。平面整体外推能避开脸部，却会改变眉眼的位置。沿脸颊拟合后再留间隙，能兼顾两项。';
+}
+function time(){
+ const u=data.unity,land=clip===2,d=clip?data.steps.run:data.steps.walk;
+ const rows=land?u.hips_keys_ms_y:d.time_hip_left_right.map(r=>[r[0]*1000,r[1]]);
+ const events=land?Object.values(u.land_events_ms):d.events_ms;
+ graph('timeChart',rows,land ? 0.23 : clip ? 0.34 : 0.48,land ? 0.35 : clip ? 0.7 : 0.56,events,'ms');
+ $('timeNote').innerHTML='<b>'+['走路 · 脚步 100 / 500 ms，髋部低点同拍','跑步 · 脚步 83.33 / 416.67 ms，髋部低点约早 16.67 ms','落地 · 0 ms 落地事件，44.44 ms 脚步，111.11 ms 髋部最低位置键'][clip]+'</b><p class="note">'+(land?'Root/Hips 的局部 Y 位置键，状态倍率 1.5。连线只标示键的次序，不代表实际曲线。':'GLB 的 hips 节点全局 Y，脚步来自独立事件轨。曲线和事件独立读取，按各自周期起点对齐。')+'</p>';
+}
+function render(){foot();eye();time()}
+tabs('nav',i=>{document.querySelectorAll('article').forEach((a,k)=>a.hidden=k!==i);render()});
+tabs('#metric',i=>{metric=i;$('seek').value=i?36:32;foot()});tabs('#clips',i=>{clip=i;time()});
+$('seek').oninput=foot;['scale','state','yaw'].forEach(n=>$(n).onchange=eye);
+$('water').innerHTML=data.water.map((v,i)=>'<tr><td>'+['同一位置与帧','右块错用左上角','右块快一帧'][i]+'</td><td><b>'+v.toFixed(3)+'</b></td><td>'+['坐标一致','裁窗或偏移','相位或更新'][i]+'</td></tr>').join('');
+render();window.onresize=render;
+</script>
+</html>

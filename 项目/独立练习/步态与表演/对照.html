@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>鸣夏 · 步态与表演</title>
+<style>
+:root{color-scheme:dark;--bg:#101a24;--ink:#f4f4ed;--low:#aec0cb;--line:#354655;--hi:#8ce6d6;--o:#ffc081}
+*{box-sizing:border-box}body{margin:0 auto;max-width:1232px;padding:28px 3% 18px;background:var(--bg);color:var(--ink);font:15px/1.62 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+header,.row,nav,footer{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header,footer{justify-content:space-between}
+h1{font-size:clamp(22px,3vw,31px);letter-spacing:1px;margin:0}small{font-size:13px;color:var(--low)}a{color:var(--hi);text-underline-offset:4px}
+nav{margin:20px 0 14px}button,select{font:inherit;font-size:14px;cursor:pointer;background:#1c2b38;color:var(--ink);border:1px solid #374c5e;border-radius:6px;padding:7px 13px;min-height:38px}
+select{padding:6px}button:hover,select:hover{border-color:var(--hi)}button[aria-pressed=true],#play{background:var(--hi);color:#142532;border-color:var(--hi);font-weight:bold}
+#play{min-width:76px}button:disabled{opacity:.4}.group{display:flex;gap:3px}.group+.group{margin-left:8px}
+.main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-radius:12px;overflow:hidden;background:radial-gradient(ellipse at center,#42596a,#2b3d4f)}
+section{min-width:0;text-align:center;padding:13px 0 9px;background:#354b5d}
+section:nth-child(2){background:#293f4f;color:var(--o)}section:last-child{color:var(--hi)}
+h2{margin:0;font-size:18px}canvas{display:block;width:100%;object-fit:contain;max-height:47vh}
+.stats{visibility:hidden;height:0}.show .stats{visibility:visible;height:auto;margin:0 0 5px;font-size:14px}
+.cap{color:#c0d0d9;font-size:13px}#controls{margin:16px 0 10px}
+input{accent-color:var(--hi);flex:1;min-width:80px;cursor:pointer}output{font:15px monospace;min-width:86px;text-align:center}
+#why{font-size:16px;color:var(--ink);margin:12px 0 4px}
+#shots{gap:8px;margin:14px 0}#shots button{color:var(--hi);background:transparent;font-size:13px;min-height:32px;padding:4px 11px}#shots button:disabled{display:none}
+footer{border-top:1px solid var(--line);padding-top:12px;font-size:13px;color:var(--low)}
+#status{color:var(--o)}@media(max-width:840px){body{padding:14px 2.4%}nav{gap:7px;margin-top:13px}.group+.group{margin-left:0}button,select{padding:6px 8px;font-size:13px;min-height:35px}section{padding-top:10px}h2{font-size:15px}#controls{gap:6px}small{font-size:12px}#why{font-size:14px}}
+@media(max-width:600px){h2{font-size:12px;line-height:1.4;min-height:36px;display:grid;align-content:center}#controls input{order:6;flex:1 1 65%;margin:10px 0}output{order:7}
+.cap,.show .stats{font-size:11px}#shots{gap:5px}#shots button{font-size:12px;padding:4px 7px}#play{min-width:60px}header small{display:none}canvas{max-height:none}}
+</style>
+<header><h1>鸣夏 · 步态与表演</h1><small>同一角色，分两次改动　/　先按原速看全身，再停在换向那一拍</small></header>
+<nav aria-label="影片设置">
+<div class="group"><button id="run">跑步</button><button id="walk">走路</button></div>
+<div class="group"><button id="side">侧面</button><button id="back">后侧</button></div>
+<select aria-label="中间对照" id="ref"></select>
+<select aria-label="右侧试样" id="trial"><option value="C">右侧 · 摆臂与蹬伸</option><option value="B">右侧 · 只改双臂</option></select>
+<button id="plain">统一体型</button><button id="sync">对齐步子</button>
+</nav>
+<div id="status" role="status"></div>
+<main class="main" id="panels"></main>
+<div class="row" id="controls">
+<button id="play">暂停</button><button id="prev" aria-label="上一帧">◀</button><button id="next" aria-label="下一帧">▶</button>
+<select id="speed" aria-label="播放速度"><option value="1">1 ×</option><option value=".5">½ ×</option><option value=".25">¼ ×</option></select>
+<input type="range" value="0" min="0" max="15" id="seek" aria-label="鸣夏的帧号">
+<output id="frame"></output><button id="stats">显示角度</button>
+</div>
+<div id="why"></div>
+<small id="note"></small>
+<div class="row" id="shots">
+<button id="arms">肘突然收紧</button><button id="legs">后腿蹬伸</button><button id="loose">走路时的手</button><button id="reset">回到三版原速</button>
+</div>
+<footer><span>外部片段用统一人形显示。橙色为左臂，浅蓝为左腿。实模隐去挂件。</span><span><a href="对照.mp4">看短片</a>　<a href="README.md">来源与方法</a></span></footer>
+<script src="读数.js"></script>
+<script>
+const $=id=>document.getElementById(id), captions={A:'A　原版',B:'B　只改双臂',C:'C　再改蹬伸与收腿',Xbot:'Xbot · Three.js'}
+let gait='run', view='side', plain=false, sync=false, playing=true, time=0, ready=false, revision=0, tiles=[]
+let last=performance.now(), drawKey=''
+const label=k=>captions[k]||'CMU '+k
+const slots=Array.from({length:3},()=>{
+  const el=document.createElement('section')
+  el.innerHTML='<h2></h2><canvas width="440" height="480"></canvas><div class="stats"></div><div class="cap"></div>'
+  $('panels').appendChild(el)
+  return el
+})
+function choices(g,k){
+  gait=g
+  const list=Object.keys(takes[g]).filter(x=>x!=='A' && x!=='C' && (g==='run'||x!=='B'))
+  $('ref').replaceChildren(...list.map(x=>new Option('中间 · '+label(x),x)))
+  $('ref').value=k || list[0]
+  $('trial').value=g==='run'?'C':'B'
+}
+function toggle(id,value){$(id).setAttribute('aria-pressed',String(value))}
+function play(value){
+  playing=value
+  last=performance.now()
+  $('play').textContent=playing?'暂停':'播放'
+}
+function describe(){
+  const ref=$('ref').value, arms=$('trial').value==='B'
+  $('why').textContent=gait==='walk'?'走路时，原版像端着东西。先看右侧手腕能否自然经过髋旁，再看上身还有没有在拧。':
+    view==='back'?'从后侧看肘的宽度。换脚时，手能不能顺着胸口的方向往回摆？':
+    arms?'第 10 至 13 帧，原版左肘猛地折回腰边。右侧只改双臂，两版腿和躯干一致。':
+    '先看原版后摆时抬得很高的肘，再看第 4 至 8 帧，右侧的后腿怎样把身体送出去。'
+  $('note').textContent=(ref==='B'?'三版都按 16 帧一圈播放。':sync?'按两踝前后距离最大的左脚在前姿势对齐。中间一圈调至与鸣夏等长。':'各自按原片时长循环，节拍会错开。可点“对齐步子”比较相同阶段。')+
+    ($('panels').classList.contains('show')?' 角度取左侧关节内角，伸直为 180°。':' 空格切换播放，方向键逐帧。')
+}
+function draw(){
+  if(!ready)return
+  const phase=time/takes[gait].A.count
+  const indices=tiles.map(({d,local})=>{
+    const pos=sync||local?phase:time/30/d.period
+    return Math.round(pos*d.count)%d.count
+  })
+  const code=indices.join('-')
+  if(code===drawKey)return
+  drawKey=code
+  $('seek').value=indices[0]
+  $('frame').value='F '+String(indices[0]+1).padStart(2,'0')+' / '+takes[gait].A.count
+  tiles.forEach(({d,img},i)=>{
+    const f=indices[i],el=slots[i],w=img.naturalWidth/8,h=w*12/11
+    const ctx=el.querySelector('canvas').getContext('2d')
+    ctx.clearRect(0,0,440,480)
+    ctx.drawImage(img,(f%8)*w,Math.floor(f/8)*h,w,h,0,0,440,480)
+    el.querySelector('.stats').textContent='肘 '+Math.round(d.sample[f])+'°　膝 '+Math.round(d.knees[f])+'°'
+  })
+}
+async function setup(reset=true){
+  if(reset)time=0
+  const id=++revision
+  ready=false
+  drawKey=''
+  $('status').textContent=''
+  $('seek').max=takes[gait].A.count-1
+  if($('ref').value==='B')$('trial').value='C'
+  $('trial').disabled=gait==='walk'||$('ref').value==='B'
+  $('sync').disabled=$('ref').value==='B'
+  if($('sync').disabled)sync=false
+  for(const x of ['run','walk','side','back'])toggle(x,x===gait||x===view)
+  toggle('plain',plain)
+  toggle('sync',sync)
+  describe()
+  const spec=['A',$('ref').value,$('trial').value].map(k=>{
+    const d=takes[gait][k],local=['A','B','C'].includes(k),img=new Image()
+    img.src='帧图/'+gait+'-'+(local&&!plain?'real':'')+k+'-'+view+'.webp'
+    return {img,d,local,k}
+  })
+  try{ await Promise.all(spec.map(s=>s.img.decode())) }catch(e){
+    if(id===revision)$('status').textContent='图集读取失败，请保留本页旁的帧图目录。'
+    return
+  }
+  if(id!==revision)return
+  tiles=spec
+  tiles.forEach(({k,d,local},i)=>{
+    slots[i].querySelector('h2').textContent=label(k)
+    slots[i].querySelector('.cap').textContent=(sync&&!local?'原片 ':'一圈 ')+d.period.toFixed(3)+' s'
+  })
+  ready=true
+  last=performance.now()
+  draw()
+}
+function seek(f){
+  play(false)
+  const n=takes[gait].A.count
+  time=(f+n)%n
+  draw()
+}
+function stats(value){
+  $('panels').classList.toggle('show',value)
+  $('stats').textContent=value?'隐藏角度':'显示角度'
+  toggle('stats',value)
+  describe()
+}
+function example(g,k,version,frame){
+  choices(g,k)
+  $('trial').value=version
+  view='side'
+  plain=true
+  sync=true
+  play(false)
+  time=frame-1
+  stats(true)
+  setup(false)
+}
+$('arms').onclick=()=>example('run','09_01','B',10)
+$('legs').onclick=()=>example('run','35_22','C',8)
+$('loose').onclick=()=>example('walk','35_01','B',9)
+$('reset').onclick=()=>{
+  choices('run')
+  view='side'
+  plain=sync=false
+  $('speed').value='1'
+  stats(false)
+  play(true)
+  setup()
+}
+for(const x of ['side','back']) $(x).onclick=()=>{view=x;setup(false)}
+for(const x of ['run','walk']) $(x).onclick=()=>{choices(x);setup()}
+$('plain').onclick=()=>{plain=!plain;setup(false)}
+$('sync').onclick=()=>{sync=!sync;setup(false)}
+$('ref').onchange=()=>setup(false)
+$('trial').onchange=()=>setup(false)
+$('stats').onclick=()=>stats(!$('panels').classList.contains('show'))
+$('play').onclick=()=>play(!playing)
+$('prev').onclick=()=>seek(Math.round(time)-1)
+$('next').onclick=()=>seek(Math.round(time)+1)
+$('seek').oninput=e=>seek(+e.target.value)
+window.addEventListener('keydown',e=>{
+  if(e.target.matches('select,input')||e.altKey||e.metaKey||e.ctrlKey)return
+  if(e.code==='Space'){play(!playing);e.preventDefault()}
+  if(e.code==='ArrowLeft'||e.code==='ArrowRight'){seek(Math.round(time)+(e.code==='ArrowLeft'?-1:1));e.preventDefault()}
+})
+function loop(now){
+  if(playing&&ready&&!document.hidden){
+    time+=Math.max(0,Math.min(150,now-last))*.03*Number($('speed').value)
+    draw()
+  }
+  last=now
+  requestAnimationFrame(loop)
+}
+choices('run')
+setup()
+requestAnimationFrame(loop)
+</script>
+</html>

@@ -1,0 +1,306 @@
+{
+  "clips": {
+    "forest": {
+      "source": {
+        "frames": 144,
+        "median": 0.1899,
+        "max": 0.2537,
+        "peakStart": 7,
+        "wrap": 0.224
+      },
+      "decoded": {
+        "frames": 144,
+        "median": 0.245,
+        "max": 0.3701,
+        "peakStart": 8,
+        "wrap": 0.7681
+      },
+      "endpoint": 0.0
+    },
+    "rain": {
+      "source": {
+        "frames": 144,
+        "median": 1.3636,
+        "max": 1.4482,
+        "peakStart": 31,
+        "wrap": 1.3556
+      },
+      "decoded": {
+        "frames": 144,
+        "median": 1.5697,
+        "max": 1.7319,
+        "peakStart": 32,
+        "wrap": 2.4435
+      },
+      "endpoint": 0.0
+    },
+    "ruin": {
+      "source": {
+        "frames": 144,
+        "median": 0.5068,
+        "max": 1.9746,
+        "peakStart": 119,
+        "wrap": 0.2328
+      },
+      "decoded": {
+        "frames": 144,
+        "median": 0.6903,
+        "max": 2.3194,
+        "peakStart": 117,
+        "wrap": 1.2637
+      },
+      "endpoint": 0.0
+    }
+  },
+  "checks": [
+    {
+      "scene": "forest",
+      "off": "raw",
+      "box": [
+        551,
+        320,
+        39,
+        35
+      ],
+      "full": 154.1104,
+      "control": 78.7717,
+      "mae": 75.3387,
+      "changed": 1365,
+      "detailFull": 34.4169,
+      "detailControl": 21.2637
+    },
+    {
+      "scene": "forest",
+      "off": "shafts",
+      "box": [
+        627,
+        105,
+        341,
+        247
+      ],
+      "full": 123.7284,
+      "control": 78.7646,
+      "mae": 44.9637,
+      "changed": 68311,
+      "detailFull": 5.4841,
+      "detailControl": 4.4599
+    },
+    {
+      "scene": "forest",
+      "off": "dof",
+      "box": [
+        605,
+        30,
+        280,
+        182
+      ],
+      "full": 107.8829,
+      "control": 107.7241,
+      "mae": 4.7079,
+      "changed": 3768,
+      "detailFull": 5.9205,
+      "detailControl": 15.9269
+    },
+    {
+      "scene": "forest",
+      "off": "dof",
+      "box": [
+        502,
+        267,
+        92,
+        178
+      ],
+      "full": 106.1179,
+      "control": 106.0681,
+      "mae": 0.5971,
+      "changed": 292,
+      "detailFull": 29.3592,
+      "detailControl": 30.7512
+    },
+    {
+      "scene": "forest",
+      "off": "ao",
+      "box": [
+        0,
+        330,
+        1280,
+        390
+      ],
+      "full": 75.8493,
+      "control": 82.9248,
+      "mae": 7.0755,
+      "changed": 100570,
+      "detailFull": 13.4903,
+      "detailControl": 12.1526
+    },
+    {
+      "scene": "rain",
+      "off": "wet",
+      "box": [
+        113,
+        485,
+        1110,
+        207
+      ],
+      "full": 61.3645,
+      "control": 60.7684,
+      "mae": 11.9556,
+      "changed": 90728,
+      "detailFull": 6.1517,
+      "detailControl": 3.6246
+    },
+    {
+      "scene": "rain",
+      "off": "lamp",
+      "box": [
+        101,
+        352,
+        338,
+        161
+      ],
+      "full": 74.1126,
+      "control": 40.4538,
+      "mae": 33.6588,
+      "changed": 45980,
+      "detailFull": 14.6393,
+      "detailControl": 8.4117
+    },
+    {
+      "scene": "rain",
+      "off": "bloom",
+      "box": [
+        207,
+        97,
+        174,
+        204
+      ],
+      "full": 116.5964,
+      "control": 111.8744,
+      "mae": 4.7219,
+      "changed": 2020,
+      "detailFull": 12.0215,
+      "detailControl": 13.1451
+    },
+    {
+      "scene": "ruin",
+      "off": "light",
+      "box": [
+        567,
+        381,
+        300,
+        123
+      ],
+      "full": 170.0202,
+      "control": 72.3411,
+      "mae": 97.6791,
+      "changed": 35534,
+      "detailFull": 18.095,
+      "detailControl": 15.9457
+    },
+    {
+      "scene": "ruin",
+      "off": "caster",
+      "box": [
+        341,
+        453,
+        200,
+        74
+      ],
+      "full": 94.8818,
+      "control": 104.0903,
+      "mae": 9.2085,
+      "changed": 3165,
+      "detailFull": 18.7424,
+      "detailControl": 17.4469
+    },
+    {
+      "scene": "ruin",
+      "off": "rim",
+      "box": [
+        399,
+        251,
+        168,
+        216
+      ],
+      "full": 115.3241,
+      "control": 111.761,
+      "mae": 3.5631,
+      "changed": 3563,
+      "detailFull": 21.1508,
+      "detailControl": 23.557
+    },
+    {
+      "scene": "ruin",
+      "off": "unlit",
+      "box": [
+        399,
+        251,
+        168,
+        216
+      ],
+      "full": 115.3241,
+      "control": 116.1726,
+      "mae": 7.6971,
+      "changed": 7109,
+      "detailFull": 21.1508,
+      "detailControl": 24.3687
+    },
+    {
+      "scene": "ruin",
+      "off": "shadow",
+      "box": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "full": 93.7123,
+      "control": 94.6645,
+      "mae": 0.9522,
+      "changed": 19102,
+      "detailFull": 7.4481,
+      "detailControl": 7.3522
+    }
+  ],
+  "moving_shadow": {
+    "early": {
+      "pixels": 2680,
+      "center": [
+        406.48,
+        478.1
+      ],
+      "bbox": [
+        296,
+        464,
+        510,
+        494
+      ]
+    },
+    "ruin": {
+      "pixels": 5779,
+      "center": [
+        358.08,
+        485.34
+      ],
+      "bbox": [
+        91,
+        464,
+        511,
+        543
+      ]
+    },
+    "late": {
+      "pixels": 10305,
+      "center": [
+        344.55,
+        503.17
+      ],
+      "bbox": [
+        102,
+        464,
+        520,
+        572
+      ]
+    }
+  }
+}

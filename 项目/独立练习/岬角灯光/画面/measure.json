@@ -1,0 +1,234 @@
+{
+  "rectangles_xywh": {
+    "grey_top_left": [
+      545,
+      486,
+      42,
+      34
+    ],
+    "grey_bottom": [
+      569,
+      579,
+      45,
+      34
+    ],
+    "base_shadow": [
+      541,
+      641,
+      53,
+      19
+    ],
+    "sky": [
+      580,
+      28,
+      626,
+      256
+    ],
+    "mirror": [
+      720,
+      449,
+      180,
+      185
+    ]
+  },
+  "stills": {
+    "aligned": {
+      "level": {
+        "grey_top_left": 80.66,
+        "grey_bottom": 67.06,
+        "base_shadow": 96.67,
+        "sky": 176.57,
+        "mirror": 95.35
+      },
+      "diff_box": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mae": 0.0
+    },
+    "wrong": {
+      "level": {
+        "grey_top_left": 83.29,
+        "grey_bottom": 67.06,
+        "base_shadow": 144.27,
+        "sky": 176.57,
+        "mirror": 94.9
+      },
+      "diff_box": [
+        0,
+        55,
+        1280,
+        665
+      ],
+      "mae": 4.17641
+    },
+    "dark": {
+      "level": {
+        "grey_top_left": 0.0,
+        "grey_bottom": 0.0,
+        "base_shadow": 2.0,
+        "sky": 176.57,
+        "mirror": 84.65
+      },
+      "diff_box": [
+        0,
+        55,
+        1280,
+        665
+      ],
+      "mae": 24.60804
+    },
+    "flat": {
+      "level": {
+        "grey_top_left": 80.66,
+        "grey_bottom": 67.06,
+        "base_shadow": 144.24,
+        "sky": 176.57,
+        "mirror": 96.12
+      },
+      "diff_box": [
+        0,
+        80,
+        1280,
+        640
+      ],
+      "mae": 2.77814
+    },
+    "old": {
+      "level": {
+        "grey_top_left": 80.66,
+        "grey_bottom": 67.06,
+        "base_shadow": 96.67,
+        "sky": 176.57,
+        "mirror": 96.33
+      },
+      "diff_box": [
+        160,
+        451,
+        1099,
+        230
+      ],
+      "mae": 0.274
+    },
+    "skyOnly": {
+      "level": {
+        "grey_top_left": 80.66,
+        "grey_bottom": 67.06,
+        "base_shadow": 94.67,
+        "sky": 176.57,
+        "mirror": 91.03
+      },
+      "diff_box": [
+        0,
+        55,
+        1280,
+        665
+      ],
+      "mae": 5.92025
+    },
+    "repeat": {
+      "level": {
+        "grey_top_left": 80.66,
+        "grey_bottom": 67.06,
+        "base_shadow": 96.67,
+        "sky": 176.57,
+        "mirror": 95.35
+      },
+      "diff_box": [
+        160,
+        186,
+        1099,
+        495
+      ],
+      "mae": 0.0023
+    },
+    "bias": {
+      "level": {
+        "grey_top_left": 80.66,
+        "grey_bottom": 67.06,
+        "base_shadow": 144.24,
+        "sky": 176.57,
+        "mirror": 96.12
+      },
+      "diff_box": [
+        0,
+        80,
+        1280,
+        640
+      ],
+      "mae": 1.63895
+    },
+    "fill": {
+      "level": {
+        "grey_top_left": 100.09,
+        "grey_bottom": 67.41,
+        "base_shadow": 113.29,
+        "sky": 176.57,
+        "mirror": 96.19
+      },
+      "diff_box": [
+        0,
+        186,
+        1280,
+        534
+      ],
+      "mae": 2.15594
+    },
+    "flood": {
+      "level": {
+        "grey_top_left": 174.45,
+        "grey_bottom": 68.82,
+        "base_shadow": 176.93,
+        "sky": 176.57,
+        "mirror": 99.39
+      },
+      "diff_box": [
+        0,
+        186,
+        1280,
+        534
+      ],
+      "mae": 10.42662
+    }
+  },
+  "motion": {
+    "loop": {
+      "endpoint_mae": 0.00182,
+      "png": {
+        "frames": 192,
+        "median": 0.46726,
+        "peak": 0.54735,
+        "peakPairStart": 69,
+        "wrap": 0.46266
+      },
+      "mp4": {
+        "frames": 192,
+        "median": 0.63367,
+        "peak": 0.75672,
+        "peakPairStart": 68,
+        "wrap": 1.02519
+      }
+    },
+    "pan": {
+      "endpoint_mae": 0.0002,
+      "png": {
+        "frames": 144,
+        "median": 10.00777,
+        "peak": 12.2992,
+        "peakPairStart": 134,
+        "wrap": 11.00219
+      },
+      "mp4": {
+        "frames": 144,
+        "median": 10.30207,
+        "peak": 12.80041,
+        "peakPairStart": 134,
+        "wrap": 11.55352
+      }
+    }
+  },
+  "tilt4_yellow_pixels": 0,
+  "downBefore_yellow_pixels": 1441
+}

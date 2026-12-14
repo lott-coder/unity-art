@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>岬角 · 灯光与天空实验</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0e1924;color:#f7ede2;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1240px;padding:32px clamp(16px,3vw,48px) 50px;margin:auto}
+header,nav,.switch,.bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,.bar{justify-content:space-between}
+h1{font-size:clamp(27px,4vw,43px);letter-spacing:.02em;margin:0}h2{font-size:22px;margin:.6em 0 .2em}p{margin:.4em 0 1em;color:#c3d5df}
+small,footer{color:#9eb6c6;font-size:14px}header small{font-family:monospace;letter-spacing:.08em;color:#efb47f}b{color:#ffbf83}nav{border-top:1px solid #334351;padding:18px 0;gap:6px}
+button{font:inherit;font-size:15px;font-weight:500;padding:7px 14px;border-radius:6px;cursor:pointer;border:1px solid #405364;background:#172634;color:#e3ecf3}
+button:hover{background:#254159}button[aria-pressed=true]{background:#ffc187;border-color:#ffc187;color:#202733;font-weight:650}
+button:focus-visible,input:focus-visible{outline:3px solid #83def4;outline-offset:3px}
+#view{position:relative;overflow:hidden;border-radius:8px;background:#07111b;isolation:isolate;aspect-ratio:16/9;--at:50%}
+#view.square{aspect-ratio:1;max-width:600px;margin:auto}#view img{display:block;width:100%;height:100%;position:absolute;inset:0}
+#a{clip-path:inset(0 calc(100% - var(--at)) 0 0)}
+#line{position:absolute;left:var(--at);top:0;bottom:0;width:2px;background:#fffaef;box-shadow:0 0 4px #0007}
+#line:after{content:'‹  ›';white-space:pre;background:#fff5df;color:#152839;position:absolute;left:1px;top:46%;translate:-50% -50%;border-radius:30px;padding:3px 10px;box-shadow:0 2px 7px #0004;font-size:20px;font-weight:bold}
+.side{position:absolute;top:12px;background:#101d2ccc;padding:3px 10px;color:#fff;border-radius:4px;font-size:14px}#la{left:12px}#lb{right:12px}#drag{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+#view:focus-within{outline:2px solid #80e0ff}.bar{padding:13px 0}.switch{gap:7px}
+section{margin-top:26px;padding-top:13px;border-top:1px solid #394759}
+.videos{display:grid;grid-template-columns:1fr 1fr;gap:18px}figure{margin:0}figcaption{font-size:15px;color:#bad0dc}video{display:block;width:100%;border-radius:7px;margin:10px 0;background:#07111b;aspect-ratio:16/9}
+footer{margin-top:24px}a{color:#ffc187}#note{max-width:68em;margin:.3em 0 1em}#eyebrow{font-size:13px;letter-spacing:.16em;color:#e2a976}
+@media(max-width:760px){.videos{grid-template-columns:1fr}main{padding-top:20px}button{font-size:14px;padding:5px 9px}.switch{gap:5px}#line:after{font-size:15px}header{gap:2px}p{font-size:15px}}
+</style>
+<main>
+<header><h1>岬角 <b>·</b> 灯光与天空</h1><small>UNITY 2021.3 &nbsp; / &nbsp; BUILT-IN &nbsp; / &nbsp; GAMMA</small></header>
+<p>同一机位下，塔身看光向，灰球看暗部，镜面球看天空，石台看接触。选一项，拖动分界线或切换整幅。</p>
+<nav aria-label="对照实验"></nav>
+<div id="view"><img id="b" alt=""><img id="a" alt=""><span class="side" id="la"></span><span class="side" id="lb"></span><div id="line"></div><input id="drag" type="range" min="0" max="100" aria-label="左图占比" value="50"></div>
+<div class="bar">
+<div class="switch"><button id="left"></button><button id="mid">一半对照</button><button id="right"></button></div>
+<small>点 A 或 B 看整幅，拖动分界线比较</small>
+</div>
+<div aria-live="polite"><h2 id="title"></h2><p id="note"></p></div>
+<section><div id="eyebrow">连续画面</div><h2>云在动，地平线留在原处</h2>
+<div class="videos">
+<figure><video src="画面/loop.mp4" poster="画面/fill.png" controls muted loop playsinline preload="auto"></video><figcaption><b>定机位 · 8 秒</b>　两层云和水纹各自移动。看日轮和山脊是否稳定，再看镜面球里的云。</figcaption></figure>
+<figure><video src="画面/pan.mp4" controls muted loop playsinline preload="auto"></video><figcaption><b>环视 · 6 秒</b>　固定天气，隐藏几何，绕一圈找断缝。对照 <a href="画面/tilt0.png">天顶</a>、<a href="画面/tilt1.png">仰视</a>、<a href="画面/tilt2.png">平视</a>、<a href="画面/tilt3.png">俯视</a> 和 <a href="画面/tilt4.png">正下方</a>。</figcaption></figure>
+</div></section>
+<footer>仅供灯光学习。海面是天空着色器的下半球，镜面球仅采样天空。两段均为独立样场的逐帧采样，无声，24 fps。<br>
+<a href="README.md">复现说明</a>　<a href="画面/measure.json">测量结果</a>　<a href="实验/Evening.shader">天空着色器</a></footer>
+</main>
+<script>
+const pairs=[
+['光向','wrong','aligned','向左偏 72°','对齐日轮','太阳在右，哪边该亮？','看灯塔边缘，再看灰球亮边和地上的绳影。只把主光方位从 −49° 转到 +23°，天空和水面保持原样。检查光向时，整幅来回切换比左右各看一半更容易看出变化。'],
+['环境光','dark','aligned','环境光黑色','三色环境光','天空还在，为什么塔身看不清？','本例的环境光单独设定。把天顶、水平、地面三色都设成黑色，天空和镜面球仍然明亮。恢复三色后，灰球上部偏冷、底部偏暖，塔身的红白分段也重新可辨。'],
+['主光','skyOnly','aligned','关闭主光','恢复主光','环境光能托住暗面，谁来交代太阳方向？','比较塔身右沿、柱顶、绳子和石台。关主光时背景日轮、海面亮带与环境色都还在，朝向线索和投影却随主光消失。'],
+['阴影','flat','aligned','无实时投影','软阴影','看脚下，再判断物体离地多高','关掉主光投影后，灰球下的石台和堤上的绳影一起改变。灰球下半部依然较暗，不能单凭球面明暗判断接触。'],
+['偏移','bias','aligned','偏移 1.8','偏移 0.032','两边都有投影，左边为什么像悬空？','只改 Bias。左边台面上有一段明显的亮缝，右边阴影回到球底。数值用来放大本例的问题，实际应同时看自阴影条纹、漏光和接触。'],
+['旧反射','old','aligned','旧方向捕获','当前天空','找镜面球里多出来的一束夕照','在镜面球左上方找亮点和下方的金线。旧图保留了另一方向的日轮。重新捕获后亮点移到边缘，场景中真实的主光、灰球和背景未换设置。'],
+['局部补光','aligned','fill','不加补光','冷色补光','哪里需要多读出一点体积？','在相机左前侧加一盏不投影的冷色点光。灰球左上局部由 80.66 升到 100.09，下部仅由 67.06 变为 67.41。数值是截图 RGB 均值，满量程 255。'],
+['补光过强','flood','fill','强度 4','强度 0.83','灰球变亮了，主光还好认吗？','强补光在左侧形成第二个明显亮面，也抬亮了阴影。回到右图后，保留部分冷色体积，让塔身暖边和日轮继续说明来光方向。'],
+['极点','downBefore','tilt4','修订前','修订后','正下方不该再有金色亮线','朝正下方看，水平分量接近零，方向差也会被错误压小。按俯角减弱深水区的闪光，保留远处沿太阳方位延伸的光带。']
+];
+const el=id=>document.getElementById(id);
+const range=el('drag'), controls=[el('left'),el('mid'),el('right')], stops=[100,50,0];
+function move(v){
+ range.value=v;el('view').style.setProperty('--at',range.value+'%');
+ const min=innerWidth<630?42:20;
+ el('la').hidden=+v<min;el('lb').hidden=100-v<min;
+ controls.forEach((b,i)=>b.setAttribute('aria-pressed',+v===stops[i]));
+}
+function select(idx){
+ const [name,a,b,la,lb,title,note]=pairs[idx];
+ for(const [key,pic,desc] of [['a',a,la],['b',b,lb]]){
+  el(key).src='画面/'+pic+'.png';el(key).alt=name+' · '+desc;
+ }
+ el('la').textContent='A · '+la;el('lb').textContent='B · '+lb;
+ el('left').textContent='A　'+la;el('right').textContent='B　'+lb;
+ el('title').textContent=title;el('note').textContent=note;
+ el('view').classList.toggle('square',a==='downBefore');
+ document.querySelectorAll('nav button').forEach((n,j)=>n.setAttribute('aria-pressed',idx===j));
+ move(50);
+}
+pairs.forEach(([name],idx)=>{const n=document.createElement('button');n.textContent=name;n.onclick=()=>select(idx);document.querySelector('nav').appendChild(n)});
+controls.forEach((b,i)=>b.onclick=()=>move(stops[i]));
+range.oninput=()=>move(range.value);
+select(0);
+</script>
+</html>

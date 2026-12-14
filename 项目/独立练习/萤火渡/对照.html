@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>萤火渡 · 像素角色的三次光影实验</title>
+<style>
+*{box-sizing:border-box}body{background:#101820;color:#fff4d7;font:16px/1.7 "Microsoft YaHei",system-ui,sans-serif;margin:0}main{max-width:1310px;margin:auto;padding:26px clamp(15px,3.2vw,46px)}
+header,nav,.row,.pair{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header,.row{justify-content:space-between}header{margin-bottom:20px}
+h1{font-size:clamp(26px,4vw,40px);margin:0;font-family:STSong,SimSun,serif;letter-spacing:.09em}
+small{color:#e9b87a;font-size:13px;letter-spacing:.06em}
+button,a{color:inherit}button{font:inherit;border:1px solid #364955;background:#1d2935;border-radius:6px;padding:6px 15px;cursor:pointer}
+button:hover{border-color:#ecb065}button[aria-pressed=true]{color:#1d2022;background:#ffd08a;border-color:#ffd08a;font-weight:700}
+nav button{padding:9px 17px}nav{margin-bottom:13px}
+#panel{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:8px;background:#050b10;isolation:isolate}
+#panel img,#panel video{display:block;position:absolute;width:100%;height:100%;inset:0;object-fit:contain}
+#panel input{width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;position:absolute;inset:0;touch-action:pan-y}
+#panel:focus-within{outline:2px solid #ffca71}
+#before{clip-path:inset(0 calc(100% - var(--stop)) 0 0)}
+#line{background:#ffebbd;position:absolute;left:var(--stop);width:2px;height:100%;box-shadow:0 0 4px #0007}
+#line:after{content:'‹　›';position:absolute;top:76%;left:1px;translate:-50% -50%;background:#fff1c9;color:#172b36;padding:1px 9px;font-weight:700;border-radius:18px;box-shadow:0 2px 4px #0006}
+.tag{position:absolute;top:12px;font-size:14px;padding:4px 12px;border-radius:4px;background:#0e1721d6}
+#l{left:12px}#r{right:12px}
+.row{margin:13px 0 16px}.pair button{font-size:14px;padding:5px 12px}
+#control{margin:12px 0}#control button{font-size:15px}h2{font-size:22px;margin:6px 0}p{color:#c3d3dc;margin:4px 0 16px}
+#focus{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:15px}
+figure{margin:0;min-width:0}canvas{width:100%;display:block;border-radius:6px;image-rendering:pixelated}
+figcaption{font-size:14px;color:#e3c28d;margin:6px 0}
+footer{font-size:14px;color:#91aab9;margin:18px 0;padding:16px 0;border-top:1px solid #344552}
+footer a,header a{color:#f6c777}
+[hidden]{display:none!important}
+@media(max-width:740px){button,nav button,#control button,.pair button{padding:5px 10px;font-size:14px}.tag{font-size:11px;padding:2px 7px}main{padding-top:18px}#focus{gap:8px}h2{font-size:18px}p{font-size:15px}header{margin-bottom:12px}.row{margin:9px 0}small{font-size:12px}.pair,nav{gap:6px}}
+</style>
+<main>
+<header><div><small>HD-2D　/　UNITY 灯光习作</small><h1>萤火渡</h1></div><a href="画面/study.mp4">观看三景连播　18 秒 ↗</a></header>
+<nav aria-label="切换场景"></nav>
+<div id="panel"><img id="after" alt="本次选定版本"><img id="before" alt="对照版本"><span class="tag" id="l"></span><span class="tag" id="r">B · 选定版本</span><div id="line"></div><input id="drag" type="range" value="50" aria-label="A 图宽度"><video id="film" preload="auto" hidden muted controls playsinline loop></video></div>
+<div class="row">
+ <div class="pair"><button id="A">只看 A</button><button id="split">拖动对照</button><button id="B">只看 B</button><button id="play">▶ 播放本景</button></div>
+ <small id="tip">拖动图上竖线，或按方向键微调</small>
+</div>
+<div id="control" class="pair" role="group" aria-label="对照项"></div>
+<article aria-live="polite"><h2 id="title"></h2><p id="note"></p></article>
+<div id="focus">
+ <figure><canvas id="ca" width="320" height="160"></canvas><figcaption id="ta"></figcaption></figure>
+ <figure><canvas id="cb" width="320" height="160"></canvas><figcaption>B · 同一位置的选定版本</figcaption></figure>
+</div>
+<footer>同一位 32 × 40 像素的旅人，三处独立样场。对照静帧为 1280 × 720，局部按原图像素放大。下方局部在播放时保留所选静帧。每景 6 秒，24 fps，无声。<br>
+<a href="README.md">复现与边界</a>　<a href="画面/measure.json">原始读数</a>　<a href="画面/Mica.png">像素原件</a></footer>
+</main>
+<script>
+const scenes=[
+['晨林','forest',[
+['raw','直接受光','先看脸，再看帽檐','直接将主光和环境光乘到已经画好明暗的精灵上，背光处的脸变暗。右图给原画保留一部分亮度，再从轮廓和相邻像素推算光照方向。两图里的树、路和曝光相同。',406,255],
+['shafts','关闭光束','树叶的投影和空气中的光束是两件事','关闭沿视线累积的散射，石板上仍留着光斑。恢复后看石阶上方的斜光，它要经过树隙，也要在树干和角色处截止。',600,133],
+['dof','关闭景深','前景虚化，眼睛能否保持清楚？','观察石灯和远处屋檐，再把分界线拖过旅人的眼睛。按深度给清晰区域留出宽度，站在这一带的像素角色保留原有锐度。',605,67],
+['ao','关闭遮蔽','小石缝可以深，白花不宜脏','右图按邻近深度差轻压转角和接触处。重点看前景草根、石块接缝。此处是屏幕空间近似。',235,513],
+['tangent','灯顶碰帽','修订时，把灯从帽顶移开','左图灯座和羽毛挤成同一个轮廓。向左移动近侧石灯后，灯光依旧在台阶前，帽子上方留出了一段暗树干。',336,178],
+['first','首轮构图','让晨光落在去路上','首轮远处一片黄，脚下的路反而暗。重排树冠开口，降低远雾亮度，分开树干、石阶和光束。这一组同时改了多项，只比较整体取舍。',530,202]]],
+['雨镇','rain',[
+['wet','关闭倒影','雨滴还在，哪里看起来更湿？','镜像相机只捕获地面以上的物体。右图把倒影按石板湿度混合，雨水扰动采样位置。对照地上的灯柱、窗框和蓝绿棚布。',173,493],
+['lamp','关闭局部照明','让灯笼照到周围','保留会发亮的像素、雨线和反射，关闭所有局部灯对表面的照明。留意灯下木桶、路面和布棚的颜色。',79,320],
+['bloom','关闭泛光','灯罩和光晕分别看','灯罩本身依旧发亮。右图让高亮向附近扩散，复看灯架和雨棚边缘有没有消失。',168,127],
+['first','首轮构图','两家店怎样看出区别？','首轮的两座铺面太像，窗光与遮雨棚也容易连在一起。拉开进深，给右侧换蓝绿布棚和鱼形招牌，压低窗户亮度。此组包含多项变化。',841,136]]],
+['星环遗迹','ruin',[
+['light','关法术照明','保留金环，只开关落在环境上的光','光球、轨迹、地面法阵和粒子都保留。观察台阶、右柱和旅人的亮边，确认照明跟着法术发生变化。',545,340],
+['caster','移除旅人投影','影子属于谁？','只从法术的阴影相机中移除旅人，地面接触暗斑和其他遮挡不变。注意鞋底向左下方伸出的影子。',291,405],
+['rim','关闭轮廓受光','帽檐、围巾和头发应该分得开','只关轮廓处的附加受光，比较亮边是否支持来光方向，同时保留深色描边。',319,248],
+['unlit','保留原色','剪影清楚了，人物有没有进入场景？','左图使用未叠加场景照明的像素底色。右图保留画好的色阶，再有限地叠加环境光和法术色。两图经过相同后处理。',321,306],
+['shadow','关闭法术投影','光能否穿过柱子？','同时关闭旅人、台阶和石柱对法术光的遮挡。与只移除旅人投影的版本比较，可以区分角色和场景各自的贡献。',798,272]]]
+];
+const $=id=>document.getElementById(id),nav=document.querySelector('nav'),film=$('film'),drag=$('drag');
+let scene=0,token=0;
+function button(text,fn){const b=document.createElement('button');b.textContent=text;b.onclick=fn;return b}
+function active(list,idx){[...list].forEach((q,j)=>q.setAttribute('aria-pressed',idx===j))}
+function glide(v){
+ drag.value=v;$('line').hidden=v==0||v==100;$('panel').style.setProperty('--stop',v+'%');
+ const limit=innerWidth<680?42:20;
+ $('l').hidden=v<limit;$('r').hidden=v>100-limit;
+ active([$('A'),$('split'),$('B'),$('play')],film.hidden?[100,50,0].indexOf(+v):3);
+}
+function still(v){film.pause();film.hidden=true;$('play').textContent='▶ 播放本景';$('tip').textContent='拖动图上竖线，或按方向键微调';glide(v)}
+function pair(k){
+ const id=++token, [name,path,options]=scenes[scene], [opt,label,title,note,x,y]=options[k];
+ $('before').src='画面/'+path+'-'+opt+'.png';$('after').src='画面/'+path+'.png';
+ $('title').textContent=title;$('note').textContent=note;
+ $('ta').textContent=$('l').textContent='A · '+label;active($('control').children,k);
+ for(const [src,c] of [['before','ca'],['after','cb']]){
+  const img=$(src);
+  img.decode().then(()=>{if(id===token)$(c).getContext('2d').drawImage(img,x,y,320,160,0,0,320,160)})
+  .catch(()=>{if(id===token)$('tip').textContent='未能读取图片，请保留画面目录'});
+ }
+ still(50);
+}
+function choose(n){
+ scene=n;const [name,path,options]=scenes[scene];active(nav.children,scene);
+ $('control').replaceChildren(...options.map((item,k)=>button(item[1],()=>pair(k))));
+ film.poster='画面/'+path+'.png';pair(0);still(0);
+}
+$('play').onclick=async()=>{
+ if(!film.hidden){still(50);return}
+ const src='画面/'+scenes[scene][1]+'.mp4';if(film.getAttribute('src')!==src)film.src=src;film.hidden=false;film.currentTime=0;glide(drag.value);
+ $('play').textContent='返回静帧';$('tip').textContent='每景 6 秒 · 下方保留静帧对照';await film.play();
+};
+drag.oninput=()=>glide(+drag.value);
+$('A').onclick=()=>still(100);$('B').onclick=()=>still(0);$('split').onclick=()=>still(50);
+scenes.forEach((s,n)=>nav.appendChild(button('0'+(n+1)+'　'+s[0],()=>choose(n))));choose(0);
+</script></html>
