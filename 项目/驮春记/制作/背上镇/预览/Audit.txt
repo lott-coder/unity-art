@@ -1,0 +1,7 @@
+Slumber / duration 6 / palm (9.30, -17.00, 9.57) / shank (9.30, -17.00, 9.57) / deck (0.00, 0.00, 0.00) / support delta 0 / idle displacement 0
+EndingTravel / duration 18 / palm (9.30, -17.00, 21.57) / shank (9.30, -17.00, 21.57) / deck (0.00, 5.60, 12.00) / support delta 0.0009818077 / idle displacement 0
+SpringIdle / duration 6 / palm (9.30, -22.60, 9.57) / shank (9.30, -22.60, 9.57) / deck (0.00, 0.00, 0.00) / support delta 0 / idle displacement 0
+EndingStay / duration 18 / palm (9.30, -17.00, 9.57) / shank (9.30, -17.00, 9.57) / deck (0.00, 5.60, 0.00) / support delta 0 / idle displacement 0
+Slumber / duration 6 / palm (9.30, -17.00, 9.57) / shank (9.30, -17.00, 9.57) / deck (0.00, 0.00, 0.00) / support delta 0 / idle displacement 0
+SpringIdle / duration 6 / palm (9.30, -22.60, 9.57) / shank (9.30, -22.60, 9.57) / deck (0.00, 0.00, 0.00) / support delta 0 / idle displacement 0
+Route samples 720

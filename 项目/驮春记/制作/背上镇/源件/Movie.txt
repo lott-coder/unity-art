@@ -1,0 +1,48 @@
+ static void Restore(){
+  main=(GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(root+"ManmanTown.prefab"));
+  foreach(var t in main.GetComponentsInChildren<Transform>(true))if(t!=main.transform)tr[AnimationUtility.CalculateTransformPath(t,main.transform)]=t;Studio();
+ }
+ public static void Audit(){Restore();Level(3);var report=new List<string>();
+  foreach(var r in main.GetComponentsInChildren<Renderer>(true))if(!r.sharedMaterial||!r.sharedMaterial.mainTexture||!r.sharedMaterial.shader.isSupported)throw new Exception(r.name);
+  foreach(var c in main.GetComponentsInChildren<MeshFilter>(true))if(!c.sharedMesh)throw new Exception(c.name);
+  var limbs=new[]{"ForeR","HindR","ForeL","HindL"}.Select(n=>get("Caravan/"+n+"Leg/Palm")).ToArray();
+  foreach(string n in new[]{"Slumber","EndingTravel","SpringIdle","EndingStay","Slumber","SpringIdle"}){
+   Vector3[] prev=null;float drift=0,stationary=0;float time=clip(n).length;
+   for(int i=0;i<=time*30;i++){
+    Act(n,i/30f);var p=limbs.Select(t=>t.position).ToArray();
+    if(time==6)stationary=Mathf.Max(stationary,get(deck).position.magnitude);
+    if(prev!=null)for(int j=0;j<4;j++)if(p[j].y< -16.999f&&prev[j].y< -16.999f)drift=Mathf.Max(drift,Mathf.Abs(p[j].z-prev[j].z));
+    prev=p;
+   }
+   report.Add(n+" / duration "+time+" / palm "+limbs[0].position+" / shank "+limbs[0].parent.position+" / deck "+get(deck).position+" / support delta "+drift+" / idle displacement "+stationary);
+  }
+  Act("EndingTravel",13.27f);Act("SpringIdle",1f);Shot("Reset",new Vector3(32,1,46),new Vector3(0,-7,5),46);
+  Shot("Restored",new Vector3(45,0,0),new Vector3(0,-7,0),46);
+  Act("Slumber",0);Level(0);Physics.SyncTransforms();
+  int rays=0;Vector3 q=new Vector3(0,0,-8.43f);
+  foreach(var target in new Vector3[]{new Vector3(0,0,-4),new Vector3(-6.43f,0,-4),new Vector3(0,0,-4),new Vector3(6.43f,0,-3.31f),new Vector3(3.6f,0,-2.9f),new Vector3(0,0,-1.91f),new Vector3(3.33f,0,-1),new Vector3(3.43f,0,2.1f),new Vector3(0,0,7),new Vector3(0,0,16.7f),new Vector3(0,0,7),new Vector3(-6.34f,0,5.53f),new Vector3(-3.63f,0,3.23f),new Vector3(-3.42f,0,-1.11f),new Vector3(0,0,-5.66f)}){
+    for(int j=0;j<48;j++){Vector3 p=Vector3.Lerp(q,target,j/47f);rays++;
+     if(!Physics.Raycast(p+Vector3.up*.3f,Vector3.down,.31f))report.Add("void "+p);
+     var hits=Physics.OverlapCapsule(p+Vector3.up*.4f,p+Vector3.up*1.45f,.34f);if(hits.Length>0)report.Add("obstacle "+p+" "+hits[0].transform.parent.name);
+    }q=target;
+  }
+  report.Add("Route samples "+rays);File.WriteAllLines(review+"Audit.txt",report);
+ }
+ public static void Movie(){
+   Restore();Level(3);int i=0;
+   for(int branch=0;branch<2;branch++)for(int j=branch*240;j<=432;j++){
+    float t=j/24f;Act(branch==0?"EndingTravel":"EndingStay",t);
+    Vector3 p,at;float f;
+    if(t<1.42f){p=new Vector3(1.7f,1.75f+1*t,-3.7f);at=new Vector3(0,1.49f+1.09f*t,0);f=47;}
+    else if(t<3.25f){p=new Vector3(12,-4.65f,32)+new Vector3(.85f,.3f,1.51f)*(t-1.4f);at=new Vector3(5,-7,23);f=32;}
+    else if(t<7.45f){p=new Vector3(39,2+t*.48f,46);at=new Vector3(0,-4.51f+Mathf.Max(0,t-4.2f)*1.21f,3);f=42;}
+    else if(t<10.3f){p=new Vector3(0,21,18);at=new Vector3(0,-3,75);f=59;}
+    else if(branch==0){p=new Vector3(51,5+1.43f*(t-10),43);at=new Vector3(0,-.4f,5+1.48f*(t-10));f=43;}
+    else {p=new Vector3(37-(t-10)*1.98f,7,47);at=new Vector3(0,-.5f,6+(t-10)*.88f);f=41;}
+    Shot("Frames/f"+i++.ToString("D4"),p,at,f,896,504);
+   }
+   Level(0);for(int j=0;j<145;j++){
+     Act("Slumber",j/24f);Shot("Frames/f"+i++.ToString("D4"),new Vector3(43,6,47),new Vector3(0,-3,3),38,896,504);
+   }
+ }
+

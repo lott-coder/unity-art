@@ -1,0 +1,11 @@
+PlayMode-rpmixf_4 · Unity 编辑器异常摘录 · 2026-12-14
+来源为本目录 Editor.log，原文件 SHA-256 为 F3BBA88D56E42E3E28DE24CB79DC9AB2207C8B5D50881D3593D951F955C98CBA。
+同目录 results.xml 显示通过 9 项。此摘录仅记录本轮工具异常，未验证修复。
+下列各行保留原行号和调用位置，省略本机项目路径和中间堆栈。
+
+522  ExecutionEngineException: String conversion error: Illegal byte sequence encounted in the input.
+523  at (wrapper managed-to-native) System.Reflection.RuntimeAssembly.get_code_base(System.Reflection.Assembly,bool)
+528  at System.Reflection.Assembly.GetName () [0x00000] in <35847218cbb9413c85fc8d2bcafa3830>:0
+529  at Unity.Pipeline.RuntimePipelineDriver.ShouldScanForCodeReload (System.Reflection.Assembly assembly) [0x0000f] in Packages\com.unity.pipeline\Runtime\PlayerSupport\RuntimePipelineDriver.cs:204
+530  at Unity.Pipeline.RuntimePipelineDriver.RegisterDiscoveredCodeReloadMethods () [0x0001c] in Packages\com.unity.pipeline\Runtime\PlayerSupport\RuntimePipelineDriver.cs:154
+531  at Unity.Pipeline.RuntimePipelineBootstrap.Bootstrap () [0x00040] in Packages\com.unity.pipeline\Runtime\PlayerSupport\RuntimePipelineBootstrap.cs:47

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="3" result="Passed" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-14 09:20:59Z" end-time="2026-12-14 09:21:50Z" duration="51.1822927">
+  <test-suite type="TestSuite" id="1000" name="驮春记" fullname="驮春记" runstate="Runnable" testcasecount="78" result="Passed" start-time="2026-12-14 09:20:59Z" end-time="2026-12-14 09:21:50Z" duration="51.182293" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1097" name="Tuochunji.Journey.Tests.dll" fullname="D:/やりたい放題/驮春记_clone_2/Library/ScriptAssemblies/Tuochunji.Journey.Tests.dll" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-12-14 09:20:59Z" end-time="2026-12-14 09:21:50Z" duration="51.165010" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="11436" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1098" name="Tuochunji" fullname="Tuochunji" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-12-14 09:20:59Z" end-time="2026-12-14 09:21:50Z" duration="51.164100" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1099" name="Journey" fullname="Tuochunji.Journey" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-12-14 09:20:59Z" end-time="2026-12-14 09:21:50Z" duration="51.163636" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1100" name="Tests" fullname="Tuochunji.Journey.Tests" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-12-14 09:20:59Z" end-time="2026-12-14 09:21:50Z" duration="51.163176" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1084" name="JourneyPlayTests" fullname="Tuochunji.Journey.Tests.JourneyPlayTests" classname="Tuochunji.Journey.Tests.JourneyPlayTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-12-14 09:20:59Z" end-time="2026-12-14 09:21:50Z" duration="51.161508" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1087" name="MainAudioAndUnfinishedErrands" fullname="Tuochunji.Journey.Tests.JourneyPlayTests.MainAudioAndUnfinishedErrands" methodname="MainAudioAndUnfinishedErrands" classname="Tuochunji.Journey.Tests.JourneyPlayTests" runstate="Runnable" seed="1099963082" result="Passed" start-time="2026-12-14 09:20:59Z" end-time="2026-12-14 09:21:04Z" duration="5.066794" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1090" name="OneSaveFromTitleThroughThreeValleysToSpring" fullname="Tuochunji.Journey.Tests.JourneyPlayTests.OneSaveFromTitleThroughThreeValleysToSpring" methodname="OneSaveFromTitleThroughThreeValleysToSpring" classname="Tuochunji.Journey.Tests.JourneyPlayTests" runstate="Runnable" seed="2020911478" result="Passed" start-time="2026-12-14 09:21:04Z" end-time="2026-12-14 09:21:12Z" duration="8.683340" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1092" name="ReunionAndTrials" fullname="Tuochunji.Journey.Tests.JourneyPlayTests.ReunionAndTrials" methodname="ReunionAndTrials" classname="Tuochunji.Journey.Tests.JourneyPlayTests" runstate="Runnable" seed="430697598" result="Passed" start-time="2026-12-14 09:21:12Z" end-time="2026-12-14 09:21:50Z" duration="37.396502" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

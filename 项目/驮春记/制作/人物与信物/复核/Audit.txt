@@ -1,0 +1,47 @@
+Unity 2021.3.53f1 | C:/Users/Administrator/AppData/Local/Temp/TSAtelier_301f7b0269c2/Assets | Intel(R) UHD Graphics 730 | BC7 2048
+Qinghe default Scene 1 -> 697
+Qinghe 135652 tris, root rotation (0.00, 0.00, 0.00) scale (1.00, 1.00, 1.00) renderers Casket, Coat, Collar, Face, Gloves, Hair, HandProp, Offering, Sash, Scarf, SeedCarried, Sprout, TravelWear
+Animator QingheAvatar seed Hand.R=(0.32, 0.74, 0.14) Tea=(0.35, 0.70, 0.19) FinalSeed=(0.34, 0.76, 0.19) Head=(0.00, 1.27, 0.02) SeedCarried=(0.00, 0.00, 0.00)
+  Idle 3.000s loop=True Center: (0.000, 0.885, -0.086), Extents: (0.399, 0.885, 0.343) active=
+  Talk 2.000s loop=True Center: (-0.006, 0.885, 0.062), Extents: (0.411, 0.885, 0.486) active=
+  Walk 1.000s loop=True Center: (-0.006, 0.847, 0.049), Extents: (0.404, 0.847, 0.468) active=
+  Run 0.467s loop=True Center: (-0.002, 0.854, 0.079), Extents: (0.449, 0.854, 0.498) active=
+  TurnL 0.533s loop=False Center: (0.035, 0.885, 0.002), Extents: (0.408, 0.885, 0.406) active=
+  TurnR 0.533s loop=False Center: (-0.012, 0.885, 0.002), Extents: (0.385, 0.885, 0.406) active=
+  PickUp 1.200s loop=False Center: (-0.113, 0.580, 0.093), Extents: (0.481, 0.580, 0.568) active=
+  Plant 1.400s loop=False Center: (-0.113, 0.580, 0.093), Extents: (0.481, 0.580, 0.568) active=Sprout
+  Brush1 0.333s loop=False Center: (-0.046, 0.868, 0.024), Extents: (0.447, 0.868, 0.356) active=
+  Brush2 0.333s loop=False Center: (0.110, 0.868, 0.006), Extents: (0.377, 0.868, 0.364) active=
+  Brush3 0.533s loop=False Center: (0.006, 0.846, 0.065), Extents: (0.601, 0.846, 0.412) active=
+  DropSeed 0.533s loop=False Center: (-0.108, 0.734, -0.023), Extents: (0.476, 0.734, 0.495) active=Sprout
+  Recall 0.400s loop=False Center: (-0.063, 0.862, 0.076), Extents: (0.499, 0.862, 0.473) active=Sprout
+  Dodge 0.300s loop=False Center: (-0.005, 0.807, 0.030), Extents: (0.490, 0.791, 0.495) active=
+  DodgeL 0.300s loop=False Center: (0.089, 0.788, 0.023), Extents: (0.539, 0.773, 0.454) active=
+  DodgeR 0.300s loop=False Center: (-0.085, 0.788, 0.023), Extents: (0.573, 0.773, 0.454) active=
+  Drink 1.200s loop=False Center: (0.037, 0.876, -0.010), Extents: (0.331, 0.876, 0.419) active=HandProp
+  Hit 0.467s loop=False Center: (0.021, 0.819, -0.016), Extents: (0.369, 0.819, 0.441) active=
+  Down 1.167s loop=False Center: (0.009, 0.652, -0.016), Extents: (0.453, 0.646, 0.570) active=
+  Victory 2.000s loop=False Center: (-0.061, 0.880, 0.024), Extents: (0.489, 0.880, 0.444) active=Sprout
+  ReturnSeed 3.200s loop=False Center: (0.019, 0.872, 0.036), Extents: (0.349, 0.872, 0.419) active=Offering
+Lipo default Scene 1 -> 241
+Lipo 103374 tris, root rotation (0.00, 0.00, 0.00) scale (1.00, 1.00, 1.00) renderers Bib, Coat.001, Collar.001, Face.001, Gloves.001, Hair.001, HandProp.001, Sash.001, TravelWear.001
+Animator LipoAvatar seed Hand.R=(0.15, 0.78, 0.30) Head=(0.00, 1.12, 0.06)
+  Idle 3.000s loop=True Center: (0.002, 0.799, 0.129), Extents: (0.326, 0.799, 0.294) active=
+  Talk 2.000s loop=True Center: (-0.042, 0.799, 0.161), Extents: (0.367, 0.799, 0.327) active=
+  UseBowl 2.800s loop=True Center: (0.000, 0.798, 0.141), Extents: (0.325, 0.798, 0.307) active=HandProp.001
+Aling default Scene 1 -> 241
+Aling 118958 tris, root rotation (0.00, 0.00, 0.00) scale (1.00, 1.00, 1.00) renderers Coat.002, Collar.002, Face.002, Gloves.002, Hair.002, HandProp.002, Reel, Sash.002, TravelWear.002
+Animator AlingAvatar seed Hand.R=(0.21, 0.98, 0.30) Head=(0.00, 1.20, 0.02)
+  Idle 3.000s loop=True Center: (0.006, 0.823, 0.057), Extents: (0.336, 0.823, 0.368) active=
+  Talk 2.000s loop=True Center: (0.047, 0.824, 0.105), Extents: (0.354, 0.824, 0.414) active=
+  UseKite 2.800s loop=True Center: (0.203, 0.861, 0.052), Extents: (0.536, 0.861, 0.410) active=HandProp.002
+Shuo default Scene 1 -> 241
+Shuo 119738 tris, root rotation (0.00, 0.00, 0.00) scale (1.00, 1.00, 1.00) renderers Chart, Coat.003, Collar.003, Face.003, Gloves.003, Hair.003, HandProp.003, Sash.003, TravelWear.003
+Animator ShuoAvatar seed Hand.R=(0.15, 1.41, 0.25) Head=(0.00, 1.37, 0.02)
+  Idle 3.000s loop=True Center: (-0.025, 0.987, 0.016), Extents: (0.406, 0.987, 0.349) active=
+  Talk 2.000s loop=True Center: (0.045, 0.989, 0.132), Extents: (0.419, 0.989, 0.461) active=
+  UseAstrolabe 2.800s loop=True Center: (0.000, 0.990, 0.133), Extents: (0.356, 0.990, 0.411) active=HandProp.003
+ChippedBowl 5446 tris, root rotation (0.00, 0.00, 0.00) scale (1.00, 1.00, 1.00) renderers Keepsake
+SwallowKite 2468 tris, root rotation (0.00, 0.00, 0.00) scale (1.00, 1.00, 1.00) renderers Keepsake
+BrassAstrolabe 12504 tris, root rotation (0.00, 0.00, 0.00) scale (1.00, 1.00, 1.00) renderers Keepsake
+FINISHED

@@ -1,0 +1,66 @@
+#if UNITY_EDITOR
+using System;
+using System.IO;
+using System.Reflection;
+using System.Collections;
+using System.Collections.Generic;
+using NUnit.Framework;
+using UnityEngine;
+using UnityEngine.TestTools;
+using UnityEditor.SceneManagement;
+using UnityEngine.SceneManagement;
+using Tuochunji.Journey;
+using Object=UnityEngine.Object;
+public class ApricotReadback4692 {
+ const BindingFlags flags=BindingFlags.Instance|BindingFlags.NonPublic|BindingFlags.Public;
+ JourneyDirector j;
+ Type t=typeof(JourneyDirector);
+ string folder;
+ FieldInfo temp=>t.GetField("TestDirectory",BindingFlags.Static|BindingFlags.NonPublic);
+ List<string> history=new List<string>();
+ object Do(string m,params object[] a)=>t.GetMethod(m,flags).Invoke(j,a);
+ int Read(string n)=>(int)t.GetProperty(n,flags).GetValue(j);
+ string path=>Environment.GetEnvironmentVariable("APRICOT_FOCUS");
+ void Shot(string n){
+  var info=n+" section="+Read("Section")+" row="+Read("Focus");
+  history.Add(info);
+  var cam=Camera.main;var old=cam.targetTexture;var prev=RenderTexture.active;
+  var dst=RenderTexture.GetTemporary(1600,900,24);
+  cam.targetTexture=dst;Do("Render");Canvas.ForceUpdateCanvases();cam.Render();
+  RenderTexture.active=dst;var tx=new Texture2D(1600,900,TextureFormat.RGB24,false);
+  tx.ReadPixels(new Rect(0,0,1600,900),0,0);tx.Apply();File.WriteAllBytes(path+"/"+n+".jpg",tx.EncodeToJPG(94));Object.DestroyImmediate(tx);
+  cam.targetTexture=old;RenderTexture.active=prev;RenderTexture.ReleaseTemporary(dst);
+ }
+ [UnityTest]
+ public IEnumerator InspectThreadAndBookmark(){
+  folder=Path.Combine(Application.temporaryCachePath,"ApricotCheck"+Guid.NewGuid().ToString("N"));
+  temp.SetValue(null,folder);
+  yield return EditorSceneManager.LoadSceneAsyncInPlayMode("Assets/Scenes/Journey.unity",new LoadSceneParameters(LoadSceneMode.Single));
+  yield return null;j=Object.FindObjectOfType<JourneyDirector>();Assert.NotNull(j);Do("Select",1);Do("Choose");Do("Back");
+  yield return null;yield return null;
+  Do("Book",false,Type.Missing);Do("Switch",2);Do("Select",5);
+  yield return new WaitForSecondsRealtime(.25f);
+  Shot("FirstStar");Assert.AreEqual(5,Read("Focus"));
+  Do("Switch",1);Do("Select",1);
+  yield return new WaitForSecondsRealtime(.25f);Shot("Letter");
+  Do("Switch",2);yield return new WaitForSecondsRealtime(.25f);
+  Shot("TurnBack");Assert.AreEqual(5,Read("Focus"));
+  Do("Back");yield return null;Do("Book",false,Type.Missing);
+  yield return new WaitForSecondsRealtime(.25f);Shot("TabReopen");
+  Do("Switch",2);yield return new WaitForSecondsRealtime(.25f);Shot("Bookmark");Assert.AreEqual(5,Read("Focus"));
+  Do("Back");Do("Book",false,2);yield return new WaitForSecondsRealtime(.25f);Shot("TreeReopen");
+  Do("Back");Do("Book",true,Type.Missing);Do("Select",2);
+  yield return new WaitForSecondsRealtime(.25f);Shot("BeforeMap");Do("Back");Do("Book",true,Type.Missing);
+  yield return new WaitForSecondsRealtime(.25f);Shot("AfterMap");
+  File.WriteAllLines(path+"/Focus.txt",history);
+ }
+ [UnityTearDown] public IEnumerator End(){
+  temp.SetValue(null,null);if(j)Object.Destroy(j.gameObject);yield return null;
+  if(folder!=null&&Path.GetFileName(folder).StartsWith("ApricotCheck")&&Directory.Exists(folder)){
+   foreach(var f in Directory.GetFiles(folder))File.Delete(f);
+   if(Directory.GetFileSystemEntries(folder).Length==0)Directory.Delete(folder);
+  }
+ }
+}
+#endif
+

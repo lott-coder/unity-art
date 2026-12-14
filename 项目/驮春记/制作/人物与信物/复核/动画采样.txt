@@ -1,0 +1,156 @@
+D:/やりたい放題/驮春记_clone_1/Assets 2021.3.53f1 Intel(R) UHD Graphics 730
+Qinghe renderers=13
+Idle | 3.000 | True | hand (0.320, 0.738, 0.140) | visible SeedCarried
+Talk | 2.000 | True | hand (0.194, 0.970, 0.232) | visible SeedCarried
+Walk | 1.000 | True | hand (0.300, 0.828, 0.349) | visible SeedCarried
+Run | 0.467 | True | hand (0.300, 1.180, 0.484) | visible SeedCarried
+TurnL | 0.533 | False | hand (0.320, 0.738, -0.070) | visible SeedCarried
+TurnR | 0.533 | False | hand (0.295, 0.817, 0.278) | visible SeedCarried
+PickUp | 1.200 | False | hand (0.107, 0.214, 0.397) | visible SeedCarried
+Plant | 1.400 | False | hand (0.107, 0.214, 0.397) | visible SeedCarried/Sprout
+Brush1 | 0.333 | False | hand (-0.393, 1.130, 0.218) | visible SeedCarried
+Brush2 | 0.333 | False | hand (0.392, 0.939, -0.070) | visible SeedCarried
+Brush3 | 0.533 | False | hand (0.523, 1.010, 0.278) | visible SeedCarried
+DropSeed | 0.533 | False | hand (0.123, 0.438, 0.326) | visible SeedCarried/Sprout
+Recall | 0.400 | False | hand (0.140, 1.195, 0.423) | visible SeedCarried/Sprout
+Dodge | 0.300 | False | hand (0.415, 0.868, 0.364) | visible SeedCarried
+DodgeL | 0.300 | False | hand (0.495, 0.894, -0.074) | visible SeedCarried
+DodgeR | 0.300 | False | hand (0.260, 0.824, -0.172) | visible SeedCarried
+Drink | 1.200 | False | hand (0.010, 1.287, 0.177) | visible HandProp/SeedCarried
+Hit | 0.467 | False | hand (0.220, 0.861, 0.291) | visible SeedCarried
+Down | 1.167 | False | hand (0.418, 0.093, 0.562) | visible SeedCarried
+Victory | 2.000 | False | hand (0.280, 1.560, 0.320) | visible SeedCarried/Sprout
+ReturnSeed | 3.200 | False | hand (0.184, 0.970, 0.295) | visible Offering
+DodgeL->Recall root (0.00, 0.00, 0.00) seed False
+Drink->Hit bowl=False
+Offer end False / False
+Walk 0 R (0.1020, 0.0900, 0.3300) min 0.0000 hip 0.6742
+Walk 1 R (0.1020, 0.0900, 0.2860) min 0.0000 hip 0.6728
+Walk 2 R (0.1020, 0.0900, 0.2420) min 0.0000 hip 0.6703
+Walk 3 R (0.1020, 0.0900, 0.1980) min 0.0000 hip 0.6693
+Walk 4 R (0.1020, 0.0900, 0.1540) min 0.0000 hip 0.6760
+Walk 5 R (0.1020, 0.0900, 0.1100) min 0.0000 hip 0.6898
+Walk 6 R (0.1020, 0.0900, 0.0660) min 0.0000 hip 0.7065
+Walk 7 R (0.1020, 0.0900, 0.0220) min 0.0000 hip 0.7220
+Walk 8 R (0.1020, 0.0900, -0.0220) min 0.0000 hip 0.7320
+Walk 9 R (0.1020, 0.0900, -0.0660) min 0.0000 hip 0.7331
+Walk 10 R (0.1020, 0.0900, -0.1100) min 0.0000 hip 0.7290
+Walk 11 R (0.1020, 0.0900, -0.1540) min 0.0000 hip 0.7244
+Walk 12 R (0.1020, 0.0900, -0.1980) min 0.0000 hip 0.7220
+Walk 13 R (0.1020, 0.0900, -0.2420) min 0.0000 hip 0.7063
+Walk 14 R (0.1020, 0.0900, -0.2860) min 0.0000 hip 0.6849
+Walk 15 R (0.1020, 0.0900, -0.3300) min 0.0000 hip 0.6742
+Walk 16 R (0.1020, 0.1106, -0.3436) min 0.0000 hip 0.6728
+Walk 17 R (0.1020, 0.1357, -0.3652) min 0.0000 hip 0.6703
+Walk 18 R (0.1020, 0.1590, -0.3661) min 0.0000 hip 0.6693
+Walk 19 R (0.1020, 0.1779, -0.3326) min 0.0000 hip 0.6760
+Walk 20 R (0.1020, 0.1906, -0.2707) min 0.0000 hip 0.6898
+Walk 21 R (0.1020, 0.1966, -0.1879) min 0.0000 hip 0.7065
+Walk 22 R (0.1020, 0.1957, -0.0916) min 0.0000 hip 0.7220
+Walk 23 R (0.1020, 0.1886, 0.0106) min 0.0000 hip 0.7320
+Walk 24 R (0.1020, 0.1765, 0.1113) min 0.0000 hip 0.7331
+Walk 25 R (0.1020, 0.1610, 0.2030) min 0.0000 hip 0.7290
+Walk 26 R (0.1020, 0.1436, 0.2784) min 0.0000 hip 0.7244
+Walk 27 R (0.1020, 0.1263, 0.3298) min 0.0000 hip 0.7220
+Walk 28 R (0.1021, 0.1164, 0.3466) min 0.0000 hip 0.7063
+Walk 29 R (0.1020, 0.0978, 0.3404) min 0.0000 hip 0.6849
+Walk 30 R (0.1020, 0.0900, 0.3300) min 0.0000 hip 0.6742
+Run 0 R (0.1020, 0.0900, 0.3100) min 0.0000 hip 0.6941
+Run 1 R (0.1020, 0.0900, 0.1033) min 0.0000 hip 0.6669
+Run 2 R (0.1020, 0.0900, -0.1033) min 0.0000 hip 0.6578
+Run 3 R (0.1020, 0.0900, -0.3100) min 0.0000 hip 0.6798
+Run 4 R (0.1020, 0.1926, -0.3928) min 0.0683 hip 0.7121
+Run 5 R (0.1020, 0.3077, -0.4593) min 0.0959 hip 0.7746
+Run 6 R (0.1020, 0.3985, -0.4110) min 0.0582 hip 0.7417
+Run 7 R (0.1020, 0.4499, -0.3027) min 0.0000 hip 0.6941
+Run 8 R (0.1020, 0.4573, -0.1564) min 0.0000 hip 0.6669
+Run 9 R (0.1020, 0.4242, 0.0057) min 0.0000 hip 0.6578
+Run 10 R (0.1020, 0.3607, 0.1617) min 0.0000 hip 0.6798
+Run 11 R (0.1020, 0.2808, 0.2895) min 0.0683 hip 0.7121
+Run 12 R (0.1020, 0.1997, 0.3669) min 0.0959 hip 0.7746
+Run 13 R (0.1024, 0.1545, 0.3515) min 0.0582 hip 0.7417
+Run 14 R (0.1020, 0.0900, 0.3100) min 0.0000 hip 0.6941
+Down 0 R (0.1150, 0.0900, 0.0320) min 0.0000 hip 0.7470
+Down 1 R (0.1150, 0.0958, 0.0139) min 0.0003 hip 0.7312
+Down 2 R (0.1150, 0.1097, -0.0304) min 0.0010 hip 0.6925
+Down 3 R (0.1150, 0.1263, -0.0866) min 0.0020 hip 0.6435
+Down 4 R (0.1150, 0.1409, -0.1397) min 0.0028 hip 0.5971
+Down 5 R (0.1150, 0.1499, -0.1753) min 0.0034 hip 0.5660
+Down 6 R (0.1150, 0.1519, -0.1834) min 0.0035 hip 0.5590
+Down 7 R (0.1150, 0.1548, -0.1956) min 0.0037 hip 0.5483
+Down 8 R (0.1150, 0.1601, -0.2182) min 0.0041 hip 0.5286
+Down 9 R (0.1150, 0.1665, -0.2477) min 0.0045 hip 0.5028
+Down 10 R (0.1150, 0.1731, -0.2807) min 0.0050 hip 0.4740
+Down 11 R (0.1150, 0.1792, -0.3135) min 0.0055 hip 0.4453
+Down 12 R (0.1150, 0.1840, -0.3428) min 0.0059 hip 0.4198
+Down 13 R (0.1150, 0.1874, -0.3650) min 0.0061 hip 0.4004
+Down 14 R (0.1150, 0.1890, -0.3766) min 0.0063 hip 0.3903
+Down 15 R (0.1150, 0.1893, -0.3789) min 0.0063 hip 0.3886
+Down 16 R (0.1150, 0.1903, -0.3860) min 0.0064 hip 0.3838
+Down 17 R (0.1150, 0.1918, -0.3982) min 0.0066 hip 0.3756
+Down 18 R (0.1150, 0.1938, -0.4146) min 0.0067 hip 0.3646
+Down 19 R (0.1150, 0.1960, -0.4343) min 0.0064 hip 0.3513
+Down 20 R (0.1150, 0.1981, -0.4563) min 0.0061 hip 0.3366
+Down 21 R (0.1150, 0.2000, -0.4795) min 0.0058 hip 0.3209
+Down 22 R (0.1150, 0.2016, -0.5031) min 0.0054 hip 0.3050
+Down 23 R (0.1150, 0.2028, -0.5260) min 0.0051 hip 0.2894
+Down 24 R (0.1150, 0.2036, -0.5474) min 0.0047 hip 0.2749
+Down 25 R (0.1150, 0.2041, -0.5662) min 0.0044 hip 0.2620
+Down 26 R (0.1150, 0.2043, -0.5814) min 0.0042 hip 0.2515
+Down 27 R (0.1150, 0.2044, -0.5922) min 0.0040 hip 0.2439
+Down 28 R (0.1150, 0.2044, -0.5976) min -0.0028 hip 0.2399
+Down 29 R (0.1150, 0.2044, -0.5980) min 0.0006 hip 0.2388
+Down 30 R (0.1150, 0.2044, -0.5980) min 0.0039 hip 0.2378
+Down 31 R (0.1150, 0.2044, -0.5980) min 0.0039 hip 0.2377
+Down 32 R (0.1150, 0.2044, -0.5980) min 0.0039 hip 0.2381
+Down 33 R (0.1150, 0.2044, -0.5980) min 0.0011 hip 0.2387
+Down 34 R (0.1150, 0.2044, -0.5980) min -0.0019 hip 0.2393
+Down 35 R (0.1150, 0.2044, -0.5980) min -0.0032 hip 0.2395
+VIDEO 0 Qinghe Idle
+VIDEO 90 Qinghe Walk
+VIDEO 120 Qinghe Run
+VIDEO 134 Qinghe Run
+VIDEO 148 Qinghe Run
+VIDEO 162 Qinghe TurnL
+VIDEO 178 Qinghe TurnR
+VIDEO 194 Qinghe Brush1
+VIDEO 204 Qinghe Brush2
+VIDEO 214 Qinghe Brush3
+VIDEO 230 Qinghe DodgeL
+VIDEO 239 Qinghe Recall
+VIDEO 251 Qinghe DropSeed
+VIDEO 267 Qinghe DodgeR
+VIDEO 276 Qinghe Recall
+VIDEO 288 Qinghe Drink
+VIDEO 324 Qinghe Hit
+VIDEO 338 Qinghe PickUp
+VIDEO 374 Qinghe Plant
+VIDEO 416 Qinghe Talk
+VIDEO 476 Qinghe Victory
+VIDEO 536 Qinghe ReturnSeed
+VIDEO 632 Qinghe Down
+Aling renderers=9
+Idle | 3.000 | True | hand (0.208, 0.975, 0.303) | visible 
+Talk | 2.000 | True | hand (0.284, 1.155, 0.379) | visible 
+UseKite | 2.800 | True | hand (0.379, 1.421, 0.218) | visible HandProp.002
+VIDEO 667 Aling Idle
+VIDEO 757 Aling Talk
+VIDEO 817 Aling UseKite
+Lipo renderers=9
+Idle | 3.000 | True | hand (0.151, 0.782, 0.302) | visible 
+Talk | 2.000 | True | hand (0.132, 0.901, 0.260) | visible 
+UseBowl | 2.800 | True | hand (0.027, 0.898, 0.284) | visible HandProp.001
+VIDEO 901 Lipo Idle
+VIDEO 991 Lipo Talk
+VIDEO 1051 Lipo UseBowl
+Shuo renderers=9
+Idle | 3.000 | True | hand (0.151, 1.405, 0.249) | visible 
+Talk | 2.000 | True | hand (0.324, 1.362, 0.432) | visible 
+UseAstrolabe | 2.800 | True | hand (0.162, 1.254, 0.389) | visible HandProp.003
+VIDEO 1135 Shuo Idle
+VIDEO 1225 Shuo Talk
+VIDEO 1285 Shuo UseAstrolabe
+ChippedBowl renderers=1
+SwallowKite renderers=1
+BrassAstrolabe renderers=1
+FINISHED 1369

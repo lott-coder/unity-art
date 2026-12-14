@@ -1,0 +1,78 @@
+#if UNITY_EDITOR
+using System;
+using System.IO;
+using System.Collections;
+using System.Reflection;
+using System.Collections.Generic;
+using NUnit.Framework;
+using UnityEngine;
+using UnityEngine.TestTools;
+using UnityEditor.SceneManagement;
+using UnityEngine.SceneManagement;
+using Tuochunji.Journey;
+using Object=UnityEngine.Object;
+public class ApricotCapture4692{
+ JourneyDirector j;Camera cam;string folder;
+ string dest=>Environment.GetEnvironmentVariable("APRICOT_FOCUS");
+ const BindingFlags flags=BindingFlags.Instance|BindingFlags.NonPublic|BindingFlags.Public;
+ Type t=typeof(JourneyDirector);
+ FieldInfo temp=>t.GetField("TestDirectory",BindingFlags.Static|BindingFlags.NonPublic);
+ object Do(string m,params object[] arg)=>t.GetMethod(m,flags).Invoke(j,arg);
+ RenderTexture rt;Texture2D tex;int fps;
+ List<string> list=new List<string>();
+ [UnityTest]
+ public IEnumerator Capture(){
+  folder=Path.Combine(Application.temporaryCachePath,"ApricotReview"+Guid.NewGuid().ToString("N"));
+  temp.SetValue(null,folder);fps=Time.captureFramerate;Time.captureFramerate=30;
+  yield return EditorSceneManager.LoadSceneAsyncInPlayMode("Assets/Scenes/Journey.unity",new LoadSceneParameters(LoadSceneMode.Single));
+  yield return null; j=Object.FindObjectOfType<JourneyDirector>();cam=Camera.main;
+  rt=RenderTexture.GetTemporary(1280,720,24);tex=new Texture2D(1280,720,TextureFormat.RGB24,false);
+  cam.targetTexture=rt;yield return null;
+  for(int k=0;k<585;k++){
+   switch(k){
+    case 66:Do("Select",2);break;
+    case 105:Do("Select",3);break;
+    case 138:Do("Select",2);break;
+    case 180:Do("Choose");break;
+    case 193:Do("Select",1);break;
+    case 204:Do("Select",2);break;
+    case 213:Do("Select",3);break;
+    case 225:Do("Choose");break;
+    case 259:case 285:Do("Back");break;
+    case 304:Do("Select",1);break;
+    case 315:Do("Choose");break;
+    case 373:Do("Back");break;
+    case 411:Do("Book",false,0);break;
+    case 436:Do("Select",1);break;
+    case 454:Do("Select",2);break;
+    case 475:Do("Switch",1);break;
+    case 498:Do("Switch",2);break;
+    case 511:Do("Select",1);break;
+    case 521:Do("Select",2);break;
+    case 531:Do("Select",5);break;
+    case 549:Do("Switch",1);break;
+    case 557:Do("Switch",2);break;
+    case 577:Do("Back");break;
+   }
+   yield return null;
+   Do("Render");Canvas.ForceUpdateCanvases();var prev=RenderTexture.active;cam.Render();RenderTexture.active=rt;
+   tex.ReadPixels(new Rect(0,0,1280,720),0,0);tex.Apply();RenderTexture.active=prev;
+   File.WriteAllBytes(dest+"/"+k.ToString("D4")+".jpg",tex.EncodeToJPG(91));
+   var state=t.GetProperty("Current",flags).GetValue(j);
+   var focus=t.GetProperty("Focus",flags).GetValue(j);
+   var views=j.GetComponentsInChildren<Animator>(false);
+   string v=""; foreach(var a in views)if(a.GetComponent<CanvasGroup>())v+=" "+a.name+"@"+a.GetCurrentAnimatorStateInfo(0).normalizedTime.ToString("0.000");
+   list.Add(k+" "+state+" "+focus+v);
+  }
+  File.WriteAllLines(dest+"/Visible.txt",list);
+ }
+ [UnityTearDown] public IEnumerator End(){
+  Time.captureFramerate=fps;temp.SetValue(null,null);
+  if(cam)cam.targetTexture=null;if(tex)Object.Destroy(tex);if(rt)RenderTexture.ReleaseTemporary(rt);if(j)Object.Destroy(j.gameObject);yield return null;
+  if(folder!=null&&Path.GetFileName(folder).StartsWith("ApricotReview")&&Directory.Exists(folder)){
+   foreach(var f in Directory.GetFiles(folder))File.Delete(f);
+   if(Directory.GetFileSystemEntries(folder).Length==0)Directory.Delete(folder);
+  }
+ }
+}
+#endif

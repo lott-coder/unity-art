@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-14 06:31:45Z" end-time="2026-12-14 06:31:46Z" duration="1.4267804">
+  <test-suite type="TestSuite" id="1000" name="3DTest" fullname="3DTest" runstate="Runnable" testcasecount="44" result="Passed" start-time="2026-12-14 06:31:45Z" end-time="2026-12-14 06:31:46Z" duration="1.426780" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1003" name="SpringTown.Proof.dll" fullname="D:/やりたい放題/驮春记_clone_1/Library/ScriptAssemblies/SpringTown.Proof.dll" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-14 06:31:45Z" end-time="2026-12-14 06:31:46Z" duration="1.420475" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="29256" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="SpringTownTest" fullname="SpringTownTest" classname="SpringTownTest" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-14 06:31:45Z" end-time="2026-12-14 06:31:46Z" duration="1.419184" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1002" name="LoadTravelStayAndReturn" fullname="SpringTownTest.LoadTravelStayAndReturn" methodname="LoadTravelStayAndReturn" classname="SpringTownTest" runstate="Runnable" seed="1519599888" result="Passed" start-time="2026-12-14 06:31:45Z" end-time="2026-12-14 06:31:46Z" duration="1.408882" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+          <output><![CDATA[SpringTown PlayMode OK. 90 renderers, 65 box colliders
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

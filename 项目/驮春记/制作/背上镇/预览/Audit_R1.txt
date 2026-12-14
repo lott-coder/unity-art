@@ -1,0 +1,47 @@
+Slumber / duration 6 / palm (9.30, -17.00, 9.57) / shank (9.30, -17.00, 9.57) / deck (0.00, 0.00, 0.00) / support delta 0 / idle displacement 0
+EndingTravel / duration 18 / palm (9.30, -17.00, 21.57) / shank (9.30, -17.00, 21.57) / deck (0.00, 5.60, 12.00) / support delta 0.02141857 / idle displacement 0
+SpringIdle / duration 6 / palm (9.30, -22.60, 9.57) / shank (9.30, -22.60, 9.57) / deck (0.00, 0.00, 0.00) / support delta 0 / idle displacement 0
+EndingStay / duration 18 / palm (9.30, -17.00, 9.57) / shank (9.30, -17.00, 9.57) / deck (0.00, 5.60, 0.00) / support delta 0 / idle displacement 0
+Slumber / duration 6 / palm (9.30, -17.00, 9.57) / shank (9.30, -17.00, 9.57) / deck (0.00, 0.00, 0.00) / support delta 0 / idle displacement 0
+SpringIdle / duration 6 / palm (9.30, -22.60, 9.57) / shank (9.30, -22.60, 9.57) / deck (0.00, 0.00, 0.00) / support delta 0 / idle displacement 0
+obstacle (0.00, 0.00, -8.43) Deck
+obstacle (0.00, 0.00, -8.34) Deck
+obstacle (0.00, 0.00, -8.24) Deck
+obstacle (0.00, 0.00, -8.15) Deck
+obstacle (0.00, 0.00, -8.05) Deck
+obstacle (0.00, 0.00, -7.96) Deck
+obstacle (0.00, 0.00, -7.86) Deck
+obstacle (0.00, 0.00, -7.77) Deck
+obstacle (0.00, 0.00, -7.68) Deck
+obstacle (0.00, 0.00, -7.58) Deck
+obstacle (0.00, 0.00, -7.49) Deck
+obstacle (0.00, 0.00, -7.39) Deck
+obstacle (0.00, 0.00, -7.30) Deck
+obstacle (0.00, 0.00, -7.20) Deck
+obstacle (0.00, 0.00, -7.11) Deck
+obstacle (0.00, 0.00, -7.02) Deck
+obstacle (0.00, 0.00, -6.92) Deck
+obstacle (0.00, 0.00, -6.83) Deck
+obstacle (0.00, 0.00, -6.73) Deck
+obstacle (3.33, 0.00, -0.87) Deck
+obstacle (3.34, 0.00, -0.80) Deck
+obstacle (3.34, 0.00, -0.74) Deck
+obstacle (3.34, 0.00, -0.67) Deck
+obstacle (3.34, 0.00, -0.60) Deck
+obstacle (3.34, 0.00, -0.54) Deck
+obstacle (3.35, 0.00, -0.47) Deck
+obstacle (3.35, 0.00, -0.41) Deck
+obstacle (3.35, 0.00, -0.34) Deck
+obstacle (3.35, 0.00, -0.27) Deck
+obstacle (3.36, 0.00, -0.21) Deck
+obstacle (3.36, 0.00, -0.14) Deck
+obstacle (-3.47, 0.00, -0.09) Deck
+obstacle (-3.46, 0.00, -0.19) Deck
+obstacle (-3.46, 0.00, -0.28) Deck
+obstacle (-3.46, 0.00, -0.37) Deck
+obstacle (-3.45, 0.00, -0.46) Deck
+obstacle (-3.45, 0.00, -0.56) Deck
+obstacle (-3.44, 0.00, -0.65) Deck
+obstacle (-3.44, 0.00, -0.74) Deck
+obstacle (-3.43, 0.00, -0.83) Deck
+Route samples 720

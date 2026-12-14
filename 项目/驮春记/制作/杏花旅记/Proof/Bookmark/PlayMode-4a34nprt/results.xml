@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-14 09:02:33Z" end-time="2026-12-14 09:02:40Z" duration="6.9801459">
+  <test-suite type="TestSuite" id="1000" name="3DTest" fullname="3DTest" runstate="Runnable" testcasecount="62" result="Passed" start-time="2026-12-14 09:02:33Z" end-time="2026-12-14 09:02:40Z" duration="6.980146" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1003" name="ApricotQA4692.dll" fullname="D:/やりたい放題/驮春记_clone_1/Library/ScriptAssemblies/ApricotQA4692.dll" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-14 09:02:33Z" end-time="2026-12-14 09:02:40Z" duration="6.974183" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="35856" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="ApricotReadback4692" fullname="ApricotReadback4692" classname="ApricotReadback4692" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-14 09:02:33Z" end-time="2026-12-14 09:02:40Z" duration="6.972709" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1002" name="InspectThreadAndBookmark" fullname="ApricotReadback4692.InspectThreadAndBookmark" methodname="InspectThreadAndBookmark" classname="ApricotReadback4692" runstate="Runnable" seed="1683276068" result="Passed" start-time="2026-12-14 09:02:33Z" end-time="2026-12-14 09:02:40Z" duration="6.961058" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

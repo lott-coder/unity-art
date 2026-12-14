@@ -1,0 +1,60 @@
+D:/やりたい放題/驮春记_clone_0/Assets | 2021.3.53f1 | Intel(R) UHD Graphics 730
+Xingxibu | meshes 94 | slots 94 | triangles incl. inactive 1067535 | walk surfaces Main0,Main1,Return0,MillWalk,Deck,Deck
+Main midpoint (0.00, 0.00, 11.50) closed=False open=True
+Side midpoint (4.50, 0.90, 58.00) closed=False open=True
+Hike samples=1152 holes=0 maxUp=0.022 maxDown=0.013 deltaPlan=0.016
+Back samples=1152 holes=0 maxUp=0.013 maxDown=0.022 deltaPlan=0.016
+Loop samples=377 holes=0 maxUp=0.014 maxDown=0.586 deltaPlan=0.015
+Field1 samples=2112 holes=0 maxUp=0.016 maxDown=0.015 deltaPlan=0.016
+Field2 samples=2112 holes=0 maxUp=0.015 maxDown=0.015 deltaPlan=0.015
+Field3 samples=2112 holes=0 maxUp=0.016 maxDown=0.013 deltaPlan=0.016
+loop Watermill_Splash 1.80s maxMotion=0.098m 0.0deg seam=0.0000
+loop Watermill_Stream 23.00s maxMotion=0.000m 180.0deg seam=0.0000
+loop SpringFont_Pulse 3.00s maxMotion=0.091m 0.0deg seam=0.0000
+loop Xingxibu_Wind0 16.00s maxMotion=3.400m 0.0deg seam=0.0000
+loop Xingxibu_Wind1 19.00s maxMotion=3.640m 0.0deg seam=0.0000
+loop Xingxibu_Wind2 22.00s maxMotion=3.880m 0.0deg seam=0.0000
+loop Xingxibu_Wind3 25.00s maxMotion=4.120m 0.0deg seam=0.0000
+loop Xingxibu_Wind4 28.00s maxMotion=4.360m 0.0deg seam=0.0000
+Fengzhengya | meshes 96 | slots 96 | triangles incl. inactive 1221930 | walk surfaces Main0,Return0,Deck
+Side midpoint (-10.50, 5.00, 58.00) closed=False open=True
+Hike samples=1152 holes=0 maxUp=0.049 maxDown=0.002 deltaPlan=0.017
+Back samples=1152 holes=0 maxUp=0.005 maxDown=0.049 deltaPlan=0.017
+Loop samples=385 holes=0 maxUp=0.043 maxDown=0.594 deltaPlan=0.013
+Field1 samples=2112 holes=0 maxUp=0.014 maxDown=0.011 deltaPlan=0.014
+Field2 samples=2112 holes=0 maxUp=0.014 maxDown=0.015 deltaPlan=0.015
+Field3 samples=2112 holes=0 maxUp=0.015 maxDown=0.014 deltaPlan=0.015
+loop Fengzhengya_Kite0 3.21s maxMotion=0.000m 9.0deg seam=0.0000
+loop Fengzhengya_Kite1 3.42s maxMotion=0.000m 10.1deg seam=0.0000
+loop Fengzhengya_Kite2 3.63s maxMotion=0.000m 11.2deg seam=0.0000
+loop Fengzhengya_Kite3 3.84s maxMotion=0.000m 12.3deg seam=0.0000
+loop Fengzhengya_Kite4 4.05s maxMotion=0.000m 13.4deg seam=0.0000
+loop Fengzhengya_Kite5 4.26s maxMotion=0.000m 14.5deg seam=0.0000
+loop Fengzhengya_Kite6 4.47s maxMotion=0.000m 15.6deg seam=0.0000
+loop Fengzhengya_Kite7 4.68s maxMotion=0.000m 16.7deg seam=0.0000
+loop Fengzhengya_Kite8 4.89s maxMotion=0.000m 17.8deg seam=0.0000
+loop Fengzhengya_Fly0 4.07s maxMotion=0.000m 12.0deg seam=0.0000
+loop Fengzhengya_Fly1 4.80s maxMotion=0.000m 12.0deg seam=0.0000
+loop Fengzhengya_Fly2 5.53s maxMotion=0.000m 12.0deg seam=0.0000
+loop SpringFont_Pulse 3.00s maxMotion=0.091m 0.0deg seam=0.0000
+loop Fengzhengya_Wind0 16.00s maxMotion=3.400m 0.0deg seam=0.0000
+loop Fengzhengya_Wind1 19.00s maxMotion=3.640m 0.0deg seam=0.0000
+loop Fengzhengya_Wind2 22.00s maxMotion=3.880m 0.0deg seam=0.0000
+loop Fengzhengya_Wind3 25.00s maxMotion=4.120m 0.0deg seam=0.0000
+loop Fengzhengya_Wind4 28.00s maxMotion=4.360m 0.0deg seam=0.0000
+Dongxingtai | meshes 84 | slots 84 | triangles incl. inactive 1051050 | walk surfaces Main0,Return0,PoolWalk,Deck
+Side midpoint (11.50, 9.60, 58.00) closed=False open=True
+Hike samples=1152 holes=0 maxUp=0.054 maxDown=0.001 deltaPlan=0.018
+Back samples=1152 holes=0 maxUp=0.005 maxDown=0.054 deltaPlan=0.018
+Loop samples=377 holes=0 maxUp=0.040 maxDown=0.586 deltaPlan=0.014
+Field1 samples=2112 holes=0 maxUp=0.015 maxDown=0.014 deltaPlan=0.015
+Field2 samples=2112 holes=0 maxUp=0.016 maxDown=0.015 deltaPlan=0.016
+Field3 samples=2112 holes=0 maxUp=0.015 maxDown=0.012 deltaPlan=0.015
+loop StarPool_Ripples 32.00s maxMotion=0.000m 180.0deg seam=0.0000
+loop SpringFont_Pulse 3.00s maxMotion=0.091m 0.0deg seam=0.0000
+loop Dongxingtai_Wind0 16.00s maxMotion=3.400m 0.0deg seam=0.0000
+loop Dongxingtai_Wind1 19.00s maxMotion=3.640m 0.0deg seam=0.0000
+loop Dongxingtai_Wind2 22.00s maxMotion=3.880m 0.0deg seam=0.0000
+loop Dongxingtai_Wind3 25.00s maxMotion=4.120m 0.0deg seam=0.0000
+loop Dongxingtai_Wind4 28.00s maxMotion=4.360m 0.0deg seam=0.0000
+Issues=0

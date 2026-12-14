@@ -1,0 +1,8 @@
+FirstStar section=2 row=5
+Letter section=1 row=1
+TurnBack section=2 row=5
+TabReopen section=0 row=0
+Bookmark section=2 row=5
+TreeReopen section=2 row=5
+BeforeMap section=0 row=2
+AfterMap section=0 row=0

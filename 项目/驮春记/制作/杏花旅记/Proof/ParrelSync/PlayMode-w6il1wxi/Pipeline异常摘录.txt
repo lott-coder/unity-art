@@ -1,0 +1,11 @@
+PlayMode-w6il1wxi · Unity 编辑器异常摘录 · 2026-12-14
+来源为本目录 Editor.log，原文件 SHA-256 为 E325B5F79440680DEC3B14B962D947109592E266FEC8EE36C945E2F8BA86F45D。
+同目录 results.xml 显示通过 11 项。此摘录仅记录本轮工具异常，未验证修复。
+下列各行保留原行号和调用位置，省略本机项目路径和中间堆栈。
+
+457  ExecutionEngineException: String conversion error: Illegal byte sequence encounted in the input.
+458  at (wrapper managed-to-native) System.Reflection.RuntimeAssembly.get_code_base(System.Reflection.Assembly,bool)
+463  at System.Reflection.Assembly.GetName () [0x00000] in <35847218cbb9413c85fc8d2bcafa3830>:0
+464  at Unity.Pipeline.RuntimePipelineDriver.ShouldScanForCodeReload (System.Reflection.Assembly assembly) [0x0000f] in Packages\com.unity.pipeline\Runtime\PlayerSupport\RuntimePipelineDriver.cs:204
+465  at Unity.Pipeline.RuntimePipelineDriver.RegisterDiscoveredCodeReloadMethods () [0x0001c] in Packages\com.unity.pipeline\Runtime\PlayerSupport\RuntimePipelineDriver.cs:154
+466  at Unity.Pipeline.RuntimePipelineBootstrap.Bootstrap () [0x00040] in Packages\com.unity.pipeline\Runtime\PlayerSupport\RuntimePipelineBootstrap.cs:47

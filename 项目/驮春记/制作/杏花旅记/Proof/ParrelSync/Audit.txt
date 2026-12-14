@@ -1,0 +1,35 @@
+D:/やりたい放題/驮春记_clone_1/Assets
+2021.3.53f1
+Linear
+Acquire controls 0
+AcquireStitch controls 0
+Boss controls 0
+Choices controls 2
+ConfigError controls 2
+Confirm controls 2
+Defeat controls 2
+Dialogue controls 2
+Ending controls 3
+Enemy controls 0
+Epilogue controls 1
+Errands controls 11
+Help controls 1
+HUD controls 0
+Journey controls 11
+Navigation controls 0
+Notice controls 0
+Pause controls 7
+Prompt controls 0
+Purchase controls 2
+Result controls 1
+Settings controls 5
+Settlement controls 2
+Slot controls 4
+Stitches controls 14
+Subtitle controls 1
+Title movement after 0.9s 6.971087
+Title controls 4
+Tree controls 4
+Trial controls 11
+TrialResult controls 1
+Pages 30 Buttons 90 Selectable 93 hit centers 93 missed 0 Text 266 Image 311 Animator 24 Sprites 75 editor texture bytes 54929104

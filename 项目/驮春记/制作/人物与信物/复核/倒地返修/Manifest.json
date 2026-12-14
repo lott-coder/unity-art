@@ -1,0 +1,12 @@
+{
+  "updates": {
+    "Assets/SpringCast/Qinghe.fbx": "c36ff0b1c0415ec9c5aa0431892302a1a87abeb6235439e5fb81707c33fd2e51",
+    "Assets/SpringCast/Motions/Qinghe_Down.anim": "2bec12e88dba84653e63e99838084c238227830e7725ffd7466ee1cddcb2010d"
+  },
+  "blend": "3da6c2ba8980060113ec90d493b8c134ce7eb7bff4a0b105f213946d2c3cce34",
+  "before": {
+    "Assets/SpringCast/Qinghe.fbx": "d5a1fae474e357063437ad2b6488ef67372a87ff44f6f945a3741f9a194b9851",
+    "Assets/SpringCast/Motions/Qinghe_Down.anim": "7360c4deab9de8cec08958882018e7442ed8a975bd03e4539658918b636cd6de"
+  },
+  "untouched": 107
+}

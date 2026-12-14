@@ -1,0 +1,98 @@
+D:/やりたい放題/驮春记/Assets/Scripts/Combat/CombatEffects.cs    a6f9cb55fd5c063dc15325996f24c4487e5b1b31ffcc3b6d6b02e7fdf7f0b4d7
+  9    static readonly int Arena = Shader.PropertyToID("_Arena");
+  10    static readonly int Safe = Shader.PropertyToID("_Safe");
+  11    static readonly int Wall = Shader.PropertyToID("_Wall");
+  12    static readonly int Wall2 = Shader.PropertyToID("_Wall2");
+  24    var prefab = Resources.Load<GameObject>("SpringFX/" + key);
+  25    if (!prefab) throw new MissingReferenceException("缺少战斗特效 SpringFX/" + key);
+  144    root = new GameObject("SpringFX").transform;
+D:/やりたい放題/驮春记/Assets/Scripts/World/EndingEffects.cs    4b0a2df1b67e562b5b9d2b5dee7e3a94bcad2576a1f8232e3d11b040f333ee3e
+  10    public const float BloomStart = 3.88f, BloomEnd = 7.36f;
+  14    readonly WorldEffect aura, rise, bloom;
+  24    aura = new WorldEffect("OfferingAura", hero);
+  25    rise = new WorldEffect("OfferingRise", hero);
+  26    bloom = new WorldEffect("ManmanBloom", lift);
+D:/やりたい放題/驮春记/Assets/Scripts/Combat/CombatDirector.cs    86569db0cbbae84bad200a8dadbef402fa126bf88fe3362452c8b089e91f6e88
+  33    public bool InWarmth => HasSeed && Flat(Position - SeedPosition).sqrMagnitude <= Rules.WarmRadius * Rules.WarmRadius;
+  35    public AttackArea RecallArea => new AttackArea(SeedPosition, Position, Rules.RecallRadius);
+  158    foreach (var enemy in EnemyList) enemy.InPreview = false;
+  190    foe.InPreview = HasSeed && foe.Alive && RecallArea.Contains(foe.Position);
+  191    if (foe.InPreview) PreviewCount++;
+  262    var line = RecallArea;
+  287    if (!swingPending || Swing > SwingDuration * .69f) return;
+  313    if (cue == Cue.Break || cue == Cue.Hurt) recoil = .18f;
+D:/やりたい放題/驮春记/Assets/Scripts/Combat/CombatRules.cs    dde07b357c965ba1b59f3526327bcb28db44d0680b5c2d0b14506acf46f5660b
+  29    public readonly float SeedCooldown = Param("RecallCd"), RecallRadius = Param("RecallRadius");
+  30    public readonly float WarmRadius = Param("WarmRadius"), WarmFactor = Param("WarmTaken");
+  65    public enum AttackState { Waiting, Tracking, Locked, Striking, Recovery, Broken, Dead }
+D:/やりたい放題/驮春记/Assets/Scripts/Combat/CombatView.cs    3cad800bc4eb2fd239a48869db760e428c9a3c9119bea8bdc1b2e45512dc0a4e
+  119    if (cue == Cue.Break && game.EnemyList.Count == 1) sound.StopWarnings();
+  146    case Cue.Peel:
+  147    case Cue.Break:
+  170    warm.Root.localScale = Vector3.one * (game.Rules.WarmRadius / 3f);
+  172    guide.Area(game, game.RecallArea, age, true);
+  177    bool preview = foe.Alive && foe.InPreview;
+  188    if (!foe.Warning && foe.State != AttackState.Striking)
+D:/やりたい放題/驮春记/Assets/Scripts/Combat/CombatActor.cs    e518d74d4d30aad4520aecc527ca715b489a86372489a2386a8b5020199f1b18
+D:/やりたい放題/驮春记/Assets/Scripts/Combat/CombatEnemy.cs    46da08de89b7e6a14e717add3b9c1ae258e918844a655e32500162260397f8fd
+  21    public bool InPreview { get; internal set; }
+  57    Enter(AttackState.Waiting, .65f + index * .72f);
+  106    void Track()
+  115    Area = new AttackArea(p, p, IsBoss ? 1.65f : 1.45f);
+  118    Area = new AttackArea(Position, Position, Id == 6 ? 4.3f : 3.85f);
+  121    Area = new AttackArea(Position, Position, field.Radius, Mathf.Min(field.Radius * .48f, 5.4f), field.Center);
+  128    Area = new AttackArea(Position, end, width);
+  150    Track();
+  200    Track();
+  213    Enter(AttackState.Striking, Travelling ? .23f : .15f);
+  217    case AttackState.Striking:
+  258    field.Emit(Cue.Break, Position, this);
+  261    field.Emit(before > Shell ? Cue.Peel : Cue.Contact, Position, this);
+  271    if (!Warning && State != AttackState.Striking)
+D:/やりたい放題/驮春记/Assets/Scripts/Combat/CombatMotion.cs    16e43870c92b251c0fb4f0ff867b4595f1debce943f1c6a7246de8590aca0813
+  92    pitch = Mathf.Clamp(pitch - input.Look.y * speed, 14, 64);
+  99    pitch = 28;
+  101    lens.fieldOfView = 54;
+D:/やりたい放題/驮春记/Assets/Scripts/Combat/CombatInk.cs    ad41d68a4227280a0709454f2c5c4e071e73e09b494e6898aa4b65512cf4f4a5
+  6    // 仅画场地边界、锁定与露出倒计时。招式提示全部由 SpringFX 负责。
+  7    internal sealed class CombatInk
+  70    int steps = Mathf.Clamp(Mathf.CeilToInt(angle * (4f + radius * 1.65f)), 5, 120);
+D:/やりたい放題/驮春记/Assets/Scripts/World/WorldDirector.cs    2f4c9f294e61f9d61af32301ff345a2c746a8c3b34dec011342e34f6a6503799
+  160    if (openingShot) lens.fieldOfView = 54;
+  176    if (!map.Ground(combat.Position, out var foot) || Mathf.Abs(foot.y - combat.Position.y) > .65f)
+  209    radius = n == 3 ? 10.5f : 8.5f;
+  282    CameraAt(combat.Position + new Vector3(1.6f, 3.65f, -5.2f),
+  283    map.Point("Apricot") + Vector3.up * 2.25f, lens.fieldOfView);
+D:/やりたい放題/驮春记/Assets/Scripts/World/WorldMap.cs    5a6a5f7c703bd9af1de25f10a1fe806a8117f13ec7b74d28409e704a6e01edc0
+  23    WorldEffect bridgeBloom, pickup;
+  105    pickup = new WorldEffect("Pickup", Root);
+  129    bridgeBloom = new WorldEffect("RootBridge", bridge);
+  140    growTime = Mathf.Min(1, growTime + dt / .65f);
+D:/やりたい放題/驮春记/Assets/Scripts/World/WorldEnding.cs    2a76a3d41e3cb3d8e1cc88f6dbcff63dea4ec0f482e4c7c54cd0785437827e32
+  22    const float Lead = 2.7f, GatherAt = 10.1f;
+  36    float progress = Mathf.Min(seconds / 2.65f, 1);
+  43    progress < 1 ? seconds * 1.25f % 1 : (seconds - 2.65f) / 3 % 1);
+  55    lens.fieldOfView = fov;
+  103    CameraAt(actor + new Vector3(.95f, 1.57f + rise * 1.1f, 1.28f),
+D:/やりたい放題/驮春记/Assets/Scripts/World/TownCast.cs    d15cdca0cb83f793d6fbb7a2f099ccd057ecc145c93c7adee93c59ac7442d683
+  20    WorldEffect vein;
+  30    vein = new WorldEffect("VeinReturn", town);
+  85    glow.range = 2.7f;
+  88    glow.transform.position = token.position + token.forward * .65f + Vector3.up * .48f;
+  137    actors[0].transform.localPosition = new Vector3(.28f, .03f, -2.24f);
+D:/やりたい放題/驮春记/Assets/Resources/SpringCfg/tbparam.json    60488f0e3b3bd75dc614a896f02abeccad3c95704253f2c8b734a2eeadde56d1
+  73    "id": "WarmRadius",
+  87    "id": "RecallRadius",
+D:/やりたい放題/驮春记/Assets/SpringCast/Motions/Qinghe_ReturnSeed.anim    6af5970829175f459aa0abecec15f1c9a494198c3972406086ead6c33b1769ce
+  117113    path: Offering
+  511140    path: Offering
+D:/やりたい放題/驮春记/Assets/Resources/SpringCast/Qinghe.prefab    ebd462c506919b216807add95ad924f54aabfe435d0fec2c53fb36a486c0ad55
+  1708    m_Name: Qinghe
+  2616    m_Name: Qinghe_Rig
+D:/DevelopTools/Unity资深策划/spec/驮春记/春种与实战.md    1d8210ceae4f76c63f250fc56892f2e6c79ffde8884acd689ec12f1cf46cc036
+  5    ## R1 同一颗种，种下守地，收回开路
+  11    **AC1**　种在原点，青禾向东走 6 米。正中间偏北 0.85 米的壳獾与正前方的寒团各中一次，偏北 0.86 米的雪雀不中。原地收种能防身，也就此失去暖地。
+  13    ## R2 拂花、短闪和饮茶是随时可用的三种选择
+  19    ## R3 先看这一击能否破壳
+  32    ## R4 三种常规敌人分别教走位、离开暖地和反穿
+  42    ## R5 三场守主战逐步改变同一个判断

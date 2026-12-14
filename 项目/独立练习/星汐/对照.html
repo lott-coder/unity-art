@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>星汐 · Unity 特效拆解</title>
+<style>
+:root{color-scheme:dark;--mint:#88ecdd;--muted:#99b2be;--rule:#293a49;--ink:#eef7f8}
+*{box-sizing:border-box}body{margin:0;background:#0b131f;color:var(--ink);font:15px/1.6 "Microsoft Yahei",sans-serif}
+main{width:min(1250px,94vw);margin:28px auto}header,footer,.flex,.line{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{padding-bottom:16px;border-bottom:1px solid var(--rule);margin-bottom:24px}
+h1,h2,p{margin:0}h1{font-size:27px;letter-spacing:.05em;font-weight:600}h1 small{font-size:15px;color:var(--muted);font-weight:400;letter-spacing:.1em}
+b{color:var(--mint)}button,a{color:inherit;text-decoration:none;cursor:pointer}button{font:inherit;background:transparent;border:0;padding:6px 12px;border-radius:5px}
+button:hover,a:hover{color:var(--mint)}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #ffca85}
+button[aria-pressed=true]{color:var(--mint);background:#17313b}.mode{border:1px solid var(--rule);padding:4px;border-radius:8px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 276px;align-items:start;gap:26px}
+figure{margin:0;position:relative;aspect-ratio:16/9;background:#08101d;overflow:hidden;border-radius:6px}
+img,video{display:block;width:100%;height:100%;object-fit:contain}figure img,figure video,#wipe{position:absolute;inset:0}
+#before{clip-path:inset(0 50% 0 0)}#mark{pointer-events:none;position:absolute;left:50%;height:100%;width:2px;transform:translateX(-1px);background:#c4f6f3b8}
+#mark:after{content:'‹  ›';background:var(--mint);font:bold 19px/30px sans-serif;white-space:pre;text-align:center;border-radius:100%;color:#101f30;position:absolute;top:calc(50% - 15px);left:-14px;width:30px}
+#split{margin:0;position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize}
+#wipe:focus-within{outline:2px solid var(--mint);outline-offset:-2px}
+#bar,.note{margin-top:14px}#bar button,.controls button{border:1px solid var(--rule);font-size:14px;padding:5px 10px}
+#bar button:last-child{color:var(--mint)}
+small,footer,.tag,output{color:var(--muted);font-size:13px}output,.tag{font-family:Consolas,monospace;letter-spacing:.025em}
+#movie{margin:12px 0}#time{width:100%;accent-color:var(--mint)}input{cursor:pointer}
+h2{font-size:20px;line-height:1.45;margin-bottom:8px}p{color:#b3c6ce;font-size:15px}.note{max-width:58em}
+aside{border-left:1px solid var(--rule);padding-left:22px}aside .tag{display:block;color:#ecba73;margin:0 0 12px}
+#cases{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+#cases button{text-align:left;font-size:14px;white-space:nowrap;padding:7px 9px}
+.extra{border-top:1px solid var(--rule);margin-top:18px;padding-top:16px}aside p{font-size:13px;line-height:1.8}
+.links{display:flex;flex-wrap:wrap;gap:7px 15px;color:var(--mint);font-size:13px;margin-top:10px}
+footer{border-top:1px solid var(--rule);margin:24px 0;padding-top:13px}footer a{color:var(--mint)}
+[hidden]{display:none!important}
+@media(max-width:900px){.layout{grid-template-columns:1fr;gap:16px}aside{border:none;padding:0}#cases{grid-template-columns:repeat(auto-fit,minmax(115px,1fr))}main{margin:16px auto}header{margin-bottom:14px}.note p{font-size:14px}h1{font-size:24px}.extra{margin-top:12px}#bar{gap:6px}#bar button{font-size:13px;padding:5px 6px}.controls{gap:5px}}
+</style>
+<main>
+<header>
+<h1><b>✧</b> 星汐　<small>Unity 特效拆解</small></h1>
+<div class="mode"><button id="show" aria-pressed="true">同帧对照</button><button id="playmode" aria-pressed="false">连续播放</button></div>
+</header>
+<div class="layout"><section>
+<figure>
+<video id="vid" src="Proof/Once.mp4" loop muted playsinline preload="auto" poster="Proof/T8.png" hidden></video>
+<div id="wipe"><img id="after" alt="调整后"><img id="before" alt="调整前"><div id="mark"></div>
+<input type="range" min="0" max="100" value="50" id="split" aria-label="左右拖动比较两张图"></div>
+</figure>
+<div class="line" id="bar"><button id="left"></button><button id="half">↔　拖动分界线</button><button id="right"></button></div>
+<div id="movie" hidden>
+<input id="time" type="range" min="0" max="95" value="0" aria-label="时间轴">
+<div class="flex controls"><div><button id="go">播放</button> <button id="prev">前帧</button> <button id="next">后帧</button> <button id="hit">接触帧</button> <button id="slow">慢放</button></div>
+<output id="frame"></output></div></div>
+<div class="note" aria-live="polite"><h2 id="heading"></h2><p id="desc"></p></div>
+</section>
+<aside><span class="tag">01　选择对照项</span><div id="cases"></div>
+<div class="extra"><span class="tag">02　查看原件</span>
+<p>主镜头采自独立 URP 样场。接触记为 0 毫秒。按两侧按钮可看整幅图，拖动分界线比较局部。</p>
+<div class="links"><a href="Proof/Flare.png">星芒 8 格</a><a href="Proof/Plume.png">烟羽 24 格</a><a href="Proof/Dial.png">刻度环</a><a href="Proof/GPU.txt">GPU 读数</a><a href="Proof/Checks.csv">像素差</a></div></div>
+<div class="extra"><p>大规模粒子另在固定机位测试。主镜头使用 Shuriken，两个样场的粒子数量分别计算。</p></div>
+</aside></div>
+<footer><span>Unity 2021.3.53f1　·　URP 12.1.16　·　Linear　·　D3D11</span><a href="星汐.mp4">打开带讲解字幕的样片 ↗</a></footer>
+</main>
+<script>
+const rows=[
+['平面穿地','Clipped','T16','面对相机','平行地面','267 ms　浪弧下缘为什么被切平？','左下方的弧线在同一高度截断。把浪弧放在平行于地面的面片上，按 32° 正交俯角补偿纵向投影。保持深度测试，观察左下与右下的弧线。'],
+['星芒逐格','NoFlare','T3','关星芒','开星芒','50 ms　让接触有清楚的轮廓','把八张独立勾出的星芒依次排入 4 × 2 图集。关闭这层，中心仍有高亮，外伸的长短尖角消失。'],
+['粒子分层','NoSparks','T8','隐藏两组粒子','显示两组粒子','133 ms　分开观察散射与漂移','42 粒暖色碎光给出向外的速度，82 粒青色微光稍后起动，受低频噪声影响。主弧线与星芒独立存在。'],
+['拖尾','NoTrails','T8','关拖尾','开拖尾','133 ms　从亮点看出运动方向','两侧保留同一批金色粒子。右图用世界空间拖尾，沿长度收窄并淡出。检查末端能否接回运动轨迹。'],
+['Shader Graph','NoDial','T8','关光环','开光环','133 ms　给落点留下参照','极坐标半径控制环宽，角度控制 16 个断口。最后用顶点 Alpha 收掉整圈。看下半圈是否跟青色浪弧混在一起。'],
+['UV 流动','NoPan','T8','无时间偏移','有时间偏移','133 ms　将几何运动和材质流动分开','保留同一条弧线。左图关闭噪声采样的时间偏移，右图的两组噪声以不同速度移动。静帧只显示相位差，运动节奏请看连续播放。'],
+['噪声扰动','NoWarp','T8','关扰动','开扰动','133 ms　用扰动打散弧边','对比左上方的亮边。两种尺度的噪声改变径向取样，保留一条较平稳的金色细线，避免全部边缘一起抖动。'],
+['溶解','NoErosion','T25','固定阈值','推进阈值','417 ms　让弧面逐段消退','两边使用相同的整体退光。右图又推进溶解阈值，较薄处先断开，亮边最后消失。'],
+['点光源','NoLight','T8','关点光','开点光','133 ms　观察落点下方的地面','看中心偏下的暖色反射。关闭点光后，地面失去这层照明，发光贴图本身仍可见。'],
+['Bloom','NoBloom','T8','关 Bloom','开 Bloom','133 ms　把亮边与发光范围分开','关闭泛光仍保留地面的点光。开关之间主要看亮边周围的扩散和中心暗缝，别用粒子数量推断亮度。'],
+['过曝对照','StrongBloom','T8','低阈值强泛光','收敛泛光','133 ms　亮度过强时还剩多少轮廓？','左侧阈值 0.42、强度 2.1，右侧阈值 0.81、强度 0.74。检查是否还分得清两条弧线与金色轨迹。这是两组设置的比较。'],
+['流体烟羽','NoSmoke','T39','关烟羽','开烟羽','650 ms　让烟羽比主光多停一会儿','右图用二维速度场输运热量和烟密度，离线烘焙 6 × 4 图集。沿中心向上看卷边的残留，最后一格透明。'],
+['VFX Graph','Mist512_160','Mist32768_160','容量 512','容量 32,768','GPU　相同发射率，不同容量','独立测试镜头。每秒 24,000 粒，寿命 0.8 秒，推进 60 步后保持暂停。两次后续采样分别稳定在 512 和 19,200。读数存在延迟，未测整机帧率。'],
+['结束复位','Rest','T72','空场','结束后','1,200 ms　检查隐藏的残留','两张原始 PNG 的 RGB 像素完全一致。该结果只覆盖样场单次结束，不能代替实战对象池回收测试。']
+];
+const $=s=>document.getElementById(s), v=$('vid'), time=$('time'), split=$('split');
+let current=0;
+function set(n){split.value=n;$('mark').style.left=n+'%';$('mark').hidden=+n===100||+n===0;$('before').style.clipPath='inset(0 '+(100-n)+'% 0 0)'}
+function mode(isMovie){
+ $('wipe').hidden=$('bar').hidden=isMovie; $('movie').hidden=v.hidden=!isMovie;
+ $('show').setAttribute('aria-pressed',!isMovie);$('playmode').setAttribute('aria-pressed',isMovie);
+ if(!isMovie)v.pause();
+}
+function choose(i){
+ current=i;mode(false);const r=rows[i];
+ for(const [j,k] of ['before','after'].entries()){$(k).src='Proof/'+r[j+1]+'.png';$(k).alt=r[j+3]}
+ for(const [j,k] of ['left','right','heading','desc'].entries())$(k).textContent=r[j+3];
+ Array.from($('cases').children).forEach((b,j)=>b.setAttribute('aria-pressed',j===i));set(50)
+}
+rows.forEach((row,i)=>{let b=document.createElement('button');b.textContent=row[0];b.onclick=()=>choose(i);$('cases').append(b)});
+split.oninput=()=>set(+split.value); $('left').onclick=()=>set(100);$('right').onclick=()=>set(0);$('half').onclick=()=>set(50);
+$('show').onclick=()=>choose(current);
+function info(i){time.value=i;$('frame').textContent='F '+String(i).padStart(2,'0')+' / 95　'+(i>24?'+':'')+Math.round((i-24)*1000/60)+' ms'}
+function update(){if(!v.paused){info(Math.min(95,Math.floor(v.currentTime*60)));requestAnimationFrame(update)}}
+function seek(i){v.pause();i=Math.max(0,Math.min(i,95));v.currentTime=(i+.12)/60;info(i)}
+function start(){v.play().catch(()=>{$('desc').textContent='此浏览器未播放 H.264，可打开下方 MP4 查看。'})}
+$('playmode').onclick=()=>{mode(true);$('heading').textContent='星点抵达，浪弧展开，烟羽消散';$('desc').textContent='原速一轮 1.6 秒。第 24 帧为接触点，前后逐帧比较落点。第 32 帧可检查拖尾，第 49 帧看弧线如何断开。帧号从 0 开始。';start()};
+$('go').onclick=()=>v.paused?start():v.pause();v.onplay=()=>{$('go').textContent='暂停';update()};v.onpause=()=>{$('go').textContent='播放'};
+$('prev').onclick=()=>seek(+time.value-1);$('next').onclick=()=>seek(+time.value+1);$('hit').onclick=()=>seek(24);
+$('slow').onclick=()=>{v.playbackRate=v.playbackRate===1?.333333:1;$('slow').textContent=v.playbackRate===1?'慢放':'恢复原速'};
+time.oninput=()=>seek(+time.value);choose(0);info(0);
+</script></html>

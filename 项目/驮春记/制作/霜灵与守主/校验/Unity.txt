@@ -1,0 +1,15 @@
+BUDGET Hantuan 22458 9 1 13
+BUDGET Xueque 21894 9 1 11
+BUDGET Keguan 43462 12 2 25
+BUDGET Shibei 101398 17 4 25
+BUDGET Duanxian 72066 25 5 12
+BUDGET Shuangguan 125488 30 8 25
+ALL CHECKED
+REEL Hantuan 291
+REEL Xueque 296
+REEL Keguan 411
+REEL Shibei 588
+REEL Duanxian 674
+REEL Shuangguan 835
+GALLERY DONE
+Exiting without the bug reporter. Application will terminate with return code 0

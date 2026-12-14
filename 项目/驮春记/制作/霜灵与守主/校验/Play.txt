@@ -1,0 +1,47 @@
+SAMPLE 0_Pounce_0_Locked shells=0 pos=(0.53, 0.00, 4.12) age=90
+SAMPLE 0_Pounce_0_Striking shells=0 pos=(0.33, 0.00, 2.56) age=117
+EXIT Hantuan Dissolve True
+SAMPLE 1_Ice_0_Locked shells=0 pos=(0.53, 0.00, 4.12) age=93
+SAMPLE 1_Ice_0_Striking shells=0 pos=(0.53, 0.00, 4.12) age=122
+EXIT Xueque Dissolve True
+SAMPLE 2_Charge_0_Locked shells=1 pos=(0.53, 0.00, 4.12) age=90
+SAMPLE 2_Charge_0_Striking shells=1 pos=(0.33, 0.00, 2.56) age=117
+SAMPLE 2_Charge_0_Broken shells=0 pos=(-0.14, 0.00, -1.09) age=336
+SAMPLE 2_Wake shells=1 pos=(-0.14, 0.00, -1.09) age=460
+EXIT Keguan Dissolve True
+SAMPLE 3_Charge_0_Locked shells=1 pos=(0.47, 0.00, 3.67) age=93
+SAMPLE 3_Charge_0_Striking shells=1 pos=(0.24, 0.00, 1.89) age=123
+SAMPLE 3_Shock_0_Broken shells=0 pos=(-0.22, 0.00, -1.69) age=342
+SAMPLE 3_Wake shells=2 pos=(-0.22, 0.00, -1.69) age=466
+SAMPLE 3_Shock_0_Locked shells=2 pos=(0.22, 0.00, 1.69) age=747
+SAMPLE 3_Shock_0_Striking shells=2 pos=(0.22, 0.00, 1.69) age=785
+EXIT Shibei Purify True
+SAMPLE 4_Ice_0_Locked shells=2 pos=(0.47, 0.00, 3.67) age=93
+SAMPLE 4_Ice_0_Striking shells=2 pos=(0.47, 0.00, 3.67) age=122
+SAMPLE 4_Ice_0_Broken shells=0 pos=(0.47, 0.00, 3.67) age=220
+SAMPLE 4_Wake shells=3 pos=(0.46, 0.00, 3.63) age=344
+SAMPLE 4_Dive_0_Locked shells=3 pos=(0.31, 0.00, 2.41) age=429
+SAMPLE 4_Dive_0_Striking shells=3 pos=(0.13, 0.00, 1.01) age=459
+SAMPLE 4_Ice_1_Locked shells=3 pos=(-0.29, 0.00, -2.28) age=690
+SAMPLE 4_Ice_1_Striking shells=3 pos=(-0.29, 0.00, -2.28) age=714
+SAMPLE 4_Ice_2_Locked shells=3 pos=(-0.29, 0.00, -2.28) age=759
+SAMPLE 4_Ice_2_Striking shells=3 pos=(-0.29, 0.00, -2.28) age=783
+EXIT Duanxian Purify True
+SAMPLE 5_Charge_0_Locked shells=3 pos=(0.47, 0.00, 3.67) age=93
+SAMPLE 5_Charge_0_Striking shells=3 pos=(0.24, 0.00, 1.89) age=123
+SAMPLE 5_Shock_0_Locked shells=3 pos=(-0.22, 0.00, -1.69) age=289
+SAMPLE 5_Shock_0_Striking shells=3 pos=(-0.22, 0.00, -1.69) age=327
+SAMPLE 5_Charge_0_Locked_P2 shells=3 pos=(-0.22, 0.00, -1.69) age=480
+SAMPLE 5_Charge_0_Striking_P2 shells=3 pos=(-0.06, 0.00, -0.50) age=510
+SAMPLE 5_DoublePounce_0_Locked_P2 shells=3 pos=(0.22, 0.00, 1.69) age=643
+SAMPLE 5_DoublePounce_0_Striking_P2 shells=3 pos=(0.06, 0.00, 0.50) age=668
+SAMPLE 5_DoublePounce_0_Broken_P2 shells=0 pos=(-0.29, 0.00, -2.28) age=770
+SAMPLE 5_Wake shells=4 pos=(-0.29, 0.00, -2.24) age=894
+SAMPLE 5_FrostRing_0_Locked_P2 shells=4 pos=(-0.22, 0.00, -1.69) age=1021
+SAMPLE 5_FrostRing_0_Striking_P2 shells=4 pos=(-0.22, 0.00, -1.69) age=1092
+SAMPLE 5_Shock_0_Locked_P2 shells=4 pos=(-0.22, 0.00, -1.69) age=1234
+SAMPLE 5_Shock_0_Striking_P2 shells=4 pos=(-0.22, 0.00, -1.69) age=1272
+SAMPLE 5_DoublePounce_1_Locked_P2 shells=4 pos=(0.29, 0.00, 2.28) age=1474
+SAMPLE 5_DoublePounce_1_Striking_P2 shells=4 pos=(0.12, 0.00, 0.92) age=1499
+EXIT Shuangguan Purify True
+PROBE COMPLETE

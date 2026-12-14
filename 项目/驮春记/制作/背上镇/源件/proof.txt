@@ -1,0 +1,37 @@
+ static AnimationClip clip(string n)=>main.GetComponent<Animation>().GetClip(n);
+ static void Level(int stage){
+  foreach(var item in tr){
+   string k=item.Key;int level=k.Contains("Embers")||k.Contains("Blossom1")?1:k.Contains("Soar")||k.Contains("Blossom2")?2:k.Contains("Asterism")||k.Contains("Blossom3")?3:0;
+   if(level>0)item.Value.gameObject.SetActive(stage>=level);
+   if(k.Contains("Hoar"))item.Value.gameObject.SetActive(stage<int.Parse(k.Substring(k.Length-1)));
+  }
+ }
+ const string lift="Caravan/Lift",eye=lift+"/Head/OrbR/Lids",deck=lift+"/Town/Deck";
+ static void Act(string n,float time){
+  clip(n).SampleAnimation(main,time);
+ }
+ static void ProofShots(){
+  Level(0);Act("Slumber",0);Walk("Ice");Ortho("Ice");Close("Ice");
+  Shot("Title",new Vector3(43,7,48),new Vector3(0,-4,4),36,1600,900);
+  for(int i=0;i<=3;i++){
+   Level(i);Act("Slumber",2.18f);Shot("Step"+i,new Vector3(7,5.8f,-13),new Vector3(0,3,1.21f),45);
+  }
+  foreach(float t in new float[]{0,1.95f,2.82f,3.72f,4.66f,6.34f,7.33f,10,18}){
+   Act("EndingTravel",t);
+   Debug.Log("MMOK "+t+" Lift="+get(lift).position+" eyelid="+get(eye).GetComponent<SkinnedMeshRenderer>().GetBlendShapeWeight(0)+" legs="+get("Caravan/ForeRLeg").position+" yaw="+get(lift+"/Head").localEulerAngles);
+   int i=Mathf.RoundToInt(t*100);
+   Shot("Rise"+i,new Vector3(36,2,46),new Vector3(0,-2,3),42);
+   if(t<3)Shot("Wink"+i,new Vector3(12,-4.65f,32),new Vector3(5,-7,23),32);
+  }
+  foreach(string n in new[]{"EndingTravel","EndingStay"}){
+   Act(n,18);
+   Shot(n,new Vector3(42,6,57),new Vector3(0,-.88f,12),39,1600,900);
+  }
+  Act("EndingStay",7.23f);Shot("BeforeThaw",new Vector3(0,10,31),new Vector3(0,3,72),46);
+  Act("EndingStay",10.5f);Shot("AfterThaw",new Vector3(0,10,31),new Vector3(0,3,72),46);
+  Act("SpringIdle",1);Walk("Bloom");Close("Bloom");Portrait("Bloom");
+  Shot("Awake",new Vector3(10,-3,43),new Vector3(0,-6,22),47,1600,900);
+  Debug.Log("MMOK Spring "+get(deck).position+" "+get(eye).GetComponent<SkinnedMeshRenderer>().GetBlendShapeWeight(0));
+ }
+ public static void Finish(){Build("final");Studio();ProofShots();}
+

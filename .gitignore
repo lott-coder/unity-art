@@ -15,6 +15,8 @@ __pycache__/
 .env.*
 !.env.example
 *.log
+# 满满初醒的离线预览中间帧。保留脚本、正式动画、独立对照和成片。
+/项目/驮春记/制作/背上镇/预览/Frames/f[0-9][0-9][0-9][0-9].png
 /项目/逆晓列车/VFX/Build/out.txt
 /项目/逆晓列车/VFX/Build/err.txt
 /项目/逆晓列车/VFX/Build/reel.txt

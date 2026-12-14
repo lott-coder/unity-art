@@ -1,0 +1,44 @@
+Radius width at midpoint 1.72 length 7.96
+Radius | pixels 32654 | outside 0 | lost interior 0 | tolerance +/- 0.0210m
+Zero width at midpoint 1.72 length 1.72
+Zero | pixels 5736 | outside 0 | lost interior 0 | tolerance +/- 0.0210m
+Wall | pixels 31299 | outside 0 | lost interior 0 | tolerance +/- 0.0210m
+Stag offset | pixels 115642 | outside 0 | lost interior 0 | tolerance +/- 0.0510m
+Warm border at central scan 6.0 span 6.0
+Warm 0s / 4s 0
+Live 24328
+Gone 0
+GoneIce 0
+GoneShock 0
+GoneFreeze 0
+vs. InBattle Solo 51081
+vs. InBattle Less 63886
+vs. InBattle Quiet 68458
+Break stop 0 repeat at 31% 0 middle 4339
+Brush1 stop 0 repeat at 31% 0 middle 1176
+Brush2 stop 0 repeat at 31% 0 middle 2121
+Brush3 stop 0 repeat at 31% 0 middle 2679
+Contact stop 0 repeat at 31% 0 middle 98
+Dodge stop 0 repeat at 31% 0 middle 789
+Drink stop 0 repeat at 31% 0 middle 473
+Freeze_Strike stop 0 repeat at 31% 0 middle 109052
+Ice_Strike stop 0 repeat at 31% 0 middle 7115
+ManmanBloom stop 0 repeat at 31% 0 middle 56273
+OfferingAura stop 0 repeat at 31% 0 middle 147
+OfferingRise stop 0 repeat at 31% 0 middle 396
+Path_Strike stop 0 repeat at 31% 0 middle 10584
+Peel stop 0 repeat at 31% 0 middle 465
+Pickup stop 0 repeat at 31% 0 middle 173
+Plant stop 0 repeat at 31% 0 middle 3222
+PreviewFoot loop 0 repeat at 31% 0 middle 458
+PreviewMark loop 0 repeat at 31% 0 middle 184
+Purify stop 0 repeat at 31% 0 middle 15559
+Recall stop 0 repeat at 31% 0 middle 4569
+RecallGuide loop 0 repeat at 31% 0 middle 6928
+Recoat stop 0 repeat at 31% 0 middle 2567
+RootBridge stop 0 repeat at 31% 0 middle 1160
+SeedCarried loop 0 repeat at 31% 0 middle 132
+SeedReady stop 0 repeat at 31% 0 middle 436
+Shock_Strike stop 0 repeat at 31% 0 middle 58777
+VeinReturn stop 0 repeat at 31% 0 middle 1348
+WarmField loop 0 repeat at 31% 0 middle 34300

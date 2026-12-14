@@ -1,0 +1,51 @@
+C:/Users/Administrator/AppData/Local/Temp/TSAtelier_301f7b0269c2/Assets 2021.3.53f1 Intel(R) UHD Graphics 730
+Down asset Down length=1.166668 fps=30 loop=False
+frame 0.0 floor_mm 0.0004 TravelWear / TravelWear=0.0004
+frame 1.0 floor_mm 0.3043 TravelWear / TravelWear=0.3043
+frame 2.0 floor_mm 1.0498 TravelWear / TravelWear=1.0498
+frame 3.0 floor_mm 1.9811 TravelWear / TravelWear=1.9811
+frame 4.0 floor_mm 2.8468 TravelWear / TravelWear=2.8468
+frame 5.0 floor_mm 3.4147 TravelWear / TravelWear=3.4147
+frame 6.0 floor_mm 3.5404 TravelWear / TravelWear=3.5404
+frame 7.0 floor_mm 3.7304 TravelWear / TravelWear=3.7304
+frame 8.0 floor_mm 4.0772 TravelWear / TravelWear=4.0772
+frame 9.0 floor_mm 4.5215 TravelWear / TravelWear=4.5215
+frame 10.0 floor_mm 5.0011 TravelWear / TravelWear=5.0011
+frame 11.0 floor_mm 5.4623 TravelWear / TravelWear=5.4623
+frame 12.0 floor_mm 5.8593 TravelWear / TravelWear=5.8593
+frame 13.0 floor_mm 6.1483 TravelWear / TravelWear=6.1483
+frame 14.0 floor_mm 6.2955 TravelWear / TravelWear=6.2955
+frame 15.0 floor_mm 6.3246 TravelWear / TravelWear=6.3246
+frame 16.0 floor_mm 6.4134 TravelWear / TravelWear=6.4134
+frame 17.0 floor_mm 6.5638 TravelWear / TravelWear=6.5638
+frame 18.0 floor_mm 6.6689 TravelWear / TravelWear=6.6689
+frame 19.0 floor_mm 6.4042 TravelWear / TravelWear=6.4042
+frame 20.0 floor_mm 6.1005 TravelWear / TravelWear=6.1005
+frame 21.0 floor_mm 5.6149 TravelWear / TravelWear=5.6149
+frame 22.0 floor_mm 4.8630 TravelWear / TravelWear=4.8630
+frame 23.0 floor_mm 3.9442 TravelWear / Coat=29.0514 TravelWear=3.9442
+frame 24.0 floor_mm 2.9591 TravelWear / Coat=15.0721 TravelWear=2.9591
+frame 25.0 floor_mm 2.0071 TravelWear / Coat=6.9489 Gloves=25.4917 TravelWear=2.0071
+frame 26.0 floor_mm 1.1908 TravelWear / Coat=2.7246 Gloves=10.6440 TravelWear=1.1908
+frame 27.0 floor_mm 0.6114 TravelWear / Coat=0.9718 Collar=32.9971 Face=14.6678 Gloves=3.2394 Hair=21.1284 TravelWear=0.6114
+frame 28.0 floor_mm 0.3424 TravelWear / Coat=0.5855 Collar=24.7221 Face=2.0452 Gloves=1.1028 Hair=5.4740 TravelWear=0.3424
+frame 29.0 floor_mm 0.3644 TravelWear / Coat=0.5855 Collar=28.5734 Face=8.4669 Gloves=1.1027 Hair=13.9607 TravelWear=0.3644
+frame 30.0 floor_mm 0.3643 TravelWear / Coat=0.5855 Collar=34.6626 Face=18.5231 Gloves=1.1027 Hair=27.2339 TravelWear=0.3643
+frame 31.0 floor_mm 0.3643 TravelWear / Coat=0.5855 Collar=35.2103 Face=19.4207 Gloves=1.1027 Hair=28.4166 TravelWear=0.3643
+frame 32.0 floor_mm 0.3643 TravelWear / Coat=0.5855 Collar=32.6392 Face=15.1970 Gloves=1.1028 Hair=22.8487 TravelWear=0.3643
+frame 33.0 floor_mm 0.3643 TravelWear / Coat=0.5855 Collar=29.0786 Face=9.3066 Gloves=1.1029 Hair=15.0706 TravelWear=0.3643
+frame 33.9 floor_mm 0.3575 TravelWear / Coat=0.5855 Collar=26.1915 Face=4.4937 Gloves=1.1024 Hair=8.7037 TravelWear=0.3575
+frame 34.0 floor_mm 0.3555 TravelWear / Coat=0.5855 Collar=25.9545 Face=4.0972 Gloves=1.1027 Hair=8.1790 TravelWear=0.3555
+frame 34.1 floor_mm -0.2285 TravelWear / Coat=0.6589 Collar=25.0038 Face=2.7507 Gloves=0.6579 Hair=6.5536 TravelWear=-0.2285
+frame 34.2 floor_mm -1.7184 TravelWear / Coat=0.8478 Collar=22.9314 Face=-0.0976 Gloves=-0.4808 Hair=3.1847 TravelWear=-1.7184
+frame 34.3 floor_mm -3.7746 Face / Coat=1.1060 Collar=20.2405 Face=-3.7746 Gloves=-2.0196 Hair=-1.1405 TravelWear=-3.7263
+frame 34.4 floor_mm -7.6161 Face / Coat=0.3754 Collar=17.4265 Face=-7.6161 Gloves=-3.6620 Hair=-5.6478 TravelWear=-5.8640
+frame 34.5 floor_mm -10.9738 Face / Coat=-2.2741 Collar=14.9703 Face=-10.9738 Gloves=-5.1119 Hair=-9.5841 TravelWear=-7.7425
+frame 34.6 floor_mm -13.2145 Face / Coat=-4.0332 Collar=13.3403 Face=-13.2145 Gloves=-6.0640 Hair=-12.2166 TravelWear=-8.9737
+frame 34.7 floor_mm -13.7100 Face / Coat=-4.4022 Collar=13.0005 Face=-13.7100 Gloves=-6.2151 Hair=-12.8194 TravelWear=-9.1687
+frame 34.8 floor_mm -11.8217 Face / Coat=-2.8720 Collar=14.4232 Face=-11.8217 Gloves=-5.2645 Hair=-10.6530 TravelWear=-7.9390
+frame 34.9 floor_mm -6.8767 Face / Coat=1.0984 Collar=18.1109 Face=-6.8767 Gloves=-2.9170 Hair=-4.9315 TravelWear=-4.8967
+frame 35.0 floor_mm 0.3436 TravelWear / Coat=0.5852 Collar=24.6211 Face=1.8607 Gloves=1.1044 Hair=5.2158 TravelWear=0.3436
+350 intervals min_mm -13.70995 at frame 34.7 | last 15 min_mm -13.70995 | settled min_mm -13.70995
+live 0.99 floor_mm -13.7201 Face / Coat=-4.4230 Collar=12.9799 Face=-13.7201 Gloves=-6.2588 Hair=-12.8176 TravelWear=-9.2253
+end 1 floor_mm 0.3436 TravelWear / Coat=0.5852 Collar=24.6211 Face=1.8607 Gloves=1.1044 Hair=5.2158 TravelWear=0.3436

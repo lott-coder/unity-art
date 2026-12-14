@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="11" result="Passed" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-14 09:25:14Z" end-time="2026-12-14 09:26:22Z" duration="68.6220899">
+  <test-suite type="TestSuite" id="1000" name="驮春记" fullname="驮春记" runstate="Runnable" testcasecount="78" result="Passed" start-time="2026-12-14 09:25:14Z" end-time="2026-12-14 09:26:22Z" duration="68.622090" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1097" name="Tuochunji.Journey.Tests.dll" fullname="D:/やりたい放題/驮春记_clone_3/Library/ScriptAssemblies/Tuochunji.Journey.Tests.dll" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-12-14 09:25:14Z" end-time="2026-12-14 09:26:22Z" duration="68.615655" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="30616" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1098" name="Tuochunji" fullname="Tuochunji" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-12-14 09:25:14Z" end-time="2026-12-14 09:26:22Z" duration="68.615002" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1099" name="Journey" fullname="Tuochunji.Journey" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-12-14 09:25:14Z" end-time="2026-12-14 09:26:22Z" duration="68.614748" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1100" name="Tests" fullname="Tuochunji.Journey.Tests" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-12-14 09:25:14Z" end-time="2026-12-14 09:26:22Z" duration="68.614444" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1084" name="JourneyPlayTests" fullname="Tuochunji.Journey.Tests.JourneyPlayTests" classname="Tuochunji.Journey.Tests.JourneyPlayTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-12-14 09:25:14Z" end-time="2026-12-14 09:26:16Z" duration="61.844516" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1088" name="BattleRetryAndReward" fullname="Tuochunji.Journey.Tests.JourneyPlayTests.BattleRetryAndReward" methodname="BattleRetryAndReward" classname="Tuochunji.Journey.Tests.JourneyPlayTests" runstate="Runnable" seed="891149108" result="Passed" start-time="2026-12-14 09:25:14Z" end-time="2026-12-14 09:25:18Z" duration="4.095929" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1089" name="BookReopensAtLastPageAndEntry" fullname="Tuochunji.Journey.Tests.JourneyPlayTests.BookReopensAtLastPageAndEntry" methodname="BookReopensAtLastPageAndEntry" classname="Tuochunji.Journey.Tests.JourneyPlayTests" runstate="Runnable" seed="1418661629" result="Passed" start-time="2026-12-14 09:25:18Z" end-time="2026-12-14 09:25:20Z" duration="2.163403" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1085" name="FromTitleToMapAndBack" fullname="Tuochunji.Journey.Tests.JourneyPlayTests.FromTitleToMapAndBack" methodname="FromTitleToMapAndBack" classname="Tuochunji.Journey.Tests.JourneyPlayTests" runstate="Runnable" seed="456231964" result="Passed" start-time="2026-12-14 09:25:20Z" end-time="2026-12-14 09:25:24Z" duration="4.304581" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1087" name="MainAudioAndUnfinishedErrands" fullname="Tuochunji.Journey.Tests.JourneyPlayTests.MainAudioAndUnfinishedErrands" methodname="MainAudioAndUnfinishedErrands" classname="Tuochunji.Journey.Tests.JourneyPlayTests" runstate="Runnable" seed="1687235692" result="Passed" start-time="2026-12-14 09:25:24Z" end-time="2026-12-14 09:25:27Z" duration="3.122007" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1090" name="OneSaveFromTitleThroughThreeValleysToSpring" fullname="Tuochunji.Journey.Tests.JourneyPlayTests.OneSaveFromTitleThroughThreeValleysToSpring" methodname="OneSaveFromTitleThroughThreeValleysToSpring" classname="Tuochunji.Journey.Tests.JourneyPlayTests" runstate="Runnable" seed="1765380161" result="Passed" start-time="2026-12-14 09:25:27Z" end-time="2026-12-14 09:25:35Z" duration="7.677089" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1086" name="PointerAndOverwriteProtection" fullname="Tuochunji.Journey.Tests.JourneyPlayTests.PointerAndOverwriteProtection" methodname="PointerAndOverwriteProtection" classname="Tuochunji.Journey.Tests.JourneyPlayTests" runstate="Runnable" seed="1410930058" result="Passed" start-time="2026-12-14 09:25:35Z" end-time="2026-12-14 09:25:38Z" duration="2.858356" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1092" name="ReunionAndTrials" fullname="Tuochunji.Journey.Tests.JourneyPlayTests.ReunionAndTrials" methodname="ReunionAndTrials" classname="Tuochunji.Journey.Tests.JourneyPlayTests" runstate="Runnable" seed="1709002489" result="Passed" start-time="2026-12-14 09:25:38Z" end-time="2026-12-14 09:26:13Z" duration="34.642420" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1091" name="TradeAndEquip" fullname="Tuochunji.Journey.Tests.JourneyPlayTests.TradeAndEquip" methodname="TradeAndEquip" classname="Tuochunji.Journey.Tests.JourneyPlayTests" runstate="Runnable" seed="1757945975" result="Passed" start-time="2026-12-14 09:26:13Z" end-time="2026-12-14 09:26:16Z" duration="2.967538" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1093" name="SpringConfigEntryTests" fullname="Tuochunji.Journey.Tests.SpringConfigEntryTests" classname="Tuochunji.Journey.Tests.SpringConfigEntryTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-14 09:26:16Z" end-time="2026-12-14 09:26:22Z" duration="6.768669" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1095" name="BrokenTablesExplainFailureBeforeOpeningSaveAndRetryFromTitle" fullname="Tuochunji.Journey.Tests.SpringConfigEntryTests.BrokenTablesExplainFailureBeforeOpeningSaveAndRetryFromTitle" methodname="BrokenTablesExplainFailureBeforeOpeningSaveAndRetryFromTitle" classname="Tuochunji.Journey.Tests.SpringConfigEntryTests" runstate="Runnable" seed="1086376471" result="Passed" start-time="2026-12-14 09:26:16Z" end-time="2026-12-14 09:26:17Z" duration="1.736959" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+                <output><![CDATA[旅程配置联调 ConfigError / Body 玩法配置加载失败，缺少剧情对白或文件为空（tbdialogue.json），请恢复完整配置后重试。存档未改动。
+旅程配置联调 ConfigError / Body 玩法配置加载失败，遭遇编队 101 引用的敌人编号 999 不存在（tbencounter.enemyId）。存档未改动。
+]]></output>
+              </test-case>
+              <test-case id="1094" name="ContinueAndConfirmedRestartUseOneOfficialCatalog" fullname="Tuochunji.Journey.Tests.SpringConfigEntryTests.ContinueAndConfirmedRestartUseOneOfficialCatalog" methodname="ContinueAndConfirmedRestartUseOneOfficialCatalog" classname="Tuochunji.Journey.Tests.SpringConfigEntryTests" runstate="Runnable" seed="1541943156" result="Passed" start-time="2026-12-14 09:26:17Z" end-time="2026-12-14 09:26:20Z" duration="3.074070" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+                <output><![CDATA[旅程配置联调 Talk / Line 别急着叫醒它。先让它闻见春天。
+]]></output>
+              </test-case>
+              <test-case id="1096" name="UnavailableConfigurationCannotContinueOrOverwriteAfterConfirmation" fullname="Tuochunji.Journey.Tests.SpringConfigEntryTests.UnavailableConfigurationCannotContinueOrOverwriteAfterConfirmation" methodname="UnavailableConfigurationCannotContinueOrOverwriteAfterConfirmation" classname="Tuochunji.Journey.Tests.SpringConfigEntryTests" runstate="Runnable" seed="692219864" result="Passed" start-time="2026-12-14 09:26:20Z" end-time="2026-12-14 09:26:22Z" duration="1.956034" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+                <output><![CDATA[旅程配置联调 Title / Message 玩法配置加载失败，守种参数（tbparam.json）为空表。存档未改动。
+旅程配置联调 Confirm / Message 玩法配置加载失败，缺少绣纹或文件为空（tbrune.json），请恢复完整配置后重试。存档未改动。
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

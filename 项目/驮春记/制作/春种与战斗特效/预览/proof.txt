@@ -1,0 +1,6 @@
+Prefabs and animation references verified 36
+Active native clips 36
+TimeScale zero displacement (m) 0
+After resume displacement (m) 0.006068945
+Rewind z 0
+Standalone SpringFX PASS

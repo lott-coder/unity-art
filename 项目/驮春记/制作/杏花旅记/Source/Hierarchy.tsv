@@ -1,0 +1,580 @@
+﻿路径	类型	样例或图片	锚点	初始停用
+Title/Pendant	image	Pendant		False
+Title/WoodenBar	image	Wood		False
+Title/Bough	image	Bough		False
+Title/Tassel	image	Tassel		False
+Title/Petal1	image	Petal		False
+Title/Petal2	image	Petal		False
+Title/Petal3	image	Petal		False
+Title/Petal4	image	Petal		False
+Title/Petal5	image	Petal		False
+Title/TitleText	text	驮春记		False
+Title/Byline	text	青 禾 的 杏 花 旅 记		False
+Title/Rule	image	Rule		False
+Title/Continue	button	PineRest		False
+Title/Continue/ContinueLabel	text	继  续		False
+Title/NewJourney	button	PineRest		False
+Title/NewJourney/NewJourneyLabel	text	新旅程		False
+Title/Settings	button	PineRest		False
+Title/Settings/SettingsLabel	text	设  置		False
+Title/Quit	button	PineRest		False
+Title/Quit/QuitLabel	text	退  出		False
+Title/Manman	image	Manman		False
+Title/Hint	text	↑ ↓ 选择    E 确认    Esc 返回		False
+Journey/Shade	shield	Wash	stretch	False
+Journey/Book	image	Book		False
+Journey/Tassel	image	Tassel		False
+Journey/PageCurl	image	Fold		False
+Journey/TabJourney	button	VermilionRest		False
+Journey/TabJourney/TabJourneyLabel	text	行 程		False
+Journey/TabErrands	button	PineRest		False
+Journey/TabErrands/TabErrandsLabel	text	委 托		False
+Journey/TabStitches	button	PineRest		False
+Journey/TabStitches/TabStitchesLabel	text	绣 纹		False
+Journey/TabTrial	button	PineRest		False
+Journey/TabTrial/TabTrialLabel	text	逆 霜		False
+Journey/TabBloom	image	Bloom		False
+Journey/Back	button	PineRest		False
+Journey/Back/BackLabel	text	Esc  返回		False
+Journey/Bough	image	Bough		False
+Journey/BookTitle	text	山野行程		False
+Journey/PageNote	text	春脉   1 / 3		False
+Journey/Rule	image	Rule		False
+Journey/Entry1	button	VermilionRest		False
+Journey/Entry1/Number1	text	壹		False
+Journey/Entry1/Name1	text	杏溪埠		False
+Journey/Entry1/Status1	text	已见春		False
+Journey/Entry2	button	PineRest		False
+Journey/Entry2/Number2	text	贰		False
+Journey/Entry2/Name2	text	风筝垭		False
+Journey/Entry2/Status2	text	可前往		False
+Journey/Entry3	button	PineRest		False
+Journey/Entry3/Number3	text	叁		False
+Journey/Entry3/Name3	text	冻星台		False
+Journey/Entry3/Status3	text	未开放		False
+Journey/Locked3	image	Locked		False
+Journey/Selection	image	Bloom		False
+Journey/StatusRule	image	Rule		False
+Journey/Level	text	守种  2 级		False
+Journey/MaxHp	text	生命上限  110		False
+Journey/DewIcon	image	Dew		False
+Journey/Dew	text	露珠  3		False
+Journey/Slot1	button	LeafletRest		False
+Journey/Slot1/Slot1Label	text	壹    暖盏		False
+Journey/Slot2	button	LeafletRest		False
+Journey/Slot2/Slot2Label	text	贰    空		False
+Journey/Scene	image	Scene1		False
+Journey/Topic	text	杏溪埠   /   石背狛		False
+Journey/Heading	text	先烧一壶水		False
+Journey/Objective	text	让冰封渡口的水车重新转起来		False
+Journey/Condition	text	已取回水之春脉		False
+Journey/Detail	text	茶摊冒出热气，老杏开了第一枝		False
+Journey/TokenIcon	image	Bowl		False
+Journey/Token	text	梨婆的缺口碗  ·  已交还		False
+Journey/Action	button	VermilionRest		False
+Journey/Action/ActionLabel	text	前往杏溪埠		False
+Journey/Footer	image	Ink		False
+Journey/Controls	text	A / D  翻页          ↑ ↓  选择          E  确认          Tab  收起		False
+Errands/Shade	shield	Wash	stretch	False
+Errands/Book	image	Book		False
+Errands/Tassel	image	Tassel		False
+Errands/PageCurl	image	Fold		False
+Errands/TabJourney	button	PineRest		False
+Errands/TabJourney/TabJourneyLabel	text	行 程		False
+Errands/TabErrands	button	VermilionRest		False
+Errands/TabErrands/TabErrandsLabel	text	委 托		False
+Errands/TabStitches	button	PineRest		False
+Errands/TabStitches/TabStitchesLabel	text	绣 纹		False
+Errands/TabTrial	button	PineRest		False
+Errands/TabTrial/TabTrialLabel	text	逆 霜		False
+Errands/TabBloom	image	Bloom		False
+Errands/Back	button	PineRest		False
+Errands/Back/BackLabel	text	Esc  返回		False
+Errands/Bough	image	Bough		False
+Errands/BookTitle	text	邻里委托		False
+Errands/PageNote	text	已交还   1 / 3		False
+Errands/Rule	image	Rule		False
+Errands/Entry1	button	VermilionRest		False
+Errands/Entry1/Token1	image	Bowl		False
+Errands/Entry1/Name1	text	第二只碗		False
+Errands/Entry1/Status1	text	已交还		False
+Errands/Entry2	button	PineRest		False
+Errands/Entry2/Token2	image	Kite		False
+Errands/Entry2/Name2	text	没有落款的信		False
+Errands/Entry2/Status2	text	待交还		False
+Errands/Entry3	button	PineRest		False
+Errands/Entry3/Token3	image	Compass		False
+Errands/Entry3/Name3	text	会走的北方		False
+Errands/Entry3/Status3	text	未拾取		False
+Errands/Selection	image	Bloom		False
+Errands/StatusRule	image	Rule		False
+Errands/Level	text	守种  2 级		False
+Errands/MaxHp	text	生命上限  110		False
+Errands/DewIcon	image	Dew		False
+Errands/Dew	text	露珠  3		False
+Errands/Slot1	button	LeafletRest		False
+Errands/Slot1/Slot1Label	text	壹    暖盏		False
+Errands/Slot2	button	LeafletRest		False
+Errands/Slot2/Slot2Label	text	贰    空		False
+Errands/Scene	image	Scene1		False
+Errands/Topic	text	梨婆   /   杏溪埠		False
+Errands/Heading	text	第二只碗		False
+Errands/Token	text	缺口碗  ·  已交还		False
+Errands/Clue	text	渡口水车旁，沿旧纤绳找枯根		False
+Errands/Detail	text	碗我洗好了。等它醒来，头一碗还给它。		False
+Errands/Reward	text	暖盏   ·   每口茶额外恢复 20 点生命		False
+Errands/Action	button	VermilionRest		False
+Errands/Action/ActionLabel	text	已交还		False
+Errands/Footer	image	Ink		False
+Errands/Controls	text	A / D  翻页          ↑ ↓  选择          E  确认          Tab  收起		False
+Stitches/Shade	shield	Wash	stretch	False
+Stitches/Book	image	Book		False
+Stitches/Tassel	image	Tassel		False
+Stitches/PageCurl	image	Fold		False
+Stitches/TabJourney	button	PineRest		False
+Stitches/TabJourney/TabJourneyLabel	text	行 程		False
+Stitches/TabErrands	button	PineRest		False
+Stitches/TabErrands/TabErrandsLabel	text	委 托		False
+Stitches/TabStitches	button	VermilionRest		False
+Stitches/TabStitches/TabStitchesLabel	text	绣 纹		False
+Stitches/TabTrial	button	PineRest		False
+Stitches/TabTrial/TabTrialLabel	text	逆 霜		False
+Stitches/TabBloom	image	Bloom		False
+Stitches/Back	button	PineRest		False
+Stitches/Back/BackLabel	text	Esc  返回		False
+Stitches/Bough	image	Bough		False
+Stitches/BookTitle	text	守种绣纹		False
+Stitches/PageNote	text	已获得   1 / 6		False
+Stitches/Rule	image	Rule		False
+Stitches/Entry1	iconbutton	Blank		False
+Stitches/Entry1/Icon1	image	Soil		False
+Stitches/Entry1/Name1	text	厚土		False
+Stitches/Entry1/Status1	text	3 露珠		False
+Stitches/Entry2	iconbutton	Blank		False
+Stitches/Entry2/Icon2	image	Shoot		False
+Stitches/Entry2/Name2	text	抽枝		False
+Stitches/Entry2/Status2	text	3 露珠		False
+Stitches/Entry3	iconbutton	Blank		False
+Stitches/Entry3/Icon3	image	Floss		False
+Stitches/Entry3/Name3	text	飞絮		False
+Stitches/Entry3/Status3	text	3 露珠		False
+Stitches/Entry4	iconbutton	Blank		False
+Stitches/Entry4/Icon4	image	WarmCup		False
+Stitches/Entry4/Name4	text	暖盏		False
+Stitches/Entry4/Status4	text	已装 · 壹		False
+Stitches/Entry5	iconbutton	Blank		False
+Stitches/Entry5/Icon5	image	Cloud		False
+Stitches/Entry5/Name5	text	穿云		False
+Stitches/Entry5/Status5	text	交还给阿绫		False
+Stitches/Entry6	iconbutton	Blank		False
+Stitches/Entry6/Icon6	image	FirstStar		False
+Stitches/Entry6/Name6	text	初星		False
+Stitches/Entry6/Status6	text	交还给朔		False
+Stitches/Selection	image	SelectRing		False
+Stitches/Worn1	image	Check		False
+Stitches/Worn2	image	Check		True
+Stitches/StatusRule	image	Rule		False
+Stitches/Level	text	守种  2 级		False
+Stitches/MaxHp	text	生命上限  110		False
+Stitches/DewIcon	image	Dew		False
+Stitches/Dew	text	露珠  3		False
+Stitches/Slot1	button	LeafletRest		False
+Stitches/Slot1/Slot1Label	text	壹    暖盏		False
+Stitches/Slot2	button	LeafletRest		False
+Stitches/Slot2/Slot2Label	text	贰    空		False
+Stitches/PreviewFrame	image	Hoop		False
+Stitches/Preview	image	Soil		False
+Stitches/Topic	text	绣纹   /   未获得		False
+Stitches/Heading	text	厚土		False
+Stitches/Effect	text	生命上限提高 25 点		False
+Stitches/Condition	text	在老杏下花费 3 颗露珠购买，限购一次。		False
+Stitches/CompareRule	image	Rule		False
+Stitches/CompareLabel1	text	当前		False
+Stitches/Compare1	text	110		False
+Stitches/CompareLabel2	text	换后		False
+Stitches/Compare2	text	135		False
+Stitches/Arrow	text	→		False
+Stitches/Detail	text	预览第二格   ·   不会消耗露珠		False
+Stitches/Action	button	VermilionRest		False
+Stitches/Action/ActionLabel	text	查看购买		False
+Stitches/Footer	image	Ink		False
+Stitches/Controls	text	A / D  翻页          ↑ ↓  选择          E  确认          Tab  收起		False
+Trial/Shade	shield	Wash	stretch	False
+Trial/Book	image	Book		False
+Trial/Tassel	image	Tassel		False
+Trial/PageCurl	image	Fold		False
+Trial/TabJourney	button	PineRest		False
+Trial/TabJourney/TabJourneyLabel	text	行 程		False
+Trial/TabErrands	button	PineRest		False
+Trial/TabErrands/TabErrandsLabel	text	委 托		False
+Trial/TabStitches	button	PineRest		False
+Trial/TabStitches/TabStitchesLabel	text	绣 纹		False
+Trial/TabTrial	button	VermilionRest		False
+Trial/TabTrial/TabTrialLabel	text	逆 霜		False
+Trial/TabBloom	image	Bloom		False
+Trial/Back	button	PineRest		False
+Trial/Back/BackLabel	text	Esc  返回		False
+Trial/Bough	image	Bough		False
+Trial/BookTitle	text	逆霜挑战		False
+Trial/PageNote	text	已开放   3 / 3		False
+Trial/Rule	image	Rule		False
+Trial/Entry1	button	VermilionRest		False
+Trial/Entry1/Number1	text	壹		False
+Trial/Entry1/Name1	text	石背狛		False
+Trial/Entry1/Status1	text	01:18.62		False
+Trial/Entry2	button	PineRest		False
+Trial/Entry2/Number2	text	贰		False
+Trial/Entry2/Name2	text	断线鸢		False
+Trial/Entry2/Status2	text	暂无纪录		False
+Trial/Entry3	button	PineRest		False
+Trial/Entry3/Number3	text	叁		False
+Trial/Entry3/Name3	text	霜冠鹿		False
+Trial/Entry3/Status3	text	暂无纪录		False
+Trial/Selection	image	Bloom		False
+Trial/StatusRule	image	Rule		False
+Trial/Level	text	守种  2 级		False
+Trial/MaxHp	text	生命上限  110		False
+Trial/DewIcon	image	Dew		False
+Trial/Dew	text	露珠  3		False
+Trial/Slot1	button	LeafletRest		False
+Trial/Slot1/Slot1Label	text	壹    暖盏		False
+Trial/Slot2	button	LeafletRest		False
+Trial/Slot2/Slot2Label	text	贰    空		False
+Trial/Scene	image	Scene1		False
+Trial/Topic	text	杏溪埠    /    逆霜		False
+Trial/Heading	text	石背狛		False
+Trial/Best	text	最佳用时     01:18.62		False
+Trial/Detail	text	满血满茶挑战守主，生命 ×1.5，伤害 ×1.25。 / 从可操作时计时，暂停不计。只记最快用时。		False
+Trial/Condition	text	看过任一尾声即可在木台挑战		False
+Trial/Action	button	VermilionRest		False
+Trial/Action/ActionLabel	text	开始逆霜		False
+Trial/Footer	image	Ink		False
+Trial/Controls	text	A / D  翻页          ↑ ↓  选择          E  确认          Tab  收起		False
+Pause/Shade	shield	Wash	stretch	False
+Pause/Paper	image	Leaf		False
+Pause/Bough	image	Bough		False
+Pause/Tassel	image	Tassel		False
+Pause/Heading	text	歇一歇		False
+Pause/Rule	image	Rule		False
+Pause/Resume	button	PineRest		False
+Pause/Resume/ResumeLabel	text	继续旅程		False
+Pause/Book	button	PineRest		False
+Pause/Book/BookLabel	text	旅册		False
+Pause/Settings	button	PineRest		False
+Pause/Settings/SettingsLabel	text	设置		False
+Pause/Help	button	PineRest		False
+Pause/Help/HelpLabel	text	按键帮助		False
+Pause/Retry	button	PineRest		False
+Pause/Retry/RetryLabel	text	从记录点重试		False
+Pause/ReturnTown	button	PineRest		False
+Pause/ReturnTown/ReturnTownLabel	text	结束本次路程，回镇		False
+Pause/Title	button	PineRest		False
+Pause/Title/TitleLabel	text	返回标题		False
+Settings/Shade	shield	Wash	stretch	False
+Settings/Paper	image	Leaf		False
+Settings/Bough	image	Bough		False
+Settings/Tassel	image	Tassel		False
+Settings/Heading	text	设置		False
+Settings/Rule	image	Rule		False
+Settings/VolumeLabel	text	总音量		False
+Settings/Volume	slider			False
+Settings/Volume/VolumeTrack	image	Blank		False
+Settings/Volume/VolumeProgress	image	Verdure		False
+Settings/Volume/VolumeKnob	image	Bloom		False
+Settings/VolumeValue	text	65%		False
+Settings/SensitivityLabel	text	镜头灵敏度		False
+Settings/Sensitivity	slider			False
+Settings/Sensitivity/SensitivityTrack	image	Blank		False
+Settings/Sensitivity/SensitivityProgress	image	Verdure		False
+Settings/Sensitivity/SensitivityKnob	image	Bloom		False
+Settings/SensitivityValue	text	1.5		False
+Settings/ShakeLabel	text	镜头震动		False
+Settings/Shake	toggle	Hoop		False
+Settings/Shake/ShakeCheck	image	Check		False
+Settings/ShakeValue	text	开		False
+Settings/Help	button	PineRest		False
+Settings/Help/HelpLabel	text	按键帮助		False
+Settings/Back	button	PineRest		False
+Settings/Back/BackLabel	text	返回		False
+Settings/Hint	text	A / D  调整，设置会自动保存		False
+Help/Shade	shield	Wash	stretch	False
+Help/Paper	image	Letter		False
+Help/Bough	image	Bough		False
+Help/Tassel	image	Tassel		False
+Help/Heading	text	行路须知		False
+Help/Rule	image	Rule		False
+Help/KeyPlate0	image	Key		False
+Help/Key0	text	WASD		False
+Help/Action0	text	随镜头移动		False
+Help/KeyPlate1	image	Key		False
+Help/Key1	text	鼠标		False
+Help/Action1	text	转动镜头		False
+Help/KeyPlate2	image	Key		False
+Help/Key2	text	中键 / 滚轮		False
+Help/Action2	text	锁定或解除、切敌		False
+Help/KeyPlate3	image	Key		False
+Help/Key3	text	左键		False
+Help/Action3	text	按住连续拂花三段		False
+Help/KeyPlate4	image	Key		False
+Help/Key4	text	空格		False
+Help/Action4	text	短闪，静止时后撤		False
+Help/KeyPlate5	image	Key		False
+Help/Key5	text	R		False
+Help/Action5	text	饮茶恢复生命		False
+Help/KeyPlate6	image	Key		False
+Help/Key6	text	Q  落种		False
+Help/Action6	text	暖地减伤，枯根开桥		False
+Help/KeyPlate7	image	Key		False
+Help/Key7	text	Q  回春		False
+Help/Action7	text	再按沿回线收种破壳		False
+Help/KeyPlate8	image	Key		False
+Help/Key8	text	E		False
+Help/Action8	text	互动、确认、出发		False
+Help/KeyPlate9	image	Key		False
+Help/Key9	text	Tab / Esc		False
+Help/Action9	text	旅册、返回或暂停		False
+Help/Back	button	PineRest		False
+Help/Back/BackLabel	text	知道了		False
+Confirm/Shade	shield	Wash	stretch	False
+Confirm/Paper	image	Slip		False
+Confirm/Bough	image	Bough		False
+Confirm/Tassel	image	Tassel		False
+Confirm/Heading	text	重新出发		False
+Confirm/Rule	image	Rule		False
+Confirm/Body	text	新旅程将覆盖当前记录与备份，包括绣纹和逆霜成绩。 / 设置会保留。覆盖后无法撤销。		False
+Confirm/Accept	button	PineRest		False
+Confirm/Accept/AcceptLabel	text	覆盖旧档		False
+Confirm/Cancel	button	PineRest		False
+Confirm/Cancel/CancelLabel	text	取消		False
+Purchase/Shade	shield	Wash	stretch	False
+Purchase/Paper	image	Slip		False
+Purchase/Bough	image	Bough		False
+Purchase/Tassel	image	Tassel		False
+Purchase/Heading	text	绣上「厚土」		False
+Purchase/Rule	image	Rule		False
+Purchase/Body	text	消耗 3 颗露珠     ·     余额  3  →  0 / 穿戴后，生命上限增加 25 点。		False
+Purchase/Accept	button	PineRest		False
+Purchase/Accept/AcceptLabel	text	确认购买		False
+Purchase/Cancel	button	PineRest		False
+Purchase/Cancel/CancelLabel	text	再想想		False
+Defeat/Shade	shield	Wash	stretch	False
+Defeat/Paper	image	Slip		False
+Defeat/Bough	image	Bough		False
+Defeat/Tassel	image	Tassel		False
+Defeat/Heading	text	春种还在		False
+Defeat/Rule	image	Rule		False
+Defeat/Body	text	从茶亭重试，生命与茶量补满。 / 长成的花桥与拾到的旧物会保留。		False
+Defeat/Accept	button	PineRest		False
+Defeat/Accept/AcceptLabel	text	从记录点重试		False
+Defeat/Cancel	button	PineRest		False
+Defeat/Cancel/CancelLabel	text	回到背上镇		False
+ConfigError/Shade	shield	Wash	stretch	False
+ConfigError/Paper	image	Slip		False
+ConfigError/Bough	image	Bough		False
+ConfigError/Tassel	image	Tassel		False
+ConfigError/Heading	text	无法读取旅程配置		False
+ConfigError/Rule	image	Rule		False
+ConfigError/Body	text	旅程暂时无法打开。请检查配置后重新读取。		False
+ConfigError/Accept	button	PineRest		False
+ConfigError/Accept/AcceptLabel	text	重新读取		False
+ConfigError/Cancel	button	PineRest		False
+ConfigError/Cancel/CancelLabel	text	退出		False
+Settlement/Shade	shield	Wash	stretch	False
+Settlement/Paper	image	Slip		False
+Settlement/Bough	image	Bough		False
+Settlement/Tassel	image	Tassel		False
+Settlement/Heading	text	写入未完成		False
+Settlement/Rule	image	Rule		False
+Settlement/Body	text	暂时无法保存这次结果。请重试。		False
+Settlement/Accept	button	PineRest		False
+Settlement/Accept/AcceptLabel	text	重试保存		False
+Settlement/Cancel	button	PineRest		False
+Settlement/Cancel/CancelLabel	text	返回标题		False
+Slot/Shade	shield	Wash	stretch	False
+Slot/Paper	image	Leaf		False
+Slot/Bough	image	Bough		False
+Slot/Tassel	image	Tassel		False
+Slot/Heading	text	装配「厚土」		False
+Slot/Rule	image	Rule		False
+Slot/Subheading	text	两格不可重复，镇内免费更换。		False
+Slot/IconFrame	image	Hoop		False
+Slot/Icon	image	Soil		False
+Slot/Compare	text	生命上限      110    →    135		False
+Slot/First	button	PineRest		False
+Slot/First/FirstLabel	text	放入第一格  ·  暖盏		False
+Slot/Second	button	PineRest		False
+Slot/Second/SecondLabel	text	放入第二格  ·  空		False
+Slot/Unequip	button	LeafletRest		False
+Slot/Unequip/UnequipLabel	text	卸下绣纹		False
+Slot/Back	button	PineRest		False
+Slot/Back/BackLabel	text	返回		False
+Tree/Shade	shield	Wash	stretch	False
+Tree/Paper	image	Leaf		False
+Tree/Bough	image	Bough		False
+Tree/Tassel	image	Tassel		False
+Tree/Heading	text	老杏树下		False
+Tree/Rule	image	Rule		False
+Tree/Subheading	text	三位老友带着旧物，等你归来。		False
+Tree/Stitches	button	PineRest		False
+Tree/Stitches/StitchesLabel	text	整备绣纹		False
+Tree/Travel	button	PineRest		False
+Tree/Travel/TravelLabel	text	与满满远行		False
+Tree/Stay	button	PineRest		False
+Tree/Stay/StayLabel	text	留在谷中		False
+Tree/Back	button	PineRest		False
+Tree/Back/BackLabel	text	暂留镇中		False
+Ending/Shade	shield	Wash	stretch	False
+Ending/Paper	image	Letter		False
+Ending/Bough	image	Bough		False
+Ending/Tassel	image	Tassel		False
+Ending/Heading	text	春天往哪儿去		False
+Ending/Rule	image	Rule		False
+Ending/Subheading	text	把春种还给满满。尾声过后，仍可回来重选。		False
+Ending/Place0	image	Scene2		False
+Ending/Travel	button	PineRest		False
+Ending/Travel/TravelLabel	text	与满满远行		False
+Ending/Meaning0	text	让满满驮着小镇跨出雪谷		False
+Ending/Place1	image	Scene1		False
+Ending/Stay	button	PineRest		False
+Ending/Stay/StayLabel	text	留在谷中		False
+Ending/Meaning1	text	把脚印连成一条杏树路		False
+Ending/Back	button	LeafletRest		False
+Ending/Back/BackLabel	text	暂留镇中		False
+Result/Shade	shield	Wash	stretch	False
+Result/Paper	image	Letter		False
+Result/Bough	image	Bough		False
+Result/Tassel	image	Tassel		False
+Result/Heading	text	水之春脉归来		False
+Result/Rule	image	Rule		False
+Result/Scene	image	Scene1		False
+Result/Place	text	杏溪埠   ·   初次净化		False
+Result/Level	text	守种等级      1  →  2		False
+Result/Health	text	生命上限    100  →  110		False
+Result/Dew	text	露珠              + 3		False
+Result/TownChange	text	茶摊冒出热气，老杏开了第一枝		False
+Result/Next	text	下一程    风筝垭   ·   风知道回家的路		False
+Result/Continue	button	VermilionRest		False
+Result/Continue/ContinueLabel	text	回到背上镇		False
+TrialResult/Shade	shield	Wash	stretch	False
+TrialResult/Paper	image	Leaf		False
+TrialResult/Bough	image	Bough		False
+TrialResult/Tassel	image	Tassel		False
+TrialResult/Heading	text	逆霜 · 新纪录		False
+TrialResult/Rule	image	Rule		False
+TrialResult/Subheading	text	霜冠鹿   /   冻星台		False
+TrialResult/Scene	image	Scene3		False
+TrialResult/Elapsed	text	本次    01:15.08		False
+TrialResult/Best	text	最佳    01:15.08		False
+TrialResult/Continue	button	PineRest		False
+TrialResult/Continue/ContinueLabel	text	回到背上镇		False
+HUD/Guardian	image	HudPlate	tl	False
+HUD/Guardian/Bloom	image	Bloom		False
+HUD/Guardian/Player	text	青禾		False
+HUD/Guardian/Life	text	86 / 110		False
+HUD/Guardian/LifeFillTrack	image	Dark		False
+HUD/Guardian/LifeFill	fill	Health		False
+HUD/Guardian/TeaKeyPlate	image	Key		False
+HUD/Guardian/TeaKey	text	R		False
+HUD/Guardian/Tea1	image	TeaCup		False
+HUD/Guardian/Tea2	image	TeaCup		False
+HUD/Guardian/Tea3	image	TeaCup		False
+HUD/Guardian/Tea	text	2 / 3		False
+HUD/Goal	image	HudPlate	tr	False
+HUD/Goal/Place	text	冻星台    ·    Tab 旅册		False
+HUD/Goal/Objective	text	循杏根登顶，化开霜冠鹿的冰角		False
+HUD/Dodge	image	HudPlate	bl	False
+HUD/Dodge/DodgeKeyPlate	image	Key		False
+HUD/Dodge/DodgeKey	text	空格		False
+HUD/Dodge/Floss	image	Flash		False
+HUD/Dodge/DodgeState	text	短闪  可用		False
+HUD/Dodge/DodgeFillTrack	image	Dark		False
+HUD/Dodge/DodgeFill	fill	Verdure		False
+HUD/Seed	image	HudPlate	br	False
+HUD/Seed/SeedKeyPlate	image	Key		False
+HUD/Seed/SeedKey	text	Q		False
+HUD/Seed/SeedIcon	image	Seed		False
+HUD/Seed/SeedState	text	回春  × 2		False
+HUD/Seed/Direction	image	Direction		False
+HUD/Seed/Distance	text	春种  6.2 米		False
+HUD/Seed/Warmth	text	暖地外		False
+HUD/Seed/SeedFillTrack	image	Dark		False
+HUD/Seed/SeedFill	fill	Tea		False
+HUD/BattleHelp	image	HudPlate	tl	False
+HUD/BattleHelp/Hotkeys	text	左键 拂花    中键 锁定    滚轮 切敌		False
+Navigation/Waypoint	image	HudPlate	tc	False
+Navigation/Waypoint/Direction	image	Direction		False
+Navigation/Waypoint/Distance	text	23.4 米		False
+Enemy/Backing	image	HudPlate		False
+Enemy/Locked	image	EnemyLock		False
+Enemy/Name	text	壳獾		False
+Enemy/Life	text	58 / 74		False
+Enemy/LifeFillTrack	image	Dark		False
+Enemy/LifeFill	fill	Health		False
+Enemy/Shell1	image	Shell		False
+Enemy/ShellCount	text	1 / 1		False
+Enemy/InLine	text	回线内		False
+Enemy/Exposure	image	Ink		True
+Enemy/Exposure/BreakTime	text	露出 2.4 秒		False
+Enemy/Exposure/BreakFillTrack	image	Dark		False
+Enemy/Exposure/BreakFill	fill	Tea		False
+Boss/Backing	image	HudPlate		False
+Boss/ShellBacking	image	HudPlate		False
+Boss/Locked	image	EnemyLock		False
+Boss/Name	text	霜冠鹿  ·  霜怒		False
+Boss/LifeFillTrack	image	Dark		False
+Boss/LifeFill	fill	Health		False
+Boss/Life	text	218 / 520		False
+Boss/InLine	text	回线内		False
+Boss/ShellCaption	text	霜壳		False
+Boss/ShellCount	text	2 / 4		False
+Boss/Shell1	image	Shell		False
+Boss/Shell2	image	Shell		False
+Boss/Shell3	image	ShellEmpty		False
+Boss/Shell4	image	ShellEmpty		False
+Boss/Exposure	image	Ink		True
+Boss/Exposure/BreakTime	text	露出 2.4 秒		False
+Boss/Exposure/BreakFillTrack	image	Dark		False
+Boss/Exposure/BreakFill	fill	Tea		False
+Prompt/Hint	image	HudPlate	bc	False
+Prompt/Hint/KeyPlate	image	Key		False
+Prompt/Hint/Key	text	E		False
+Prompt/Hint/Action	text	和梨婆说话		False
+Notice/Banner	image	HudPlate	tc	False
+Notice/Banner/Icon	image	Check		False
+Notice/Banner/Message	text	这处霜灵已净化，前路已通		False
+Acquire/Banner	image	HudPlate	tr	False
+Acquire/Banner/IconFrame	image	Hoop		False
+Acquire/Banner/Icon	image	Bowl		False
+Acquire/Banner/Type	text	拾到旧物		False
+Acquire/Banner/Name	text	缺口碗		False
+Acquire/Banner/Detail	text	回镇交给梨婆  ·  委托「第二只碗」		False
+AcquireStitch/Banner	image	HudPlate	tc	False
+AcquireStitch/Banner/IconFrame	image	Hoop		False
+AcquireStitch/Banner/Icon	image	Soil		False
+AcquireStitch/Banner/Type	text	获得绣纹		False
+AcquireStitch/Banner/Name	text	厚土		False
+AcquireStitch/Banner/Detail	text	已收入旅册，选择绣纹格穿戴。		False
+Dialogue/Panel	image	HudPlate	bc	False
+Dialogue/Panel/Bough	image	Bough		False
+Dialogue/Panel/Speaker	text	梨婆		False
+Dialogue/Panel/Line	text	看这小豁口。满满头一回学着从碗里喝水，连碗边都吃了。		False
+Dialogue/Panel/LineIndex	text	1 / 2		False
+Dialogue/Panel/Next	button	LeafletRest		False
+Dialogue/Panel/Next/NextLabel	text	E  继续		False
+Dialogue/Panel/Skip	button	LeafletRest		False
+Dialogue/Panel/Skip/SkipLabel	text	Esc  略过		False
+Choices/ChoicesPanel	image	HudPlate	br	False
+Choices/ChoicesPanel/Accept	button	VermilionRest		False
+Choices/ChoicesPanel/Accept/AcceptLabel	text	交还缺口碗		False
+Choices/ChoicesPanel/Cancel	button	PineRest		False
+Choices/ChoicesPanel/Cancel/CancelLabel	text	先留着		False
+Subtitle/Caption	image	HudPlate	bc	False
+Subtitle/Caption/Speaker	text	青禾		False
+Subtitle/Caption/Line	text	这一路，春天跟着我走了这么远。满满，这一颗还给你。		False
+Subtitle/Skip	button	NightRest	tr	False
+Subtitle/Skip/SkipLabel	text	Esc  跳过		False
+Epilogue/Caption	image	HudPlate	bc	False
+Epilogue/Caption/Heading	text	尾声  ·  与满满远行		False
+Epilogue/Caption/Line	text	那一年，雪线以北的人第一次听见了卖春茶的吆喝。		False
+Epilogue/Caption/Continue	button	PineRest		False
+Epilogue/Caption/Continue/ContinueLabel	text	回到镇上		False

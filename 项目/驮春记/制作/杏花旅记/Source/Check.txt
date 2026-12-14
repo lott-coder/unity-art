@@ -1,0 +1,70 @@
+using UnityEditor;
+using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.EventSystems;
+using UnityEngine.Profiling;
+using System;
+using System.IO;
+using System.Linq;
+using System.Collections.Generic;
+using Object=UnityEngine.Object;
+public static class CheckFolio {
+ public static void Check(){
+  string dir=Environment.GetEnvironmentVariable("APRICOT_OUT"), dir2=Application.dataPath;
+  var log=new List<string>{dir2,Application.unityVersion,QualitySettings.activeColorSpace.ToString()};
+  string pre="Assets/Resources/SpringUI/";
+  int count=0,buttons=0,selectable=0,text=0,icons=0,hits=0,failed=0,moves=0;
+  var cam=new GameObject("Test",typeof(Camera)).GetComponent<Camera>();cam.orthographic=true;cam.clearFlags=CameraClearFlags.SolidColor;cam.backgroundColor=new Color(.32f,.47f,.52f);cam.cullingMask=32;
+  var rt=RenderTexture.GetTemporary(1920,1080,24,RenderTextureFormat.ARGB32,RenderTextureReadWrite.sRGB);cam.targetTexture=rt;
+  var ui=new GameObject("Mount",typeof(RectTransform),typeof(Canvas),typeof(GraphicRaycaster));ui.layer=5;var canvas=ui.GetComponent<Canvas>();canvas.renderMode=RenderMode.ScreenSpaceCamera;canvas.worldCamera=cam;canvas.planeDistance=.45f;canvas.scaleFactor=1.2f;
+  var es=new GameObject("Pointer",typeof(EventSystem)).GetComponent<EventSystem>();var ray=ui.GetComponent<GraphicRaycaster>();
+  foreach(var path in Directory.GetFiles(pre,"*.prefab").OrderBy(n=>n)){
+   var p=AssetDatabase.LoadAssetAtPath<GameObject>(path.Replace('\\','/'));
+   if(!p)throw new Exception("Load "+path);
+   var g=Object.Instantiate(p,canvas.transform,false);
+   count++;
+   var anim=g.GetComponent<Animator>();
+   if(anim){
+    if(!anim.runtimeAnimatorController)throw new Exception("No controller "+p.name);
+    var clips=anim.runtimeAnimatorController.animationClips;
+    foreach(var clip in clips)foreach(var cb in AnimationUtility.GetCurveBindings(clip))if(!AnimationUtility.GetAnimatedObject(g,cb))throw new Exception("Bad motion "+p.name+" "+cb.path);
+    anim.Rebind();anim.Update(0);anim.Update(.42f);moves++;
+    if(g.GetComponent<CanvasGroup>().alpha<.99f)throw new Exception("Frame "+p.name);
+    if(p.name=="Title"){
+     var tie=g.transform.Find("Tassel");var angle=tie.localRotation;anim.Update(.9f);
+     log.Add("Title movement after 0.9s "+Quaternion.Angle(angle,tie.localRotation));
+     if(Quaternion.Angle(angle,tie.localRotation)<1)throw new Exception("Title motion");
+    }
+   }
+   Canvas.ForceUpdateCanvases();cam.Render();
+   foreach(var r in g.GetComponentsInChildren<RectTransform>(true))if(GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(r.gameObject)>0)throw new Exception("Missing component "+p.name);
+   foreach(var i in g.GetComponentsInChildren<Image>(true)){icons++;if(!i.sprite||!i.sprite.texture)throw new Exception("No sprite "+p.name+" / "+i.name);}
+   foreach(var t in g.GetComponentsInChildren<Text>(true)){
+    text++;if(!t.font)throw new Exception("No font "+p.name);
+    foreach(char c in t.text)if(!Char.IsWhiteSpace(c)&&!t.font.HasCharacter(c))throw new Exception("missing char "+c+" / "+p.name);
+   }
+   foreach(var b in g.GetComponentsInChildren<Selectable>(true)){
+    selectable++;if(b is Button){
+     buttons++;var s=b.spriteState;
+     if(!s.pressedSprite||!s.highlightedSprite||!s.selectedSprite||!s.disabledSprite)throw new Exception("states "+b.name);
+    }
+    var r=(RectTransform)b.transform;var pos=RectTransformUtility.WorldToScreenPoint(cam,r.TransformPoint(r.rect.center));var list=new List<RaycastResult>();
+    ray.Raycast(new PointerEventData(es){position=pos},list);
+    if(list.Count>0&&list[0].gameObject.GetComponentInParent<Selectable>()==b)hits++;else{log.Add("Miss "+p.name+"/"+b.name);failed++;}
+   }
+   if(new[]{"Title","Stitches","Journey","HUD","Settings","Subtitle","Boss","Purchase"}.Contains(p.name)){
+    RenderTexture.active=rt;var img=new Texture2D(1920,1080,TextureFormat.RGB24,false);img.ReadPixels(new Rect(0,0,1920,1080),0,0);img.Apply();File.WriteAllBytes(dir+"/"+p.name+".jpg",img.EncodeToJPG(93));Object.DestroyImmediate(img);RenderTexture.active=null;
+   }
+   log.Add(p.name+" controls "+g.GetComponentsInChildren<Selectable>(true).Length);Object.DestroyImmediate(g);
+  }
+  cam.targetTexture=null;RenderTexture.ReleaseTemporary(rt);
+  Object.DestroyImmediate(es.gameObject);Object.DestroyImmediate(cam.gameObject);Object.DestroyImmediate(ui);
+  long bytes=0;int sp=0;
+  foreach(var f in Directory.GetFiles(pre+"Art","*.png")){
+   var s=AssetDatabase.LoadAssetAtPath<Sprite>(f.Replace('\\','/'));if(!s)throw new Exception(f);bytes+=Profiler.GetRuntimeMemorySizeLong(s.texture);sp++;
+  }
+  log.Add("Pages "+count+" Buttons "+buttons+" Selectable "+selectable+" hit centers "+hits+" missed "+failed+" Text "+text+" Image "+icons+" Animator "+moves+" Sprites "+sp+" editor texture bytes "+bytes);
+  File.WriteAllLines(dir+"/Audit.txt",log);Debug.Log("FOLIO "+log.Last());
+  if(count!=30||failed>0)throw new Exception("Inspect results");
+ }
+}

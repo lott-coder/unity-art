@@ -1,0 +1,16 @@
+PROBE 2021.3.53f1 Intel(R) UHD Graphics 730 compute=True buffers=128 Linear
+PROBE SG Star/Dial (UnityEngine.Shader) supported True errors False
+PROBE Mist512 Mist512 (UnityEngine.VisualEffectAsset)
+PROBE Mist512 step 7 alive 0 culled False
+PROBE Mist512 step 36 alive 0 culled False
+PROBE Mist512 step 67 alive 512 culled False
+PROBE Mist512 step 78 alive 512 culled False
+PROBE Mist512 step 120 alive 512 culled False
+PROBE Mist512 step 160 alive 512 culled False
+PROBE Mist32768 Mist32768 (UnityEngine.VisualEffectAsset)
+PROBE Mist32768 step 7 alive 0 culled False
+PROBE Mist32768 step 36 alive 0 culled False
+PROBE Mist32768 step 67 alive 800 culled False
+PROBE Mist32768 step 78 alive 800 culled False
+PROBE Mist32768 step 120 alive 19200 culled False
+PROBE Mist32768 step 160 alive 19200 culled False

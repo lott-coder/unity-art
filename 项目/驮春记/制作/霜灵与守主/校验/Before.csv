@@ -1,0 +1,103 @@
+id,clip,frames,low,frame,part,high,loopGap,visibleFirst
+Hantuan,Idle,66,-0.00099,0,BodyArt,1.1314,0.000000,BodyArt 
+Hantuan,Move,18,0.05445,0,BodyArt,1.3383,0.000000,BodyArt 
+Hantuan,Hit,10,-0.00099,0,BodyArt,1.1159,0.000000,BodyArt 
+Hantuan,Flinch,7,-0.00099,0,BodyArt,1.1377,0.000000,BodyArt 
+Hantuan,Dissolve,21,-0.00099,0,BodyArt,1.1159,0.000000,BodyArt 
+Hantuan,Pounce_Track,15,-0.00099,0,BodyArt,1.1159,0.000000,BodyArt 
+Hantuan,Pounce_Lock,22,0.07491,2,BodyArt,0.7509,0.000000,BodyArt 
+Hantuan,Pounce_Strike,7,0.03123,7,BodyArt,1.2979,0.000000,BodyArt 
+Hantuan,Pounce_Recover,26,-0.00099,9,BodyArt,1.1159,0.000000,BodyArt 
+Xueque,Idle,66,0.35506,25,BodyArt,1.4308,0.000000,BodyArt 
+Xueque,Move,19,0.32649,0,BodyArt,1.6153,0.000000,BodyArt 
+Xueque,Hit,10,0.40561,0,BodyArt,1.2499,0.000000,BodyArt 
+Xueque,Flinch,7,0.40561,0,BodyArt,1.2479,0.000000,BodyArt 
+Xueque,Dissolve,21,0.40561,0,BodyArt,1.2732,0.000000,BodyArt 
+Xueque,Ice_Track,15,0.40561,0,BodyArt,1.7894,0.000000,BodyArt 
+Xueque,Ice_Lock,25,0.32649,25,BodyArt,1.7956,0.000000,BodyArt 
+Xueque,Ice_Strike,5,0.32026,2,BodyArt,1.1785,0.000000,BodyArt 
+Xueque,Ice_Recover,26,0.32649,0,BodyArt,1.2280,0.000000,BodyArt 
+Keguan,Idle,66,-0.00187,0,BodyArt,1.2914,0.000000,BodyArt Shell_1 
+Keguan,Move,18,-0.00187,0,BodyArt,1.3280,0.000000,BodyArt Shell_1 
+Keguan,Hit,10,-0.00187,0,BodyArt,1.2601,0.000000,BodyArt Shell_1 
+Keguan,Flinch,7,-0.00187,0,BodyArt,1.2724,0.000000,BodyArt Shell_1 
+Keguan,Dissolve,21,-0.00187,0,BodyArt,1.2632,0.000000,BodyArt Shell_1 
+Keguan,Break,14,-0.07707,11,BodyArt,1.2107,0.000000,BodyArt 
+Keguan,Exposed,45,-0.08101,34,BodyArt,0.9394,0.000000,BodyArt 
+Keguan,Wake,17,-0.07707,0,BodyArt,1.2601,0.000000,BodyArt Shell_1 
+Keguan,Charge_Track,15,-0.00187,0,BodyArt,1.2799,0.000000,BodyArt Shell_1 
+Keguan,Charge_Lock,22,-0.00187,0,BodyArt,1.2810,0.000000,BodyArt Shell_1 
+Keguan,Charge_Strike,7,-0.00187,0,BodyArt,1.2938,0.000000,BodyArt Shell_1 
+Keguan,Charge_Recover,26,-0.00187,0,BodyArt,1.2938,0.000000,BodyArt Shell_1 
+Shibei,Idle,66,-0.00292,0,BodyArt,2.2420,0.000000,BodyArt Shell_1 Shell_2 
+Shibei,Move,24,-0.00921,0,BodyArt,2.2915,0.000000,BodyArt Shell_1 Shell_2 
+Shibei,Hit,10,-0.00292,0,BodyArt,2.2189,0.000000,BodyArt Shell_1 Shell_2 
+Shibei,Flinch,7,-0.00292,0,BodyArt,2.2310,0.000000,BodyArt Shell_1 Shell_2 
+Shibei,Break,14,-0.00292,0,BodyArt,2.0321,0.000000,BodyArt 
+Shibei,Exposed,45,-0.00696,34,BodyArt,1.9413,0.000000,BodyArt 
+Shibei,Wake,17,-0.00292,0,BodyArt,2.2181,0.000000,BodyArt Shell_1 Shell_2 
+Shibei,Purify,45,-0.00292,0,BodyArt,2.0302,0.000000,BodyArt Spring 
+Shibei,Free,66,-0.00292,0,BodyArt,2.0362,0.000000,BodyArt Spring 
+Shibei,Charge_Track,15,-0.00292,0,BodyArt,2.2418,0.000000,BodyArt Shell_1 Shell_2 
+Shibei,Charge_Lock,25,-0.00292,0,BodyArt,2.2428,0.000000,BodyArt Shell_1 Shell_2 
+Shibei,Charge_Strike,7,-0.00292,0,BodyArt,2.2668,0.000000,BodyArt Shell_1 Shell_2 
+Shibei,Charge_Recover,20,-0.00292,0,BodyArt,2.2668,0.000000,BodyArt Shell_1 Shell_2 
+Shibei,Shock_Track,15,-0.00292,0,BodyArt,2.2181,0.000000,BodyArt Shell_1 Shell_2 
+Shibei,Shock_Lock,34,-0.00292,0,BodyArt,2.2237,0.000000,BodyArt Shell_1 Shell_2 
+Shibei,Shock_Strike,5,-0.00292,0,BodyArt,2.2237,0.000000,BodyArt Shell_1 Shell_2 
+Shibei,Shock_Recover,20,-0.00292,0,BodyArt,2.2237,0.000000,BodyArt Shell_1 Shell_2 
+Duanxian,Idle,66,-0.00834,23,BodyArt,2.2953,0.000000,BodyArt Shell_1 Shell_2 Shell_3 
+Duanxian,Move,42,0.17405,16,BodyArt,2.5208,0.000000,BodyArt Shell_1 Shell_2 Shell_3 
+Duanxian,Hit,10,-0.13971,2,BodyArt,2.0563,0.000000,BodyArt Shell_1 Shell_2 Shell_3 
+Duanxian,Flinch,7,0.29074,0,BodyArt,2.1027,0.000000,BodyArt Shell_1 Shell_2 Shell_3 
+Duanxian,Break,14,-0.12397,11,BodyArt,2.1048,0.000000,BodyArt 
+Duanxian,Exposed,45,-0.13596,34,BodyArt,1.6374,0.000000,BodyArt 
+Duanxian,Wake,17,-0.12397,0,BodyArt,2.0563,0.000000,BodyArt Shell_1 Shell_2 Shell_3 
+Duanxian,Purify,45,-0.20085,14,BodyArt,2.7782,0.000000,BodyArt Spring 
+Duanxian,Free,66,-0.01287,22,BodyArt,2.2382,0.000000,BodyArt Spring 
+Duanxian,Ice1_Track,15,0.29074,0,BodyArt,3.1732,0.000000,BodyArt Shell_1 Shell_2 Shell_3 
+Duanxian,Ice1_Lock,25,-0.06914,25,BodyArt,3.1671,0.000000,BodyArt Shell_1 Shell_2 Shell_3 
+Duanxian,Ice1_Strike,5,-0.10333,2,BodyArt,1.8634,0.000000,BodyArt Shell_1 Shell_2 Shell_3 
+Duanxian,Ice1_Recover,20,-0.06914,0,BodyArt,2.0563,0.000000,BodyArt Shell_1 Shell_2 Shell_3 
+Duanxian,Ice2_Track,9,-0.06914,0,BodyArt,3.1732,0.000000,BodyArt Shell_1 Shell_2 Shell_3 
+Duanxian,Ice2_Lock,21,0.08385,21,BodyArt,3.1669,0.000000,BodyArt Shell_1 Shell_2 Shell_3 
+Duanxian,Ice2_Strike,5,0.05807,2,BodyArt,1.8633,0.000000,BodyArt Shell_1 Shell_2 Shell_3 
+Duanxian,Ice2_Recover,20,0.08385,0,BodyArt,2.0563,0.000000,BodyArt Shell_1 Shell_2 Shell_3 
+Duanxian,Ice3_Track,9,0.08385,0,BodyArt,2.9317,0.000000,BodyArt Shell_1 Shell_2 Shell_3 
+Duanxian,Ice3_Lock,21,0.16841,21,BodyArt,2.8650,0.000000,BodyArt Shell_1 Shell_2 Shell_3 
+Duanxian,Ice3_Strike,5,0.14992,2,BodyArt,1.8128,0.000000,BodyArt Shell_1 Shell_2 Shell_3 
+Duanxian,Ice3_Recover,20,0.16841,0,BodyArt,2.0563,0.000000,BodyArt Shell_1 Shell_2 Shell_3 
+Duanxian,Dive_Track,15,0.29074,0,BodyArt,2.4310,0.000000,BodyArt Shell_1 Shell_2 Shell_3 
+Duanxian,Dive_Lock,25,0.48979,0,BodyArt,2.4502,0.000000,BodyArt Shell_1 Shell_2 Shell_3 
+Duanxian,Dive_Strike,7,0.07107,3,BodyArt,2.4310,0.000000,BodyArt Shell_1 Shell_2 Shell_3 
+Duanxian,Dive_Recover,20,0.07107,0,BodyArt,2.0563,0.000000,BodyArt Shell_1 Shell_2 Shell_3 
+Shuangguan,Idle,66,-0.04008,0,BodyArt,3.4773,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,Move,26,-0.04008,0,BodyArt,3.4890,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,Hit,10,-0.04008,0,BodyArt,3.4531,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,Flinch,7,-0.04008,0,BodyArt,3.4739,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,Break,14,-0.04008,0,BodyArt,3.4792,0.000000,BodyArt AntlerFrost 
+Shuangguan,Exposed,45,-0.04008,0,BodyArt,3.1168,0.000000,BodyArt AntlerFrost 
+Shuangguan,Wake,17,-0.04008,0,BodyArt,3.4378,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,Purify,45,-0.04008,0,BodyArt,3.4947,0.000000,BodyArt Spring 
+Shuangguan,Free,66,-0.04008,0,BodyArt,3.5121,0.000000,BodyArt Spring 
+Shuangguan,Crack,22,-0.04008,0,BodyArt,3.5906,0.000000,BodyArt Cracked Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,Charge_Track,15,-0.04008,0,BodyArt,3.4378,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,Charge_Lock,25,-0.04008,0,BodyArt,3.2906,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,Charge_Strike,7,-0.04008,0,BodyArt,3.4054,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,Charge_Recover,20,-0.04008,0,BodyArt,3.4378,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,Shock_Track,15,-0.04008,0,BodyArt,3.5264,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,Shock_Lock,34,-0.04008,0,BodyArt,3.5308,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,Shock_Strike,5,-0.04008,0,BodyArt,3.3099,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,Shock_Recover,20,-0.04008,0,BodyArt,3.4378,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,Pounce1_Track,15,-0.04008,0,BodyArt,3.4378,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,Pounce1_Lock,20,-0.04008,0,BodyArt,2.9764,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,Pounce1_Strike,7,-0.04008,0,BodyArt,3.9584,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,Pounce1_Recover,20,-0.04008,0,BodyArt,3.4378,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,Pounce2_Track,9,-0.04008,0,BodyArt,3.2694,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,Pounce2_Lock,20,-0.04008,0,BodyArt,2.9761,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,Pounce2_Strike,7,-0.04008,0,BodyArt,4.0924,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,Pounce2_Recover,20,-0.04008,0,BodyArt,3.4378,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,FrostRing_Track,15,-0.04008,0,BodyArt,3.4378,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,FrostRing_Lock,50,-0.04008,0,BodyArt,3.3879,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,FrostRing_Strike,5,-0.04008,0,BodyArt,3.3879,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 
+Shuangguan,FrostRing_Recover,20,-0.04008,0,BodyArt,3.4378,0.000000,BodyArt AntlerFrost Shell_1 Shell_2 Shell_3 Shell_4 

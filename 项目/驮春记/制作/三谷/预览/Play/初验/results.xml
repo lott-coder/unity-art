@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="4" result="Passed" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-14 07:33:15Z" end-time="2026-12-14 07:33:28Z" duration="12.0399522">
+  <test-suite type="TestSuite" id="1000" name="3DTest" fullname="3DTest" runstate="Runnable" testcasecount="52" result="Passed" start-time="2026-12-14 07:33:15Z" end-time="2026-12-14 07:33:28Z" duration="12.039952" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1079" name="Tuochunji.World.Tests.dll" fullname="D:/やりたい放題/驮春记_clone_1/Library/ScriptAssemblies/Tuochunji.World.Tests.dll" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-14 07:33:15Z" end-time="2026-12-14 07:33:28Z" duration="12.027136" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="2552" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1080" name="Tuochunji" fullname="Tuochunji" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-14 07:33:15Z" end-time="2026-12-14 07:33:28Z" duration="12.025894" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1081" name="World" fullname="Tuochunji.World" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-14 07:33:15Z" end-time="2026-12-14 07:33:28Z" duration="12.025341" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1082" name="Tests" fullname="Tuochunji.World.Tests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-14 07:33:15Z" end-time="2026-12-14 07:33:28Z" duration="12.024908" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1074" name="WorldJourneyTests" fullname="Tuochunji.World.Tests.WorldJourneyTests" classname="Tuochunji.World.Tests.WorldJourneyTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-14 07:33:15Z" end-time="2026-12-14 07:33:28Z" duration="12.023677" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1076" name="DeathReloadTeaAndVoluntaryReturn" fullname="Tuochunji.World.Tests.WorldJourneyTests.DeathReloadTeaAndVoluntaryReturn" methodname="DeathReloadTeaAndVoluntaryReturn" classname="Tuochunji.World.Tests.WorldJourneyTests" runstate="Runnable" seed="1976223877" result="Passed" start-time="2026-12-14 07:33:16Z" end-time="2026-12-14 07:33:21Z" duration="5.398690" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1075" name="FromCottageToThreeValleysAndBack" fullname="Tuochunji.World.Tests.WorldJourneyTests.FromCottageToThreeValleysAndBack" methodname="FromCottageToThreeValleysAndBack" classname="Tuochunji.World.Tests.WorldJourneyTests" runstate="Runnable" seed="444533683" result="Passed" start-time="2026-12-14 07:33:21Z" end-time="2026-12-14 07:33:26Z" duration="5.541123" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1077" name="ResidentsRevisitAndTimedTrial" fullname="Tuochunji.World.Tests.WorldJourneyTests.ResidentsRevisitAndTimedTrial" methodname="ResidentsRevisitAndTimedTrial" classname="Tuochunji.World.Tests.WorldJourneyTests" runstate="Runnable" seed="1364335431" result="Passed" start-time="2026-12-14 07:33:26Z" end-time="2026-12-14 07:33:27Z" duration="0.217146" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1078" name="WakeGatherAndChoose" fullname="Tuochunji.World.Tests.WorldJourneyTests.WakeGatherAndChoose" methodname="WakeGatherAndChoose" classname="Tuochunji.World.Tests.WorldJourneyTests" runstate="Runnable" seed="71779401" result="Passed" start-time="2026-12-14 07:33:27Z" end-time="2026-12-14 07:33:28Z" duration="0.852143" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

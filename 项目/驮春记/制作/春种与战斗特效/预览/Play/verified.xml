@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="55" result="Passed" total="55" passed="55" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-14 09:21:34Z" end-time="2026-12-14 09:21:58Z" duration="23.8739033">
+  <test-suite type="TestSuite" id="1000" name="3DTest" fullname="3DTest" runstate="Runnable" testcasecount="55" result="Passed" start-time="2026-12-14 09:21:34Z" end-time="2026-12-14 09:21:58Z" duration="23.873903" total="55" passed="55" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1058" name="Tuochunji.Combat.Tests.dll" fullname="C:/Users/Administrator/AppData/Local/Temp/TuoSpringVFX272f7-game/Library/ScriptAssemblies/Tuochunji.Combat.Tests.dll" runstate="Runnable" testcasecount="48" result="Passed" start-time="2026-12-14 09:21:34Z" end-time="2026-12-14 09:21:40Z" duration="5.260200" total="48" passed="48" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="14200" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1059" name="Tuochunji" fullname="Tuochunji" runstate="Runnable" testcasecount="48" result="Passed" start-time="2026-12-14 09:21:34Z" end-time="2026-12-14 09:21:40Z" duration="5.258567" total="48" passed="48" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1060" name="Combat" fullname="Tuochunji.Combat" runstate="Runnable" testcasecount="48" result="Passed" start-time="2026-12-14 09:21:34Z" end-time="2026-12-14 09:21:40Z" duration="5.257494" total="48" passed="48" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1061" name="Tests" fullname="Tuochunji.Combat.Tests" runstate="Runnable" testcasecount="48" result="Passed" start-time="2026-12-14 09:21:34Z" end-time="2026-12-14 09:21:40Z" duration="5.255820" total="48" passed="48" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1001" name="CombatPresentationTests" fullname="Tuochunji.Combat.Tests.CombatPresentationTests" classname="Tuochunji.Combat.Tests.CombatPresentationTests" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-14 09:21:34Z" end-time="2026-12-14 09:21:37Z" duration="2.696735" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="ParameterizedMethod" id="1010" name="ActualStageAndHitShareGeometry" fullname="Tuochunji.Combat.Tests.CombatPresentationTests.ActualStageAndHitShareGeometry" classname="Tuochunji.Combat.Tests.CombatPresentationTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-14 09:21:34Z" end-time="2026-12-14 09:21:37Z" duration="2.316991" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1005" name="ActualStageAndHitShareGeometry(1,Pounce,&quot;Path&quot;,0.78f)" fullname="Tuochunji.Combat.Tests.CombatPresentationTests.ActualStageAndHitShareGeometry(1,Pounce,&quot;Path&quot;,0.78f)" methodname="ActualStageAndHitShareGeometry" classname="Tuochunji.Combat.Tests.CombatPresentationTests" runstate="Runnable" seed="1269218977" result="Passed" start-time="2026-12-14 09:21:34Z" end-time="2026-12-14 09:21:36Z" duration="1.682876" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1006" name="ActualStageAndHitShareGeometry(2,Ice,&quot;Ice&quot;,1.45f)" fullname="Tuochunji.Combat.Tests.CombatPresentationTests.ActualStageAndHitShareGeometry(2,Ice,&quot;Ice&quot;,1.45f)" methodname="ActualStageAndHitShareGeometry" classname="Tuochunji.Combat.Tests.CombatPresentationTests" runstate="Runnable" seed="691066138" result="Passed" start-time="2026-12-14 09:21:36Z" end-time="2026-12-14 09:21:36Z" duration="0.044158" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1007" name="ActualStageAndHitShareGeometry(5,Ice,&quot;Ice&quot;,1.65f)" fullname="Tuochunji.Combat.Tests.CombatPresentationTests.ActualStageAndHitShareGeometry(5,Ice,&quot;Ice&quot;,1.65f)" methodname="ActualStageAndHitShareGeometry" classname="Tuochunji.Combat.Tests.CombatPresentationTests" runstate="Runnable" seed="205656820" result="Passed" start-time="2026-12-14 09:21:36Z" end-time="2026-12-14 09:21:36Z" duration="0.100190" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1008" name="ActualStageAndHitShareGeometry(4,Shock,&quot;Shock&quot;,3.85f)" fullname="Tuochunji.Combat.Tests.CombatPresentationTests.ActualStageAndHitShareGeometry(4,Shock,&quot;Shock&quot;,3.85f)" methodname="ActualStageAndHitShareGeometry" classname="Tuochunji.Combat.Tests.CombatPresentationTests" runstate="Runnable" seed="1467951960" result="Passed" start-time="2026-12-14 09:21:36Z" end-time="2026-12-14 09:21:36Z" duration="0.193756" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1009" name="ActualStageAndHitShareGeometry(6,Shock,&quot;Shock&quot;,4.3f)" fullname="Tuochunji.Combat.Tests.CombatPresentationTests.ActualStageAndHitShareGeometry(6,Shock,&quot;Shock&quot;,4.3f)" methodname="ActualStageAndHitShareGeometry" classname="Tuochunji.Combat.Tests.CombatPresentationTests" runstate="Runnable" seed="1784008086" result="Passed" start-time="2026-12-14 09:21:36Z" end-time="2026-12-14 09:21:37Z" duration="0.283914" asserts="0">
+                  <properties />
+                </test-case>
+              </test-suite>
+              <test-case id="1003" name="BrushDodgeDrinkAndPausedPlayback" fullname="Tuochunji.Combat.Tests.CombatPresentationTests.BrushDodgeDrinkAndPausedPlayback" methodname="BrushDodgeDrinkAndPausedPlayback" classname="Tuochunji.Combat.Tests.CombatPresentationTests" runstate="Runnable" seed="251373338" result="Passed" start-time="2026-12-14 09:21:37Z" end-time="2026-12-14 09:21:37Z" duration="0.054135" asserts="0">
+                <properties />
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1014" name="FreezeShaderClipsAtArenaAndAtStagsFeet" fullname="Tuochunji.Combat.Tests.CombatPresentationTests.FreezeShaderClipsAtArenaAndAtStagsFeet" classname="Tuochunji.Combat.Tests.CombatPresentationTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-14 09:21:37Z" end-time="2026-12-14 09:21:37Z" duration="0.122212" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1012" name="FreezeShaderClipsAtArenaAndAtStagsFeet(False)" fullname="Tuochunji.Combat.Tests.CombatPresentationTests.FreezeShaderClipsAtArenaAndAtStagsFeet(False)" methodname="FreezeShaderClipsAtArenaAndAtStagsFeet" classname="Tuochunji.Combat.Tests.CombatPresentationTests" runstate="Runnable" seed="428346997" result="Passed" start-time="2026-12-14 09:21:37Z" end-time="2026-12-14 09:21:37Z" duration="0.063327" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1013" name="FreezeShaderClipsAtArenaAndAtStagsFeet(True)" fullname="Tuochunji.Combat.Tests.CombatPresentationTests.FreezeShaderClipsAtArenaAndAtStagsFeet(True)" methodname="FreezeShaderClipsAtArenaAndAtStagsFeet" classname="Tuochunji.Combat.Tests.CombatPresentationTests" runstate="Runnable" seed="153470440" result="Passed" start-time="2026-12-14 09:21:37Z" end-time="2026-12-14 09:21:37Z" duration="0.056229" asserts="0">
+                  <properties />
+                </test-case>
+              </test-suite>
+              <test-case id="1016" name="OfficialCombatClipsUseSeparateAlarmChannel" fullname="Tuochunji.Combat.Tests.CombatPresentationTests.OfficialCombatClipsUseSeparateAlarmChannel" methodname="OfficialCombatClipsUseSeparateAlarmChannel" classname="Tuochunji.Combat.Tests.CombatPresentationTests" runstate="Runnable" seed="429227654" result="Passed" start-time="2026-12-14 09:21:37Z" end-time="2026-12-14 09:21:37Z" duration="0.021022" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1002" name="RoundEndsAndFlowerMarksMatchOncePerEnemy" fullname="Tuochunji.Combat.Tests.CombatPresentationTests.RoundEndsAndFlowerMarksMatchOncePerEnemy" methodname="RoundEndsAndFlowerMarksMatchOncePerEnemy" classname="Tuochunji.Combat.Tests.CombatPresentationTests" runstate="Runnable" seed="1089508028" result="Passed" start-time="2026-12-14 09:21:37Z" end-time="2026-12-14 09:21:37Z" duration="0.027273" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1011" name="StagPartialPeelKeepsSecondLockThenBreakClearsAllBeats" fullname="Tuochunji.Combat.Tests.CombatPresentationTests.StagPartialPeelKeepsSecondLockThenBreakClearsAllBeats" methodname="StagPartialPeelKeepsSecondLockThenBreakClearsAllBeats" classname="Tuochunji.Combat.Tests.CombatPresentationTests" runstate="Runnable" seed="486628632" result="Passed" start-time="2026-12-14 09:21:37Z" end-time="2026-12-14 09:21:37Z" duration="0.027599" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1015" name="WallAndCornerMasksDoNotLeakIntoReusedIce" fullname="Tuochunji.Combat.Tests.CombatPresentationTests.WallAndCornerMasksDoNotLeakIntoReusedIce" methodname="WallAndCornerMasksDoNotLeakIntoReusedIce" classname="Tuochunji.Combat.Tests.CombatPresentationTests" runstate="Runnable" seed="355700108" result="Passed" start-time="2026-12-14 09:21:37Z" end-time="2026-12-14 09:21:37Z" duration="0.033871" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1004" name="ZeroDistanceRecallUsesFixedPointEvenDuringDodge" fullname="Tuochunji.Combat.Tests.CombatPresentationTests.ZeroDistanceRecallUsesFixedPointEvenDuringDodge" methodname="ZeroDistanceRecallUsesFixedPointEvenDuringDodge" classname="Tuochunji.Combat.Tests.CombatPresentationTests" runstate="Runnable" seed="1115018782" result="Passed" start-time="2026-12-14 09:21:37Z" end-time="2026-12-14 09:21:37Z" duration="0.078380" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1017" name="PracticePlayTests" fullname="Tuochunji.Combat.Tests.PracticePlayTests" classname="Tuochunji.Combat.Tests.PracticePlayTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-14 09:21:37Z" end-time="2026-12-14 09:21:38Z" duration="1.205860" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1019" name="AllNineEncountersAndThreeTrialsThroughCombatInput" fullname="Tuochunji.Combat.Tests.PracticePlayTests.AllNineEncountersAndThreeTrialsThroughCombatInput" methodname="AllNineEncountersAndThreeTrialsThroughCombatInput" classname="Tuochunji.Combat.Tests.PracticePlayTests" runstate="Runnable" seed="708375011" result="Passed" start-time="2026-12-14 09:21:37Z" end-time="2026-12-14 09:21:38Z" duration="0.547387" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+                <output><![CDATA[演武第 1 战已清场，剩余 100 生命、3 口茶。
+演武第 2 战已清场，剩余 100 生命、3 口茶。
+演武第 3 战已清场，剩余 100 生命、3 口茶。
+演武第 4 战已清场，剩余 135 生命、3 口茶。
+演武第 5 战已清场，剩余 135 生命、3 口茶。
+演武第 6 战已清场，剩余 135 生命、3 口茶。
+演武第 7 战已清场，剩余 145 生命、3 口茶。
+演武第 8 战已清场，剩余 145 生命、3 口茶。
+演武第 9 战已清场，剩余 145 生命、3 口茶。
+演武第 10 战已清场，剩余 155 生命、3 口茶。
+演武第 11 战已清场，剩余 155 生命、3 口茶。
+演武第 12 战已清场，剩余 155 生命、3 口茶。
+]]></output>
+              </test-case>
+              <test-case id="1018" name="PracticeOpensAndShowsRecall" fullname="Tuochunji.Combat.Tests.PracticePlayTests.PracticeOpensAndShowsRecall" methodname="PracticeOpensAndShowsRecall" classname="Tuochunji.Combat.Tests.PracticePlayTests" runstate="Runnable" seed="994234223" result="Passed" start-time="2026-12-14 09:21:38Z" end-time="2026-12-14 09:21:38Z" duration="0.656019" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1020" name="SpringBattleTests" fullname="Tuochunji.Combat.Tests.SpringBattleTests" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" testcasecount="33" result="Passed" start-time="2026-12-14 09:21:38Z" end-time="2026-12-14 09:21:40Z" duration="1.350500" total="33" passed="33" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1024" name="CameraRelativeDodgeAndHeal" fullname="Tuochunji.Combat.Tests.SpringBattleTests.CameraRelativeDodgeAndHeal" methodname="CameraRelativeDodgeAndHeal" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="2085035702" result="Passed" start-time="2026-12-14 09:21:38Z" end-time="2026-12-14 09:21:38Z" duration="0.004857" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1053" name="DefeatAndRestartClearTransients" fullname="Tuochunji.Combat.Tests.SpringBattleTests.DefeatAndRestartClearTransients" methodname="DefeatAndRestartClearTransients" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="328877066" result="Passed" start-time="2026-12-14 09:21:38Z" end-time="2026-12-14 09:21:38Z" duration="0.005149" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1028" name="EnhancedRecallAndExposureCancelHitRestoreShell" fullname="Tuochunji.Combat.Tests.SpringBattleTests.EnhancedRecallAndExposureCancelHitRestoreShell" methodname="EnhancedRecallAndExposureCancelHitRestoreShell" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="323176442" result="Passed" start-time="2026-12-14 09:21:38Z" end-time="2026-12-14 09:21:38Z" duration="0.007479" asserts="0">
+                <properties />
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1037" name="FirstLockStopsChasing" fullname="Tuochunji.Combat.Tests.SpringBattleTests.FirstLockStopsChasing" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-14 09:21:38Z" end-time="2026-12-14 09:21:38Z" duration="0.112198" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1031" name="FirstLockStopsChasing(1,42,0,10,Pounce)" fullname="Tuochunji.Combat.Tests.SpringBattleTests.FirstLockStopsChasing(1,42,0,10,Pounce)" methodname="FirstLockStopsChasing" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="486730963" result="Passed" start-time="2026-12-14 09:21:38Z" end-time="2026-12-14 09:21:38Z" duration="0.012206" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1032" name="FirstLockStopsChasing(2,38,0,12,Ice)" fullname="Tuochunji.Combat.Tests.SpringBattleTests.FirstLockStopsChasing(2,38,0,12,Ice)" methodname="FirstLockStopsChasing" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="522157385" result="Passed" start-time="2026-12-14 09:21:38Z" end-time="2026-12-14 09:21:38Z" duration="0.009197" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1033" name="FirstLockStopsChasing(3,74,1,16,Charge)" fullname="Tuochunji.Combat.Tests.SpringBattleTests.FirstLockStopsChasing(3,74,1,16,Charge)" methodname="FirstLockStopsChasing" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="1926553794" result="Passed" start-time="2026-12-14 09:21:38Z" end-time="2026-12-14 09:21:38Z" duration="0.010363" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1034" name="FirstLockStopsChasing(4,280,2,18,Charge)" fullname="Tuochunji.Combat.Tests.SpringBattleTests.FirstLockStopsChasing(4,280,2,18,Charge)" methodname="FirstLockStopsChasing" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="364209537" result="Passed" start-time="2026-12-14 09:21:38Z" end-time="2026-12-14 09:21:38Z" duration="0.023006" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1035" name="FirstLockStopsChasing(5,360,3,20,Ice)" fullname="Tuochunji.Combat.Tests.SpringBattleTests.FirstLockStopsChasing(5,360,3,20,Ice)" methodname="FirstLockStopsChasing" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="1507141482" result="Passed" start-time="2026-12-14 09:21:38Z" end-time="2026-12-14 09:21:38Z" duration="0.031926" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1036" name="FirstLockStopsChasing(6,520,4,22,Charge)" fullname="Tuochunji.Combat.Tests.SpringBattleTests.FirstLockStopsChasing(6,520,4,22,Charge)" methodname="FirstLockStopsChasing" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="487744974" result="Passed" start-time="2026-12-14 09:21:38Z" end-time="2026-12-14 09:21:38Z" duration="0.022922" asserts="0">
+                  <properties />
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="1052" name="FreezeFollowsStagAtWallAndBoundaryIsSafe" fullname="Tuochunji.Combat.Tests.SpringBattleTests.FreezeFollowsStagAtWallAndBoundaryIsSafe" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-14 09:21:38Z" end-time="2026-12-14 09:21:39Z" duration="0.363611" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1045" name="FreezeFollowsStagAtWallAndBoundaryIsSafe(False,0)" fullname="Tuochunji.Combat.Tests.SpringBattleTests.FreezeFollowsStagAtWallAndBoundaryIsSafe(False,0)" methodname="FreezeFollowsStagAtWallAndBoundaryIsSafe" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="1154059463" result="Passed" start-time="2026-12-14 09:21:38Z" end-time="2026-12-14 09:21:39Z" duration="0.059000" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1046" name="FreezeFollowsStagAtWallAndBoundaryIsSafe(False,1)" fullname="Tuochunji.Combat.Tests.SpringBattleTests.FreezeFollowsStagAtWallAndBoundaryIsSafe(False,1)" methodname="FreezeFollowsStagAtWallAndBoundaryIsSafe" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="256559394" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.056205" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1047" name="FreezeFollowsStagAtWallAndBoundaryIsSafe(False,2)" fullname="Tuochunji.Combat.Tests.SpringBattleTests.FreezeFollowsStagAtWallAndBoundaryIsSafe(False,2)" methodname="FreezeFollowsStagAtWallAndBoundaryIsSafe" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="2021106837" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.051525" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1048" name="FreezeFollowsStagAtWallAndBoundaryIsSafe(True,0)" fullname="Tuochunji.Combat.Tests.SpringBattleTests.FreezeFollowsStagAtWallAndBoundaryIsSafe(True,0)" methodname="FreezeFollowsStagAtWallAndBoundaryIsSafe" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="429710381" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.054012" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1049" name="FreezeFollowsStagAtWallAndBoundaryIsSafe(True,1)" fullname="Tuochunji.Combat.Tests.SpringBattleTests.FreezeFollowsStagAtWallAndBoundaryIsSafe(True,1)" methodname="FreezeFollowsStagAtWallAndBoundaryIsSafe" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="1592417836" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.055031" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1050" name="FreezeFollowsStagAtWallAndBoundaryIsSafe(True,2)" fullname="Tuochunji.Combat.Tests.SpringBattleTests.FreezeFollowsStagAtWallAndBoundaryIsSafe(True,2)" methodname="FreezeFollowsStagAtWallAndBoundaryIsSafe" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="609341481" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.054148" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1051" name="FreezeFollowsStagAtWallAndBoundaryIsSafe(True,3)" fullname="Tuochunji.Combat.Tests.SpringBattleTests.FreezeFollowsStagAtWallAndBoundaryIsSafe(True,3)" methodname="FreezeFollowsStagAtWallAndBoundaryIsSafe" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="2122050738" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.030811" asserts="0">
+                  <properties />
+                </test-case>
+              </test-suite>
+              <test-case id="1029" name="LockSwitchAndStagger" fullname="Tuochunji.Combat.Tests.SpringBattleTests.LockSwitchAndStagger" methodname="LockSwitchAndStagger" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="1766327247" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.004670" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1057" name="PhysicalWallClipsChargeAndCamera" fullname="Tuochunji.Combat.Tests.SpringBattleTests.PhysicalWallClipsChargeAndCamera" methodname="PhysicalWallClipsChargeAndCamera" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="1933023488" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.011290" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+                <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+              <test-case id="1021" name="ProjectionRoundEndsAndZeroLength" fullname="Tuochunji.Combat.Tests.SpringBattleTests.ProjectionRoundEndsAndZeroLength" methodname="ProjectionRoundEndsAndZeroLength" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="907377430" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.004707" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1055" name="RunningInwardsFromOppositeEdgeCanBeatFreeze" fullname="Tuochunji.Combat.Tests.SpringBattleTests.RunningInwardsFromOppositeEdgeCanBeatFreeze" methodname="RunningInwardsFromOppositeEdgeCanBeatFreeze" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="1822887602" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.038397" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1030" name="SameFrameLossOfLastEnemyWinsWithOneHp" fullname="Tuochunji.Combat.Tests.SpringBattleTests.SameFrameLossOfLastEnemyWinsWithOneHp" methodname="SameFrameLossOfLastEnemyWinsWithOneHp" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="1555824887" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.038125" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1043" name="StagBreakBeforePhaseAndDeathBeforeBoth" fullname="Tuochunji.Combat.Tests.SpringBattleTests.StagBreakBeforePhaseAndDeathBeforeBoth" methodname="StagBreakBeforePhaseAndDeathBeforeBoth" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="2105677290" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.015361" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1038" name="StationaryKiteMarksThreeDistinctCircles" fullname="Tuochunji.Combat.Tests.SpringBattleTests.StationaryKiteMarksThreeDistinctCircles" methodname="StationaryKiteMarksThreeDistinctCircles" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="1510615411" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.022299" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1054" name="SwitchLockAndReenterWithoutDuplicatingAudioOrInput" fullname="Tuochunji.Combat.Tests.SpringBattleTests.SwitchLockAndReenterWithoutDuplicatingAudioOrInput" methodname="SwitchLockAndReenterWithoutDuplicatingAudioOrInput" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="911148089" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.005657" asserts="0">
+                <properties />
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1027" name="ThreePalmsOnlyLastPeels" fullname="Tuochunji.Combat.Tests.SpringBattleTests.ThreePalmsOnlyLastPeels" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.009595" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1025" name="ThreePalmsOnlyLastPeels(0,5,6,18)" fullname="Tuochunji.Combat.Tests.SpringBattleTests.ThreePalmsOnlyLastPeels(0,5,6,18)" methodname="ThreePalmsOnlyLastPeels" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="1845145847" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.003982" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1026" name="ThreePalmsOnlyLastPeels(2,7,8,22)" fullname="Tuochunji.Combat.Tests.SpringBattleTests.ThreePalmsOnlyLastPeels(2,7,8,22)" methodname="ThreePalmsOnlyLastPeels" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="1453993055" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.004110" asserts="0">
+                  <properties />
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="1042" name="TrialUsesFullSuppliesAndFreshBoss" fullname="Tuochunji.Combat.Tests.SpringBattleTests.TrialUsesFullSuppliesAndFreshBoss" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.006819" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1039" name="TrialUsesFullSuppliesAndFreshBoss(4,420,23)" fullname="Tuochunji.Combat.Tests.SpringBattleTests.TrialUsesFullSuppliesAndFreshBoss(4,420,23)" methodname="TrialUsesFullSuppliesAndFreshBoss" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="1080565113" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.002572" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1040" name="TrialUsesFullSuppliesAndFreshBoss(5,540,25)" fullname="Tuochunji.Combat.Tests.SpringBattleTests.TrialUsesFullSuppliesAndFreshBoss(5,540,25)" methodname="TrialUsesFullSuppliesAndFreshBoss" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="1765826522" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.001537" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1041" name="TrialUsesFullSuppliesAndFreshBoss(6,780,28)" fullname="Tuochunji.Combat.Tests.SpringBattleTests.TrialUsesFullSuppliesAndFreshBoss(6,780,28)" methodname="TrialUsesFullSuppliesAndFreshBoss" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="1276743633" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.001492" asserts="0">
+                  <properties />
+                </test-case>
+              </test-suite>
+              <test-case id="1044" name="UnbrokenPhaseDoesNotEraseChargeAndIceBreakCancelsBeats" fullname="Tuochunji.Combat.Tests.SpringBattleTests.UnbrokenPhaseDoesNotEraseChargeAndIceBreakCancelsBeats" methodname="UnbrokenPhaseDoesNotEraseChargeAndIceBreakCancelsBeats" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="335293628" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.038401" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1022" name="WalkOutAlignTwoRecallAndWin" fullname="Tuochunji.Combat.Tests.SpringBattleTests.WalkOutAlignTwoRecallAndWin" methodname="WalkOutAlignTwoRecallAndWin" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="750023019" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.008180" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1023" name="WarmBoundaryBridgeEventNoForcedRecall" fullname="Tuochunji.Combat.Tests.SpringBattleTests.WarmBoundaryBridgeEventNoForcedRecall" methodname="WarmBoundaryBridgeEventNoForcedRecall" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="1351638419" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:39Z" duration="0.004885" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1056" name="XingxibuPlantBridgeEnterFightAndSaveClear" fullname="Tuochunji.Combat.Tests.SpringBattleTests.XingxibuPlantBridgeEnterFightAndSaveClear" methodname="XingxibuPlantBridgeEnterFightAndSaveClear" classname="Tuochunji.Combat.Tests.SpringBattleTests" runstate="Runnable" seed="2135415550" result="Passed" start-time="2026-12-14 09:21:39Z" end-time="2026-12-14 09:21:40Z" duration="0.642765" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+                <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1070" name="Tuochunji.World.Tests.dll" fullname="C:/Users/Administrator/AppData/Local/Temp/TuoSpringVFX272f7-game/Library/ScriptAssemblies/Tuochunji.World.Tests.dll" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-14 09:21:40Z" end-time="2026-12-14 09:21:58Z" duration="18.598079" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="14200" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1071" name="Tuochunji" fullname="Tuochunji" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-14 09:21:40Z" end-time="2026-12-14 09:21:58Z" duration="18.596824" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1072" name="World" fullname="Tuochunji.World" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-14 09:21:40Z" end-time="2026-12-14 09:21:58Z" duration="18.596392" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1073" name="Tests" fullname="Tuochunji.World.Tests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-14 09:21:40Z" end-time="2026-12-14 09:21:58Z" duration="18.596068" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1062" name="WorldJourneyTests" fullname="Tuochunji.World.Tests.WorldJourneyTests" classname="Tuochunji.World.Tests.WorldJourneyTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-14 09:21:40Z" end-time="2026-12-14 09:21:58Z" duration="18.595723" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1065" name="DeathReloadTeaAndVoluntaryReturn" fullname="Tuochunji.World.Tests.WorldJourneyTests.DeathReloadTeaAndVoluntaryReturn" methodname="DeathReloadTeaAndVoluntaryReturn" classname="Tuochunji.World.Tests.WorldJourneyTests" runstate="Runnable" seed="593850244" result="Passed" start-time="2026-12-14 09:21:40Z" end-time="2026-12-14 09:21:42Z" duration="2.500612" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1064" name="FirstFightThroughNormalCombatInput" fullname="Tuochunji.World.Tests.WorldJourneyTests.FirstFightThroughNormalCombatInput" methodname="FirstFightThroughNormalCombatInput" classname="Tuochunji.World.Tests.WorldJourneyTests" runstate="Runnable" seed="60646094" result="Passed" start-time="2026-12-14 09:21:42Z" end-time="2026-12-14 09:21:43Z" duration="0.831338" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1063" name="FromCottageToThreeValleysAndBack" fullname="Tuochunji.World.Tests.WorldJourneyTests.FromCottageToThreeValleysAndBack" methodname="FromCottageToThreeValleysAndBack" classname="Tuochunji.World.Tests.WorldJourneyTests" runstate="Runnable" seed="156668348" result="Passed" start-time="2026-12-14 09:21:43Z" end-time="2026-12-14 09:21:57Z" duration="14.200711" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1066" name="ResidentsRevisitAndTimedTrial" fullname="Tuochunji.World.Tests.WorldJourneyTests.ResidentsRevisitAndTimedTrial" methodname="ResidentsRevisitAndTimedTrial" classname="Tuochunji.World.Tests.WorldJourneyTests" runstate="Runnable" seed="901980579" result="Passed" start-time="2026-12-14 09:21:57Z" end-time="2026-12-14 09:21:57Z" duration="0.118780" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1068" name="RetryAndReturnClearShortEffects" fullname="Tuochunji.World.Tests.WorldJourneyTests.RetryAndReturnClearShortEffects" methodname="RetryAndReturnClearShortEffects" classname="Tuochunji.World.Tests.WorldJourneyTests" runstate="Runnable" seed="1562908672" result="Passed" start-time="2026-12-14 09:21:57Z" end-time="2026-12-14 09:21:57Z" duration="0.048813" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1067" name="SingleKernelAtReleaseAndCleanSkip" fullname="Tuochunji.World.Tests.WorldJourneyTests.SingleKernelAtReleaseAndCleanSkip" methodname="SingleKernelAtReleaseAndCleanSkip" classname="Tuochunji.World.Tests.WorldJourneyTests" runstate="Runnable" seed="454467386" result="Passed" start-time="2026-12-14 09:21:57Z" end-time="2026-12-14 09:21:58Z" duration="0.315342" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1069" name="WakeGatherAndChoose" fullname="Tuochunji.World.Tests.WorldJourneyTests.WakeGatherAndChoose" methodname="WakeGatherAndChoose" classname="Tuochunji.World.Tests.WorldJourneyTests" runstate="Runnable" seed="959256680" result="Passed" start-time="2026-12-14 09:21:58Z" end-time="2026-12-14 09:21:58Z" duration="0.577501" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

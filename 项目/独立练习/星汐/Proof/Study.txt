@@ -1,0 +1,13 @@
+STAR 2021.3.53f1 Intel(R) UHD Graphics 730 StudyPipeline (UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset) Linear
+STAR frame -10 sparks=0 motes=0 smoke=0
+STAR frame -1 sparks=0 motes=0 smoke=0
+STAR frame 0 sparks=0 motes=0 smoke=0
+STAR frame 3 sparks=42 motes=82 smoke=1
+STAR frame 8 sparks=42 motes=82 smoke=1
+STAR frame 16 sparks=42 motes=82 smoke=1
+STAR frame 25 sparks=41 motes=82 smoke=1
+STAR frame 39 sparks=10 motes=65 smoke=1
+STAR frame 72 sparks=0 motes=0 smoke=0
+STAR shaders Star/Crest (UnityEngine.Shader) Star/Dust (UnityEngine.Shader) supported True True
+STAR 2021.3.53f1 Intel(R) UHD Graphics 730 StudyPipeline (UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset) Linear
+STAR sequence done
