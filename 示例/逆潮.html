@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逆潮 · 观鲸航线 / 非规则菜单构图练习</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#081924;color:#fef4dc;min-height:100dvh;display:grid;place-items:center;font:14px "Microsoft YaHei",sans-serif}
+main{width:min(100%,max(760px,calc((100dvh - 108px) * 16 / 9)),1920px)}
+article{position:relative;isolation:isolate}
+svg{display:block;width:100%;touch-action:manipulation;user-select:none;-webkit-user-select:none;background:#fff1cc}
+canvas{width:100%;height:100%;position:absolute;inset:0;pointer-events:none;mix-blend-mode:overlay;opacity:.42}
+footer,nav{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+footer{justify-content:space-between;padding:14px 10px 0}
+footer b{font-size:15px;letter-spacing:1px}
+small{color:#aec4c8;font-size:12px}
+button{font:inherit;color:inherit;background:transparent;border:1px solid #4c6470;padding:6px 11px;border-radius:4px;cursor:pointer}
+button:hover{border-color:#fff1cc}
+button[aria-pressed=true]{background:#ffe176;color:#091f29;border-color:transparent}
+button:disabled{opacity:.5;cursor:default}
+svg text{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}
+svg .latin{font-family:Impact,"Arial Narrow",sans-serif}
+svg .mono{font-family:Consolas,monospace;font-weight:700}
+svg [role=button]{cursor:pointer;outline:none}
+svg [role=button]:focus-visible .focus{stroke:#fff;stroke-width:4;stroke-dasharray:10 7}
+svg .nohit,.nohit *{pointer-events:none}
+#diag{font-size:13px;color:#b5c9cd;padding:7px 10px 10px;margin:0;line-height:1.6}
+@media(max-width:950px){footer{padding-top:9px}button{font-size:13px}body{align-items:start}}
+</style>
+<main>
+<article>
+<svg id="stage" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg" aria-label="逆潮，观鲸船随船菜单">
+<defs>
+ <pattern id="screen" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><circle cx="4" cy="4" r="2.4" fill="#0a2431"/></pattern>
+ <pattern id="faint" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><circle cx="3" cy="3" r="1.3" fill="#fff3d4"/></pattern>
+ <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M4 0V8" stroke="#102938" stroke-width="2.5"/></pattern>
+ <pattern id="cord" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M3 0V7" stroke="#fff1ce" stroke-width="2"/></pattern>
+ <clipPath id="sun"><circle cx="481" cy="415" r="321"/></clipPath>
+ <path id="orbit" d="M113 400A365 365 0 0 1 805 253"/>
+ <path id="belly" d="M809 142 Q834 178 807 248 Q766 381 656 491 Q520 609 416 815 L219 831 Q244 606 428 434 Q649 374 807 132Z"/>
+ <clipPath id="ventral"><use href="#belly"/></clipPath>
+ <path id="gull" d="M-46 -11Q-15 -9 0 4Q16 -15 52 -10Q18 -6 3 14L-2 13Q-11 2 -46 -11Z"/>
+ <path id="star" d="M0 -21Q1 -2 14 0Q1 3 0 21Q-2 2 -14 0Q-2 -2 0 -21"/>
+</defs>
+<g class="nohit">
+<rect width="1600" height="900" fill="#f7edcf"/>
+<path d="M0 0H844L0 421Z" fill="url(#screen)" opacity=".14"/>
+<circle cx="481" cy="415" r="321" fill="#ff5934"/>
+<g clip-path="url(#sun)">
+ <path d="M120 240L780 59V621H138Z" fill="url(#screen)" opacity=".2"/>
+ <path d="M82 278L355 272L0 293M83 302L290 293L132 306M370 120L870 94V114M625 134L738 122L887 132M120 444L478 415L102 468M145 477L326 456L154 490" fill="#f7edcf"/>
+</g>
+<g fill="none" stroke="#0e3541" stroke-width="2">
+ <path d="M133 433A349 349 0 0 1 797 267" stroke-dasharray="2 12" stroke-width="8"/>
+ <path d="M122 411A359 359 0 0 1 811 272"/>
+ <path d="M93 410A388 388 0 0 1 695 92" stroke-dasharray="110 26 4 6"/>
+</g>
+<g id="birds" fill="#0a2330">
+ <use href="#gull" transform="translate(337 193) scale(.91) rotate(6)"/>
+ <use href="#gull" transform="translate(414 253) scale(.58) rotate(-19)"/>
+ <use href="#gull" transform="translate(474 181) scale(.42) rotate(-8)"/>
+ <use href="#gull" transform="translate(622 69) scale(.81) rotate(-17)"/>
+ <use href="#gull" transform="translate(695 92) scale(.41) rotate(12)"/>
+</g>
+<path d="M0 461 Q97 474 214 427 C321 376 284 328 232 379 Q260 298 339 337 Q324 317 307 318 Q397 320 387 409 Q447 339 557 328L506 443 L0 689Z" fill="#258f95"/>
+<path d="M0 487 C221 500 374 352 307 335 C373 342 369 394 341 424 C406 387 451 377 511 379 L391 659H0" fill="#103444"/>
+<path d="M0 521Q120 514 232 452Q128 546 0 552M31 487Q233 449 292 384Q254 467 31 487M341 356Q386 395 244 464Q348 396 341 356" fill="#f8edcd"/>
+<!-- The high side of the swell doubles as the reading path. -->
+<path d="M579 -20 Q1079 160 997 417Q973 535 812 622Q636 721 526 900H1600V-20Z" fill="#11878c"/>
+<path d="M615 -20 C1084 155 1174 467 805 659Q647 760 573 918H1600V-20Z" fill="#0a2330"/>
+<path d="M837 -18 C1254 92 1406 81 1600 25V0ZM1599 529Q1508 831 743 888L1600 953Z" fill="url(#faint)" opacity=".23"/>
+<path d="M1179 -36Q1352 33 1630 3M1384 799Q1545 783 1674 711M1394 778Q1560 747 1639 665M673 9 Q826 79 914 169 Q815 48 674 5" fill="none" stroke="#1c636b" stroke-width="3"/>
+<g id="detailsky" stroke="#45707a" fill="none" opacity=".45"></g>
+<g id="hero">
+<!-- Far pectoral fin -->
+<path d="M426 440 Q366 433 314 465Q227 486 75 380L34 346Q35 380 65 425Q66 453 92 480 C127 529 256 610 341 563Z" fill="#0a2330" stroke="#f7edcf" stroke-width="9"/>
+<path d="M43 367Q133 474 279 491 Q156 481 77 418L114 462Q52 423 43 367" fill="#268e94"/>
+<path d="M94 463Q147 495 206 511L142 501L169 518Q115 498 94 463" fill="#f7edcf"/>
+<!-- Back, brow and jaw -->
+<path d="M131 827 Q172 661 284 530 Q308 469 296 442 Q330 437 340 467 Q394 357 491 295 Q493 278 521 278 Q625 193 766 144 Q807 121 813 141 Q834 161 813 246 Q784 369 674 480 Q568 597 496 682 Q448 753 398 854Z" fill="#0a2330" stroke="#f7edcf" stroke-width="12" stroke-linejoin="round"/>
+<path d="M156 810Q241 585 330 517Q439 356 619 247Q510 297 462 353Q523 286 560 271L536 275L566 253Q671 178 787 144L755 177Q642 218 616 248Q460 355 419 417L459 396Q348 525 311 622L319 575Q185 740 156 810" fill="#1a858a"/>
+<path d="M352 458Q389 349 516 284L464 326L502 306L431 358Q403 386 352 458M339 506L362 483L293 594L307 550L257 603L272 575M539 282Q662 176 788 147L717 178L752 162L681 201L699 184" fill="#70d0c1"/>
+<path d="M223 765 Q448 304 764 166 Q711 314 421 573 L303 777Z" fill="url(#faint)" opacity=".32"/>
+<use href="#belly" fill="#f7edcf"/>
+<g clip-path="url(#ventral)">
+ <path d="M801 115Q835 260 564 482Q447 595 371 831H648L948 298Z" fill="#76c3b4"/>
+ <path d="M872 206Q718 499 392 708 L488 904L898 298Z" fill="url(#screen)" opacity=".36"/>
+ <g id="pleats" fill="none" stroke="#0a2330"/>
+</g>
+<path d="M803 139 Q712 292 540 380Q479 414 422 429C443 458 533 414 606 367Q764 252 803 139" fill="#0a2330"/>
+<path d="M808 150 Q701 299 533 389Q460 428 427 427Q476 451 596 373Q774 248 808 150" fill="#20888d"/>
+<path d="M775 188Q677 320 494 411Q668 332 775 188M535 307L574 290L566 302L635 264Q566 319 509 334Z" fill="#f7edcf"/>
+<path d="M504 406Q628 432 789 215Q737 334 609 411Q548 452 504 406" fill="#0a2330"/>
+<path d="M393 428Q434 345 509 342L490 352L539 342Q512 379 468 386Q423 391 393 428" fill="#0a2330"/>
+<path d="M413 398Q472 335 523 354L498 356Q465 383 432 382Z" fill="#f7edcf"/>
+<circle cx="470" cy="368" r="18" fill="#0a2330"/><circle cx="470" cy="368" r="12" fill="#ff693b"/><circle cx="472" cy="366" r="8" fill="#0a2330"/><circle cx="476" cy="362" r="3.7" fill="#fff1cd"/>
+<path d="M394 436Q430 394 495 392Q427 410 394 436M404 450L476 418L443 441M381 409L443 352L407 394" fill="#289593"/>
+<g id="spots"></g>
+<path d="M462 484Q433 436 380 485 C300 552 374 679 559 695 L590 626Z" fill="#0a2330"/>
+<!-- Long scalloped foreground flipper, key silhouette -->
+<path d="M393 487Q435 461 488 481Q657 515 756 550Q859 583 904 606Q884 633 829 634Q802 650 767 647Q744 661 700 652Q666 666 624 652Q570 656 542 630Q476 616 445 570Q397 554 393 487" fill="#0a2330" stroke="#f7edcf" stroke-width="10" stroke-linejoin="round"/>
+<path d="M368 500Q432 448 513 499Q654 558 840 594L675 572L707 586L533 533Q443 510 412 542L361 551Z" fill="#0a2330"/>
+<path d="M413 493Q453 457 594 529L534 514Q644 577 836 592L676 590L713 600Q577 589 501 525Q458 500 413 493" fill="#1e8990"/>
+<path d="M458 550Q556 628 743 618Q806 627 892 609Q845 634 775 627L748 638L703 629L684 642L631 629L600 635L546 607L514 601Z" fill="#f7edcf"/>
+<path d="M532 521Q620 559 776 574L830 593L686 582Z" fill="url(#cord)"/>
+<path d="M433 506Q454 502 489 522L480 522L535 557Q465 519 433 506M543 573Q648 619 793 607Q636 630 543 573" fill="#82c9b5"/>
+</g>
+<!-- Breaker, spray, foreground cuts -->
+<g id="surf">
+<path d="M-45 523C52 499 118 590 145 689Q174 604 153 553Q185 601 178 639Q240 533 278 530Q195 635 239 702Q312 585 391 600Q314 634 345 683C388 605 546 587 628 638Q461 602 417 711Q524 628 585 700Q663 597 761 704L752 900H-45Z" fill="#f7edcf"/>
+<path d="M-38 554Q69 526 124 697Q144 734 195 678Q175 683 171 704Q172 644 207 616Q199 685 225 713 Q245 637 331 620Q283 642 306 721 C373 583 567 623 572 646Q464 610 421 690Q456 670 477 686Q362 727 501 786Q537 759 588 745C656 684 730 623 811 671Q878 723 831 776L752 920H-40Z" fill="#139093"/>
+<path d="M-15 591Q41 555 88 654Q43 619 16 658Q80 639 107 694Q167 826 312 724Q395 650 461 638Q406 660 395 700Q372 764 533 787Q423 822 295 824L141 885L-15 833Z" fill="#0a2330"/>
+<path d="M-5 610Q63 576 66 632 Q35 599 -5 640M-4 690Q68 635 132 751Q82 696 30 701Q99 713 105 769Q37 699 -5 739M201 779Q272 792 372 689Q313 785 201 779M306 804Q371 792 401 744Q438 782 513 785Q433 826 306 804" fill="#f7edcf"/>
+<path d="M643 711C733 611 871 689 821 752Q775 823 567 845Q745 782 735 731Q716 699 687 746Q711 714 711 752Q665 742 590 820Q534 884 383 900L-25 952L-9 749Q173 907 407 796Q598 723 641 741Q612 734 596 772Q615 769 643 711" fill="#0a2330"/>
+<path d="M-11 767Q178 909 375 832T642 730Q603 811 464 849 Q543 828 580 829Q433 914 163 896L0 848M508 753Q630 606 787 691Q680 660 634 715L653 705L588 752L599 715Q566 712 508 753" fill="#55c1b2"/>
+<path d="M-6 804Q208 948 555 790Q344 941 0 861M159 796Q204 833 322 795Q212 858 159 796M526 866Q658 807 680 745Q656 830 526 866M502 705Q619 610 729 669Q620 637 559 692Z" fill="#f7edcf"/>
+<path d="M-10 826 Q289 995 528 835Q718 787 829 750V917H-10Z" fill="#0a2330"/>
+<path d="M-10 858Q212 934 405 879T811 796L714 944H-10Z" fill="url(#faint)" opacity=".4"/>
+<g id="spray"></g>
+</g>
+<g id="stamp" transform="translate(43 40) rotate(-7)">
+ <path d="M-19 14L218 -9L228 86L201 156L13 162Z" fill="#f7edcf"/>
+ <g transform="skewX(-12)" fill="#0a2330" font-size="114" font-weight="1000" letter-spacing="-10" stroke="#0a2330" stroke-width="3" paint-order="stroke">
+ <text x="18" y="107">逆潮</text>
+ <path d="M18 112L230 109L226 114L46 122L12 122Z"/>
+ </g>
+ <path d="M231 11v76h29V11Z" fill="#fe5334"/>
+ <text x="245" y="35" fill="#fff5df" font-size="19" text-anchor="middle" font-weight="900">北<tspan x="245" dy="21">湾</tspan><tspan x="245" dy="21">港</tspan></text>
+ <text class="latin" x="22" y="155" letter-spacing="7" font-size="33" fill="#0a2330">RIPTIDE</text>
+ <path d="M175 147H210L226 140L209 155H175Z" fill="#ff5934"/>
+</g>
+<text class="mono" x="45" y="324" transform="rotate(-90 45 324)" fill="#0b3340" font-size="17" letter-spacing="3">N° 28 / NE</text>
+<g id="bubbles"></g>
+<g id="locator" transform="translate(1405 64)">
+ <circle r="21" fill="none" stroke="#f7edcf" stroke-width="2"/>
+ <path d="M-31 0H31 M0 -31 V31" stroke="#f7edcf" stroke-width="1"/>
+ <path d="M-15 16L-3 -4L19 -20L5 4Z" fill="#ff5c35"/>
+ <path d="M-15 16L-3 -4L5 4Z" fill="#f7edcf"/>
+ <text x="40" y="-2" fill="#f7edcf" class="mono" font-size="19">17:45</text>
+ <text x="40" y="23" fill="#7abdbc" font-size="17" font-weight="700">退潮中</text>
+</g>
+</g>
+<g id="shade" class="nohit" opacity="0">
+<path d="M580 -120Q926 417 576 990H1660V-120Z" fill="#0a2330" stroke="#23858a" stroke-width="14"/>
+<path d="M574 -100Q905 409 551 982" fill="none" stroke="#f7edcf" stroke-width="3" stroke-dasharray="4 11"/>
+</g>
+<g id="route" class="nohit"></g>
+<g id="items"></g>
+<g id="page" class="nohit"></g>
+<g id="foot"></g>
+<g id="check" class="nohit"></g>
+</svg>
+<canvas id="ink" width="1600" height="900" aria-hidden="true"></canvas>
+</article>
+<footer><b>逆潮　<small>非规则菜单构图练习</small></b>
+<nav aria-label="对照工具">
+<button id="layout" aria-pressed="false">对照初稿</button>
+<button id="line" aria-pressed="false">阅读线与热区</button>
+<button id="gray" aria-pressed="false">灰阶</button>
+<button id="long" aria-pressed="false">长文案</button>
+<button id="slow" aria-pressed="false">减弱动态</button>
+</nav></footer>
+<p id="diag"></p>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), navy='#0a2330',paper='#f7edcf', sea='#60c8b9', red='#ff5934',gold='#ffe167';
+const path=(d,fill='none',stroke='none',sw=1,extra='')=>'<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+sw+'" '+extra+'/>';
+const circle=(x,y,r,fill,stk='none',w=1)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'" stroke="'+stk+'" stroke-width="'+w+'"/>';
+const txt=(s,x,y,sz,c=paper,cl='',ext='')=>'<text x="'+x+'" y="'+y+'" font-size="'+sz+'" fill="'+c+'" class="'+cl+'" '+ext+'>'+s+'</text>';
+let seed=234567;
+function rand(){seed=seed*16807%2147483647;return seed/2147483647}
+function repeat(n,f){return Array.from({length:n},(_,i)=>f(i)).join('')}
+$('pleats').innerHTML=repeat(19,i=>{
+ const t=i/18;
+ return path('M'+(808+32*t)+' '+(112+t*85)+' C'+(726+120*t)+' '+(344+t*90)+' '+(398+209*t)+' '+(358+t*145)+' '+(210+254*t)+' 855','none',navy,3+2.3*(1-t))
+});
+$('spots').innerHTML=repeat(48,i=>{
+ let x=568+rand()*219,y=276-(x-564)*.52-rand()*17;
+ return circle(x,y,rand()*4+.8,i%3?paper:navy)
+})+repeat(30,i=>{let x=325+rand()*100;return circle(x,534-(x-325)*.9-rand()*35,rand()*3.5+.5,i%4?sea:paper)});
+$('spray').innerHTML=repeat(128,i=>{
+ let x=rand()*747,y=596+rand()*120-80*Math.sin(x*.013+1.1)**4;
+ return circle(x,y,1+rand()**3*9,i%7?paper:'#39b6af')
+})+repeat(24,i=>{
+ const x=rand()*698+40,y=rand()*87+463;
+ return '<ellipse cx="'+x+'" cy="'+y+'" rx="3" ry="'+(3+rand()*10)+'" transform="rotate('+(x/8-40)+' '+x+' '+y+')" fill="'+(i%3?paper:navy)+'"/>'
+});
+$('detailsky').innerHTML=repeat(7,i=>path('M'+(932+30*i)+' 940 Q'+(1585+42*i)+' 818 '+(1689+24*i)+' 472','none','#338684',2));
+$('bubbles').innerHTML=repeat(24,i=>{const x=759+rand()*123,y=420+rand()*130;return circle(x,y,rand()*4+1,rand()>.5?'#158789':navy)})+
+'<g fill="'+paper+'"><use href="#star" x="570" y="215"/><use href="#star" transform="translate(350 315) scale(.55)"/><use href="#star" transform="translate(670 568) scale(.72)"/><use href="#star" transform="translate(135 585) scale(.68)"/></g>';
+// Static offset-print texture. The artwork and type stay editable underneath.
+const grain=$('ink').getContext('2d'), pix=grain.createImageData(1600,900);
+for(let p=0;p<pix.data.length;p+=4){let f=rand();pix.data[p]=pix.data[p+1]=pix.data[p+2]=f*255;pix.data[p+3]=f<.032||f>.974?158:78}
+grain.putImageData(pix,0,0);
+const data=[
+ ['海图','外海巡航路线图','CHART',348,'M-24 -15L-9 -23L10 -16L25 -23V15L10 22L-9 15L-24 23Z M-9 -22V15M10 -16V21'],
+ ['潮汐表','港口潮汐预报表','TIDES',408,'M-25 -4Q-17 -12 -9 -5T7 -5T24 -5M-25 8Q-17 0 -9 7T7 7T24 7M-24 20Q-17 12 -9 19T7 19T24 19 M-12 -17A12 12 0 0 1 12 -17'],
+ ['观鲸手册','近海鲸类观察手册','FIELD GUIDE',470,'M0 21Q1 6 -12 2Q-25 -3 -26 -20Q-10 -20 0 -7Q11 -20 26 -20Q25 -3 11 2Q0 6 0 21Z M0 17L0 24'],
+ ['航海志','船长的航海日志','LOGBOOK',398,'M-19 -22L17 -22L17 22L-19 22Z M-25 -12H-12M-25 0H-12M-25 12H-12M-3 -10H10M-3 -1H7']
+];
+// The centre of each buoy is both the rotation pivot and the start of its reading line.
+const finished=[[936,168,-12],[1090,324,-4],[1046,513,6],[841,695,11]];
+const rough=[[968,125,8],[1025,322,13],[1046,550,-12],[921,715,-9]];
+const labels=['沿航标寻找鲸群','查看高低潮时刻','识别附近的鲸类','回顾今天的见闻'];
+let pick=1,progress=0,target=0,pulse=0,pressed=-1,elapsed=0;
+const mode={layout:false,line:false,gray:false,long:false,slow:matchMedia('(prefers-reduced-motion:reduce)').matches};
+const anchors=()=>mode.layout?rough:finished;
+function dims(i){
+ const [x,y,a]=anchors()[i],w=mode.long?[435,428,470,433][i]:data[i][3];
+ return {x,y,a,w};
+}
+const outline=w=>'M-58 -8L-36 -48L13 -54L'+(w-48)+' -64L'+w+' -51L'+(w-23)+' 7L'+(w-4)+' 40L'+(w-78)+' 48L11 56L-39 41Z';
+function flag(i){
+ let {w}=dims(i),active=pick===i,name=data[i][+mode.long],col=active?navy:paper, accent=active?navy:sea;
+ const fs=mode.long?Math.min(45,Math.floor((w-141)/name.length)):[77,69,68,71][i],
+       base=outline(w);
+ let s='';
+ if(active){
+  s+=path('M-107 -50L-74 -20L-93 -58ZM-135 -20L-78 -5L-131 -34ZM-126 21L-75 7L-118 8Z',navy,paper,3,i===0||i===3?'transform="translate(-35 0) scale(.5 .77)"':'');
+  s+=path('M-72 -27L'+w+' -41L'+(w+13)+' -16L'+(w-14)+' 26L'+(w+9)+' 46L-42 73Z',red);
+  s+=path(base,gold,navy,6);
+  s+=path('M-48 -10L-32 -40L'+(w-27)+' -55L'+(w-149)+' -47L12 -41Z',paper);
+  if(!mode.long)s+=path('M'+(w-68)+' 41l37 -79l25 -3l-21 51l13 24Z','url(#hatch)');
+ }else{
+  s+=path('M48 54L'+(w-18)+' 21L'+(w-57)+' 39L'+(w-44)+' 41L93 55Z','#195161');
+  s+=path('M48 55L'+(w-62)+' 44L'+(w-150)+' 52Z',sea);
+ }
+ s+=circle(0,0,active?43:39,active?navy:'#0a2330',active?navy:paper,active?3:4);
+ s+=path(data[i][4],'none',active?gold:paper,4,'stroke-linecap="round" stroke-linejoin="round"');
+ s+='<g transform="translate(60 0) skewX(-9)">'+txt(name,0,mode.long?10:13,fs,col,'','font-weight="'+(mode.long?850:950)+'" letter-spacing="'+(mode.long ? .5 : -2)+'" stroke="'+col+'" stroke-width="'+(mode.long ? .45 : 1.6)+'" paint-order="stroke"')+'</g>';
+ let end=mode.long?w-76:67+name.length*(fs-2);
+ s+=txt('0'+(i+1),end+2,-12,mode.long?22:33,accent,'latin','transform="rotate(7 '+end+' 0)"');
+ s+=txt(data[i][2],68,mode.long?38:43,mode.long?19:21,accent,'latin','letter-spacing="3.8"');
+ s+=path('M'+(w-79)+' -4l16 10l-17 11l5 -11Z',accent,'none',0,mode.long?'opacity="0"':'');
+ return s;
+}
+function drawItems(){
+ for(let i=0;i<4;i++){
+  let {w}=dims(i);
+  const g=$('o'+i);g.setAttribute('aria-label',data[i][+mode.long]);g.setAttribute('tabindex',i===pick?'0':'-1');
+  g.setAttribute('aria-current',i===pick?'true':'false');
+  g.innerHTML='<g id="flag'+i+'" class="nohit">'+flag(i)+'</g>'+path(outline(w),'transparent','none',0,'class="focus" id="hit'+i+'" pointer-events="all"');
+ }
+ $('route').innerHTML=mode.layout?'':path('M628 -16Q827 64 936 168C1198 371 1102 565 841 695Q701 749 591 937','none',paper,3,'stroke-dasharray="5 7"')+
+ path('M936 168 Q1031 242 1090 324Q1108 401 1046 513Q981 614 841 695','none',paper,4)+
+ repeat(3,i=>{let [x,y,a]=[[1022,243,-43],[1091,412,10],[958,612,42]][i];return '<g transform="translate('+x+' '+y+') rotate('+a+')">'+path('M-10 -6L0 2L10 -6L0 10Z',paper)+'</g>'});
+ $('check').innerHTML=mode.line?'<polyline points="'+anchors().map(p=>p.slice(0,2).join(',')).join(' ')+'" stroke="#ff77f6" stroke-width="4" fill="none"/>'+repeat(4,i=>{
+  const {x,y,a,w}=dims(i);
+  return '<g transform="translate('+x+' '+y+') rotate('+a+')">'+path(outline(w),'#fc55d52b','#ff77f6',3)+circle(0,0,8,'white','#e1009f',5)+'</g>'}):'';
+ if(mode.line&&mode.layout){
+  // Keep the failure visible for comparison, including its real hit order.
+  function shape(i){let {x,y,a,w}=dims(i);return path(outline(w),'#ff2798','none',0,'transform="translate('+x+' '+y+') rotate('+a+')"')}
+  $('check').innerHTML+='<clipPath id="intersect">'+shape(1)+'</clipPath><g clip-path="url(#intersect)">'+shape(2)+'</g>'+circle(1354,432,12,'none','white',3);
+ }
+ $('diag').textContent=(mode.layout?'初稿　打开热区，粉色交叠处会点到下方的观鲸手册。':'修订稿　从浮标读向文字，沿浪弧从上往下选。')+'方向键切换，回车打开，Esc 返回。切换对照时保留当前选择。';
+}
+function mount(){
+ for(let i=0;i<4;i++){
+  const g=document.createElementNS('http://www.w3.org/2000/svg','g');
+  g.id='o'+i;g.setAttribute('role','button');$('items').appendChild(g);
+ }
+}
+const keycap=(x,y,s,n)=>path('M'+x+' '+(y-27)+'h'+n+'l-6 35h-'+n+'Z',paper)+txt(s,x+n/2-3,y,21,navy,s==='↑ ↓'?'':'mono','text-anchor="middle" font-weight="900"');
+function hint(){
+ const open=target===1;
+ $('foot').innerHTML=(open?txt('逆潮    /    北湾港观鲸船',815,857,22,sea,'','letter-spacing="2" font-weight="700"'):
+ txt(labels[pick],837,858,25,paper,'','font-weight="700"')+keycap(1172,858,'↑ ↓',70)+txt('选择',1250,858,23)+keycap(1341,858,'ENTER',89)+txt('打开',1441,858,23))+
+ '<g id="back" role="button" tabindex="'+(open?'0':'-1')+'" aria-label="返回" visibility="'+(open?'visible':'hidden')+'">'+path('M1370 818H1548V877H1370Z','transparent','none',0,'class="focus"')+keycap(1389,854,'ESC',70)+txt('返回',1467,855,25)+'</g>';
+ $('back').onclick=()=>turn(0);
+}
+function detail(){
+ const header=(t,s)=>txt(t,0,40,42,paper,'','font-weight="900"')+txt(s,672,38,19,sea,'mono','text-anchor="end"')+path('M0 70L682 64L671 70L0 74Z',sea);
+ const caption=(t,y)=>txt(t,0,y,25,paper,'','font-weight="600" letter-spacing="1"');
+ let d='';
+ switch(pick){
+ case 0:
+  d=header('北湾外航线','N E    /    12.6 NM')+
+   repeat(6,i=>path('M0 '+(110+46*i)+'H670 M'+(90+i*106)+' 89V351','none','#1a4c55',1.5))+
+   path('M4 92H200L168 127L178 151L110 146L120 187L73 171L76 224L0 249Z M655 228L618 244L611 268L527 320L509 352H672V213Z','#1b626c',sea,2)+
+   path('M98 205Q167 340 306 265T555 142','none',gold,5,'stroke-dasharray="10 7"')+
+   [[98,205,'北湾港'],[327,254,'白礁'],[555,142,'观鲸点']].map(([x,y,s],i)=>circle(x,y,10,i===2?red:paper,navy,3)+circle(x,y,18,'none',paper,1.5)+txt(s,x+26,y-11,25,paper,'','font-weight="800"')).join('')+
+   caption('离港后沿白礁外侧转向东北，在深水区停船观察。',425);
+  break;
+ case 1:
+  d=header('北湾港 · 小潮','OCT  16    /    24 H')+
+   repeat(5,i=>path('M0 '+(122+54*i)+'H672','none','#28616b',1.5,'stroke-dasharray="5 6"'))+
+   path('M0 289C105 274 93 151 182 151S255 322 347 322S421 153 468 153S602 279 672 302V340H0Z','#17545e')+
+   path('M0 289C105 274 93 151 182 151S255 322 347 322S421 153 468 153S602 279 672 302','none',sea,6)+
+   path('M497 101V340','none',gold,3,'stroke-dasharray="6 5"')+circle(497,164,10,gold,navy,3)+txt('17:45',471,98,23,gold,'mono')+
+   txt('高潮  2.8 m',118,132,22)+txt('低潮  0.6 m',286,293,22)+
+   repeat(5,i=>txt(['00','06','12','18','24'][i],i*161,377,23,sea,'mono'))+
+   caption('下一次高潮在明早 06:28。',439);
+  break;
+ case 2:
+  d=header('座头鲸','M. NOVAEANGLIAE')+
+   '<g transform="translate(2 123)">'+path('M18 107Q44 45 172 59Q231 33 314 97Q472 162 539 94Q525 28 595 9L647 4Q646 47 577 92Q652 70 680 115Q586 164 557 117C469 210 229 182 141 149Q65 160 18 107Z',sea)+path('M21 107Q127 114 158 92Q123 118 73 117L199 145Q88 159 21 107Z',paper)+circle(157,88,6,navy)+path('M185 110Q315 194 427 185Q269 230 185 110Z',paper,navy,4)+path('M316 191V232H446','none',gold,2)+txt('狭长的胸鳍',451,239,21,gold)+'</g>'+
+   caption('观察尾鳍腹面的斑纹，可以辨认不同个体。',433);
+  break;
+ case 3:
+  d=header('十月十六日','LOG   /   028')+
+  path('M13 111V402','none','#27626b',4)+['晨雾散了，第一批海鸟向外海飞去。','白礁以东，发现两道短促的水柱。','鲸尾没入水面。记下花纹，收帆回港。'].map((s,i)=>{
+   let y=139+110*i;return circle(13,y-9,8,i===2?gold:sea)+txt(['07:12','11:40','17:45'][i],47,y,26,i===2?gold:sea,'mono')+txt(s,155,y,25,paper,'','font-weight="600"')+path('M155 '+(y+30)+'H657','none','#25505c',2)}).join('');
+ }
+ $('page').innerHTML=d;
+}
+function setup(){
+ mount();hint();drawItems();detail();
+ for(let i=0;i<4;i++){
+  const row=$('o'+i);
+  row.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&e.buttons===0&&progress===0&&target===0&&i!==pick)select(i,false)});
+  row.addEventListener('pointerdown',e=>{if(target||e.button!==0)return;select(i,false);pressed=i;render()});
+  row.addEventListener('pointerleave',()=>{if(pressed===i)pressed=-1});
+  row.addEventListener('click',()=>{if(!target){select(i,false);turn(1)}});
+ }
+ for(const id in mode){
+  const b=$(id);b.setAttribute('aria-pressed',mode[id]);
+  b.addEventListener('click',()=>{
+   mode[id]=!mode[id];b.setAttribute('aria-pressed',mode[id]);
+   if(id==='gray')$('stage').style.filter=mode.gray?'grayscale(1)':'';
+   if(id==='layout'||id==='line'||id==='long'){drawItems();hint()}
+   if(mode.slow){progress=target;pulse=0}
+   render();
+  });
+ }
+ window.addEventListener('pointerup',()=>{pressed=-1;render()});
+ window.addEventListener('pointercancel',()=>{pressed=-1;render()});
+ window.addEventListener('keydown',e=>{
+  const k=e.key;
+  if(e.altKey||e.ctrlKey||e.metaKey)return;
+  if(k==='Escape'){e.preventDefault();turn(0);return}
+  if(k==='Enter'||k===' '){
+   if(e.target.tagName==='BUTTON')return;
+   e.preventDefault();if(!e.repeat)turn(target?0:1);return
+  }
+  if(!target&&['ArrowDown','ArrowUp','ArrowLeft','ArrowRight','Home','End'].includes(k)){
+   e.preventDefault();select(k==='Home'?0:k==='End'?3:(pick+(['ArrowDown','ArrowRight'].includes(k)?1:3))%4,true);
+  }
+ });
+}
+function select(i,focus){
+ if(pick!==i){
+  // No swapping of active flags halfway through the return arc.
+  if(progress>0){progress=0;target=0}
+  pick=i;pulse=1;
+  drawItems();hint();detail();
+ }
+ if(focus||document.activeElement.parentNode===$('items'))$('o'+i).focus({preventScroll:true});
+ render();
+}
+function turn(to){
+ if(target===to)return;
+ target=to;pressed=-1;pulse=0;
+ if(mode.slow)progress=target;
+ hint();
+ for(let i=0;i<4;i++)$('o'+i).setAttribute('tabindex',!target&&i===pick?'0':'-1');
+ (target?$('back'):$('o'+pick)).focus({preventScroll:true});render()
+}
+const clamp=x=>Math.min(1,Math.max(x,0)),smooth=x=>clamp(x)**2*(3-2*clamp(x));
+const attr=(el,s)=>el.setAttribute('transform',s);
+function render(){
+ const t=smooth(progress),u=smooth((progress-.48)/.52),motion=mode.slow ? 0 : 1,clock=motion*elapsed/1000;
+ attr($('birds'),'translate('+16*Math.sin(clock*.55)+' '+5*Math.sin(clock*1.1)+')');
+ attr($('surf'),'translate('+11*Math.sin(clock*1.25)+' '+6*Math.sin(clock*2.5)+')');
+ attr($('spray'),'translate('+7*Math.sin(clock*2.5)+' '+8*Math.cos(clock*2.5)+')');
+ attr($('bubbles'),'translate(0 '+8*Math.sin(clock*2.5)+')');
+ attr($('hero'),'translate('+(-137*t)+' '+(34*t)+')');
+ $('shade').setAttribute('opacity',smooth(progress*2));
+ attr($('shade'),'translate('+(1-t)*362+' 0)');
+ for(let i=0;i<4;i++){
+  let {x,y,a}=dims(i),active=pick===i;
+  const row=$('o'+i),endY=151;
+  if(active){
+   let X=x+(887-x)*t+95*Math.sin(Math.PI*t),Y=y+(endY-y)*t;
+   attr(row,'translate('+X+' '+Y+') rotate('+(a+(-5-a)*t)+')');
+  }else{
+   attr(row,'translate('+(x+t*221)+' '+y+') rotate('+a+')');
+  }
+  const alpha=active?1:1-smooth(progress/.23);
+  row.setAttribute('opacity',alpha);
+  row.setAttribute('visibility',alpha===0?'hidden':'visible');
+  row.setAttribute('aria-hidden',target===1?'true':'false');
+  $('hit'+i).setAttribute('pointer-events',target||progress?'none':'all');
+  let kick=motion&&active?Math.sin(pulse*Math.PI)*pulse:0;
+  attr($('flag'+i),'translate('+(kick*11)+' 0) scale('+(pressed===i ? .967:1+kick*.035)+')');
+ }
+ $('route').setAttribute('opacity',1-smooth(progress/.26));
+ $('page').setAttribute('opacity',u);
+ attr($('page'),'translate('+(814+55*(1-u))+' 299)');
+ $('check').setAttribute('visibility',progress?'hidden':'visible');
+}
+function step(dt){
+ elapsed+=dt;
+ pulse=Math.max(0,pulse-dt/197);
+ progress=target?Math.min(1,progress+dt/395):Math.max(0,progress-dt/307);
+ render();
+}
+let last=0;
+function frame(now){
+ if(!window.freeze)step(Math.min(55,last?now-last:0));
+ last=now;requestAnimationFrame(frame);
+}
+setup();render();requestAnimationFrame(frame);
+</script>
+</html>

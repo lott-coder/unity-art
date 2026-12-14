@@ -1,6 +1,7 @@
 """Unity 美术工作台的本地文档工具。仅 new 写入在制资料。"""
 
 import argparse
+from functools import cache
 import os
 from pathlib import Path
 import re
@@ -22,7 +23,7 @@ TEMPLATES = {
     "核对": "交付核对.md",
 }
 LAYERS = ("spec", "change", "knowledge")
-PROJECT_ALIASES = {"3dtest": "逆晓列车"}
+PROJECT_ROW = re.compile(r"^\s*\|\s*\[[^\]]+\]\(([^/\\()]+)/项目卡\.md\)\s*\|([^|]*)\|")
 
 
 def validate_name(value):
@@ -32,9 +33,36 @@ def validate_name(value):
         raise ValueError(f"无效目录名 {value!r}，请用中文、字母、数字、下划线或连字符。")
 
 
+def resolve_project(root, name):
+    """Resolve only explicit aliases from the project index, never guess among matches."""
+    validate_name(name)
+    index = root / "项目/README.md"
+    if index.is_symlink() or index.resolve() != index:
+        raise ValueError(f"拒绝通过重定向路径读取项目索引 {index}")
+    if not index.exists():
+        return name
+    matches = set()
+    for line in index.read_text(encoding="utf-8-sig").splitlines():
+        row = PROJECT_ROW.match(line)
+        if not row:
+            continue
+        project, aliases = row.groups()
+        names = [project, *re.findall(r"`([^`]+)`", aliases)]
+        if any(n.casefold() == name.casefold() for n in names):
+            validate_name(project)
+            matches.add(project)
+    if len(matches) > 1:
+        raise ValueError(f"工程名 {name} 对应多个项目，请使用正式代号：{'、'.join(sorted(matches))}")
+    if not matches:
+        return name
+    project = matches.pop()
+    if not (root / "项目" / project / "项目卡.md").is_file():
+        raise ValueError(f"索引中的 {project} 缺少项目卡，请先核对项目位置")
+    return project
+
+
 def new(root, project, subject, kinds):
-    validate_name(project)
-    project = PROJECT_ALIASES.get(project.casefold(), project)
+    project = resolve_project(root, project)
     validate_name(subject)
     if project == "工作台":
         raise ValueError("工作台是制度档案保留名，请填写实际项目代号。")
@@ -92,7 +120,7 @@ def documents(root):
         yield from (root / folder).rglob("*.md")
 
 
-def local_links(root, document, body, issues):
+def local_links(root, document, body, issues, notices=None, resolve=Path.resolve):
     """Inspect ordinary relative Markdown links, including #L12-L15 anchors."""
     fenced = False
     for number, line in enumerate(body.splitlines(), 1):
@@ -106,15 +134,21 @@ def local_links(root, document, body, issues):
             url, _, fragment = ref.strip().partition("#")
             if re.match(r"^[A-Za-z][\w+.-]*:|^[/\\]", url):
                 continue
-            target = (document.parent / unquote(url)).resolve() if url else document
+            target = resolve(document.parent / unquote(url)) if url else document
             if not target.is_relative_to(root):
                 continue
             location = f"{document.relative_to(root)}:{number}"
             if not target.exists():
+                if target == root / ".codex/config.toml" and (root / ".codex/config.example.toml").is_file():
+                    if notices is not None:
+                        notices.add("未配置本机 MCP。需要时请参考 .codex/config.example.toml。")
+                    continue
                 issues.append(f"{location} 缺少链接目标 {ref}")
                 continue
+            if target.suffix.lower() == ".log":
+                issues.append(f"{location} 运行日志不会随仓库交付，请改用可复查的摘录 {ref}")
             match = LINES.fullmatch(fragment)
-            if match and target.is_file() and target.suffix.lower() in (".md", ".txt", ".xml", ".py"):
+            if match and target.is_file() and target.suffix.lower() in (".md", ".txt", ".xml", ".py", ".cs"):
                 start, end = match.groups()
                 with target.open(encoding="utf-8-sig") as source:
                     length = sum(1 for _ in source)
@@ -123,15 +157,25 @@ def local_links(root, document, body, issues):
             yield target
 
 
-def check(root):
+def check(root, notices=None):
     issues, graph = [], {}
-    for path in sorted(set(documents(root))):
-        if not path.is_file() or not path.resolve().is_relative_to(root):
+    # Shared references recur across documents. Re-resolve them on the next check.
+    resolve = cache(Path.resolve)
+    pending = sorted(set(documents(root)), reverse=True)
+    while pending:
+        path = pending.pop()
+        if path in graph:
+            continue
+        if not path.is_file() or not resolve(path).is_relative_to(root):
             issues.append(f"缺少工作台文档或路径越界 {path.relative_to(root)}")
             continue
         body = path.read_text(encoding="utf-8-sig")
-        graph[path] = set(local_links(root, path, body, issues))
+        graph[path] = set(local_links(root, path, body, issues, notices, resolve))
         rel = path.relative_to(root)
+        if rel.parts[0] == "项目" and path.name == "项目卡.md":
+            # Inspect the handoff documents linked by the card without crawling asset trees.
+            pending.extend(sorted(t for t in graph[path]
+                                  if t.name == "README.md" and t.is_relative_to(path.parent)))
         if rel.parts[0] not in LAYERS or len(rel.parts) < 3:
             continue
         if PLACEHOLDER.search(body):
@@ -174,7 +218,10 @@ def main():
             path = new(ROOT, options.project, options.subject, options.kinds)
             print(f"已新建 {path}。新项目填写项目卡后，在项目/README.md 增加入口。")
             return 0
-        count, issues = check(ROOT)
+        notices = set()
+        count, issues = check(ROOT, notices)
+        for notice in sorted(notices):
+            print(notice)
         for issue in issues:
             print(issue, file=sys.stderr)
         print(f"已检查 {count} 份文档，发现 {len(issues)} 个结构问题。")
