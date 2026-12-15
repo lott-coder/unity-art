@@ -1,0 +1,235 @@
+{
+  "items": [
+    {
+      "name": "Sword",
+      "duration": 0.21,
+      "count": 7,
+      "width": 248,
+      "height": 160,
+      "ppu": 44,
+      "order": 44,
+      "kind": "plane",
+      "cols": 3
+    },
+    {
+      "name": "SwordReturn",
+      "duration": 0.21,
+      "count": 7,
+      "width": 248,
+      "height": 160,
+      "ppu": 44,
+      "order": 44,
+      "kind": "plane",
+      "cols": 3
+    },
+    {
+      "name": "Saber",
+      "duration": 0.33,
+      "count": 10,
+      "width": 320,
+      "height": 320,
+      "ppu": 39,
+      "order": 14,
+      "kind": "plane",
+      "cols": 4
+    },
+    {
+      "name": "Switch",
+      "duration": 0.16,
+      "count": 5,
+      "width": 144,
+      "height": 108,
+      "ppu": 56,
+      "order": 45,
+      "kind": "plane",
+      "cols": 2
+    },
+    {
+      "name": "Leap",
+      "duration": 0.25,
+      "count": 8,
+      "width": 192,
+      "height": 156,
+      "ppu": 38,
+      "order": 9,
+      "kind": "plane",
+      "cols": 3
+    },
+    {
+      "name": "Turn",
+      "duration": 0.24,
+      "count": 8,
+      "width": 200,
+      "height": 176,
+      "ppu": 43,
+      "order": 12,
+      "kind": "plane",
+      "cols": 3
+    },
+    {
+      "name": "Trail",
+      "duration": 0.23,
+      "count": 7,
+      "width": 220,
+      "height": 104,
+      "ppu": 46,
+      "order": 8,
+      "kind": "trail",
+      "cols": 2
+    },
+    {
+      "name": "Land",
+      "duration": 0.28,
+      "count": 9,
+      "width": 168,
+      "height": 168,
+      "ppu": 38,
+      "order": 9,
+      "kind": "plane",
+      "cols": 3
+    },
+    {
+      "name": "Landing",
+      "duration": 0.8,
+      "count": 12,
+      "width": 136,
+      "height": 136,
+      "ppu": 64,
+      "order": 48,
+      "kind": "loop",
+      "cols": 4
+    },
+    {
+      "name": "Gather",
+      "duration": 0.6,
+      "count": 15,
+      "width": 288,
+      "height": 288,
+      "ppu": 33,
+      "order": 7,
+      "kind": "plane",
+      "cols": 4
+    },
+    {
+      "name": "Reed",
+      "duration": 0.58,
+      "count": 16,
+      "width": 320,
+      "height": 320,
+      "ppu": 28,
+      "order": 11,
+      "kind": "plane",
+      "cols": 4
+    },
+    {
+      "name": "Huifeng",
+      "duration": 0.58,
+      "count": 16,
+      "width": 384,
+      "height": 384,
+      "ppu": 28,
+      "order": 11,
+      "kind": "plane",
+      "cols": 4
+    },
+    {
+      "name": "Coda",
+      "duration": 0.38,
+      "count": 11,
+      "width": 304,
+      "height": 176,
+      "ppu": 44,
+      "order": 16,
+      "kind": "face",
+      "cols": 3
+    },
+    {
+      "name": "Touch",
+      "duration": 0.12,
+      "count": 4,
+      "width": 112,
+      "height": 112,
+      "ppu": 53,
+      "order": 46,
+      "kind": "face",
+      "cols": 2
+    },
+    {
+      "name": "Break",
+      "duration": 0.32,
+      "count": 10,
+      "width": 232,
+      "height": 232,
+      "ppu": 65,
+      "order": 47,
+      "kind": "face",
+      "cols": 4
+    },
+    {
+      "name": "Hurt",
+      "duration": 0.22,
+      "count": 7,
+      "width": 176,
+      "height": 176,
+      "ppu": 48,
+      "order": 46,
+      "kind": "face",
+      "cols": 3
+    },
+    {
+      "name": "Warning",
+      "duration": 1,
+      "count": 15,
+      "width": 160,
+      "height": 160,
+      "ppu": 60,
+      "order": 38,
+      "kind": "hold",
+      "cols": 4
+    },
+    {
+      "name": "BossWarning",
+      "duration": 1,
+      "count": 15,
+      "width": 208,
+      "height": 208,
+      "ppu": 80,
+      "order": 38,
+      "kind": "hold",
+      "cols": 4
+    },
+    {
+      "name": "Thread",
+      "duration": 0.6,
+      "count": 9,
+      "width": 152,
+      "height": 52,
+      "ppu": 130,
+      "order": 36,
+      "kind": "linkLoop",
+      "cols": 2
+    },
+    {
+      "name": "Threat",
+      "duration": 1,
+      "count": 12,
+      "width": 76,
+      "height": 76,
+      "ppu": 60,
+      "order": 50,
+      "kind": "faceLoop",
+      "cols": 4
+    },
+    {
+      "name": "Palm",
+      "duration": 0.27,
+      "count": 8,
+      "width": 164,
+      "height": 164,
+      "ppu": 59,
+      "order": 10,
+      "kind": "plane",
+      "cols": 3
+    }
+  ]
+}

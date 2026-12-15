@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-15 08:08:28Z" end-time="2026-12-15 08:08:28Z" duration="0.0361359">
+  <test-suite type="TestSuite" id="1000" name="江湖留痕" fullname="江湖留痕" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-15 08:08:28Z" end-time="2026-12-15 08:08:28Z" duration="0.036136" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1007" name="River.Play.dll" fullname="D:/やりたい放題/HD2DTest_clone_0/Library/ScriptAssemblies/River.Play.dll" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-15 08:08:28Z" end-time="2026-12-15 08:08:28Z" duration="0.030370" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="6056" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="CrossingTests" fullname="CrossingTests" classname="CrossingTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-15 08:08:28Z" end-time="2026-12-15 08:08:28Z" duration="0.029016" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1004" name="InterruptedOnlyOnBreakAndFinalStop" fullname="CrossingTests.InterruptedOnlyOnBreakAndFinalStop" methodname="InterruptedOnlyOnBreakAndFinalStop" classname="CrossingTests" runstate="Runnable" seed="312096583" result="Passed" start-time="2026-12-15 08:08:28Z" end-time="2026-12-15 08:08:28Z" duration="0.019052" asserts="0">
+          <properties />
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

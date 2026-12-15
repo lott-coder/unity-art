@@ -1,0 +1,180 @@
+{
+  "items": [
+    {
+      "name": "Spear",
+      "duration": 0.32,
+      "count": 10,
+      "width": 256,
+      "height": 152,
+      "ppu": 46,
+      "order": 44,
+      "kind": "start",
+      "cols": 3
+    },
+    {
+      "name": "SpearPush",
+      "duration": 0.28,
+      "count": 9,
+      "width": 160,
+      "height": 192,
+      "ppu": 43,
+      "order": 12,
+      "kind": "plane",
+      "cols": 4
+    },
+    {
+      "name": "SpearTouch",
+      "duration": 0.14,
+      "count": 5,
+      "width": 132,
+      "height": 112,
+      "ppu": 51,
+      "order": 46,
+      "kind": "plane",
+      "cols": 3
+    },
+    {
+      "name": "DaggerPass",
+      "duration": 0.24,
+      "count": 8,
+      "width": 232,
+      "height": 112,
+      "ppu": 47,
+      "order": 8,
+      "kind": "trail",
+      "cols": 2
+    },
+    {
+      "name": "Dagger",
+      "duration": 0.15,
+      "count": 5,
+      "width": 168,
+      "height": 168,
+      "ppu": 54,
+      "order": 44,
+      "kind": "short",
+      "cols": 3
+    },
+    {
+      "name": "DaggerBack",
+      "duration": 0.15,
+      "count": 5,
+      "width": 168,
+      "height": 168,
+      "ppu": 54,
+      "order": 44,
+      "kind": "short",
+      "cols": 3
+    },
+    {
+      "name": "DaggerTouch",
+      "duration": 0.1,
+      "count": 4,
+      "width": 96,
+      "height": 92,
+      "ppu": 64,
+      "order": 46,
+      "kind": "plane",
+      "cols": 2
+    },
+    {
+      "name": "WindStep",
+      "duration": 0.29,
+      "count": 9,
+      "width": 208,
+      "height": 172,
+      "ppu": 39,
+      "order": 10,
+      "kind": "plane",
+      "cols": 3
+    },
+    {
+      "name": "WindTrail",
+      "duration": 0.34,
+      "count": 10,
+      "width": 248,
+      "height": 144,
+      "ppu": 46,
+      "order": 8,
+      "kind": "trail",
+      "cols": 3
+    },
+    {
+      "name": "WindLand",
+      "duration": 0.3,
+      "count": 9,
+      "width": 176,
+      "height": 176,
+      "ppu": 39,
+      "order": 9,
+      "kind": "plane",
+      "cols": 3
+    },
+    {
+      "name": "WaterStep",
+      "duration": 0.24,
+      "count": 8,
+      "width": 196,
+      "height": 204,
+      "ppu": 43,
+      "order": 9,
+      "kind": "plane",
+      "cols": 3
+    },
+    {
+      "name": "WaterTrail",
+      "duration": 0.34,
+      "count": 10,
+      "width": 244,
+      "height": 168,
+      "ppu": 46,
+      "order": 8,
+      "kind": "trail",
+      "cols": 3
+    },
+    {
+      "name": "WaterLand",
+      "duration": 0.38,
+      "count": 11,
+      "width": 208,
+      "height": 220,
+      "ppu": 43,
+      "order": 9,
+      "kind": "plane",
+      "cols": 4
+    },
+    {
+      "name": "RushWarn",
+      "duration": 1,
+      "count": 16,
+      "width": 352,
+      "height": 96,
+      "ppu": 40,
+      "order": 39,
+      "kind": "hold",
+      "cols": 3
+    },
+    {
+      "name": "Rush",
+      "duration": 0.27,
+      "count": 8,
+      "width": 260,
+      "height": 148,
+      "ppu": 46,
+      "order": 13,
+      "kind": "rush",
+      "cols": 3
+    },
+    {
+      "name": "RushEnd",
+      "duration": 0.31,
+      "count": 10,
+      "width": 196,
+      "height": 140,
+      "ppu": 44,
+      "order": 13,
+      "kind": "plane",
+      "cols": 3
+    }
+  ]
+}

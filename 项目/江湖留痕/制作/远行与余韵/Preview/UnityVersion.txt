@@ -1,0 +1,23 @@
+Initialize engine version: 2021.3.53f1 (5c710799360e)
+GfxDevice: creating device client; threaded=0; jobified=0
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) UHD Graphics 730 (ID=0x4682)
+MOTION SCRUB VERIFIED 28
+Exiting batchmode successfully now!
+Exiting without the bug reporter. Application will terminate with return code 0
+Initialize engine version: 2021.3.53f1 (5c710799360e)
+GfxDevice: creating device client; threaded=0; jobified=0
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) UHD Graphics 730 (ID=0x4682)
+MOTION READY
+MOTION VERIFIED 533
+Exiting batchmode successfully now!
+Exiting without the bug reporter. Application will terminate with return code 0
+Initialize engine version: 2021.3.53f1 (5c710799360e)
+GfxDevice: creating device client; threaded=0; jobified=0
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) UHD Graphics 730 (ID=0x4682)
+AFTER READY
+SCREENS DONE
+Exiting batchmode successfully now!
+Exiting without the bug reporter. Application will terminate with return code 0

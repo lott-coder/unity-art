@@ -1,0 +1,31 @@
+// Disposable empty-project QA only. Do not install in the game.
+using UnityEditor;
+using UnityEngine;
+using System;
+using System.Linq;
+using System.IO;
+using System.Text;
+public static class RiverCheck
+{
+    public static void ReadClips()
+    {
+        var csv = new StringBuilder("Version,Key,GUID,Frames,Hz,Channels,Load,Format,Preload,PCM\n");
+        foreach (var file in Directory.GetFiles("Assets/Resources/RiverAudio","*.wav").OrderBy(x=>x))
+        {
+            string key="RiverAudio/"+Path.GetFileNameWithoutExtension(file);
+            var clip=Resources.Load<AudioClip>(key);
+            if (clip==null) throw new Exception(key);
+            string path=AssetDatabase.GetAssetPath(clip);
+            var importer=(AudioImporter)AssetImporter.GetAtPath(path);
+            string pcm="stream";
+            if (clip.loadType==AudioClipLoadType.DecompressOnLoad)
+            {
+                var data=new float[clip.samples*clip.channels];
+                pcm=clip.GetData(data,0)&&data.Any(y=>Math.Abs(y)>.001f)?"nonzero":"failed";
+            }
+            csv.AppendLine(string.Join(",",Application.unityVersion,key,AssetDatabase.AssetPathToGUID(path),clip.samples,clip.frequency,clip.channels,
+                clip.loadType,importer.defaultSampleSettings.compressionFormat,importer.preloadAudioData,pcm));
+        }
+        File.WriteAllText(Environment.GetEnvironmentVariable("CLIP_REPORT"),csv.ToString(),new UTF8Encoding(false));
+    }
+}

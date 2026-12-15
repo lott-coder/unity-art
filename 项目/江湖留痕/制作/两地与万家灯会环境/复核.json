@@ -1,0 +1,561 @@
+{
+  "editor": "2021.3.53f1 D3D11",
+  "reloadSHA256": "6fd3a3ed4204c15623f21363871bb56b7b1577085da46a07980255182c564fcf",
+  "log": {
+    "431": "ART VERIFIED YanHuiRidge 14 meshes 61101 triangles Intel(R) UHD Graphics 730",
+    "441": "ART VERIFIED TingChaoPort 11 meshes 75185 triangles Intel(R) UHD Graphics 730",
+    "451": "ART VERIFIED LanternFinale 8 meshes 29614 triangles Intel(R) UHD Graphics 730",
+    "461": "ART TURN (0.00, 180.00, 0.00)",
+    "471": "ART LENGTH 1.8",
+    "481": "ART CAPTURE DONE"
+  },
+  "assets": 46,
+  "uniqueGuids": 49,
+  "resolvedRefs": 46,
+  "missingRefs": [],
+  "shared": [
+    "Assets/Resources/RiverEnvironment/Paint/Ripples.png",
+    "Assets/Resources/RiverEnvironment/Paint/Canal.shader",
+    "Assets/Resources/RiverEnvironment/Paint/FerryLight.shader"
+  ],
+  "firstChecked": 102,
+  "firstChanges": [],
+  "meshVertexTriangle": {
+    "LanternFinale": {
+      "AnswerEnding": [
+        18920,
+        9240
+      ],
+      "AnswerHalo": [
+        352,
+        176
+      ],
+      "FestivalPier": [
+        11100,
+        4924
+      ],
+      "FestivalRoof": [
+        20538,
+        9672
+      ],
+      "FestivalStreet": [
+        10690,
+        4870
+      ],
+      "LanternHalo": [
+        16,
+        8
+      ],
+      "LetterEnding": [
+        1224,
+        540
+      ],
+      "OldLampTurn": [
+        412,
+        184
+      ]
+    },
+    "TingChaoPort": {
+      "Arrival": [
+        12938,
+        5924
+      ],
+      "DayMatch": [
+        940,
+        396
+      ],
+      "LanternHalo": [
+        76,
+        38
+      ],
+      "LateBoat": [
+        6556,
+        2912
+      ],
+      "MastLoft": [
+        11542,
+        4980
+      ],
+      "NightSong": [
+        13082,
+        6232
+      ],
+      "OperaBarge": [
+        13914,
+        6146
+      ],
+      "OperaHall": [
+        16136,
+        7218
+      ],
+      "SeaLane": [
+        65767,
+        30079
+      ],
+      "Tide": [
+        4,
+        2
+      ],
+      "TwinRafts": [
+        25480,
+        11258
+      ]
+    },
+    "YanHuiRidge": {
+      "BellTiers": [
+        10864,
+        4816
+      ],
+      "BellTower": [
+        8424,
+        3750
+      ],
+      "BrokenBridge": [
+        5596,
+        2428
+      ],
+      "Creek": [
+        4,
+        2
+      ],
+      "LanternHalo": [
+        60,
+        30
+      ],
+      "MailReply": [
+        432,
+        192
+      ],
+      "MailWaiting": [
+        72,
+        36
+      ],
+      "NightBells": [
+        1776,
+        870
+      ],
+      "OldTrail": [
+        14028,
+        6888
+      ],
+      "PostHouse": [
+        10548,
+        4686
+      ],
+      "RidgeDay": [
+        3584,
+        1792
+      ],
+      "RidgeSides": [
+        76971,
+        33199
+      ],
+      "StreamStairs": [
+        2272,
+        1044
+      ],
+      "UpperBridge": [
+        3160,
+        1368
+      ]
+    }
+  },
+  "totalTriangles": {
+    "LanternFinale": 29614,
+    "TingChaoPort": 75185,
+    "YanHuiRidge": 61101
+  },
+  "sampledSurfaces": {
+    "road": {
+      "points": 434,
+      "maxHeightError": 2e-07
+    },
+    "creek": {
+      "points": 111,
+      "maxHeightError": 0
+    },
+    "stairs": {
+      "points": 83,
+      "maxHeightError": 1e-07
+    },
+    "east": {
+      "points": 216,
+      "maxHeightError": 2e-07
+    },
+    "bell1": {
+      "points": 30,
+      "maxHeightError": 0
+    },
+    "bell2": {
+      "points": 30,
+      "maxHeightError": 1e-07
+    },
+    "bell3": {
+      "points": 29,
+      "maxHeightError": 2e-07
+    },
+    "gap-1": {
+      "points": 25,
+      "maxHeightError": 0
+    },
+    "gap1": {
+      "points": 25,
+      "maxHeightError": 0
+    },
+    "westPier": {
+      "points": 169,
+      "maxHeightError": 0
+    },
+    "eastPier": {
+      "points": 204,
+      "maxHeightError": 1e-07
+    },
+    "board1": {
+      "points": 5,
+      "maxHeightError": 0
+    },
+    "width1": {
+      "points": 33,
+      "maxHeightError": 0
+    },
+    "board2": {
+      "points": 5,
+      "maxHeightError": 0
+    },
+    "width2": {
+      "points": 33,
+      "maxHeightError": 0
+    },
+    "board3": {
+      "points": 5,
+      "maxHeightError": 0
+    },
+    "width3": {
+      "points": 33,
+      "maxHeightError": 0
+    },
+    "board4": {
+      "points": 5,
+      "maxHeightError": 0
+    },
+    "width4": {
+      "points": 33,
+      "maxHeightError": 0
+    },
+    "board5": {
+      "points": 5,
+      "maxHeightError": 0
+    },
+    "width5": {
+      "points": 33,
+      "maxHeightError": 0
+    },
+    "board6": {
+      "points": 5,
+      "maxHeightError": 0
+    },
+    "width6": {
+      "points": 33,
+      "maxHeightError": 0
+    },
+    "board7": {
+      "points": 5,
+      "maxHeightError": 0
+    },
+    "width7": {
+      "points": 33,
+      "maxHeightError": 0
+    },
+    "board8": {
+      "points": 5,
+      "maxHeightError": 0
+    },
+    "width8": {
+      "points": 33,
+      "maxHeightError": 0
+    },
+    "board9": {
+      "points": 5,
+      "maxHeightError": 0
+    },
+    "width9": {
+      "points": 33,
+      "maxHeightError": 0
+    },
+    "board10": {
+      "points": 5,
+      "maxHeightError": 0
+    },
+    "width10": {
+      "points": 33,
+      "maxHeightError": 0
+    },
+    "board11": {
+      "points": 5,
+      "maxHeightError": 0
+    },
+    "width11": {
+      "points": 33,
+      "maxHeightError": 0
+    },
+    "board12": {
+      "points": 5,
+      "maxHeightError": 0
+    },
+    "width12": {
+      "points": 33,
+      "maxHeightError": 0
+    },
+    "board13": {
+      "points": 5,
+      "maxHeightError": 0
+    },
+    "width13": {
+      "points": 33,
+      "maxHeightError": 0
+    },
+    "board14": {
+      "points": 5,
+      "maxHeightError": 0
+    },
+    "width14": {
+      "points": 33,
+      "maxHeightError": 0
+    },
+    "board15": {
+      "points": 5,
+      "maxHeightError": 0
+    },
+    "width15": {
+      "points": 33,
+      "maxHeightError": 0
+    },
+    "board16": {
+      "points": 5,
+      "maxHeightError": 0
+    },
+    "width16": {
+      "points": 33,
+      "maxHeightError": 0
+    },
+    "mast1": {
+      "points": 31,
+      "maxHeightError": 0.0
+    },
+    "mast2": {
+      "points": 102,
+      "maxHeightError": 1e-07
+    },
+    "barge": {
+      "points": 81,
+      "maxHeightError": 1e-07
+    },
+    "shallows": {
+      "points": 219,
+      "maxHeightError": 0
+    }
+  },
+  "bridgePlankCount": 16,
+  "bridgeSeamWidth": 0.011,
+  "samples": 2397,
+  "waterPixelMeanRGB": [
+    [
+      162.10000610351562,
+      207.1999969482422,
+      202.10000610351562
+    ],
+    [
+      75.5999984741211,
+      184.5,
+      172.3000030517578
+    ]
+  ],
+  "rushChangedPixels": 2834,
+  "rushBounds": [
+    687,
+    381,
+    790,
+    435
+  ],
+  "observedFilesSHA256": {
+    "D:\\やりたい放題\\HD2DTest\\Assets\\River\\Harbour.cs": "059867022caa389ea9dbec4f7ef3176d7fa113346ec68b0cf2b539aac2989ecd",
+    "D:\\やりたい放題\\HD2DTest\\Assets\\River\\Stage.cs": "65755222a21fa4b73e12619ba350a04225df39c8485309d43f0287fa414e09a2",
+    "D:\\やりたい放題\\HD2DTest\\Assets\\River\\RiverEffects.cs": "37717950cdbc1ab8553720064c6f5419c42e0b49c324cef5747b8ad0254d06f7",
+    "D:\\やりたい放題\\HD2DTest\\ArtHandoff\\AfterActors.md": "b8b52d724623aa33118b60ee1a708ad32e87369c3e71340b8cb1d85f9ba4c4c9",
+    "D:\\やりたい放題\\HD2DTest\\ArtHandoff\\RiverBeyond.md": "c376c835a2c0667fa8196e3dd82ce5ab2eb0635dcf9651219b7494126ce65df3",
+    "D:\\DevelopTools\\Unity资深策划\\spec\\江湖留痕\\灯船旧案.md": "d24424c6880739f69fc8e6d8674796b5970edd8441f2d445b90127d0d0be926b"
+  },
+  "sourceSHA256": {
+    "audit.py": "af045ae6ea4e5f897832e20af85e3a658626b9f58871636f070ecb6d3244f294",
+    "design.py": "ae98fa01e43261de30e01af5268ba966d3c9d216e0f5e732f6ee34a22379a4a2",
+    "kit.py": "224eb25aaaf19879683f31622d4c781ff0688dee6d29c4ad49883d4fbf524f92",
+    "layout_blender.py": "a61e1be886bf83ddd72b1c29572762055d9e21528c6cf4ddf9691f5bff3f0aea",
+    "Paint/atlas.json": "54d2868484744225f4ada2cf128e337bb7f637f8f7496b3bb3d936bf35e1502f",
+    "Paint/TingChaoPortDawn.png": "33acbc2f6b97cf823443501bcaa0bad6341afd845f731ccc361778a3c87e0304",
+    "Paint/TingChaoPortDusk.png": "a307a18ff6c452871c698b1dd2ec4c60d5fa37fa307d77e2d7aa10e809f796b1",
+    "Paint/Wuzhen.png": "23b2e15fe4e702c96acae262fcc73dc79bc7b063ff3ac1e4065c47655091d6e6",
+    "Paint/YanHuiRidgeDawn.png": "3972c034d46a363d773d3a22e21f76efce2332ac9befc553e83d2a5fb877e8a7",
+    "Paint/YanHuiRidgeDusk.png": "e114f345a816122bf14416ec5dbc393c08ef9cd07752f35693420d37f310e717",
+    "patterns.py": "dbfda923820aa0c316fdd6773e04c11a4c209efbf55c93867090a9a28ded4bdd",
+    "regions.py": "f798a40df99bf497f9125d439ce2bdbb58f0f8e42f36dda973f9fd2c0f697090",
+    "RiverBeyond.blend": "79e836d29b5d4e8129a3eb1dafbb3d2496d226754dfada83a5c53d9c5b842816",
+    "shine.py": "61ef86d27caa45fcec991e1f44c8c9f1b81703730bff135b205bfc82f4f2af20",
+    "Transfer.cs": "e7799157047b4453205fc9bd49ed28c4b55eb2aca11043a8c2cbdc8e5a778dd6"
+  },
+  "rootMetaSHA256": "dd7e31380d3253d98829d363c80ac131f095784d0d77d3e682c0b034413334e7",
+  "gameSHA256": {
+    "LanternFinale.prefab": "fd3d23ac8be7fa7f07b68895026f1b049adff9a45fd883c3417686472204a054",
+    "LanternFinale.prefab.meta": "dd352d63f05ae126a25b405207f2c7554efa99516ecb00d47d7f989689be76f4",
+    "Meshes/LanternFinale_AnswerEnding.asset": "fa2ed07b27973bba8533ad61535ff8d74313d694093152c46b295aff77313331",
+    "Meshes/LanternFinale_AnswerEnding.asset.meta": "e63c1326bdf18679c5cd2afac0c610bb96fd0c631b1ede675143b4539af05416",
+    "Meshes/LanternFinale_AnswerHalo.asset": "180607a1e1fc3149289cb0ab6d6f3739b5be4dc61c72b8acdcb7797d480af920",
+    "Meshes/LanternFinale_AnswerHalo.asset.meta": "67f87258766148699897d6ab08da83a2949aa65e15509a767556f0da051d3931",
+    "Meshes/LanternFinale_FestivalPier.asset": "814c6b97487aff203e74c667370cfea447bc71c897ae4d1efd924b77d82a9e92",
+    "Meshes/LanternFinale_FestivalPier.asset.meta": "5552cbd4bac16cd942a427f56d478e372a49d70a883f9208e898308f0ab4ddbd",
+    "Meshes/LanternFinale_FestivalRoof.asset": "ada1cc42349bd8ecb8c9cec0814be1fd5f01f219bf80b1ca47dae47b16ba8682",
+    "Meshes/LanternFinale_FestivalRoof.asset.meta": "db3d026e6a3127e9277b23d95ac978f67ae28b0d8df2879a29bf222878d5d8e4",
+    "Meshes/LanternFinale_FestivalStreet.asset": "336d9a8749da8458d4ca530238366c9d03079ceb00933326c2fe5ae1d4f4ffbd",
+    "Meshes/LanternFinale_FestivalStreet.asset.meta": "24695561b2343852e5d359df189604b0fddbcf4b4f713d5ef90b4c947370ef17",
+    "Meshes/LanternFinale_LanternHalo.asset": "372d7fa96a7525b66b967afe6136e78fe401a11654d8a6b452ac60564e0f3299",
+    "Meshes/LanternFinale_LanternHalo.asset.meta": "7dd5d3e6f6b3fb90731c7cf0cbc7f0aa895f364b71f9491d6ad7ccb169c0f8f9",
+    "Meshes/LanternFinale_LetterEnding.asset": "1c55c0fb3a0abf1fc06d3941878d424a1bf94a6cb5bdfc10c08caf8b2b374a12",
+    "Meshes/LanternFinale_LetterEnding.asset.meta": "7b18e0dd79d205e35e95dc7351873489465f48e64ff3b2fff4bd001193d583ef",
+    "Meshes/LanternFinale_OldLampTurn.asset": "cc8967c40abfe879ffc392c4e58441e8b6bebcae155eac44b21ab4cbfbce898d",
+    "Meshes/LanternFinale_OldLampTurn.asset.meta": "c53f2bc15a4f217711ab5149275aa9308959ed0242cdbe4ff8a16186f47bcb50",
+    "Meshes/TingChaoPort_Arrival.asset": "c1c32402f38d1d8a0d923956ea9b1302f28b531525aac6f17985807f68f91aff",
+    "Meshes/TingChaoPort_Arrival.asset.meta": "b04e2beb1618670fb82503556835e8ce452eec2012eb09b7b86b1eefb0a088fa",
+    "Meshes/TingChaoPort_DayMatch.asset": "2f65ae7355324ccc1f9db99ff3078e72bccc7c329fa0983575365bb808e13375",
+    "Meshes/TingChaoPort_DayMatch.asset.meta": "c643c7e7b12dbfb21c313596e235ac339a28defdd0a3838c5ff5774927152b86",
+    "Meshes/TingChaoPort_LanternHalo.asset": "370307e9002766b4dfc5bbf68cfe73e524d64f57293a2d687bafa19e51c760a4",
+    "Meshes/TingChaoPort_LanternHalo.asset.meta": "f6b93abc2965704ae9d7452f0f288774fef5d0b9627c403188bd261475f84a83",
+    "Meshes/TingChaoPort_LateBoat.asset": "5fcd27dcb708c3cd948c71f5af9df734d9b370c6f9bc15f50e8f7b2adbaac998",
+    "Meshes/TingChaoPort_LateBoat.asset.meta": "1a08d3b347613c22d1610738c4af45f7d40899740795cd4700967bc8ef967bc4",
+    "Meshes/TingChaoPort_MastLoft.asset": "a9d39b52764be9ddf132209f2f4a6c842afa31efda99542dafa48189b0dc249b",
+    "Meshes/TingChaoPort_MastLoft.asset.meta": "857a635e0bf38a64e56a46cd2fa4fa26e02b010ebdc2d74ed8f771ad22765edf",
+    "Meshes/TingChaoPort_NightSong.asset": "473387993096eb9e4abbece7ee8d7db7b58dad843e9cded3390785b23c7bcf6e",
+    "Meshes/TingChaoPort_NightSong.asset.meta": "a94d9ae11af8fdd1a5d70047f0241b9250eb331f29d94996d00bf459a4e30584",
+    "Meshes/TingChaoPort_OperaBarge.asset": "ab77220299260492ceb094927f92a223765f15d42f60bc8710d1becf12f64b46",
+    "Meshes/TingChaoPort_OperaBarge.asset.meta": "2523726b71bab23a7102bb41dedd7e8d268bd113a7617c8573f132c7f9566f91",
+    "Meshes/TingChaoPort_OperaHall.asset": "ec93da44c23ff11234bc331bae4f51240afb293c116a6cd0fa1df331851eccf9",
+    "Meshes/TingChaoPort_OperaHall.asset.meta": "ffda056b0caf4ec023a2760baa417f900fd4d4e50a5692b66c370d173dfe436d",
+    "Meshes/TingChaoPort_SeaLane.asset": "150b2b6577f20361ee249992e20802d0783bbd09e9c102f4678ddb6fc54eb202",
+    "Meshes/TingChaoPort_SeaLane.asset.meta": "427dbf5f94e98b46a7ceaebf52105cf7e255cbb9c20f915b53ef0659c34941d2",
+    "Meshes/TingChaoPort_Tide.asset": "11116295a27b2ccbb873cecde065af21ef518b1aa74df714b4a3e72393752da8",
+    "Meshes/TingChaoPort_Tide.asset.meta": "ba89c71250cd6e74ed4e7448f4cf3f4ef4221237990b126977d117f7d563b8e8",
+    "Meshes/TingChaoPort_TwinRafts.asset": "87e2d1551dc77ab6c30d03a34d10fa22aa38b6d35c83569ab0bbafd464f8105c",
+    "Meshes/TingChaoPort_TwinRafts.asset.meta": "6142fd24ffdf5436384374581a0f3fe43325702799a60d851c11e5d44489f117",
+    "Meshes/YanHuiRidge_BellTiers.asset": "bb372af76b51b1011756ad7b58bbeca59b7371eade2c240a3469944410106a5c",
+    "Meshes/YanHuiRidge_BellTiers.asset.meta": "575f827deb0cb4ebac4dd3eb070e6d0c4cc1ca44d14be36ecff276e4b4c2e5d4",
+    "Meshes/YanHuiRidge_BellTower.asset": "0309d5a233f3eecae15968a208ee604ff791c6384d971dfb819e01436e058415",
+    "Meshes/YanHuiRidge_BellTower.asset.meta": "1c37ea082214204aa260978d5e417c60db993010df6c20c01ff58edaecaf20ff",
+    "Meshes/YanHuiRidge_BrokenBridge.asset": "711ab59de4f87c8fe4aab70d18f73fddb62ac1b8cabf68e929b782f2d19818f1",
+    "Meshes/YanHuiRidge_BrokenBridge.asset.meta": "e81169733b7e2c67d97a3699df7c7caf5991e9ca14eaf9a0262c91ea478d6646",
+    "Meshes/YanHuiRidge_Creek.asset": "444dfdf0f9cd8c8beea386fc32c62bd346feffccceae73ad59b1faab4886da92",
+    "Meshes/YanHuiRidge_Creek.asset.meta": "85af3f2603106207fc5c7a97c4e73dcd1eaf9e3d587da532624822987dab984b",
+    "Meshes/YanHuiRidge_LanternHalo.asset": "505788ada3aa26a6abe568964022461ab07831c6c4c856d16f54831b41d38099",
+    "Meshes/YanHuiRidge_LanternHalo.asset.meta": "26c6ecd7e9fc0d4b898b6fe4cfb16b66fd8a76c34913f4f50acea755c52d5f61",
+    "Meshes/YanHuiRidge_MailReply.asset": "967a7fcc5380d10488bff5f7c13c7d8ac00bcbca882741188a8bf783746a9fac",
+    "Meshes/YanHuiRidge_MailReply.asset.meta": "f84b013a6d024c9b4b84a2addd1dc989f059095b276c9510f2144d6d7eac9065",
+    "Meshes/YanHuiRidge_MailWaiting.asset": "3a4fd3b92d53e4b49978e35f16c7499e40c46a6e12acc6e6555061339d9760b7",
+    "Meshes/YanHuiRidge_MailWaiting.asset.meta": "98c4d4db23f934ed670f0b6e562e95644750f5eb83627dfc3dc59bee9e45171f",
+    "Meshes/YanHuiRidge_NightBells.asset": "f558df9f0c04807ef3a98b97e3523f112d7504088997862f96f866154c246d3b",
+    "Meshes/YanHuiRidge_NightBells.asset.meta": "97faf35e15651176deb858df66b57b51147a93f2d62df20c84e1b46d3b552175",
+    "Meshes/YanHuiRidge_OldTrail.asset": "43b884824d5ea51e6318199d2778f9164ea7ad0350605fcb51277fac7bb850db",
+    "Meshes/YanHuiRidge_OldTrail.asset.meta": "64f26cb86da9a9a02a68ce49e1af2256606b53a65753dd011f7a2336a5c28fb3",
+    "Meshes/YanHuiRidge_PostHouse.asset": "1263cf2460ac3d14535ed9cdc6d774694b1a1871a81c3e454b9436e28fa3d475",
+    "Meshes/YanHuiRidge_PostHouse.asset.meta": "9becc0a8a37367517d0c2f4a7ecb70e3cd0d27eb0dad7884313613a4f2b216da",
+    "Meshes/YanHuiRidge_RidgeDay.asset": "11f69eeebcc15d794cc795fda53d2c37802fcc44fb244d4a8820ec5aeb8244e4",
+    "Meshes/YanHuiRidge_RidgeDay.asset.meta": "368671496c686e87d0d24340269a6953af4e8e927ca27bad0238304f4cc16027",
+    "Meshes/YanHuiRidge_RidgeSides.asset": "752bc2a8cb7c1fda652c45c863a3e891b03f68b4228473a0a87f9cbad1390a9e",
+    "Meshes/YanHuiRidge_RidgeSides.asset.meta": "e61f96837d7c253730ccdcb7109623a0a55a1c3e197f16214f649f2bc0b9de0e",
+    "Meshes/YanHuiRidge_StreamStairs.asset": "c9be3eb70cbcd2db82f87dbd2ce397404225d429bbe43b3469192e12453f66c8",
+    "Meshes/YanHuiRidge_StreamStairs.asset.meta": "af07f1057a595212fc28090c22caef588c8a464aa78ce2e9ecb0f4aaa91786ff",
+    "Meshes/YanHuiRidge_UpperBridge.asset": "96500919679f0cb0eb7ffb4b5c226a3e6482f4923678b7518b82c1c54332b26e",
+    "Meshes/YanHuiRidge_UpperBridge.asset.meta": "c1cfe20524d6dfc0403cae489656d823458a336f86ce0f25e9bc954cfb0f5f75",
+    "Meshes.meta": "136097ac3439b3f504a4f2a1dbf65749cb7b6f8a6e04cfe08d8144ad21c5a803",
+    "Paint/BeyondWood.mat": "5f9f5f6e8418b35858a739472342eda7e0b7cef5b73cebcedef86dfb398df60b",
+    "Paint/BeyondWood.mat.meta": "613896b7cc51a7dfa4c50c07bdf68dcf7ebf4fab14a6d8e6a7ba5f1b3c77ea32",
+    "Paint/LampHaze.mat": "b0e5eb5e45db8f797c993256e90866a82eb4dc898f574769b4e0dd21ea424a4c",
+    "Paint/LampHaze.mat.meta": "bb45598dcb0e30a36c1ec0cba0c660af26d6a79f43d75facf174c8b27b92d571",
+    "Paint/TingChaoPort.mat": "f14c159e8cc5536e20bdddc0240272dfa1aedae2f253097952727259147dd51b",
+    "Paint/TingChaoPort.mat.meta": "adebfb4b669ae0616d9f3da86cb8f51599ca0b89db1f25c22e60d69d9196369e",
+    "Paint/TingChaoPortDawn.png": "33acbc2f6b97cf823443501bcaa0bad6341afd845f731ccc361778a3c87e0304",
+    "Paint/TingChaoPortDawn.png.meta": "e7e6d634f908a655543e7a2006400af0fdb57ba9f1fc9e28fc3feb9e236094f3",
+    "Paint/TingChaoPortDusk.png": "a307a18ff6c452871c698b1dd2ec4c60d5fa37fa307d77e2d7aa10e809f796b1",
+    "Paint/TingChaoPortDusk.png.meta": "bc40eb4f87bb0245fccdf38ca739fedc216a9289361e8affa8ad238c39753cf0",
+    "Paint/Wuzhen.png": "23b2e15fe4e702c96acae262fcc73dc79bc7b063ff3ac1e4065c47655091d6e6",
+    "Paint/Wuzhen.png.meta": "d788899dadd25cd9e3e9795388c2437d0d9733b045c2e98d163d210b7a9ce0fc",
+    "Paint/YanHuiRidge.mat": "5ea7008f77ba0a85d3e9499fc753724987ab710f5ef1c633ac810e6e8ee452aa",
+    "Paint/YanHuiRidge.mat.meta": "445a47f66785f5556911af7b68e42da15f9cbaa3cea7215bbe3cd36bbd3e66e0",
+    "Paint/YanHuiRidgeDawn.png": "3972c034d46a363d773d3a22e21f76efce2332ac9befc553e83d2a5fb877e8a7",
+    "Paint/YanHuiRidgeDawn.png.meta": "dbb4044ee43e44a27c266e30387fe0d593a39a71678959558000c8f77ddeb0ba",
+    "Paint/YanHuiRidgeDusk.png": "e114f345a816122bf14416ec5dbc393c08ef9cd07752f35693420d37f310e717",
+    "Paint/YanHuiRidgeDusk.png.meta": "5884bd985cbb5fcb0b9fc5b1df9c451934a928c98b30994acb209306026caeb4",
+    "Paint.meta": "7879f19d305fba9127c2dc7e7ae933c9cd8d2117da0e7988281005e11350c572",
+    "ReturnHome.anim": "4d1bcd0a560b63d8d487b61f6da75838bf97a26e58c86704be2808c9b818573f",
+    "ReturnHome.anim.meta": "e6351b95fda33a283ad62ccbc7581a1be863e208fa8c1701993f49581a2135a5",
+    "TingChaoPort.prefab": "bd533514a45f1a4607cf385bb5c2bc69c376e75d93049d25fb994447e511d2c7",
+    "TingChaoPort.prefab.meta": "bd2f9cb6ed2ddd03ba3a499786c359f0f737fa3448bfb5022f4a96da1d5128f9",
+    "YanHuiRidge.prefab": "a00e3b45d8b7ba5e7ec545b9e1c3be5169886829b8cdf5772256223eac5d643c",
+    "YanHuiRidge.prefab.meta": "dab876f3457f6c41710353315189da7d0b0fda704c4740566b03f9d4ea6b0a0b"
+  },
+  "captureSHA256": {
+    "Answers.png": "cbbe59d18e6956f56697905947880aff9ee150d09fcc0bcb402d6518733f6078",
+    "Bell.png": "d22ea2aa63bdc1b1f29a90479169fce1e3341485c8b6a07854f201f458ccbe6f",
+    "BellLanding.png": "732ebb3ed0517f744c9b80ee07c6f325f6f841a0cbe3c93a290788f35f61f195",
+    "Bridge.png": "798711c3a1359e5ea7346f1b930cff8204ae77b407439aa03bedf6ae869f3d73",
+    "BridgeWarn.png": "8ce3736b65766050fa7fe3dd5048fb52e99d4bb18bf415b0645852f7cadaa433",
+    "Creek.png": "7ab25cee3003c328a30af2509e80a5263412236c535ec456d83c1ccefbd7cc06",
+    "Crossing.png": "a2cecfa3d8ac62368c74e716efe1b065245d3e471bbdf0ad6684e5bb10d54021",
+    "DayMatch.png": "1cfe2051252a51a49f42dded0ffe0dcf40357c0c7a7d3b57bcc569b54bef4049",
+    "Eaves.png": "b97b92c97a4931427c21851401d9a99000716ba6e0899e89430409aec0426d1d",
+    "Empty.png": "ae984e84977473770135c1e80a7e3e29a73694a5ee82b7ec6abc521e3fdcb7c4",
+    "Escort.png": "f777dde3d7072d71c15d782d71811332cb78a97dd0029dd8a989c745bdd9a8b3",
+    "Festival.png": "8f0cf6a14d3c75ef6a8725a06b9c50f954b250b7eb4db0845ac8379bbe8879e0",
+    "Gap.png": "4b3f0baff32fd3b37a45b475e55bd61d41b714619013b8906c9b160b2b3341e0",
+    "Home.png": "49d6e43123773b4d2db5717bf511eeadd84019a7beeaa7fabe05171ed9bd6316",
+    "Late.png": "ee36dddbd6192ae9041bf343858256694bc050c6f7db04631c8abaa01ebdc46c",
+    "Letters.png": "476a324da550c7ea03b5ff60ef7ccca38c2a4aee00d2a803d539379ac53231e4",
+    "Names.png": "613ec7ea3bc03cf39024154cc475936bd6f8975a39b78bf85119f9c29a3fdd9a",
+    "OverWater.png": "b2fcdd8d26e0d4c912fffc7fa0308d87d649eb0d61ccf6163af53643ea60475a",
+    "Pier.png": "d1e55ee8419ea814a94826cda5da9ac3b02f273151f1a15242cd8a588b6cf9e5",
+    "PortDay.png": "f4f31bd6374b0c841169fc4e287a7fa16274f9d34509d808cdd74726923c4819",
+    "PortNight.png": "5a18bf5c86d767f4f66cdb788a3c6aff622a84b120a6de24179b4aa86bf12289",
+    "Post.png": "d2e512f4f5e2674839820c841f76e3073fe7a6c0af17a03b99af0990419dc8d8",
+    "PostWarn.png": "585a628d166537383273b7791eaaca672ce5b9443708b7b5b058113e0fce99cd",
+    "Reply.png": "770ac665267491ab61a198d123a3b2e5c29059fe6d5e6d6c8962e3b8d44b979c",
+    "RidgeDay.png": "f913498a44f12e92b9aa5e19905426130e2c8ab10e705f5539fc54b08f3027e8",
+    "RidgeNight.png": "72d210d552994057cfcf55928151ff5fe250ba75c995606ad2f1649ff1ac05d7",
+    "RushFloor.png": "e95b3c561101fdedcbb38b9ffd8c3ef75519fb6ea0334c6f1cb13264aa3c334b",
+    "RushFront.png": "a46611c840eae9a8aba8b569a700c0b642ed070995a0210f3eb94799906f5562",
+    "Shallows.png": "57f00e263823fa93e0aaad2817101a2dcc7fb43ea52d513a5a16c31e4e941aea",
+    "Shen00.png": "3d80e0389a63ffe04469bf01b6421cbedb084218f178bd36dad451c38985f22a",
+    "Shen01.png": "607d7e0a220e4af0f3c657e3413b69c4fd51158acb6bb049ae4f0dda375b396d",
+    "Shen02.png": "9df71691f7a8a2978fad2911d6beaaec8bc8789a9383c21eef93b682c17b0de1",
+    "Shen03.png": "65d844be34c031c9fc259a13067f16e1742e207576db415eb03e4e68750ab915",
+    "Shen04.png": "7fe1e158aa27e8039f4801ff87afeed7443ef5db78e3b1659a3a9ba08435ee30",
+    "Shen05.png": "59a4c1d4e9640549a50246609b8de330b571f1b9bdafa456c57df9561df934c0",
+    "Shen06.png": "4d14fda03c355c8937a38609e59978108966b12763186089655a6bb2bfc63432",
+    "Shen07.png": "799b3048d5c37b69ada3fade5f437a9fa563fcc7137c560b844caac6f7bfcfbd",
+    "Shen08.png": "5dbcce9ed2266361c8354369abeaee5eb70cfa88d6261b590d9d5d6b57c8d812",
+    "Shen09.png": "c081e4ff65fc8593ba27cd3c60fb52d051e5b045785f9ef6ff8084f4b2765c67",
+    "Shen10.png": "1e321965bd34f5c8d48c7132c8b9afe93cace662f41369b813ecdfd01bc7c23b",
+    "Shen11.png": "4e8bc9a69261074b8a3b018a17d9eb0f3b58922119ac3828f5285476b15013df",
+    "Song.png": "032f8a15647a81158784609fb2a816efe5e857c5f9770d3f0e4f824f404193de",
+    "Street.png": "c981d0c203ee56933335f9971a9b961db92ddae952bdc9decc5104a5e2ec69bc",
+    "Turn00.png": "57ba2cc5b8fa0a7bc944994a55ad4ffc683870a681cffb4929a44ebddd06501d",
+    "Turn01.png": "57ba2cc5b8fa0a7bc944994a55ad4ffc683870a681cffb4929a44ebddd06501d",
+    "Turn02.png": "57ba2cc5b8fa0a7bc944994a55ad4ffc683870a681cffb4929a44ebddd06501d",
+    "Turn03.png": "57ba2cc5b8fa0a7bc944994a55ad4ffc683870a681cffb4929a44ebddd06501d",
+    "Turn04.png": "2f78021022912be36a9727ee8372c2017bf701b70bb24f47e36d0c5443d05a1b",
+    "Turn05.png": "afdd12e381019a1046f5956708fd836299b5390f79fd8219bbec6791a0c507e0",
+    "Turn06.png": "8ab65d9c921b33e6dba9b0df493f60deed94ec3d5958a55ae87967e7d18a2df9",
+    "Turn07.png": "b3b6438b07cbd6fed81990c416b12ad5103572a2883027505fe7b297580fe869",
+    "Turn08.png": "2eb14afa668fdce026729bd4a0a5ff90e2eeb1025cc247168147a7a5fb4c2a64",
+    "Turn09.png": "c384b3e10de34311ce7244dabd98cf182e2e656fbf6bdb9f310757a31ec738c5",
+    "Turn10.png": "c384b3e10de34311ce7244dabd98cf182e2e656fbf6bdb9f310757a31ec738c5",
+    "Turn11.png": "c384b3e10de34311ce7244dabd98cf182e2e656fbf6bdb9f310757a31ec738c5",
+    "Waiting.png": "241b97c754550d4830860427d1bcfd0ab13e51d40e5b60f5eb314e0b03e84c89",
+    "WideAnswers.png": "dfb126d1fa389e37c6166899fd1fece9f7dce86aeb2c186f4bcbc3324b200a12"
+  }
+}

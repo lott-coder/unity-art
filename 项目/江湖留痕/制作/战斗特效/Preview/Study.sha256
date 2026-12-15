@@ -1,0 +1,6 @@
+F4ACAC709C0EDF5DB7FFA375CE7C6C313D0DBBBFBCD228F6DCF6CCE3E514EE14  core/src/main/assets/interfaces/icons.png
+7AF6E39ADF5158E53F45F1F5DD2D95BDC26AB1822DED6B45317D2185BFA71DF7  core/src/main/java/com/shatteredpixel/shatteredpixeldungeon/ui/Icons.java
+46F504FCA1B0F5571202DF32F9352DB8E62FA6FED80618BA5EE5C4B6065B8BEC  core/src/main/java/com/shatteredpixel/shatteredpixeldungeon/ui/changelist/v0_8_X_Changes.java
+8F02CF1C76FE46B68D421984A52CFB206D69FDC02329EB5B4D1877BB03DD7338  core/src/main/java/com/shatteredpixel/shatteredpixeldungeon/actors/mobs/YogDzewa.java
+4299DAFE99FD4ED6646397774398AE059C0AE48311830A657CCFCDA28ADB9FA3  core/src/main/java/com/shatteredpixel/shatteredpixeldungeon/effects/TargetedCell.java
+F719053D5D6B609CD935D0D692DE6925FFFF3B1E20060D37B5252ADED575798A  core/src/main/java/com/shatteredpixel/shatteredpixeldungeon/effects/Beam.java

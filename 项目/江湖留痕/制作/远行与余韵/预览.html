@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>江湖留痕 · 远行与余韵</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#06191e;color:#f6ebcf;font:16px/1.7 "Microsoft Yahei",sans-serif}main{max-width:1580px;margin:auto;padding:1.1em 3vw}header,footer,nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px}header,footer{justify-content:space-between}h1{font:normal 30px KaiTi,serif;letter-spacing:.14em;margin:8px 0}button,a{color:#b5d1c8;background:none;border:none;text-decoration:none;font:inherit;cursor:pointer}nav{margin:12px 0}button{padding:.26em .78em;border-bottom:1px solid #426264}button[aria-current=true]{color:#fff4cf;background:#913825;border-color:#eabd79}button:hover,a:hover{color:#eabd79}img,video{width:100%;max-height:72vh;object-fit:contain;background:#031013}footer{color:#98b5af}strong{font-weight:400;color:#ecbe7a}button:focus-visible{outline:2px solid #ffcd81}small{font-size:14px}[hidden]{display:none}</style>
+<main><header><h1>江湖留痕 · 远行与余韵</h1><div><a href="接入.md">页面接入</a>　<a href="动效接入.md">动效接入</a></div></header>
+<nav id="tabs"></nav><video src="Preview/RiverMotion.mp4" controls muted preload="metadata" poster="Preview/TravelMap.jpg"></video><img hidden alt="静帧预览"><nav id="events"></nav>
+<footer><strong>Unity 2021.3.53f1 · 资源单件验证</strong><small>动效为原速采样，画面使用示例数据。程序实际触发另验。</small></footer></main>
+<script>
+const v=document.querySelector('video'),image=document.querySelector('img'),tabs=document.querySelector('#tabs'),events=document.querySelector('#events');
+const entries=[['动效总览',''],['初访','TravelMap'],['两地皆历','Festival'],['浏览','Loadout'],['已换上','Worn'],['心法','Single'],['江上答灯','Epilogue'],['驿站家书','Letter'],['超宽屏','Epilogue_2560x1080'],['窄屏','TravelMap_1280x960']];
+function select(i){const [title,file]=entries[i];v.pause();v.hidden=!!file;image.hidden=!file;events.hidden=!!file;if(file){image.src='Preview/'+file+'.jpg';image.alt=title}Array.from(tabs.children).forEach((b,j)=>b.setAttribute('aria-current',i===j))}
+entries.forEach(([title],i)=>{const b=document.createElement('button');b.textContent=title;b.onclick=()=>{select(i);if(!i){v.currentTime=0;v.play()}};tabs.append(b)});
+[['题名',0],['受击与蓄势',59],['日夜',111],['暂停与游记',180],['对白与落印',244],['选点与行舟',345],['换装',430],['人情回响',483]].forEach(([title,frame])=>{const b=document.createElement('button');b.textContent=title;b.onclick=()=>{v.currentTime=frame/30;v.play()};events.append(b)});select(0);
+</script></html>

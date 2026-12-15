@@ -1,0 +1,64 @@
+frame 0 TitleNew +17
+TitleWave --> Title 4 curves
+Focus --> FocusBrush 3 curves
+frame 17 Follow +18
+Press --> Settings 2 curves
+frame 35 SettingsOpen +17
+OpenPanel --> Settings 4 curves
+frame 52 SettingsClose +7
+frame 59 Drained +16
+Drain --> DamageTrail 3 curves
+frame 75 Charged +18
+Charged --> Readiness 7 curves
+frame 93 Ready +18
+Ready --> Readiness 7 curves
+frame 111 Dawn +25
+Dusk --> DayNight 10 curves
+frame 136 Dusk +26
+frame 162 Notice +18
+Unread --> Bookmark 2 curves
+frame 180 PauseOpen +20
+OpenPanel --> Pause 4 curves
+frame 200 Reverse +10
+frame 210 Turn +24
+OpenFolio --> Journal 3 curves
+Turn --> TurningPage 4 curves
+frame 234 Read +10
+Read --> Bookmark 2 curves
+frame 244 Speech +20
+EnterSpeech --> Dialogue 2 curves
+frame 264 Voice +15
+ChangeVoice --> Dialogue 5 curves
+frame 279 Line +13
+ContinueLine --> Dialogue 2 curves
+frame 292 Option +17
+OpenChoice --> Choice 2 curves
+frame 309 Pick +13
+frame 322 Verdict +23
+Verdict --> DecisionSeal 6 curves
+frame 345 Ridge +17
+Scout --> RouteProbe 4 curves
+frame 362 Probe +17
+frame 379 RiverTrip +25
+SailQT --> Voyage 4 curves
+frame 404 Return +26
+SailQY --> Voyage 4 curves
+SailYT --> Voyage 4 curves
+frame 430 Lift +15
+Lift --> Spear 3 curves
+frame 445 Cancel +10
+frame 455 Equip +28
+SetB --> EquipToken 5 curves
+SetA --> EquipToken 5 curves
+SetUltimate --> EquipToken 5 curves
+SetMind --> EquipToken 5 curves
+frame 483 Echo +50
+Echoes --> Epilogue 16 curves
+Marker --> Waymark 2 curves
+Marker --> EnemyPlate 2 curves
+OpenPanel --> Defeat 4 curves
+OpenPanel --> Load 4 curves
+OpenPanel --> Confirm 4 curves
+OpenFolio --> Martial 3 curves
+OpenFolio --> TravelMap 3 curves
+OpenFolio --> Loadout 3 curves

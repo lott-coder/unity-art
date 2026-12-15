@@ -1,0 +1,41 @@
+PASS OpenPanel end after interruption Pause
+PASS Press end after interruption Resume
+PASS Focus end after interruption FocusBrush
+PASS no trailing focus
+PASS EnterSpeech end after interruption Choice
+PASS ChangeVoice end after interruption Choice
+PASS ContinueLine end after interruption Choice
+PASS OpenChoice end after interruption Choice
+PASS Verdict end after interruption DecisionSeal
+PASS stamp persists
+PASS Dusk end after interruption DayNight
+PASS day stable
+PASS night stable
+PASS Charged end after interruption Readiness
+PASS cleared Charged
+PASS Ready end after interruption Readiness
+PASS cleared Ready
+PASS Drain end after interruption DamageTrail
+PASS cleared Drain
+PASS Unread end after interruption Bookmark
+PASS Read end after interruption Bookmark
+PASS Turn end after interruption TurningPage
+PASS OpenFolio end after interruption TravelMap
+PASS SailQY end after interruption Voyage
+PASS SailQY reverse cleared
+PASS SailQT end after interruption Voyage
+PASS SailQT reverse cleared
+PASS SailYT end after interruption Voyage
+PASS SailYT reverse cleared
+PASS Scout end after interruption RouteProbe
+PASS Lift end after interruption Spear
+PASS cancel preserves slot B, no Worn, icon returned
+PASS SetA end after interruption EquipToken
+PASS SetB end after interruption EquipToken
+PASS SetUltimate end after interruption EquipToken
+PASS SetMind end after interruption EquipToken
+PASS Echoes end after interruption Epilogue
+PASS skip all echo texts
+PASS Marker end after interruption EnemyPlate
+PASS TitleWave end after interruption Title
+PASS all clips

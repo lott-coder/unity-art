@@ -1,0 +1,107 @@
+clip=LanternTide length=4.8 loop=True
+Title children=18 buttons=4 texts=6 images=10
+  Continue (403.00, 542.00) hit=Continue sprite=Locked
+  NewGame (403.00, 447.00) hit=NewGame sprite=Focus
+  Settings (403.00, 352.00) hit=Settings sprite=Rest
+  Quit (403.00, 257.00) hit=Quit sprite=Rest
+over=Hover down=Down exit=Rest
+disabled=Locked
+HUD children=64 buttons=0 texts=24 images=31
+Dialogue children=10 buttons=1 texts=4 images=4
+  Advance (1585.00, 133.00) hit=Advance sprite=Focus
+Dialogue long=126/126
+Choice children=19 buttons=2 texts=8 images=8
+  OptionA (1571.00, 547.50) hit=OptionA sprite=Focus
+  OptionB (1571.00, 411.50) hit=OptionB sprite=Rest
+Journal children=27 buttons=2 texts=12 images=14
+  Martial (1218.00, 79.00) hit=Martial sprite=Focus
+  Back (1514.00, 79.00) hit=Back sprite=Rest
+Journal long=138/138
+Martial children=52 buttons=2 texts=18 images=27
+  Journal (1218.00, 79.00) hit=Journal sprite=Focus
+  Back (1514.00, 79.00) hit=Back sprite=Rest
+Pause children=19 buttons=5 texts=8 images=10
+  Resume (960.00, 716.00) hit=Resume sprite=Focus
+  Save (960.00, 620.00) hit=Save sprite=Rest
+  Load (960.00, 524.00) hit=Load sprite=Rest
+  Settings (960.00, 428.00) hit=Settings sprite=Rest
+  Title (960.00, 332.00) hit=Title sprite=Rest
+Settings children=20 buttons=4 texts=9 images=10
+  Volume (960.00, 696.00) hit=Volume sprite=Focus
+  Shake (960.00, 580.00) hit=Shake sprite=Rest
+  Guide (960.00, 464.00) hit=Guide sprite=Rest
+  Back (960.00, 348.00) hit=Back sprite=Rest
+Defeat children=14 buttons=2 texts=5 images=8
+  Retry (756.00, 426.50) hit=Retry sprite=Focus
+  Leave (1164.00, 426.50) hit=Leave sprite=Rest
+Confirm children=13 buttons=2 texts=5 images=7
+  Cancel (756.00, 426.50) hit=Cancel sprite=Focus
+  Accept (1164.00, 426.50) hit=Accept sprite=Rest
+Load children=13 buttons=2 texts=5 images=7
+  Cancel (756.00, 426.50) hit=Cancel sprite=Focus
+  Accept (1164.00, 426.50) hit=Accept sprite=Rest
+clip=FirstInk length=1.7 loop=False
+Learn children=9 buttons=0 texts=2 images=4
+clip=LanternTide length=4.8 loop=True
+Title_1280x720 children=18 buttons=4 texts=6 images=10
+  Continue (268.67, 361.33) hit=Continue sprite=Locked
+  NewGame (268.67, 298.00) hit=NewGame sprite=Focus
+  Settings (268.67, 234.67) hit=Settings sprite=Rest
+  Quit (268.67, 171.33) hit=Quit sprite=Rest
+HUD_1280x720 children=64 buttons=0 texts=24 images=31
+Dialogue_1280x720 children=10 buttons=1 texts=4 images=4
+  Advance (1056.67, 88.67) hit=Advance sprite=Focus
+Choice_1280x720 children=19 buttons=2 texts=8 images=8
+  OptionA (1047.33, 365.00) hit=OptionA sprite=Focus
+  OptionB (1047.33, 274.33) hit=OptionB sprite=Rest
+Journal_1280x720 children=27 buttons=2 texts=12 images=14
+  Martial (812.00, 52.67) hit=Martial sprite=Focus
+  Back (1009.33, 52.67) hit=Back sprite=Rest
+Martial_1280x720 children=52 buttons=2 texts=18 images=27
+  Journal (812.00, 52.67) hit=Journal sprite=Focus
+  Back (1009.33, 52.67) hit=Back sprite=Rest
+Pause_1280x720 children=19 buttons=5 texts=8 images=10
+  Resume (640.00, 477.33) hit=Resume sprite=Focus
+  Save (640.00, 413.33) hit=Save sprite=Rest
+  Load (640.00, 349.33) hit=Load sprite=Rest
+  Settings (640.00, 285.33) hit=Settings sprite=Rest
+  Title (640.00, 221.33) hit=Title sprite=Rest
+Settings_1280x720 children=20 buttons=4 texts=9 images=10
+  Volume (640.00, 464.00) hit=Volume sprite=Focus
+  Shake (640.00, 386.67) hit=Shake sprite=Rest
+  Guide (640.00, 309.33) hit=Guide sprite=Rest
+  Back (640.00, 232.00) hit=Back sprite=Rest
+Defeat_1280x720 children=14 buttons=2 texts=5 images=8
+  Retry (504.00, 284.33) hit=Retry sprite=Focus
+  Leave (776.00, 284.33) hit=Leave sprite=Rest
+Confirm_1280x720 children=13 buttons=2 texts=5 images=7
+  Cancel (504.00, 284.33) hit=Cancel sprite=Focus
+  Accept (776.00, 284.33) hit=Accept sprite=Rest
+Load_1280x720 children=13 buttons=2 texts=5 images=7
+  Cancel (504.00, 284.33) hit=Cancel sprite=Focus
+  Accept (776.00, 284.33) hit=Accept sprite=Rest
+clip=FirstInk length=1.7 loop=False
+Learn_1280x720 children=9 buttons=0 texts=2 images=4
+clip=LanternTide length=4.8 loop=True
+Title_2560x1080 children=18 buttons=4 texts=6 images=10
+  Continue (723.00, 542.00) hit=Continue sprite=Locked
+  NewGame (723.00, 447.00) hit=NewGame sprite=Focus
+  Settings (723.00, 352.00) hit=Settings sprite=Rest
+  Quit (723.00, 257.00) hit=Quit sprite=Rest
+Choice_2560x1080 children=19 buttons=2 texts=8 images=8
+  OptionA (2211.00, 547.50) hit=OptionA sprite=Focus
+  OptionB (2211.00, 411.50) hit=OptionB sprite=Rest
+HUD_2560x1080 children=64 buttons=0 texts=24 images=31
+Journal_2560x1080 children=27 buttons=2 texts=12 images=14
+  Martial (1538.00, 79.00) hit=Martial sprite=Focus
+  Back (1834.00, 79.00) hit=Back sprite=Rest
+clip=LanternTide length=4.8 loop=True
+Title_1280x960 children=18 buttons=4 texts=6 images=10
+  Continue (268.67, 481.33) hit=Continue sprite=Locked
+  NewGame (268.67, 418.00) hit=NewGame sprite=Focus
+  Settings (268.67, 354.67) hit=Settings sprite=Rest
+  Quit (268.67, 291.33) hit=Quit sprite=Rest
+HUD_1280x960 children=64 buttons=0 texts=24 images=31
+Journal_1280x960 children=27 buttons=2 texts=12 images=14
+  Martial (812.00, 172.67) hit=Martial sprite=Focus
+  Back (1009.33, 172.67) hit=Back sprite=Rest

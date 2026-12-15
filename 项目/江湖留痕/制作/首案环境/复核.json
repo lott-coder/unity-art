@@ -1,0 +1,279 @@
+{
+  "assets": 50,
+  "linkedGuids": 48,
+  "missingGuids": [],
+  "mesh_VertexTriangle": {
+    "Arena": [
+      5176,
+      2404
+    ],
+    "BrokenMast": [
+      3394,
+      1440
+    ],
+    "BurntCabin": [
+      4032,
+      1762
+    ],
+    "DayMarket": [
+      2720,
+      1360
+    ],
+    "DeckHalo": [
+      12,
+      6
+    ],
+    "Ferry": [
+      1790,
+      808
+    ],
+    "Guide1Gold": [
+      454,
+      212
+    ],
+    "Guide1Halo": [
+      4,
+      2
+    ],
+    "Guide1Jade": [
+      454,
+      212
+    ],
+    "Guide2Gold": [
+      454,
+      212
+    ],
+    "Guide2Halo": [
+      4,
+      2
+    ],
+    "Guide2Jade": [
+      454,
+      212
+    ],
+    "Guide3Gold": [
+      454,
+      212
+    ],
+    "Guide3Halo": [
+      4,
+      2
+    ],
+    "Guide3Jade": [
+      454,
+      212
+    ],
+    "Hillside": [
+      25364,
+      11040
+    ],
+    "Hull": [
+      10350,
+      4828
+    ],
+    "KeptSkiffs": [
+      9834,
+      4368
+    ],
+    "Market": [
+      15374,
+      7528
+    ],
+    "NameLamp": [
+      332,
+      150
+    ],
+    "NameLampHalo": [
+      4,
+      2
+    ],
+    "NightMarket": [
+      7796,
+      3772
+    ],
+    "NorthWard": [
+      75898,
+      34968
+    ],
+    "Quay": [
+      9883,
+      4297
+    ],
+    "Reeds": [
+      21263,
+      10009
+    ],
+    "Reunion": [
+      1008,
+      486
+    ],
+    "RiverLight": [
+      414,
+      200
+    ],
+    "RiverLightHalo": [
+      4,
+      2
+    ],
+    "RoofRow": [
+      13472,
+      6016
+    ],
+    "Shoals": [
+      1473,
+      625
+    ],
+    "Street": [
+      18900,
+      9352
+    ],
+    "TownHalo": [
+      96,
+      48
+    ],
+    "Water": [
+      4,
+      2
+    ],
+    "WestBank": [
+      9535,
+      4379
+    ]
+  },
+  "trisAllStates": 111130,
+  "trisDefault": 94807,
+  "referenceSHA256": {
+    "acropolis_bay_2p.xml": "08a2ad126bb1a5217a1772582ca961eb646b95d807d0e6a5b1f53cdec41121bb",
+    "MapReader.cpp": "b121e578fc27d7585b2e9ccc6602f9cb610278506a234b2e8846ea99e581dcfb",
+    "SceneRenderer.cpp": "29da300b8f7925721f02db2dc225e85562349e270a22ce12585d5f6c9399fbda",
+    "TerrainRenderer.cpp": "b3e7bebb13e93e74574e3d9e12cad17d7337ad93889b561e93f4f1d6d327ec0d",
+    "water_high.fs": "abb891d1242465c355e673be1c1b2d23a6b4ce1043740a3c7782133084433be3"
+  },
+  "envSHA256": {
+    "Ferry.prefab": "0fc4b9dcead17bc7025a96ba8e95d137eefa10cece8f742190fe2c31b18f115a",
+    "Ferry.prefab.meta": "6dfd401446d894e371bce9ae7f0c87c26b257b77ee2abf67d4d9d6437395f983",
+    "Meshes.meta": "bc1636a5cd99892c84b625e46f6b12a6a48292934e17b3350655f4b37d8d0711",
+    "Paint.meta": "6fb0c01b274f75869170dd557ee09ef81027a3721b852c57ea48c9e56557716a",
+    "QidengDu.prefab": "f0745690cbd71b83b553b16b7050455542e07204b99aaf003e6c6ffd065c89ab",
+    "QidengDu.prefab.meta": "9c3418b0f38713b2ff3dec8587eb31dcb3c8e682b0f225fc00b8c988a9fd89db",
+    "RiverEnvironment.prefab": "ae63a997d8c5b2870f085261c5c4dcd6eb70da01e4df612509fcad218a94dab9",
+    "RiverEnvironment.prefab.meta": "b87e40e32e54d8c0685792353ba3e990cb80f5b8a2b1af7d598354063f5f45d3",
+    "SunkenJunk.prefab": "463aa3bcf01a4ff2ba4ef573567c3bc812508ae19f2556016f5a0ea73dcc8c6e",
+    "SunkenJunk.prefab.meta": "7ddfc81dd01dab7738d4c7bc06f5bbcd65a87238158e072c2a96ca142b8d8d75",
+    "Water.prefab": "08d24198a09536a212fe08034aa51a82be633fef15cb1027bb45f98c87637211",
+    "Water.prefab.meta": "9495acb6270aac4dd6b22e12371bb4a3f895a4f56f3067e2db421ad8ede9882a",
+    "Meshes/Arena.asset": "a258307f1cdcc3be72a5de1d4d03bc8cee575bc9c499873fdcb0a40c8f86f525",
+    "Meshes/Arena.asset.meta": "f518d106e985320ef847c69a995160873e80718b67556988cdb6340179b222d0",
+    "Meshes/BrokenMast.asset": "e47aeddc258756490c0122f1c6161009e131b4c5a0705cffe14be7557818e77e",
+    "Meshes/BrokenMast.asset.meta": "9ad92d39a0efddf98b768422ab2731f28475fe720713ae84a9c01a00384ac730",
+    "Meshes/BurntCabin.asset": "69221ed4397e97c94f8a4abef4d19dc1c6f3d44c223fc679677394b637350f10",
+    "Meshes/BurntCabin.asset.meta": "877acf46eee9ace038d4d427e44aed3c718ccb8a20ca55cc357668f3fcd38c89",
+    "Meshes/DayMarket.asset": "c3fe4531b9b6b6211d57d4870c2292bebac8a3596d7cf60691c4352f5f9f83e8",
+    "Meshes/DayMarket.asset.meta": "1d075bc9df8035b84d8690be51b1571800144f5c5a122ad3928a53c6ba966109",
+    "Meshes/DeckHalo.asset": "2f0a40e39977a79366989bf7453d3c7835be2c149197d9d4aabf1cfe1f4d1743",
+    "Meshes/DeckHalo.asset.meta": "9c0b4655139f6a1d0c845680d9222ae030d26a6103d56c5e228ece6eedf16295",
+    "Meshes/Ferry.asset": "6b60dde63c0ecc771b3bf5f62044b2118f5cb12a8eafa9eea0d129d51778d001",
+    "Meshes/Ferry.asset.meta": "da8e78b4d992505a4791b1e792be967209068380f67e4d04d66958bfb62c6261",
+    "Meshes/Guide1Gold.asset": "b942bd7e97b561e25362bbe63703ea2d2b00bf09bdd7828d5cd4921f84dae495",
+    "Meshes/Guide1Gold.asset.meta": "6a10055237190d88e9272aeae702e896b5be7a88e44ff279b621f0b9dd81a510",
+    "Meshes/Guide1Halo.asset": "b0fa0144332890eeb50ea799fcdc1a8e7aa8073751338e2bcbeff70e8e5113ca",
+    "Meshes/Guide1Halo.asset.meta": "fb8cc80d5902f56921fc872b66fb6c56625163f324756b8bd852674a27ab2347",
+    "Meshes/Guide1Jade.asset": "78862ad0f02977b39b7da1ae039bf719524f94fb4c2a04e8148fd45925d6a7ba",
+    "Meshes/Guide1Jade.asset.meta": "488c17df34400e48a7a971688aeef88daa194b6541da3b8e5cb61f08bf95e61d",
+    "Meshes/Guide2Gold.asset": "d7c7662febfdd04dc6fc959996d7e1f1cc6cc3e82233b12d3797b190278eef7b",
+    "Meshes/Guide2Gold.asset.meta": "834912ebdcab4aaef42266e40f3ae2a791106781f1e94719bafd3a20a60ec047",
+    "Meshes/Guide2Halo.asset": "8cf5de9b1b715a1d469331ad85892c0149846780758c5f397cba83a1bd41f088",
+    "Meshes/Guide2Halo.asset.meta": "f1fdc0e111c79f075d19baafdda15a723baf13bc90857cafedbb12fa5a3b9079",
+    "Meshes/Guide2Jade.asset": "aaad3b2efd15986c9a4e0c090901362396ba395caf3af448bdd40c8f8611fedd",
+    "Meshes/Guide2Jade.asset.meta": "f008292ef88d1405e50dfe1291acff2a98627f89f262de9a7ce1cc56ac298553",
+    "Meshes/Guide3Gold.asset": "1ce0af2fbe1a911ec73855deb3b726279f59435a35aa2918a4328dc44e53966e",
+    "Meshes/Guide3Gold.asset.meta": "50627bd7239534c06c6cf4d82d4d57e1d80609f0c7ea7cb7679e32ff2e91845d",
+    "Meshes/Guide3Halo.asset": "452db11bd6916ed6b3d2d8aee1ca2a9ca177d047bb70b6ab64d4703b2cd7211d",
+    "Meshes/Guide3Halo.asset.meta": "16c9fb689e5117b2df39408c7e208807a706a204b397146266a5f24b8132fb61",
+    "Meshes/Guide3Jade.asset": "f6d90b311ee20c50223aa00bb95466ec8d90e1f26651a7d6ea08b36b63a01a3c",
+    "Meshes/Guide3Jade.asset.meta": "1823e62bbef50193b5615ddad7580134803d4a343a5134720bc54590b81b324d",
+    "Meshes/Hillside.asset": "2d09bf1ff3a81711970c040ba242d8dfd057cae9e39d242ce35ff1f16bb1f0c1",
+    "Meshes/Hillside.asset.meta": "515fa781fc1c80589503c1638e576d7d3204098a7bb380a7059067b281024df8",
+    "Meshes/Hull.asset": "ef2117538e6641a8157fa7d127e6edb57448772758ab337489d531b395a31c52",
+    "Meshes/Hull.asset.meta": "b9e96673f10feb1baed6e2f52fd19c5bb7b1c5d206167e28f424ca6a54ca06a2",
+    "Meshes/KeptSkiffs.asset": "b517e7cabfe277dd7734524256cd2d35ffb3f01e0b00834b0265f9e007881e13",
+    "Meshes/KeptSkiffs.asset.meta": "a42824a3eec467bc297974c965a6b9f79a998a80d2873e8e68ffeb422aaf284d",
+    "Meshes/Market.asset": "2b08cdb9081918b150c575682dc6b6e281c9eefed62c89893a05d1c995bbcff8",
+    "Meshes/Market.asset.meta": "da9e38096b07ec4887ffbbff653141fed04a11dac95116868c9356c41d381bb7",
+    "Meshes/NameLamp.asset": "e786349eb1fd57a7848cc8cecbeb5661bc958effb23845fa53e88f3753f10df5",
+    "Meshes/NameLamp.asset.meta": "683edac76116d7474af0bb52e14eb04fe93528c06336e2a493c7835bf782e444",
+    "Meshes/NameLampHalo.asset": "f1ac302dc73ede71ceb5288c4fe79fdfc2e9d3b2753391c6e45678faae7aa18f",
+    "Meshes/NameLampHalo.asset.meta": "ee5aaf6ed59666d2ecb43e8898e85c1dc95edb343686d47593e9f7140a81ff70",
+    "Meshes/NightMarket.asset": "e26e4f95289b938166c4c93ffce1512ebdc3fdaa407dcec6cda4aa8aa7dd36f1",
+    "Meshes/NightMarket.asset.meta": "76a0b0c31729d46d76f15b6d5cf0af7b763091e3c9728a28d4420d18ca35c050",
+    "Meshes/NorthWard.asset": "073c59e1084ec42adf1f80df3a66e0ef7c57a3bd2116973547027c426e22cae9",
+    "Meshes/NorthWard.asset.meta": "3df58d09596480f0c8845b905cba17384169a2ff5b352c2dd79961b442e2996f",
+    "Meshes/Quay.asset": "ad79427adfa332b5e7700b6e23e3d3ef47e4491098c7ee16aafc71e1637c284b",
+    "Meshes/Quay.asset.meta": "09748deb8403fb027ced036d23a909183be0ef38673f79f9c9abdd5ca150af40",
+    "Meshes/Reeds.asset": "68ef86e09fd6090177ceed6076e24371946c56c418cde3b77e065d5bbcec208b",
+    "Meshes/Reeds.asset.meta": "36bb65064edcadca26b70061cc9643638ca3efb97bbfbaeb26c6d4ce3d7441fe",
+    "Meshes/Reunion.asset": "0aee1c5c037abe286693e6a4db0cad7d0b1c64b83ca6daf800e141ef1df563f2",
+    "Meshes/Reunion.asset.meta": "9f7dc7a4c91f4c167d98a983ad21f277f5a08bbe1eedfc807cdcebd59287ed9e",
+    "Meshes/RiverLight.asset": "31826910eb1f3d19ea0b2634e1ca0a2c4e410eafd95097545adc387326789a3b",
+    "Meshes/RiverLight.asset.meta": "35ce007cb6b9248f1aa3c76323c65bf97d6acb31f3cb6c0fb1917ffdeb94ebf5",
+    "Meshes/RiverLightHalo.asset": "058a45672f6835c12a35e4f5976fd5ae9c20ec38602a086da357b3a37b953b22",
+    "Meshes/RiverLightHalo.asset.meta": "3864e17637095cb36dc3d651d7c313823a0ecfec4277f2d4b0f4c493fbd5ed8c",
+    "Meshes/RoofRow.asset": "6b224a1d954a49aafb48a88b73db6513c077ff77dbf53fbcdc902541814cdb28",
+    "Meshes/RoofRow.asset.meta": "70539dbe5e2874f58818cb25ee4edc8473410f2e264f344dbb2566c9c54c6a64",
+    "Meshes/Shoals.asset": "dcf289ffd29a5664ecdf73457b1c50dcd6cf0941147ad4b18444124ef670bfe3",
+    "Meshes/Shoals.asset.meta": "0be96c1da50dd5eb556fb3e37ea41a510d7e5912c9557a03fbdfde45b0a497c7",
+    "Meshes/Street.asset": "2debf29c16e4cdbf0c214224e15004973b229f42752611ae2df74727535d3e39",
+    "Meshes/Street.asset.meta": "e26fa30e7e8869cc79b3f10c30385ebf28035b638ffded6178968c43c565ee53",
+    "Meshes/TownHalo.asset": "e78fe3ab55540f12eba49d317432643ccb8f6776b4a0935762abba04862c2649",
+    "Meshes/TownHalo.asset.meta": "bdd74385de30628418e43cf325c3064fb91965e03de6098daaa1b25c06bec6ad",
+    "Meshes/Water.asset": "adce8c7b4b4226ff6cd10bf224bbdb35aba33831cb0ad63ca798eab4a5d9b71b",
+    "Meshes/Water.asset.meta": "163dc91c6b1b526a2d7dd0c374a5c28ee4c8f8fde470132a1daafeddb651b1f2",
+    "Meshes/WestBank.asset": "b58e660e1f979546bc2c11d1acad4746d333fe01391a2a4bac85f280eca2ba88",
+    "Meshes/WestBank.asset.meta": "79a7305de2892195650a06b40cc403e11a8b09de7e336d2955c7a2bc119b0be7",
+    "Paint/Canal.mat": "abfa410488ff133d08161bd7196e98ef3eb179d87a4befffc01a2a17bfe2592a",
+    "Paint/Canal.mat.meta": "1ea493d0edeb85bfe9352fc1221e23a8971bda8bad091cdff89f76759532c8b6",
+    "Paint/Canal.shader": "bda1a56b0690d6f94ec53fa3296397b5b50f20aeefe69c5b2762377a666ef303",
+    "Paint/Canal.shader.meta": "80cabd523888c8e9ed32e2ad971d3d8cf4d35bb2be5d6c292e862915dd845dcf",
+    "Paint/CanalDawn.png": "0486cfc3f6edd161dd051093a35e08893c6d4a204d9e31af8a5d3a35acb3bc68",
+    "Paint/CanalDawn.png.meta": "e5919346a91836603fd9d2462d65fe9b1b82ef495ae5432b237285fb9e2114a5",
+    "Paint/CanalDusk.png": "f99e24550afa8f7ecd232db9f3af54275bb05200f69c3b06e036d00212cd8575",
+    "Paint/CanalDusk.png.meta": "84f24859e2238af4ce912631ad6e95bb2ff1c16617f467a1b63ae3e9f9036516",
+    "Paint/DyedWood.mat": "86c99773cecb86b16c290a2723f4f0dd2930c9bc1c498a3aaf15e5e637d1854d",
+    "Paint/DyedWood.mat.meta": "ee37c3c63608e02b580e5550587cbe0380225418bfdf231e6cd69a514d86df4c",
+    "Paint/FerryLight.shader": "4adaba1fe4653fc8471ae508bd712e819e5fc29af5a0b33c26555635f81ff21b",
+    "Paint/FerryLight.shader.meta": "581aada91f4c9233eb2531447e071641474dd92708ff18f06172e4565678f052",
+    "Paint/LampHaze.mat": "3fc73838c56f661b224fa05cfe11d4d0b76c45fe6d4be6d033180600071eb6aa",
+    "Paint/LampHaze.mat.meta": "aeb029e73e7068833a6b30565b103579eab45406c6a5d28fd9d01549a2c62af2",
+    "Paint/Ripples.png": "14dfb559368d8bdad090a6dfd95c8db88f728e337bbc2f1ce3feeacc1e52d48e",
+    "Paint/Ripples.png.meta": "2d62358702917bec12df8c273de4b95fe0cb52aef78f835af3648d56f44648ee",
+    "Paint/Stalls.mat": "a20deac0bac06b7f586cdf9831f9c1eb82299fb65acc25b5974074fe16b109f2",
+    "Paint/Stalls.mat.meta": "affab08ae22cda7223c49f063ffe493c6a6a4b3d3cd1aca26f31f32e2c34b78e",
+    "Paint/VisibleRoof.mat": "7888131dd7b1603ac90d094a8996e6c82721de2ddf420f203c87b6d4911706ab",
+    "Paint/VisibleRoof.mat.meta": "d51d62a90f4ab6f7529e4fb203bda091e79f5f4f91fb41b768d2576d70be69ac",
+    "Paint/Wuzhen.png": "198adf25d279dd74a502f91d18c0f2a55993fab8fd3da99a9c92fa6ec38b1a3d",
+    "Paint/Wuzhen.png.meta": "c604b7f7d4740d064672314ad1d763ae30bc883a3d70a43a8388923f7602fc98"
+  },
+  "entrySHA256": {
+    "Journey.cs": "de33f5ae9937b984f48fb1ef85147cce5f87622daad62146a4d5b7c741587e6f",
+    "Stage.cs": "d42eaf1c68aaf630c3fb48a3aaf3025ac033cf5124a82e7979cdf3d19e819e38",
+    "Chapter.cs": "71bbffe71c7815f7e499917d7b6ae65df9fb7126d96cedacbe790effb3bda8d0",
+    "check.log": "80b865b32cfe7c59a7b4a5b5a8abc39e191e0960eb9f6b7be70157a99cc31c04",
+    "RiverEnvironment.blend": "7f801c856770cdfcfd0937006584be89487d3b1cc81f92289f4c53fb63a67ed2"
+  },
+  "log_excerpts": [
+    "ART VERIFIED 33 meshes, 110322 triangles. Intel(R) UHD Graphics 730",
+    "ART CAPTURE DONE"
+  ],
+  "first_loop": [
+    "2e9844d5c1d5ec88a30d9cadebfbb6c3753808ac0080dfbc41cd04f32e756d25",
+    "2e9844d5c1d5ec88a30d9cadebfbb6c3753808ac0080dfbc41cd04f32e756d25"
+  ],
+  "phaseDifference": 7.95123,
+  "mirrorDifference": 3.40252,
+  "loopDeltaRGBMinMedianMaxSeam": [
+    4.80478,
+    6.228135,
+    7.90877,
+    5.56476
+  ]
+}

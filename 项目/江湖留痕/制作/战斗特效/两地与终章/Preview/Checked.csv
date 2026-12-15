@@ -1,0 +1,18 @@
+2021.3.53f1 Intel(R) UHD Graphics 730 Gamma
+name,seconds,mode,frames,RGBA_bytes,renderers,triangles
+Spear,0.320,False,10,2453760,2,4
+SpearPush,0.280,False,9,1946112,2,4
+SpearTouch,0.140,False,5,479424,2,4
+DaggerPass,0.240,False,8,1106432,2,4
+Dagger,0.150,False,5,895872,2,4
+DaggerBack,0.150,False,5,895872,2,4
+DaggerTouch,0.100,False,4,195200,2,4
+WindStep,0.290,False,9,1693152,2,4
+WindTrail,0.340,False,10,2257152,2,4
+WindLand,0.300,False,9,1471104,2,4
+WaterStep,0.240,False,8,1886832,2,4
+WaterTrail,0.340,False,10,2579712,2,4
+WaterLand,0.380,False,11,2870400,2,4
+RushWarn,1.000,False,16,3237120,2,4
+Rush,0.270,False,8,1820880,2,4
+RushEnd,0.310,False,10,1744704,2,4

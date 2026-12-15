@@ -1,0 +1,6 @@
+unchanged first package 133 of 133 differences []
+new files 60 disk MiB 6.54 RGBA32 MiB 14.39
+new sprites not referenced []
+static test shots 28 center ray hits 184
+interruptions 41 clip bindings 125
+dependencies ['Blood.png', 'Cinnabar.png', 'Compass.png', 'Dagger.png', 'Disc.png', 'Down.png', 'Focus.png', 'Frame.png', 'Glow.png', 'Hover.png', 'Jade.png', 'LXGWWenKai-Medium.ttf', 'Lacquer.png', 'Lantern.png', 'Locked.png', 'MaShanZheng-Regular.ttf', 'Mark.png', 'Moon.png', 'Needle.png', 'Paper.png', 'Pin.png', 'Rest.png', 'Ring.png', 'Rule.png', 'Saber.png', 'Scroll.png', 'Seal.png', 'Shade.png', 'Spear.png', 'Sun.png', 'Sword.png', 'Ultimate.png', 'Wash.png', 'Wave.png']
