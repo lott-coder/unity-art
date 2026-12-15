@@ -1,4 +1,4 @@
-"""Unity 美术工作台的本地文档工具。仅 new 写入在制资料。"""
+"""Unity 美术工作台的本地文档工具。检索只更新可重建缓存，new 写入在制资料。"""
 
 import argparse
 from functools import cache
@@ -120,7 +120,7 @@ def documents(root):
         yield from (root / folder).rglob("*.md")
 
 
-def local_links(root, document, body, issues, notices=None, resolve=Path.resolve):
+def local_links(root, document, body, issues, notices=None, resolve=Path.resolve, anchors=None):
     """Inspect ordinary relative Markdown links, including #L12-L15 anchors."""
     fenced = False
     for number, line in enumerate(body.splitlines(), 1):
@@ -154,11 +154,37 @@ def local_links(root, document, body, issues, notices=None, resolve=Path.resolve
                     length = sum(1 for _ in source)
                 if not 1 <= int(start) <= int(end or start) <= length:
                     issues.append(f"{location} 行号越界 {ref}")
+            elif (anchors and fragment and not match and target.suffix == ".md"
+                  and target.is_file() and unquote(fragment) not in anchors(target)):
+                issues.append(f"{location} 缺少 Markdown 章节 {ref}")
             yield target
 
 
+def search_documents(root):
+    """Add only Markdown handoffs directly referenced by a card in its project."""
+    resolve = cache(Path.resolve)
+    for path in documents(root):
+        yield path
+        if (path.name == "项目卡.md" and path.parent.parent == root / "项目"
+                and path.is_file() and resolve(path) == path):
+            body = path.read_text(encoding="utf-8-sig")
+            for target in local_links(root, path, body, [], resolve=resolve):
+                if target.suffix == ".md" and target.is_relative_to(path.parent):
+                    yield target
+
+
 def check(root, notices=None):
+    from art_search import SKILL, headings, routes, slug
+
     issues, graph = [], {}
+    anchors = {}
+
+    def anchor_set(path):
+        if path not in anchors:
+            content = path.read_text(encoding="utf-8-sig")
+            anchors[path] = {slug(title) for _, title in headings(content)}
+        return anchors[path]
+
     # Shared references recur across documents. Re-resolve them on the next check.
     resolve = cache(Path.resolve)
     pending = sorted(set(documents(root)), reverse=True)
@@ -170,8 +196,21 @@ def check(root, notices=None):
             issues.append(f"缺少工作台文档或路径越界 {path.relative_to(root)}")
             continue
         body = path.read_text(encoding="utf-8-sig")
-        graph[path] = set(local_links(root, path, body, issues, notices, resolve))
+        graph[path] = set(local_links(root, path, body, issues, notices, resolve, anchor_set))
         rel = path.relative_to(root)
+        if rel.as_posix() == SKILL and "name: unity-art" in body:
+            try:
+                table = list(routes(body))
+                if not table or any(not ref.startswith("../../../规范/") for _, links in table
+                                    for _, ref in links):
+                    issues.append(f"{rel} 任务表缺失或未指向执行规范")
+            except ValueError as error:
+                issues.append(f"{rel} {error}")
+        if rel.as_posix() == "spec/工作台/美术协作.md":
+            for number, section in zip(RULE.findall(body), re.split(r"^## R\d+\b", body, flags=re.M)[1:]):
+                if not any(ref.startswith(("../../规范/", "../../工具/", "../../AGENTS.md"))
+                           for ref in LINK.findall(section)):
+                    issues.append(f"{rel} {number} 缺少对应执行入口")
         if rel.parts[0] == "项目" and path.name == "项目卡.md":
             # Inspect the handoff documents linked by the card without crawling asset trees.
             pending.extend(sorted(t for t in graph[path]
@@ -212,11 +251,33 @@ def main():
     drafts.add_argument("subject", metavar="主题")
     drafts.add_argument("kinds", nargs="+", choices=TEMPLATES, help="可选多个模板")
     commands.add_parser("check", help="只读检查文档和档案导航")
+    for command, help_text in (("find", "按关键词找章节"), ("context", "列出任务阅读路径"),
+                               ("recent", "按日期查变更")):
+        lookup = commands.add_parser(command, help=help_text)
+        lookup.add_argument("--project", help="正式代号或唯一旧名")
+        lookup.add_argument("--no-cache", action="store_true", help="不读写缓存")
+        if command == "context":
+            lookup.add_argument("--task", dest="query", required=True, help="任务名，可组合")
+        else:
+            if command == "find":
+                lookup.add_argument("query", metavar="关键词")
+            else:
+                lookup.add_argument("query", metavar="关键词", nargs="?", default="")
+            lookup.add_argument("--limit", type=int, default=5, help="最多返回几份，默认 5")
+            lookup.add_argument("--sha256", action="store_true", help="附文件原始字节的 SHA256")
     options = parser.parse_args()
     try:
         if options.command == "new":
             path = new(ROOT, options.project, options.subject, options.kinds)
             print(f"已新建 {path}。新项目填写项目卡后，在项目/README.md 增加入口。")
+            return 0
+        if options.command != "check":
+            from art_search import query
+
+            if options.project is not None:
+                options.project = resolve_project(ROOT, options.project)
+            for line in query(ROOT, search_documents(ROOT), options):
+                print(line)
             return 0
         notices = set()
         count, issues = check(ROOT, notices)
