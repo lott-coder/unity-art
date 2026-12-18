@@ -1,0 +1,14 @@
+FIT Draft0 Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT Draft0 Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT Draft0 Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT Draft1 Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT Draft1 Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT Draft1 Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT Draft2 Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT Draft2 Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT Draft2 Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT Route0 Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT Route0 Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT Route1 Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT Route1 Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+Station proof: 63 / 876 / 0

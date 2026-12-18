@@ -1,0 +1,3 @@
+Sluice | 21:9, 4:3, 16:9 | pause, resume, matching reset | 6 stills loaded
+Spire | 21:9, 4:3, 16:9 | pause, resume, matching reset | 8 stills loaded
+Keyboard scene return OK | 390px no horizontal overflow

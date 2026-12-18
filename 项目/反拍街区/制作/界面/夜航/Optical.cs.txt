@@ -1,0 +1,92 @@
+// Isolated readback for the art handoff. Never copy into the live game's assets.
+using Backbeat.Adventure;
+using System;
+using System.IO;
+using System.Linq;
+using System.Collections;
+using System.Collections.Generic;
+using NUnit.Framework;
+using UnityEngine;
+using UnityEngine.TestTools;
+using UnityEngine.UI;
+using Object=UnityEngine.Object;
+namespace Backbeat.Battle.Tests {
+public sealed partial class LaunchEntryTests {
+ string readDir=>Environment.GetEnvironmentVariable("BACKBEAT_ENTRY_EVIDENCE");
+ void Inspect(string state,string root,params string[] paths){
+  var camera=stage.Lens; var canvas=Object.FindObjectOfType<Canvas>();var scaler=canvas.GetComponent<CanvasScaler>();
+  var oldMode=canvas.renderMode;var oldCam=canvas.worldCamera;var oldScale=canvas.scaleFactor;var oldPlane=canvas.planeDistance;int order=canvas.sortingOrder;
+  var oldRT=RenderTexture.active;var oldTexture=camera.targetTexture;
+  var sizes=new[]{new Vector2Int(1280,720),new Vector2Int(1920,1080),new Vector2Int(1024,768),new Vector2Int(1280,800),new Vector2Int(2560,1080)};
+  try{
+   scaler.enabled=false;
+   canvas.renderMode=RenderMode.ScreenSpaceCamera;canvas.worldCamera=camera;canvas.planeDistance=10;canvas.sortingOrder=2000;
+   foreach(var size in sizes){
+    int w=size.x,h=size.y;
+    var rt=RenderTexture.GetTemporary(w,h,24);var snap=new Texture2D(w,h,TextureFormat.RGB24,false);
+    try{
+     camera.targetTexture=rt;canvas.scaleFactor=Mathf.Min(w/1920f,h/1080f);Canvas.ForceUpdateCanvases();camera.Render();RenderTexture.active=rt;
+     snap.ReadPixels(new Rect(0,0,w,h),0,0);File.WriteAllBytes(Path.Combine(readDir,"dual-"+state+"-"+w+"x"+h+".png"),snap.EncodeToPNG());
+     foreach(var path in paths){
+      var t=At(root+"/"+path).GetComponent<Text>();var g=t.cachedTextGenerator;
+      var rect=t.rectTransform;var c=new Vector3[4];rect.GetWorldCorners(c);var pt=c.Select(v=>RectTransformUtility.WorldToScreenPoint(camera,v)).ToArray();
+      File.AppendAllText(Path.Combine(readDir,"readback.tsv"),$"{state}\t{w}x{h}\t{path}\t{t.text.Replace("\n","/")}\t{g.vertexCount}\t{g.fontSizeUsedForBestFit}\t{pt.Min(v=>v.x):F1}\t{pt.Max(v=>v.x):F1}\n");
+      Assert.GreaterOrEqual(g.vertexCount,t.text.Count(c=>!char.IsWhiteSpace(c))*4,state+"  "+path+"  "+w+"  "+t.text);
+      Assert.True(pt.All(v=>v.x>=-2&&v.x<=w+2&&v.y>=-2&&v.y<=h+2),path);
+     }
+    }finally{RenderTexture.active=oldRT;camera.targetTexture=oldTexture;RenderTexture.ReleaseTemporary(rt);Object.Destroy(snap);}
+   }
+  }finally{canvas.renderMode=oldMode;canvas.worldCamera=oldCam;canvas.planeDistance=oldPlane;canvas.sortingOrder=order;scaler.enabled=true;canvas.scaleFactor=oldScale;}
+ }
+ [UnityTest]public IEnumerator OpticalReadback(){
+  Directory.CreateDirectory(readDir); File.WriteAllText(Path.Combine(readDir,"readback.tsv"),"page\tsize\tpath\tlabel\tvertices\tbestfit\tleft\tright\n");
+  Go(4);Wait(35);yield return null;
+  var clip=Resources.Load<AnimationClip>("Backbeat/UI/Motion/RadioAirStudio");
+  var root=At("Relay");clip.SampleAnimation(root,clip.length);Capture("sample-air-studio");
+  Press(KeyCode.G,ScreenId.MasterStudio); Go(5);Wait(22);yield return null;
+  Inspect("studio","MasterStudio","Power/Label","Power/Info","Power/Status","RinAlt/Status","RinAlt/Info","RinAlt/Label","Rule","Notice","Tickets");
+  Press(KeyCode.Escape,ScreenId.Title);Pick(1,ScreenId.Difficulty);Go(4);Wait(22);yield return null;
+  Inspect("rank","Difficulty","Explanation","Rank1/Label","Rank2/Access","Rank5/Label","Rank5/Access","Stats","UnlockRule");
+  Pick(0,ScreenId.Cast);Go(2);Wait(30);yield return null;
+  Inspect("cast","Cast","Apai/Index","Apai/Label","Mio/Copy/Sample","Rin/Mark/LiveTag/Label","Rin/Role","Rin/Locked/Label","Rin/Copy/Beat","Hint");
+  Press(KeyCode.Escape,ScreenId.Difficulty);Press(KeyCode.Escape,ScreenId.Title);
+  Press(KeyCode.T,ScreenId.Cast);Pick(1,ScreenId.Fight); Key(KeyCode.O); Wait(36);yield return null;
+  Inspect("ninth","HUD","Ninth/Key","Ninth/Label","Ninth/State");
+  PriorVictory();yield return Load();
+  Enter(2,Artist.Rin);
+  Key(KeyCode.M);Settle(ScreenId.CityMap);Key(KeyCode.Tab);Wait(35);yield return null;
+  var cities=At("CoastMap/Nodes").transform.Cast<Transform>().SelectMany(n=>new[]{"Nodes/"+n.name+"/Label","Nodes/"+n.name+"/State/Label"});
+  Inspect("coast","CoastMap",cities.Concat(new[]{"Chapter8","Chapter12","Detail/Name","Detail/State","Detail/Tactic","Detail/Next","Pending/Fallback/Notice","OtherCity"}).ToArray());
+  Press(KeyCode.Escape,ScreenId.Fight);
+  // Observe the real telegraph at Sunpier and wait for the local UI animation.
+  bool seen=false;
+  int left=19;bool first=true,sea=true;
+  while(stage.Page==ScreenId.Fight && --left>0){
+   var loc=stage.Round.Location;
+   if(loc==Stage.Sunpier){
+    for(int i=0;i<206&&!GameObject.Find("HUD/RivalNotice");i++)Key();
+    if(GameObject.Find("HUD/RivalNotice")){
+     for(int i=0;i<14;i++)yield return null;
+     Inspect("notice","HUD","Player/RinWeapon/Blade/Label","Player/HalfCost/Label","RivalNotice/Name","RivalNotice/Kind");
+     seen=true;
+    }
+   }
+   ClearCurrent(true);yield return null;
+   if(stage.Page!=ScreenId.Draft)continue;
+   if(first || (sea && loc==Stage.Sunpier)){
+    var key=first?"night":"day"; first=false;if(key=="day")sea=false;
+    Go(1);Key(KeyCode.J);Wait(16);
+    Inspect(key+"-fork","Wipe","LaneA/RouteVisual/Name","LaneB/RouteVisual/Name","LaneA/RouteVisual/Channel","LaneB/RouteVisual/Channel");
+    Settle(ScreenId.CityMap);Wait(30);yield return null;
+    Inspect(key+"-route",key=="day"?"CoastMap":"CityMap","Pending/Name","Pending/State","Detail/Name","Detail/Tactic");
+    Press(KeyCode.Escape,ScreenId.Draft);
+   }
+   Install(1);
+  }
+  Assert.AreEqual(ScreenId.TourResult,stage.Page);Assert.False(sea);Assert.True(seen,"Sunpier telegraph");Wait(94);Press(KeyCode.Tab,ScreenId.TourResult);
+  Inspect("result","TourResult/History","Stop10/Label","Stop14/Label","Progress","ReleaseSummary","Records","Page");
+  Pick(2,ScreenId.TourCrate);Press(KeyCode.Tab,ScreenId.TourCrate);Go(13);Wait(20);
+  Inspect("crate","TourCrate","Page","Previous/Label","Hint");
+ }
+}
+}

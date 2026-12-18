@@ -1,0 +1,10 @@
+场景与角色使用独立 Unity 定帧。HUD 按状态取界面岗样张并抠去单色背景。仅比较取景与遮挡。
+界面数值和转形相位独立，转形 HUD 采自第 68 帧，场景合景为第 28 帧。
+8324fdee830c77fad4593b3c9d13c047baeb799e38013baf976da92b3e8cebf6  D:\DevelopTools\Unity资深美术\项目\反拍街区\制作\界面\预览\零号天井\第一体-静默.jpg
+f2d6b8da2b8aa183c83b3a0244ca17c69cac0b2b8803bc360cdb9231a73cb41b  D:\DevelopTools\Unity资深美术\项目\反拍街区\制作\横版场景\零号天井\预览\合景\RingActive.png
+c05c5ddb8a0f5ebcb4d06b16c6e625ae50515acd23c543fb01f8ea125b984f4d  D:\DevelopTools\Unity资深美术\项目\反拍街区\制作\界面\预览\零号天井\切换-绝响展开.jpg
+5fec26166cedb939b2491a0a0a5a6cd3e36ec5c64a5a353005b86c428a794fd9  D:\DevelopTools\Unity资深美术\项目\反拍街区\制作\横版场景\零号天井\预览\合景\Shift.png
+e3c86673c19ce1f9e3ee38e504ab756a2472b0bf6cfb72d45f34525815937936  D:\DevelopTools\Unity资深美术\项目\反拍街区\制作\界面\预览\零号天井\第二体-独立满槽.jpg
+93400f4d71d91e8505e0b661b61ab6330236bed97495eeecf1a127a947659e73  D:\DevelopTools\Unity资深美术\项目\反拍街区\制作\横版场景\零号天井\预览\合景\Gap.png
+e3c86673c19ce1f9e3ee38e504ab756a2472b0bf6cfb72d45f34525815937936  D:\DevelopTools\Unity资深美术\项目\反拍街区\制作\界面\预览\零号天井\第二体-独立满槽.jpg
+96de16032fd0521c57f287f247a4560a18008ef544753b4b8aac6083149590e7  D:\DevelopTools\Unity资深美术\项目\反拍街区\制作\横版场景\零号天井\预览\合景\CrashActive.png

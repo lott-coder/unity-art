@@ -1,0 +1,89 @@
+2026-12-24 / Unity 场景专项 / 独立项目 Press，已核定本次自建标记 Zenith70d8-20261224。
+取正式装配、按行动帧取样和更新禁区原件后的合景。保留首次片长失败与更新前合景作为对照。
+
+C:\Users\Administrator\AppData\Local\Temp\BackbeatZenith70d8\Pass01.log  SHA256 3CC01DCFF0BE1E56656E85599D115F8C139CE31C47F5243C5EBACEC7CB70FB7A
+L17  -forgetProjectPath
+L25  ZenithPress.Build
+L78  Initialize engine version: 2021.3.53f1 (5c710799360e)
+L85      Renderer: Intel(R) UHD Graphics 730 (ID=0x4682)
+L681  Exception: length ZeroCourt 61
+L688  executeMethod method ZenithPress.Build threw exception.
+
+C:\Users\Administrator\AppData\Local\Temp\BackbeatZenith70d8\Run.log  SHA256 4BC933DCD79BBB5F837164D403D76DC635BB854F700083BE527E9EE99BC140E4
+L17  -forgetProjectPath
+L25  ZenithPress.Build
+L76  Initialize engine version: 2021.3.53f1 (5c710799360e)
+L83      Renderer: Intel(R) UHD Graphics 730 (ID=0x4682)
+L434  Reviewed ZeroCourt
+L444  Reviewed ZeroRift
+L454  Reviewed ZeroCourtLive
+L465  ZeroCourt | X64 | 30 action frames at 60 Hz, sample 0..end incl. | 7 layers | 27 renderers | 5 ambient x2 + pause | 124 offset probes | textures 63779232
+L466  Handoff prior vs ZeroRift F0, 24650 changed pixels (local loops at different phases)
+L467  ZeroRift | X64 | 78 action frames at 60 Hz, sample 0..end incl. | 7 layers | 48 renderers | 6 ambient x2 + pause | 316 offset probes | textures 82417536
+L468  Aligned ambient phases at handoff to ZeroRift | 0 RGB components, max 0/255
+L469  Handoff prior vs ZeroCourtLive F0, 21039 changed pixels (local loops at different phases)
+L470  ZeroCourtLive | X64 | 92 action frames at 60 Hz, sample 0..end incl. | 7 layers | 43 renderers | 13 ambient x2 + pause | 372 offset probes | textures 111660352
+L471  Aligned ambient phases at handoff to ZeroCourtLive | 0 RGB components, max 0/255
+L472  Ground identical F0..30, F0..78 (480x270 rows 139..228 incl.)
+L653  Exiting batchmode successfully now!
+
+C:\Users\Administrator\AppData\Local\Temp\BackbeatZenith70d8\Reel.log  SHA256 B992DE32C9BCE9A9D167783F1A7D1A20CC4402D8DD56E9F2C2B649791424717C
+L17  -forgetProjectPath
+L25  ZenithPress.Reel
+L76  Initialize engine version: 2021.3.53f1 (5c710799360e)
+L83      Renderer: Intel(R) UHD Graphics 730 (ID=0x4682)
+L244  Explicit sample on disabled root ZeroCourt 120 ticks
+L253  Explicit sample on disabled root ZeroRift 186 ticks
+L262  Explicit sample on disabled root ZeroCourtLive 180 ticks
+L436  Exiting batchmode successfully now!
+
+C:\Users\Administrator\AppData\Local\Temp\BackbeatZenith70d8\Fit.log  SHA256 A59B34EDFDCE32A35BC1A32A0D6A4ACBBFFE3C31BADB69694177271491362227
+L17  -forgetProjectPath
+L25  CombatFit.Fit
+L76  Initialize engine version: 2021.3.53f1 (5c710799360e)
+L83      Renderer: Intel(R) UHD Graphics 730 (ID=0x4682)
+L250  Fitting Ring | crown actor present=True
+L260  Fitting RingActive | crown actor present=True
+L270  Fitting Pillar | crown actor present=True
+L280  Fitting Rush | crown actor present=True
+L290  Fitting Return | crown actor present=True
+L300  Fitting Shift | crown actor present=True
+L310  Fitting MuteFront | crown actor present=True
+L320  Fitting MuteFrontActive | crown actor present=True
+L330  Fitting MuteBack | crown actor present=True
+L340  Fitting MuteBackActive | crown actor present=True
+L350  Fitting Gap | crown actor present=True
+L360  Fitting Crash | crown actor present=True
+L370  Fitting CrashActive | crown actor present=True
+L380  Fitting Live | crown actor present=True
+L557  Exiting batchmode successfully now!
+
+C:\Users\Administrator\AppData\Local\Temp\BackbeatZenith70d8\FitNew.log  SHA256 A886ADD1F0D9F6410BA1348943F2143709621C50A282C2CF984ADE458FAB620A
+L17  -forgetProjectPath
+L25  CombatFit.Fit
+L76  Initialize engine version: 2021.3.53f1 (5c710799360e)
+L83      Renderer: Intel(R) UHD Graphics 730 (ID=0x4682)
+L240  Fitting Ring | crown actor present=True
+L250  Fitting RingActive | crown actor present=True
+L260  Fitting Pillar | crown actor present=True
+L270  Fitting Rush | crown actor present=True
+L280  Fitting Return | crown actor present=True
+L290  Fitting Shift | crown actor present=True
+L300  Fitting MuteFront | crown actor present=True
+L310  Fitting MuteFrontActive | crown actor present=True
+L320  Fitting MuteBack | crown actor present=True
+L330  Fitting MuteBackActive | crown actor present=True
+L340  Fitting Gap | crown actor present=True
+L350  Fitting Crash | crown actor present=True
+L360  Fitting CrashActive | crown actor present=True
+L370  Fitting Live | crown actor present=True
+L547  Exiting batchmode successfully now!
+
+上次合景使用的三个早期特效详见上级目录「改前」，最终合景依赖以合景原件.txt 为准。
+以下外部材料为只读技术核对，摘录位置见原件筛选。
+C:\Users\Administrator\AppData\Local\Temp\BackbeatZenith70d8\ref\spookyMansionErect.hxc  SHA256 F18BA047000E4110F37EE418A1CA40B36E03F75EEF0DA43397F10214320EA36A
+C:\Users\Administrator\AppData\Local\Temp\BackbeatZenith70d8\ref\spookyMansionErect.json  SHA256 56D58E3B43EDA16483687D35243BDD7C132462E6FC3FCEA2C211F85A3E8AFA20
+
+C:\Users\Administrator\AppData\Local\Temp\BackbeatZenith70d8\reel.rgb  671846400 bytes, RGB24, 1280x720, 243 frames  SHA256 BFBB46992EC37DD2D8A56ECDAD60FC99BFE45665FB7312C5D2C4D093D48E871D
+D:\DevelopTools\Unity资深美术\项目\反拍街区\制作\横版场景\零号天井\预览\零号天井.mp4  1686613 bytes  SHA256 B013B2B185F6F84996D28A508EF949B0F7842862CEE348FE5FA577CF64B624F8
+收尾复核两级标记、路径、子项、重解析点与 Unity 进程后，仅将本次工作目录 C:\Users\Administrator\AppData\Local\Temp\BackbeatZenith70d8 连同自建 Press 工程移入回收站。复查原路径不存在。

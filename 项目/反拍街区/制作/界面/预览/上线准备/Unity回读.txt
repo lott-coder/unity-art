@@ -1,0 +1,1 @@
+Unity 2021.3.53f1 isolated UI component render; 15 page-size combinations, nine locations, eleven internal edges, glyph and required-node checks, errors 0. No actual routing, real input, sound or performance measured.

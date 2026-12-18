@@ -1,0 +1,4 @@
+0 | 30 ticks | all aspects, paused, Home-End-Home, Space, replay, ambient after end OK
+1 | 78 ticks | all aspects, paused, Home-End-Home, Space, replay, ambient after end OK
+2 | 92 ticks | all aspects, paused, Home-End-Home, Space, replay, ambient after end OK
+390 px no overflow. No page errors.

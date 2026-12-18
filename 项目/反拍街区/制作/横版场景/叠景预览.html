@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>反拍街区 · 沿街往返</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c0a18;color:#e8e2f1;font:15px 'Microsoft Yahei',sans-serif;display:grid;min-height:100vh;place-items:center}main{width:min(96vw,1480px,max(900px,156vh));margin:20px auto}header,footer,nav,.options{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{justify-content:space-between}h1{font:italic 30px Impact;margin:0;letter-spacing:.03em;color:#e3ff50}h1 span{font:700 20px 'Microsoft Yahei';color:#fff2df}button{background:#27243c;color:#e2dcf1;border:0;padding:8px 15px;font:inherit;font-weight:700;cursor:pointer;transform:skew(-6deg)}button[aria-pressed=true]{background:#e3ff50;color:#14101e}button:hover{box-shadow:inset 0 -3px #97a2fa}canvas{display:block;max-width:100%;width:100%;margin:14px 0;aspect-ratio:16/9;background:#16112c;touch-action:none;cursor:ew-resize;outline:1px solid #494062}input{accent-color:#e3ff50;vertical-align:middle}input[type=range]{width:min(30vw,360px)}p{font-size:13px;line-height:1.65;color:#a9a2c0;margin:14px 0 0}strong{color:#d2c9df}nav{gap:6px}label{white-space:nowrap} @media(max-width:800px){button{padding:7px;font-size:13px}main{margin:auto}.options{gap:6px}}
+</style>
+<main>
+<header><h1>BACKBEAT <span>反拍街区</span></h1><nav></nav></header>
+<canvas width="1920" height="1080" aria-label="横向拖动以比较远景、建筑、街面和近沿"></canvas>
+<footer><div class="options"><button id="autopan" aria-pressed="true">沿街往返</button><label>横移 <input id="pan" type="range" min="-100" max="100" value="0"></label><button id="center">回中</button></div>
+<div class="options"><label><input id="show" type="checkbox" checked> 人物与预警</label><label><input id="play" type="checkbox" checked> 环境循环</label><label><input id="mono" type="checkbox"> 灰度</label></div></footer>
+<p><strong id="info"></strong>　离线分层预览。横拖画面或移动滑块，观察建筑和框景经过固定脚位。人物取自项目动作帧，战斗与预警停在同一刻。</p>
+</main>
+<script>
+const $=k=>document.querySelector(k),screen2=$('canvas'),ctx=screen2.getContext('2d'),bar=$('#pan'),auto=$('#autopan'),toggle=$('#play');
+const boxes=[['Street','街口','Arrow',1392,40,352,180,15,5,3.125,1,'唱片店灯泡追光'],['Alley','涂鸦后巷','Cooler',1696,-8,208,176,16,5,2,1,'通风扇转动'],['Platform','深夜站台','Sweep',1436,104,240,216,24,5,6,1,'站钟走针'],['Roof','天台','Wind',460,88,265,192,20,5,2.5,1,'旗尾随风'],['Radio','总控直播间','Carrier',664,304,592,88,18,4,3.75,.75,'静音巡灯'],['OnAir','夺台之后','Signal',664,304,592,88,24,4,2.5,.75,'复播电平']]
+let idx=0,imgs,epoch=0,stamp=performance.now(),u=0,t=0,a=0,cycle=!matchMedia('(prefers-reduced-motion: reduce)').matches
+const update=()=>auto.setAttribute('aria-pressed',cycle)
+auto.onclick=()=>{cycle=!cycle;a=Math.asin(u);update()}
+function place(v){cycle=false;update();u=Math.min(1,Math.max(-1,v));bar.value=u*100}
+bar.oninput=()=>place(bar.value/100);$('#center').onclick=()=>place(0);$('#mono').onchange=e=>screen2.style.filter=e.target.checked?'grayscale(1)':'none'
+function drag(e){let r=screen2.getBoundingClientRect();place(2*(e.clientX-r.x)/r.width-1)}
+screen2.onpointerdown=e=>{screen2.setPointerCapture(e.pointerId);drag(e)}
+screen2.onpointermove=e=>{if(screen2.hasPointerCapture(e.pointerId))drag(e)}
+async function openScene(i){
+ let id=++epoch,[n,label,m,x,y,w,h,count,cols,sec,d,desc]=boxes[i]
+ let paths=[n+'_Sky',n+'_Streetwall',n+'_Ground',n+'_Rim','Wings',n+'_'+m].map(p=>'源件/烘焙/'+p+'.png');paths.push('预览/叠景/'+n+'-Cast.png')
+ let f=await Promise.all(paths.map(async path=>{let img=new Image();img.src=path;await img.decode();return img}))
+ if(epoch!==id)return
+ imgs=f;idx=i;t=0
+ document.querySelectorAll('nav button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));$('#info').textContent=desc+'  /  '+sec+' 秒'
+}
+function tick(now){
+ let dt=Math.min(.1,(now-stamp)/1000);stamp=now
+ if(cycle){a+=dt*Math.PI/3.6;u=Math.sin(a);bar.value=u*100}
+ if(toggle.checked)t+=dt
+ if(imgs){
+ let [n,label,m,x,y,w,h,count,cols,sec,d]=boxes[idx],k=Math.floor((t%sec)*count/sec),p=u*108
+ ctx.drawImage(imgs[0],-64+.30*p,-252)
+ ctx.drawImage(imgs[1],-64+.13*p,-252)
+ ctx.drawImage(imgs[5],2+k%cols*(w*d+4),2+Math.floor(k/cols)*(h*d+4),w*d,h*d,x+.13*p,y,w,h)
+ ctx.drawImage(imgs[2],-64,512)
+ ctx.drawImage(imgs[3],-64-.48*p,860)
+ ctx.drawImage(imgs[4],-444+30.24-.28*p,-252)
+ ctx.save();ctx.translate(1920,0);ctx.scale(-1,1);ctx.drawImage(imgs[4],-444+30.24+.28*p,-252);ctx.restore()
+ if($('#show').checked)ctx.drawImage(imgs[6],0,0)
+ }
+ requestAnimationFrame(tick)
+}
+boxes.forEach((row,i)=>{let b=document.createElement('button');b.textContent=row[1];b.onclick=()=>openScene(i);$('nav').appendChild(b)})
+update();openScene(0);requestAnimationFrame(tick)
+</script></html>

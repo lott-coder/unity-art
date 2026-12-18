@@ -1,0 +1,71 @@
+using NUnit.Framework;
+using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.TestTools;
+using System;
+using System.Collections;
+using System.Linq;
+using O=UnityEngine.Object;
+public class MasterUiRuntime{
+ GameObject root;
+ Transform At(string path)=>root.transform.Find(path);
+ void On(string path,bool value=true)=>At(path).gameObject.SetActive(value);
+ T Load<T>(string path)where T:O{var a=Resources.Load<T>("Backbeat/UI/"+path);Assert.IsNotNull(a,path);return a;}
+ [SetUp]public void Setup(){
+ root=O.Instantiate(Load<GameObject>("BackbeatUI"));
+ foreach(Transform t in root.transform)t.gameObject.SetActive(false);}
+ [TearDown]public void Exit(){O.DestroyImmediate(root);}
+ [UnityTest]public IEnumerator PortraitReturnAndQuickTurn(){
+ On("MasterTree");var target=At("MasterTree").gameObject;
+ foreach(string hero in new[]{"Apai","Mio","Rin"}){
+ string prefix="MasterTree/"+hero;On(prefix);
+ var clip=Load<AnimationClip>("Motion/MTEnter"+hero);var art=(RectTransform)At(prefix+"/Portrait");
+ clip.SampleAnimation(target,.14f);var mid=art.anchoredPosition;
+ clip.SampleAnimation(target,.22f);clip.SampleAnimation(target,.14f);Assert.Less(Vector2.Distance(art.anchoredPosition,mid),.02f);
+ clip.SampleAnimation(target,clip.length);Assert.Less(Vector2.Distance(art.anchoredPosition,new Vector2(-673,230)),.03f);
+ foreach(int j in new[]{0,5,10,11,12,13,12,7,2,1,6,11,12,13,14}){
+ string node=prefix+"/Node"+j;On(node+"/Mark");yield return null;
+ Assert.IsTrue(At(node+"/Mark").GetComponent<Animator>().isInitialized);
+ On(node+"/Mark",false);}
+ var stamp=At(prefix+"/Node14/Punch");stamp.gameObject.SetActive(true);yield return null;
+ var a=stamp.GetComponent<Animator>();Assert.IsTrue(a.isInitialized);a.Play("MTPunch",0,.45f);a.Update(0);Assert.Greater(stamp.GetComponent<CanvasGroup>().alpha,.95f);
+ a.Play("MTPunch",0,1);a.Update(0);Assert.Less(stamp.GetComponent<CanvasGroup>().alpha,.01f);
+ On(prefix,false);}
+ }
+ [UnityTest]public IEnumerator EveryCrownOnEverySlot(){
+ On("HUD");
+ for(int i=1;i<=4;i++){
+ var r="HUD/Proc"+i;On(r);On(r+"/Mastery");string p=r+"/Mastery/Crown";On(p);yield return null;
+ for(int n=1;n<=43;n++){
+ string key=n.ToString("00");var c=Load<AnimationClip>("Motion/MTProc"+key);var host=At(p).gameObject;
+ c.SampleAnimation(host,.114f);
+ foreach(string part in new[]{"Glyph","Echo"})Assert.AreSame(Load<Sprite>("Art/MTStrike"+key),At(p+"/"+part).GetComponent<Image>().sprite);
+ Assert.Greater(host.GetComponent<CanvasGroup>().alpha,.98f);
+ c.SampleAnimation(host,c.length);Assert.Less(host.GetComponent<CanvasGroup>().alpha,.01f);
+ }}
+ }
+ [UnityTest]public IEnumerator TestFullDiscLibrary(){
+ On("MasterSound");yield return null;var t=At("MasterSound").gameObject;
+ for(int n=1;n<=43;n++){
+ var disc=Load<Sprite>("Art/Disc"+n.ToString("00"));var icon=At("MasterSound/Icon").GetComponent<Image>();icon.sprite=disc;
+ var c=Load<AnimationClip>(n%2==0?"Motion/MTSpinNext":"Motion/MTSpinBack");
+ c.SampleAnimation(t,.061f);Assert.Greater(Quaternion.Angle(icon.transform.localRotation,Quaternion.identity),1);
+ c.SampleAnimation(t,c.length);Assert.Less(Quaternion.Angle(icon.transform.localRotation,Quaternion.identity),.1f);
+ Assert.AreSame(disc,icon.sprite);}
+ }
+ [UnityTest]public IEnumerator AnchorsAndUpgrades(){
+ On("CoastMap");yield return null;var c=Load<AnimationClip>("Motion/CoastArrival");c.SampleAnimation(At("CoastMap").gameObject,c.length);
+ foreach(string n in new[]{"TideHall","StormDeck"}){
+ Assert.AreEqual(166,((RectTransform)At("CoastMap/Nodes/"+n)).anchoredPosition.x);
+ On("CoastMap/Spotlight/"+n);yield return null;
+ Assert.IsTrue(At("CoastMap/Spotlight/"+n).GetComponent<Animator>().isInitialized);On("CoastMap/Spotlight/"+n,false);}
+ On("CoastMap",false);On("Acquire");On("Acquire/Mastery");yield return null;
+ var a=At("Acquire/Mastery").GetComponent<Animator>();Assert.IsTrue(a.isInitialized);
+ a.Play("MTUpgrade",0,1);a.Update(0);Assert.AreEqual(1,At("Acquire/Mastery").GetComponent<CanvasGroup>().alpha,.001f);
+ On("Acquire",false);On("TourResult");On("TourResult/History/Stop15");yield return null;
+ foreach(string clip in new[]{"TourResultWin","TourResultLoss"}){
+ var song=Load<AnimationClip>("Motion/"+clip);song.SampleAnimation(At("TourResult").gameObject,song.length);
+ var seat=(RectTransform)At("TourResult/History/Stop15");
+ Assert.AreEqual(298,seat.anchoredPosition.x,.01f);Assert.AreEqual(-50,seat.anchoredPosition.y,.01f);Assert.AreEqual(1,seat.GetComponent<CanvasGroup>().alpha,.01f);}
+ }
+}

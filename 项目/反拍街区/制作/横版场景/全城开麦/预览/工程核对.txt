@@ -1,0 +1,33 @@
+Street  街口热身  0 唱片店门口 / 32 挂鞋路口 / 64 电台路标  d5a295ccb89242cf9eb24ee31607a9912f745df9cae870020fc675f6dffce4df
+Alley  涂鸦后巷  0 喷漆巷口 / 32 消防梯 / 64 皇冠涂鸦墙  d3d9693a54071ccea8c09da11ddcd75999e0ecd158fae2d8f73192c99160459d
+Platform  深夜站台  0 夜班闸口 / 32 站钟下方 / 64 二号站台  e7832a80e37e7dab0ae51d795e4e28fcfd69cfbd482100d3d83674a4922233df
+Roof  天台混战  0 水塔 / 32 卫星天线 / 64 消音塔  14842a2381629771e4dafe526fa1f802c713a58972126cc2fa7fcf4daf11c8df
+Radio  电台总控  28 直播间  8e41b9315f57bb2ef0168513ad34420f3f150502bd39375e1efc5822656f4e51
+Harbor  霓潮码头  0 货轮灯塔 / 32 吊臂栈桥 / 64 集装箱阵  2fb690c5c1b94ff9fadbfee09111dd6301ce3aa7202f4d79fbdf5a13be246194
+Rink  冷库球场  0 结霜入口 / 32 冷雾看台 / 64 冰面本垒  230090ab58c7c56fba124bb88a4e844f8ee59325b76e16be2ce8c1cf9b17f845
+Dock  船坞擂台  0 干船坞 / 32 链条吊桥 / 64 锚王拳台  032311ec0ca0a0e77b43f98147824adf1014c6dec6ce32badf4026059af5e934
+Overpass  霓虹高架  0 高架匝道 / 32 尾灯长河 / 64 跨城天桥  3a6c3ab6710daf6aee9b8a381b7ded5f7e1e76f3e7e5627e22840bc3134bf30b
+Mirror  镜幕影棚  0 剪辑门 / 32 镜阵长廊 / 64 万花筒台  9ecd2a07b7659fcf0930c0e18eca6466e76f73f599d887b6612040d6e0bf66c0
+Theater  天线剧场  0 票亭 / 32 悬空看台 / 64 信号舞台  f4a5fdf330647dd9914ddd3a14bf1b69c002fd2202c457ebe42fdb97823e24e6
+Plaza  汇流广场  0 两线换乘口 / 32 街舞喷泉 / 64 转播车阵  1011c783cd0212523958bb9ae2654fd3cd43e3fd7148f38c3a8c68b082e8683a
+Summit  天穹总台  0 升空梯 / 32 断讯廊 / 64 零号发射台  70a7ff8c1cafd04e2f61553afef121827dc537182efd0c210861e96fd81dfec9
+Broadcast  e243f92f16ce346650ef7748a7a8377ecb204b962b8c746a90c69a3938da1406
+
+Configured paths only. No gameplay input.
+Street > Alley > Roof > Radio > Harbor > Rink > Plaza > Summit    22
+Street > Alley > Roof > Radio > Harbor > Dock > Plaza > Summit    22
+Street > Alley > Roof > Radio > Overpass > Mirror > Plaza > Summit    22
+Street > Alley > Roof > Radio > Overpass > Theater > Plaza > Summit    22
+Street > Platform > Roof > Radio > Harbor > Rink > Plaza > Summit    22
+Street > Platform > Roof > Radio > Harbor > Dock > Plaza > Summit    22
+Street > Platform > Roof > Radio > Overpass > Mirror > Plaza > Summit    22
+Street > Platform > Roof > Radio > Overpass > Theater > Plaza > Summit    22
+
+Read-only source sampling.
+39eee10fba964dd2b0c51e10a658bfb4a82a62fc2a2df6742b05e9876d96105b  Assets/Resources/Backbeat/Config/tbtour.json  L8,20,32,44,56,68,80,92,104,116,128,140,152
+0ac0ed2ae5ac7706033f01e950d72136cf58dacbb6c1dcbee26e7a9894a608d3  Assets/Resources/Backbeat/Config/tbvenue.json  L8,17,26,35,44,53,62,71,80,89,98,107,116,125,134,143,152,161,170,179,188,197,206,215
+028a9524ad12383d1b28f767264cccd025b0b83516fc302ba074e63e678f1b10  Assets/Resources/Backbeat/Config/tbsegment.json  L8,17,26,35,44,53,62,71,80,89,98,107,116
+15c0942996880c3d615e9f504cc4564b8c62238ce9d654e7e5eb675a21c280ea  Assets/Backbeat/Adventure/Encounter.cs  L8
+8ea8bc72675fa561794546dbf5a460bf2e2cd950fd841efdabc15f60e470c1e6  Assets/Backbeat/Battle/StageView.cs  L63,67,73,74,75,76,79,80,81,82,97,210,211,212
+d153cf993ab89ec1f8d1f4dfe699e1098193988a6a3b4d4cc944cda39cec0ea2  Assets/Backbeat/Battle/BattleRound.cs  L12,25
+208bccb54b7cb0cf7d61a4befa45be9ae8ceb3445d60d752393098b3af0c0dd8  Assets/Backbeat/Battle/BackbeatStage.cs  L31,393,397

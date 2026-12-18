@@ -1,0 +1,82 @@
+{"id":18,"chapter":10,"step":12,"branch":3,"name":"彩帆船坞","scene":"Sail","nextA":24,"nextB":-1,"hint":"把精英引到栈道边，抓住一次撞墙回弹。","rule":"贴壁追锚"}
+{"id":19,"chapter":10,"step":12,"branch":3,"name":"浪池乐园","scene":"Surf","nextA":24,"nextB":-1,"hint":"越过浪头，再转身追打收轮的敌人。","rule":"越浪返打"}
+{"id":20,"chapter":10,"step":12,"branch":4,"name":"云轨车库","scene":"Depot","nextA":25,"nextB":-1,"hint":"旗帜压下前先冲到后排。","rule":"突袭后排"}
+{"id":21,"chapter":10,"step":12,"branch":4,"name":"日镜花田","scene":"Bloom","nextA":25,"nextB":-1,"hint":"避开切光后留一次滑步，防下一道落旗。","rule":"镜面换位"}
+{"id":22,"chapter":12,"step":14,"branch":0,"name":"追日大道","scene":"Parade","nextA":23,"nextB":-1,"hint":"清掉远程威胁。进剧场前补充终场能量。","rule":"花车合奏"}
+{"id":23,"chapter":13,"step":15,"branch":0,"name":"日冕剧场","scene":"Corona","nextA":-1,"nextB":-1,"hint":"躲滚轮，走入光缝，等低焰的预告再跳。","rule":"日轮决战"}
+{"id":24,"chapter":11,"step":13,"branch":3,"name":"潮鸣水剧场","scene":"TideHall","nextA":22,"nextB":-1,"hint":"换排让开水弦，离开涡心，看鲸尾再跳。","rule":"鲸弦独奏"}
+{"id":2501,"stage":24,"order":1,"point":33,"centerX":0,"landmark":"潮鸣水剧场","hint":"换排让开水弦，离开涡心，看鲸尾再跳。"}
+{"id":250110,"segment":2501,"slot":1,"variant":0,"enemy":19,"x":3.8,"y":0,"wait":72,"fixedHp":0}
+{"id":19,"name":"鲸弦 LYRA","hp":1080}
+{"id":25,"chapter":11,"step":13,"branch":4,"name":"引雷云台","scene":"StormDeck","nextA":22,"nextB":-1,"hint":"让开俯冲与雷柱，展开翼幕时靠近他。","rule":"霆翼独奏"}
+{"id":2601,"stage":25,"order":1,"point":33,"centerX":0,"landmark":"引雷云台","hint":"让开俯冲与雷柱，展开翼幕时靠近他。"}
+{"id":260110,"segment":2601,"slot":1,"variant":0,"enemy":20,"x":3.8,"y":0,"wait":72,"fixedHp":0}
+{"id":20,"name":"霆翼 VOLT","hp":1010}
+{"id":"LyraString","enemy":19,"damage":19,"windup":48,"active":56,"recovery":35,"width":0.94,"lowClearance":9,"name":"拨潮"}
+{"id":"LyraWell","enemy":19,"damage":23,"windup":62,"active":12,"recovery":50,"width":2.24,"lowClearance":9,"name":"涡心"}
+{"id":"LyraBreach","enemy":19,"damage":24,"windup":52,"active":12,"recovery":62,"width":9,"lowClearance":0.82,"name":"鲸跃"}
+{"id":"VoltDive","enemy":20,"damage":19,"windup":42,"active":22,"recovery":43,"width":0.92,"lowClearance":9,"name":"掠空"}
+{"id":"VoltRod","enemy":20,"damage":22,"windup":56,"active":12,"recovery":56,"width":1.38,"lowClearance":9,"name":"接地"}
+{"id":"VoltWings","enemy":20,"damage":24,"windup":64,"active":12,"recovery":62,"width":2.95,"lowClearance":9,"name":"翼幕"}
+New 122 files incl metas, 29 baked PNG 4776358 bytes, prefab/clip/controller GUIDs OK
+Assets/Resources/Backbeat/Enemies/Lyra.prefab present=true
+Assets/Resources/Backbeat/Enemies/Volt.prefab present=true
+Assets/Backbeat/Battle/BackbeatStage.cs
+394  int hold = Round.Result == Result.Lost ? 95 : Round.Final || Round.InZeroCourt ? 162 : Run.IsTour && Round.Encounter.Stage == Stage.Radio ? 115 : 61;
+Assets/Backbeat/Battle/StageView.cs
+72  foreach (var animator in background.GetComponentsInChildren<Animator>())
+76  void Backdrop(string key, bool street, float courtCenter = 0)
+357  Backdrop(key, true, round.Center);
+364  else Backdrop(won ? (round.Location == Stage.Corona ? "CoronaLive" : round.PublicCombat && round.Encounter?.Stop != null ? "Broadcast" : "OnAir") :
+365  round.Encounter?.Stop?.Scene ?? round.Encounter?.Stage.ToString() ?? "Street", round.Road != null);
+Assets/Backbeat/Battle/PublicStageView.cs
+129  if (e.Threat is Threat.KiteDrop or Threat.LyraWell or Threat.BafflePulse or Threat.VoltWings)
+131  danger.Ring(origin, half, half * .56f, e.Threat == Threat.VoltWings ? Ink.Cyan : color);
+145  if (e.Threat == Threat.VoltRod)
+150  else if (e.Threat == Threat.LyraBreach) { half = BattleRound.Depth; y = 0; }
+Assets/Backbeat/Battle/CoastHazards.cs
+28  case Threat.KiteDrop: case Threat.LyraWell: case Threat.BafflePulse:
+30  case Threat.VoltWings:
+32  case Threat.VoltRod:
+34  case Threat.LyraBreach:
+46  role is Role.Helio or Role.Lyra or Role.Volt;
+47  internal static bool IsCoastHazard(Threat key) => key >= Threat.InkJet && key <= Threat.VoltWings;
+86  Threat.LyraString => rules.LyraSpeed,
+88  Threat.VoltDive => rules.VoltSpeed,
+100  bool projectile = e.Threat == Threat.LyraString;
+115  if (e.Threat == Threat.LyraString)
+116  e.Edge = e.Origin + e.Face * PublicRules.LyraSpeed * Dt * (e.Age + 1);
+117  else if (e.Threat is Threat.AxleSlide or Threat.VoltDive && !e.Held(Frame))
+Assets/Backbeat/Battle/PublicPatrol.cs
+15  case Role.Lyra: return Threat.LyraString + e.Sequence % 3;
+16  case Role.Volt: return Threat.VoltDive + e.Sequence % 3;
+39  // A dive can strand Volt at the opposite wall. Close enough for a
+41  if (next == Threat.VoltWings)
+64  if (key is Threat.LyraString or Threat.VoltDive) e.Line = Hero.Pos.y;
+65  if (key is Threat.KiteDrop or Threat.LyraWell or Threat.VoltRod)
+88  case Threat.LyraWell: case Threat.VoltWings:
+89  e.Threat = e.Threat == Threat.LyraWell ? Threat.LyraBreach : Threat.VoltDive;
+90  BeginFollow(e, PublicRules.CoastFollow);
+Assets/Backbeat/Adventure/Encounter.cs
+11  Depot = 20, Bloom = 21, Parade = 22, Corona = 23, TideHall = 24, StormDeck = 25 }
+Assets/Backbeat/Battle/SunReleaseView.cs
+84  case Threat.VoltDive: case Threat.AxleSlide: case Threat.LyraString: x = beat.EdgeX; break;
+85  case Threat.LyraWell: case Threat.KiteDrop: x = beat.Lock.x; piece = "FadePillar"; break;
+86  case Threat.VoltRod: x = beat.Lock.x; y = 0; piece = "FadePillar"; break;
+87  case Threat.VoltWings: case Threat.LyraBreach: case Threat.BafflePulse: case Threat.InkJet: return;
+SHA256 D:\やりたい放題\2D肉鸽
+bcf5dad2777fda2d1708d16fe1e899bef1d4b738e1004f049d3fc61f9bbf443b  Assets/Resources/Backbeat/Config/tbtour.json
+99f839df1f4de7975b0e63d62e3d33bb8549b85babeafd8c40a78b74f45606e3  Assets/Resources/Backbeat/Config/tbvenue.json
+cc08e8b145ba76347ccab0725fc99b12f89c15d9a5cfeb0e0f64685a6cd704d8  Assets/Resources/Backbeat/Config/tblineup.json
+5f6c44bdfce511a04f0f0e6e032e4d461fbb0e215cf70bd4e7ce32f4d176603b  Assets/Resources/Backbeat/Config/tbhazard.json
+22e535d2a03f899220a841deed0d9b42dd160a66bf2aa8a7976c4e7a46c1d1a7  Assets/Resources/Backbeat/Config/tbmix.json
+49c5ec1223ffda9972153c1d0569e3aec4b4468b5b1b469644c112dc859fd206  Assets/Resources/Backbeat/Config/tbrival.json
+0feed21bccc933eb8f6be111cae6e61808473c1d0334b038ed0a5b2871da2fac  Assets/Resources/Backbeat/Stages/Art/Wings.png
+e3c55158488407fc24cff9a902f3ad932e7165d1033ea710431d823d079e13d0  Assets/Resources/Backbeat/Stages/Art/Wings.png.meta
+8c8d6e329f5863e72a146b6b268ef7122dc62876ebc64729e4819503c392ea4c  Assets/Backbeat/Battle/BackbeatStage.cs
+8fa486ff732ba7cdc3dd3df5aa8417af9d8534ffba911c0c35c2b6afdc9a6a88  Assets/Backbeat/Battle/StageView.cs
+169892e67c10efd685745209c12a1042c78c00fbac3b61bf4cae47239243d776  Assets/Backbeat/Battle/PublicStageView.cs
+0cc08db79a79ed3aa5a778f71657933df0c98bb299aa9c6275e6ce2e683b832f  Assets/Backbeat/Battle/CoastHazards.cs
+fe70218fb4e577d397e4a54873f621b3677ca34446ed389837cc843f6082977c  Assets/Backbeat/Battle/PublicPatrol.cs
+d5042bd09e3c712e6621804ca9c29d55c144a7507f38bb633c62795d364315af  Assets/Backbeat/Adventure/Encounter.cs
+4fa141b2181e320eb374d120c21f0d35b8d740139e28770becc2425fef5c5f32  Assets/Backbeat/Battle/SunReleaseView.cs

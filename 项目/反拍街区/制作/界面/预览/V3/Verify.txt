@@ -1,0 +1,335 @@
+RadioCollection0  0.22 s  /  103
+RadioCollection1  0.22 s  /  103
+RadioCollection2  0.22 s  /  103
+RadioCollection3  0.22 s  /  103
+RadioCollection4  0.22 s  /  103
+RadioCrate  0.6 s  /  103
+RadioDraft0  0.15 s  /  103
+RadioDraft1  0.15 s  /  103
+RadioDraft2  0.15 s  /  103
+RadioEncore  0.64 s  /  103
+RadioFork0  0.64 s  /  103
+RadioFork0B  0.64 s  /  103
+RadioFork1  0.64 s  /  103
+RadioFork1B  0.64 s  /  103
+RadioFork2  0.64 s  /  103
+RadioFork2B  0.64 s  /  103
+RadioGuide  0.6 s  /  103
+RadioIntro  1.46 s  /  103
+RadioLaunch  1.5 s  /  103
+RadioManual  0.6 s  /  103
+RadioMoves0  0.22 s  /  103
+RadioMoves1  0.22 s  /  103
+RadioMoves2  0.22 s  /  103
+RadioMoves3  0.22 s  /  103
+RadioMoves4  0.22 s  /  103
+RadioPause0  0.255 s  /  103
+RadioPause1  0.255 s  /  103
+RadioPause2  0.255 s  /  103
+RadioPause3  0.255 s  /  103
+RadioPause4  0.255 s  /  103
+RadioReset  0.64 s  /  103
+RadioResult0  0.22 s  /  103
+RadioResult1  0.22 s  /  103
+RadioRetune  0.64 s  /  103
+RadioReturn  0.64 s  /  103
+RadioRoute0  0.19 s  /  103
+RadioRoute1  0.19 s  /  103
+RadioTitle0  0.29 s  /  103
+RadioTitle1  0.29 s  /  103
+RadioTitle2  0.29 s  /  103
+FIT 1920x1080-Draft0 Description 28 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT 1920x1080-Draft0 Description 28 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1920x1080-Draft0 Description 28 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1920x1080-Draft1 Description 28 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT 1920x1080-Draft1 Description 28 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1920x1080-Draft1 Description 28 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1920x1080-Draft2 Description 28 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT 1920x1080-Draft2 Description 28 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1920x1080-Draft2 Description 28 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1920x1080-Route0 Danger 30 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT 1920x1080-Route0 Danger 30 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT 1920x1080-Route1 Danger 30 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT 1920x1080-Route1 Danger 30 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 28 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT  Description 28 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT  Description 28 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Danger 30 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 30 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 28 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT  Description 28 lines=2 分身的收尾一击也能打到相邻音轨上的人。
+FIT  Description 28 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Danger 30 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 30 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 28 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT  Description 28 lines=2 分身的收尾一击也能打到相邻音轨上的人。
+FIT  Description 28 lines=2 每关首次与分身夹击成功，固定返还一格反拍能量。
+FIT  Danger 30 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 30 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 28 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT  Description 28 lines=2 分身的收尾一击也能打到相邻音轨上的人。
+FIT  Description 28 lines=2 每关首次与分身夹击成功，固定返还一格反拍能量。
+FIT  Danger 30 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 30 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 28 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT  Description 28 lines=2 每套空中连招的下砸能让对手多弹地一次。
+FIT  Description 28 lines=2 每关首次与分身夹击成功，固定返还一格反拍能量。
+FIT  Danger 30 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 30 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 28 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT  Description 28 lines=2 每套空中连招的下砸能让对手多弹地一次。
+FIT  Description 28 lines=2 在空中换招打中对手后，可以再掠步一次。
+FIT  Danger 30 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 30 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 28 lines=2 侧踹破防时，冲击会传给对手身后的敌人。
+FIT  Description 28 lines=2 每套空中连招的下砸能让对手多弹地一次。
+FIT  Description 28 lines=2 在空中换招打中对手后，可以再掠步一次。
+FIT  Danger 30 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 30 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 28 lines=2 侧踹破防时，冲击会传给对手身后的敌人。
+FIT  Description 28 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Description 28 lines=2 在空中换招打中对手后，可以再掠步一次。
+FIT  Danger 30 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 30 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 28 lines=2 侧踹破防时，冲击会传给对手身后的敌人。
+FIT  Description 28 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Description 28 lines=2 精准滑避后，下一次地面 U 重击能直接挑飞对手。
+FIT  Danger 30 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 30 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT Draft0 Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT Draft0 Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT Draft0 Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT Draft1 Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT Draft1 Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT Draft1 Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT Draft2 Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT Draft2 Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT Draft2 Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT Route0 Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT Route0 Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT Route1 Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT Route1 Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT  Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT  Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT  Description 18 lines=2 分身的收尾一击也能打到相邻音轨上的人。
+FIT  Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT  Description 18 lines=2 分身的收尾一击也能打到相邻音轨上的人。
+FIT  Description 18 lines=2 每关首次与分身夹击成功，固定返还一格反拍能量。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT  Description 18 lines=2 分身的收尾一击也能打到相邻音轨上的人。
+FIT  Description 18 lines=2 每关首次与分身夹击成功，固定返还一格反拍能量。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT  Description 18 lines=2 每套空中连招的下砸能让对手多弹地一次。
+FIT  Description 18 lines=2 每关首次与分身夹击成功，固定返还一格反拍能量。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT  Description 18 lines=2 每套空中连招的下砸能让对手多弹地一次。
+FIT  Description 18 lines=2 在空中换招打中对手后，可以再掠步一次。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 侧踹破防时，冲击会传给对手身后的敌人。
+FIT  Description 18 lines=2 每套空中连招的下砸能让对手多弹地一次。
+FIT  Description 18 lines=2 在空中换招打中对手后，可以再掠步一次。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 侧踹破防时，冲击会传给对手身后的敌人。
+FIT  Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Description 18 lines=2 在空中换招打中对手后，可以再掠步一次。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 侧踹破防时，冲击会传给对手身后的敌人。
+FIT  Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Description 18 lines=2 精准滑避后，下一次地面 U 重击能直接挑飞对手。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT 1024x768-Draft0 Description 14 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT 1024x768-Draft0 Description 14 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1024x768-Draft0 Description 14 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1024x768-Draft1 Description 14 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT 1024x768-Draft1 Description 14 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1024x768-Draft1 Description 14 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1024x768-Draft2 Description 14 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT 1024x768-Draft2 Description 14 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1024x768-Draft2 Description 14 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1024x768-Route0 Danger 16 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT 1024x768-Route0 Danger 16 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT 1024x768-Route1 Danger 16 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT 1024x768-Route1 Danger 16 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 14 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT  Description 14 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT  Description 14 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Danger 16 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 16 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 14 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT  Description 14 lines=2 分身的收尾一击也能打到相邻音轨上的人。
+FIT  Description 14 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Danger 16 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 16 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 14 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT  Description 14 lines=2 分身的收尾一击也能打到相邻音轨上的人。
+FIT  Description 14 lines=2 每关首次与分身夹击成功，固定返还一格反拍能量。
+FIT  Danger 16 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 16 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 14 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT  Description 14 lines=2 分身的收尾一击也能打到相邻音轨上的人。
+FIT  Description 14 lines=2 每关首次与分身夹击成功，固定返还一格反拍能量。
+FIT  Danger 16 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 16 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 14 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT  Description 14 lines=2 每套空中连招的下砸能让对手多弹地一次。
+FIT  Description 14 lines=2 每关首次与分身夹击成功，固定返还一格反拍能量。
+FIT  Danger 16 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 16 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 14 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT  Description 14 lines=2 每套空中连招的下砸能让对手多弹地一次。
+FIT  Description 14 lines=2 在空中换招打中对手后，可以再掠步一次。
+FIT  Danger 16 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 16 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 14 lines=2 侧踹破防时，冲击会传给对手身后的敌人。
+FIT  Description 14 lines=2 每套空中连招的下砸能让对手多弹地一次。
+FIT  Description 14 lines=2 在空中换招打中对手后，可以再掠步一次。
+FIT  Danger 16 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 16 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 14 lines=2 侧踹破防时，冲击会传给对手身后的敌人。
+FIT  Description 14 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Description 14 lines=2 在空中换招打中对手后，可以再掠步一次。
+FIT  Danger 16 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 16 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 14 lines=2 侧踹破防时，冲击会传给对手身后的敌人。
+FIT  Description 14 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Description 14 lines=2 精准滑避后，下一次地面 U 重击能直接挑飞对手。
+FIT  Danger 16 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 16 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT 1280x800-Draft0 Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT 1280x800-Draft0 Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1280x800-Draft0 Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1280x800-Draft1 Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT 1280x800-Draft1 Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1280x800-Draft1 Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1280x800-Draft2 Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT 1280x800-Draft2 Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1280x800-Draft2 Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1280x800-Route0 Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT 1280x800-Route0 Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT 1280x800-Route1 Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT 1280x800-Route1 Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT  Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT  Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT  Description 18 lines=2 分身的收尾一击也能打到相邻音轨上的人。
+FIT  Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT  Description 18 lines=2 分身的收尾一击也能打到相邻音轨上的人。
+FIT  Description 18 lines=2 每关首次与分身夹击成功，固定返还一格反拍能量。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT  Description 18 lines=2 分身的收尾一击也能打到相邻音轨上的人。
+FIT  Description 18 lines=2 每关首次与分身夹击成功，固定返还一格反拍能量。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT  Description 18 lines=2 每套空中连招的下砸能让对手多弹地一次。
+FIT  Description 18 lines=2 每关首次与分身夹击成功，固定返还一格反拍能量。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT  Description 18 lines=2 每套空中连招的下砸能让对手多弹地一次。
+FIT  Description 18 lines=2 在空中换招打中对手后，可以再掠步一次。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 侧踹破防时，冲击会传给对手身后的敌人。
+FIT  Description 18 lines=2 每套空中连招的下砸能让对手多弹地一次。
+FIT  Description 18 lines=2 在空中换招打中对手后，可以再掠步一次。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 侧踹破防时，冲击会传给对手身后的敌人。
+FIT  Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Description 18 lines=2 在空中换招打中对手后，可以再掠步一次。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 侧踹破防时，冲击会传给对手身后的敌人。
+FIT  Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Description 18 lines=2 精准滑避后，下一次地面 U 重击能直接挑飞对手。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT 1680x720-Draft0 Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT 1680x720-Draft0 Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1680x720-Draft0 Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1680x720-Draft1 Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT 1680x720-Draft1 Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1680x720-Draft1 Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1680x720-Draft2 Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT 1680x720-Draft2 Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1680x720-Draft2 Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1680x720-Route0 Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT 1680x720-Route0 Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT 1680x720-Route1 Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT 1680x720-Route1 Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT  Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT  Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT  Description 18 lines=2 分身的收尾一击也能打到相邻音轨上的人。
+FIT  Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT  Description 18 lines=2 分身的收尾一击也能打到相邻音轨上的人。
+FIT  Description 18 lines=2 每关首次与分身夹击成功，固定返还一格反拍能量。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT  Description 18 lines=2 分身的收尾一击也能打到相邻音轨上的人。
+FIT  Description 18 lines=2 每关首次与分身夹击成功，固定返还一格反拍能量。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT  Description 18 lines=2 每套空中连招的下砸能让对手多弹地一次。
+FIT  Description 18 lines=2 每关首次与分身夹击成功，固定返还一格反拍能量。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT  Description 18 lines=2 每套空中连招的下砸能让对手多弹地一次。
+FIT  Description 18 lines=2 在空中换招打中对手后，可以再掠步一次。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 侧踹破防时，冲击会传给对手身后的敌人。
+FIT  Description 18 lines=2 每套空中连招的下砸能让对手多弹地一次。
+FIT  Description 18 lines=2 在空中换招打中对手后，可以再掠步一次。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 侧踹破防时，冲击会传给对手身后的敌人。
+FIT  Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Description 18 lines=2 在空中换招打中对手后，可以再掠步一次。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT  Description 18 lines=2 侧踹破防时，冲击会传给对手身后的敌人。
+FIT  Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Description 18 lines=2 精准滑避后，下一次地面 U 重击能直接挑飞对手。
+FIT  Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT  Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+CHECKS bindings=4120 poses=125 fast focus chains=505 reverse=1330 path samples=4270 rays=585 texts=6900
+FIT Install3 Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT Install3 Danger 20 lines=2 高音头交替封线。走出预告线，或按空格跳过音波。
+FIT Install3 Description 24 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+STATION TEST frames=1168 errors=0

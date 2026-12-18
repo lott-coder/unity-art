@@ -1,0 +1,94 @@
+2021.3.53f1 | Intel(R) UHD Graphics 730 | Direct3D11
+Sunpier | 7 tracks, 10 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 52919632 texture bytes
+Sunpier_Sky 4832x660 BC7
+Sunpier_Streetwall 7712x660 BC7
+Sunpier_Ground 7452x372 BC7
+Sunpier_Rim 7976x352 BC7
+Wings 480x1584 RGBA32
+SC_Vapor 900x512 RGBA32
+SC_Water 2040x228 RGBA32
+SC_Shine 840x560 RGBA32
+SC_Gull 2136x400 RGBA32
+SC_Car 1104x316 BC7
+SC_Cloud 800x256 BC7
+Market | 7 tracks, 9 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 41597248 texture bytes
+Market_Sky 4832x660 BC7
+Market_Streetwall 7712x660 BC7
+Market_Ground 7452x372 BC7
+Market_Rim 7976x352 BC7
+Wings 480x1584 RGBA32
+SC_Ribbon 1416x688 RGBA32
+Ridge | 7 tracks, 9 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 76468704 texture bytes
+Ridge_Sky 4832x660 BC7
+Ridge_Streetwall 7712x660 BC7
+Ridge_Ground 7452x372 BC7
+Ridge_Rim 7976x352 BC7
+Wings 480x1584 RGBA32
+SC_Rotor 1872x1872 RGBA32
+SC_Gull 2136x400 RGBA32
+SC_Ribbon 1416x688 RGBA32
+Sail | 7 tracks, 11 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 55918384 texture bytes
+Sail_Sky 4832x660 BC7
+Sail_Streetwall 7712x660 BC7
+Sail_Ground 7452x372 BC7
+Sail_Rim 7976x352 BC7
+Wings 480x1584 RGBA32
+SC_Water 2040x228 RGBA32
+SC_Ribbon 1416x688 RGBA32
+SC_Gull 2136x400 RGBA32
+SC_Shine 840x560 RGBA32
+Surf | 7 tracks, 13 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 44060816 texture bytes
+Surf_Sky 4832x660 BC7
+Surf_Streetwall 7712x660 BC7
+Surf_Ground 7452x372 BC7
+Surf_Rim 7976x352 BC7
+Wings 480x1584 RGBA32
+SC_Splash 1110x736 RGBA32
+SC_Water 2040x228 RGBA32
+Depot | 7 tracks, 6 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 41253776 texture bytes
+Depot_Sky 4832x660 BC7
+Depot_Streetwall 7712x660 BC7
+Depot_Ground 7452x372 BC7
+Depot_Rim 7976x352 BC7
+Wings 480x1584 RGBA32
+SC_Shine 840x560 RGBA32
+SC_Vapor 900x512 RGBA32
+Bloom | 7 tracks, 8 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 37566784 texture bytes
+Bloom_Sky 4832x660 BC7
+Bloom_Streetwall 7712x660 BC7
+Bloom_Ground 7452x372 BC7
+Bloom_Rim 7976x352 BC7
+Wings 480x1584 RGBA32
+SC_Shine 840x560 RGBA32
+Parade | 7 tracks, 14 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 63311760 texture bytes
+Parade_Sky 4832x660 BC7
+Parade_Streetwall 7712x660 BC7
+Parade_Ground 7452x372 BC7
+Parade_Rim 7976x352 BC7
+Wings 480x1584 RGBA32
+SC_Confetti 2624x1144 RGBA32
+SC_Wave 1152x596 RGBA32
+Corona | 7 tracks, 3 animated, two loops each, pause/resume | camera 0..0 | 2 width/height probes | 1 retraced | 52537472 texture bytes
+Corona_Sky 3024x792 BC7
+Corona_Streetwall 3024x792 BC7
+Corona_Ground 3024x492 BC7
+Corona_Rim 3024x468 BC7
+Wings 480x1584 RGBA32
+SC_Eclipse 2448x1224 RGBA32
+SC_Dust 1140x776 RGBA32
+SC_Iris 112x72 BC7
+CoronaLive | 7 tracks, 7 animated, two loops each, pause/resume | camera 0..0 | 2 width/height probes | 1 retraced | 70642016 texture bytes
+CoronaLive_Sky 3024x792 BC7
+CoronaLive_Streetwall 3024x792 BC7
+CoronaLive_Ground 3024x492 BC7
+CoronaLive_Rim 3024x468 BC7
+Wings 480x1584 RGBA32
+SC_Confetti 2624x1144 RGBA32
+SC_Shine 840x560 RGBA32
+SC_Wave 1152x596 RGBA32
+SC_Iris 112x72 BC7
+Corona_Sky 3024x792 BC7
+Corona_Streetwall 3024x792 BC7
+Corona_Ground 3024x492 BC7
+Corona_Rim 3024x468 BC7
+SC_Crest 496x496 BC7

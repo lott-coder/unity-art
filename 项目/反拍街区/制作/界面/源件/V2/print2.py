@@ -1,0 +1,107 @@
+"""Backbeat / second pressing: screen-printed jackets and desk elements."""
+import sys
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).parent.parent))
+import press as u
+from press import *
+def jacket():
+ rd.seed(483)
+ doc(984,984,2)
+ poly(INK,8,15,975,0,983,961,20,984)
+ poly(P,18,27,963,9,970,950,32,972)
+ poly(INK,32,39,950,24,956,931,44,953)
+ poly('#252744',45,53,938,32,939,913,57,937)
+ for j in range(52):
+  a=j*2*pi/52
+  r=rd.randint(455,503)
+  poly(rd.choice([INK,'#31364b']),496,487,496+r*cos(a),487+r*sin(a),496+r*cos(a+.059),487+r*sin(a+.059))
+ brush(C,58,591,901,206,-.54,.022)
+ brush(INK,47,649,922,84,-.545,.016)
+ el(INK,490,482,375);arc(L,8,490,482,371,24,305)
+ for j in range(17):arc('#373954',2,490,482,350-j*10)
+ spots('#484b61',63,111,14,14,26,14,.33);check(L,765,57,29,3,6)
+ bar(P,692,839,61,193)
+ typeat(P,149,78,24,'BB   //   097.9')
+ typeat(P,806,784,18,'SIDE  B     33   RPM')
+ typeat(C,202,883,28,'N I G H T    E D I T I O N')
+ for j in range(4):star(P,85+j*29,848,4,14,5)
+ for j in range(90):
+  x=rd.choice([51,928]);y=rd.randint(60,912);path(INK,rd.uniform(1,4),x-6,y,x+11,y-11)
+ save('Jacket',4)
+ doc(984,984)
+ poly(INK,8,16,978,5,982,966,19,977);poly(L,20,30,961,23,965,945,36,959)
+ check(INK,49,35,36,2,24)
+ for j in range(4):brush(INK,39,420+j*64,906,42,-.22,.014)
+ spots(K2,838,150,12,12,10,32,.36)
+ el(INK,497,526,304);arc(L,5,497,526,255);arc(C,7,497,526,211);el(L,497,526,141);el(INK,497,526,35)
+ typeat(INK,285,875,54,'B   /   BACKBEAT')
+ bar(INK,645,865,56,260);star(INK,129,188,5,65,26)
+ save('Reverse',3)
+def linework():
+ doc(806,164,2)
+ poly(INK,21,16,802,2,765,141,1,162)
+ poly('#424961',25,23,788,8,758,136,9,156)
+ poly(K,34,31,779,15,751,129,19,150)
+ check('#414662',621,37,19,2,6);bar('#5b6181',569,100,14,130)
+ poly(L,22,22,85,14,42,149,4,155)
+ save('Chip')
+ doc(432,152,2)
+ brush(INK,20,30,389,111,-.027,.043);brush(C,24,22,309,36,-.045,.063)
+ poly(INK,34,35,383,16,357,126,10,146)
+ poly(C,372,35,392,30,377,95,357,116)
+ save('HotCue')
+ doc(410,97,2)
+ poly(INK,13,7,409,0,391,90,0,96)
+ poly(C,24,18,47,16,28,78,5,80)
+ path(C,3,45,84,354,80);check(C,353,12,10,2,4)
+ save('ChipCue')
+ doc(420,160)
+ brush(INK,26,29,370,101,-.027)
+ brush(L,47,34,296,87,-.06)
+ for x in (274,329):
+  poly(INK,x,9,x+69,73,x-2,143,x-38,144,x+16,76,x-33,10)
+  poly(C,x,17,x+54,73,x-7,136,x-25,137,x+29,75,x-19,14)
+ check(INK,59,60,13,2,3)
+ save('Through')
+ doc(900,740,2)
+ for j in range(3):
+  q=INK if j!=1 else '#535978';poly(q,18+11*j,39+8*j,899-12*j,4+11*j,877-13*j,686-11*j,0+11*j,735-11*j)
+ brush('#232846',53,84,777,515,-.045,.02)
+ spots('#353e59',59,107,11,11,23,40,.37)
+ check(P,685,52,26,2,6);bar(G,579,613,29,195)
+ typeat(G,195,651,24,'P R E S S    /    0 2')
+ save('Deck')
+ doc(726,288)
+ poly(INK,8,38,699,6,721,244,12,281)
+ poly(P,20,46,692,17,710,234,21,268)
+ poly(INK,34,58,677,29,698,224,34,251)
+ check(C,514,37,16,2,9);bar(P,79,197,27,201)
+ typeat(L,86,133,98,'B',False);typeat(P,367,115,48,'B A C K B E A T')
+ typeat(C,445,181,24,'R A D I O    /    S T E R E O')
+ save('GateLabel')
+ doc(1024,330)
+ for j in range(3):
+  x=260*j
+  poly(INK,x,2,x+187,5,x+344,166,x+168,325,x,315,x+158,165)
+  poly([L,C,P][j],x+28,16,x+183,18,x+314,162,x+166,313,x+38,304,x+190,165)
+  for k in range(10):path(INK,k*.34+1,x+87+k*8,41,x+169+k*7,140)
+ spray(L,776,165,139,98,121,7);star(P,804,135,4,71,14)
+ save('Rush')
+def frame():
+ doc(940,940)
+ for j in range(4):
+  for k in range(3):
+   arc([C,P,L][k],7-k,470,470,398+k*18,90*j+3+7*k,90*j+59+5*k)
+ for j in range(32):
+  a=j*2*pi/32
+  path(P,6 if j%4==0 else 2,470+448*cos(a),470+448*sin(a),470+462*cos(a),470+462*sin(a))
+ for x,y in [(208,122),(819,229),(99,656),(718,820)]:star(L,x,y,4,38,10,6)
+ save("Orbit")
+ doc(625,167)
+ brush(INK,32,28,552,124,-.04)
+ brush(L,44,23,532,106,-.025)
+ typeat(INK,281,59,66,'正式装入',True);typeat(INK,287,102,18,'R E C O R D     I N S T A L L E D')
+ check(INK,474,41,23,2,4);star(P,551,115,4,45,9)
+ save('Pressed')
+if __name__=='__main__':
+ rd.seed(92);jacket();linework();frame()

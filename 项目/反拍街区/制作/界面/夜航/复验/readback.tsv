@@ -1,0 +1,411 @@
+page	size	path	label	vertices	bestfit	left	right
+studio	1280x720	Power/Label	扩音	8	25	198.0	415.3
+studio	1280x720	Power/Info	全招式伤害  +0%    每级 +4%	52	17	200.3	422.3
+studio	1280x720	Power/Status	LV 0 / 4    下级 12 票	40	21	197.3	424.0
+studio	1280x720	RinAlt/Status	首次通关后开放	28	21	968.0	1194.7
+studio	1280x720	RinAlt/Info	刀 JJK 挑空 ↔ 穿云	36	20	971.0	1193.0
+studio	1280x720	RinAlt/Label	穿云  /  凌	16	25	968.7	1186.0
+studio	1280x720	Rule	巡演在首盘前锁定成长与替招，已有存档保持原装配	92	20	100.0	1180.0
+studio	1280x720	Notice	每站获得票根，首次通关另有奖励。替招学会后可自由切换。	108	22	123.3	1156.7
+studio	1280x720	Tickets	票根  0	12	29	961.3	1225.3
+studio	1920x1080	Power/Label	扩音	8	38	297.0	623.0
+studio	1920x1080	Power/Info	全招式伤害  +0%    每级 +4%	52	25	300.5	633.5
+studio	1920x1080	Power/Status	LV 0 / 4    下级 12 票	40	32	296.0	636.0
+studio	1920x1080	RinAlt/Status	首次通关后开放	28	32	1452.0	1792.0
+studio	1920x1080	RinAlt/Info	刀 JJK 挑空 ↔ 穿云	36	30	1456.5	1789.5
+studio	1920x1080	RinAlt/Label	穿云  /  凌	16	38	1453.0	1779.0
+studio	1920x1080	Rule	巡演在首盘前锁定成长与替招，已有存档保持原装配	92	31	150.0	1770.0
+studio	1920x1080	Notice	每站获得票根，首次通关另有奖励。替招学会后可自由切换。	108	34	185.0	1735.0
+studio	1920x1080	Tickets	票根  0	12	44	1442.0	1838.0
+studio	1024x768	Power/Label	扩音	8	20	158.4	332.3
+studio	1024x768	Power/Info	全招式伤害  +0%    每级 +4%	52	13	160.3	337.9
+studio	1024x768	Power/Status	LV 0 / 4    下级 12 票	40	17	157.9	339.2
+studio	1024x768	RinAlt/Status	首次通关后开放	28	17	774.4	955.7
+studio	1024x768	RinAlt/Info	刀 JJK 挑空 ↔ 穿云	36	16	776.8	954.4
+studio	1024x768	RinAlt/Label	穿云  /  凌	16	20	774.9	948.8
+studio	1024x768	Rule	巡演在首盘前锁定成长与替招，已有存档保持原装配	92	16	80.0	944.0
+studio	1024x768	Notice	每站获得票根，首次通关另有奖励。替招学会后可自由切换。	108	18	98.7	925.3
+studio	1024x768	Tickets	票根  0	12	23	769.1	980.3
+studio	1280x800	Power/Label	扩音	8	25	198.0	415.3
+studio	1280x800	Power/Info	全招式伤害  +0%    每级 +4%	52	17	200.3	422.3
+studio	1280x800	Power/Status	LV 0 / 4    下级 12 票	40	21	197.3	424.0
+studio	1280x800	RinAlt/Status	首次通关后开放	28	21	968.0	1194.7
+studio	1280x800	RinAlt/Info	刀 JJK 挑空 ↔ 穿云	36	20	971.0	1193.0
+studio	1280x800	RinAlt/Label	穿云  /  凌	16	25	968.7	1186.0
+studio	1280x800	Rule	巡演在首盘前锁定成长与替招，已有存档保持原装配	92	20	100.0	1180.0
+studio	1280x800	Notice	每站获得票根，首次通关另有奖励。替招学会后可自由切换。	108	22	123.3	1156.7
+studio	1280x800	Tickets	票根  0	12	29	961.3	1225.3
+studio	2560x1080	Power/Label	扩音	8	38	617.0	943.0
+studio	2560x1080	Power/Info	全招式伤害  +0%    每级 +4%	52	25	620.5	953.5
+studio	2560x1080	Power/Status	LV 0 / 4    下级 12 票	40	32	616.0	956.0
+studio	2560x1080	RinAlt/Status	首次通关后开放	28	32	1772.0	2112.0
+studio	2560x1080	RinAlt/Info	刀 JJK 挑空 ↔ 穿云	36	30	1776.5	2109.5
+studio	2560x1080	RinAlt/Label	穿云  /  凌	16	38	1773.0	2099.0
+studio	2560x1080	Rule	巡演在首盘前锁定成长与替招，已有存档保持原装配	92	31	470.0	2090.0
+studio	2560x1080	Notice	每站获得票根，首次通关另有奖励。替招学会后可自由切换。	108	34	505.0	2055.0
+studio	2560x1080	Tickets	票根  0	12	44	1762.0	2158.0
+rank	1280x720	Explanation	1 档  ·  夜城夺台          2–5 档  ·  过海追日	64	24	103.3	1176.7
+rank	1280x720	Rank1/Label	1  开场	12	25	95.3	270.0
+rank	1280x720	Rank2/Access	通过 1 档解锁	24	17	325.7	497.0
+rank	1280x720	Rank5/Label	5  巅峰	12	25	1010.0	1184.7
+rank	1280x720	Rank5/Access	通过 4 档解锁	24	17	1011.7	1183.0
+rank	1280x720	Stats	敌人生命 162%    伤害 170%    回复 11%    每站 8 票    首通另加 64 票	120	24	123.3	1156.7
+rank	1280x720	UnlockRule	首次通关解锁凌和第二档，打赢当前最高档可继续升档	96	20	93.3	1186.7
+rank	1920x1080	Explanation	1 档  ·  夜城夺台          2–5 档  ·  过海追日	64	36	155.0	1765.0
+rank	1920x1080	Rank1/Label	1  开场	12	38	143.0	405.0
+rank	1920x1080	Rank2/Access	通过 1 档解锁	24	26	488.5	745.5
+rank	1920x1080	Rank5/Label	5  巅峰	12	38	1515.0	1777.0
+rank	1920x1080	Rank5/Access	通过 4 档解锁	24	26	1517.5	1774.5
+rank	1920x1080	Stats	敌人生命 162%    伤害 170%    回复 11%    每站 8 票    首通另加 64 票	120	36	185.0	1735.0
+rank	1920x1080	UnlockRule	首次通关解锁凌和第二档，打赢当前最高档可继续升档	96	30	140.0	1780.0
+rank	1024x768	Explanation	1 档  ·  夜城夺台          2–5 档  ·  过海追日	64	19	82.7	941.3
+rank	1024x768	Rank1/Label	1  开场	12	20	76.3	216.0
+rank	1024x768	Rank2/Access	通过 1 档解锁	24	13	260.5	397.6
+rank	1024x768	Rank5/Label	5  巅峰	12	20	808.0	947.7
+rank	1024x768	Rank5/Access	通过 4 档解锁	24	13	809.3	946.4
+rank	1024x768	Stats	敌人生命 162%    伤害 170%    回复 11%    每站 8 票    首通另加 64 票	120	19	98.7	925.3
+rank	1024x768	UnlockRule	首次通关解锁凌和第二档，打赢当前最高档可继续升档	96	16	74.7	949.3
+rank	1280x800	Explanation	1 档  ·  夜城夺台          2–5 档  ·  过海追日	64	24	103.3	1176.7
+rank	1280x800	Rank1/Label	1  开场	12	25	95.3	270.0
+rank	1280x800	Rank2/Access	通过 1 档解锁	24	17	325.7	497.0
+rank	1280x800	Rank5/Label	5  巅峰	12	25	1010.0	1184.7
+rank	1280x800	Rank5/Access	通过 4 档解锁	24	17	1011.7	1183.0
+rank	1280x800	Stats	敌人生命 162%    伤害 170%    回复 11%    每站 8 票    首通另加 64 票	120	24	123.3	1156.7
+rank	1280x800	UnlockRule	首次通关解锁凌和第二档，打赢当前最高档可继续升档	96	20	93.3	1186.7
+rank	2560x1080	Explanation	1 档  ·  夜城夺台          2–5 档  ·  过海追日	64	36	475.0	2085.0
+rank	2560x1080	Rank1/Label	1  开场	12	38	463.0	725.0
+rank	2560x1080	Rank2/Access	通过 1 档解锁	24	26	808.5	1065.5
+rank	2560x1080	Rank5/Label	5  巅峰	12	38	1835.0	2097.0
+rank	2560x1080	Rank5/Access	通过 4 档解锁	24	26	1837.5	2094.5
+rank	2560x1080	Stats	敌人生命 162%    伤害 170%    回复 11%    每站 8 票    首通另加 64 票	120	36	505.0	2055.0
+rank	2560x1080	UnlockRule	首次通关解锁凌和第二档，打赢当前最高档可继续升档	96	30	460.0	2100.0
+cast	1280x720	Apai/Index	01	8	32	60.3	118.3
+cast	1280x720	Apai/Label	阿拍	8	30	92.3	245.0
+cast	1280x720	Mio/Copy/Sample	J 后等拍按 K，再等拍按 K 弹地或 J 回拉。	76	18	468.3	811.7
+cast	1280x720	Rin/Mark/LiveTag/Label	选中	8	18	921.3	1002.7
+cast	1280x720	Rin/Role	长刀 / 双枪切换	28	18	1036.7	1183.3
+cast	1280x720	Rin/Locked/Label	凌 RIN  /  首次通关解锁	44	22	954.0	1182.0
+cast	1280x720	Rin/Copy/Beat	刀 JJ → I → 枪 JJ → I → 刀 U	56	21	864.3	1209.0
+cast	1280x720	Hint	难度 1    /    A / D  切台    J  确认    ESC  返回	68	22	229.3	1189.3
+cast	1920x1080	Apai/Index	01	8	48	90.5	177.5
+cast	1920x1080	Apai/Label	阿拍	8	45	138.5	367.5
+cast	1920x1080	Mio/Copy/Sample	J 后等拍按 K，再等拍按 K 弹地或 J 回拉。	76	27	702.5	1217.5
+cast	1920x1080	Rin/Mark/LiveTag/Label	选中	8	28	1382.0	1504.0
+cast	1920x1080	Rin/Role	长刀 / 双枪切换	28	27	1555.0	1775.0
+cast	1920x1080	Rin/Locked/Label	凌 RIN  /  首次通关解锁	44	32	1431.0	1773.0
+cast	1920x1080	Rin/Copy/Beat	刀 JJ → I → 枪 JJ → I → 刀 U	56	32	1296.5	1813.5
+cast	1920x1080	Hint	难度 1    /    A / D  切台    J  确认    ESC  返回	68	34	344.0	1784.0
+cast	1024x768	Apai/Index	01	8	25	48.3	94.7
+cast	1024x768	Apai/Label	阿拍	8	24	73.9	196.0
+cast	1024x768	Mio/Copy/Sample	J 后等拍按 K，再等拍按 K 弹地或 J 回拉。	76	14	374.7	649.3
+cast	1024x768	Rin/Mark/LiveTag/Label	选中	8	14	737.1	802.1
+cast	1024x768	Rin/Role	长刀 / 双枪切换	28	14	829.3	946.7
+cast	1024x768	Rin/Locked/Label	凌 RIN  /  首次通关解锁	44	17	763.2	945.6
+cast	1024x768	Rin/Copy/Beat	刀 JJ → I → 枪 JJ → I → 刀 U	56	17	691.5	967.2
+cast	1024x768	Hint	难度 1    /    A / D  切台    J  确认    ESC  返回	68	18	183.5	951.5
+cast	1280x800	Apai/Index	01	8	32	60.3	118.3
+cast	1280x800	Apai/Label	阿拍	8	30	92.3	245.0
+cast	1280x800	Mio/Copy/Sample	J 后等拍按 K，再等拍按 K 弹地或 J 回拉。	76	18	468.3	811.7
+cast	1280x800	Rin/Mark/LiveTag/Label	选中	8	18	921.3	1002.7
+cast	1280x800	Rin/Role	长刀 / 双枪切换	28	18	1036.7	1183.3
+cast	1280x800	Rin/Locked/Label	凌 RIN  /  首次通关解锁	44	22	954.0	1182.0
+cast	1280x800	Rin/Copy/Beat	刀 JJ → I → 枪 JJ → I → 刀 U	56	21	864.3	1209.0
+cast	1280x800	Hint	难度 1    /    A / D  切台    J  确认    ESC  返回	68	22	229.3	1189.3
+cast	2560x1080	Apai/Index	01	8	48	410.5	497.5
+cast	2560x1080	Apai/Label	阿拍	8	45	458.5	687.5
+cast	2560x1080	Mio/Copy/Sample	J 后等拍按 K，再等拍按 K 弹地或 J 回拉。	76	27	1022.5	1537.5
+cast	2560x1080	Rin/Mark/LiveTag/Label	选中	8	28	1702.0	1824.0
+cast	2560x1080	Rin/Role	长刀 / 双枪切换	28	27	1875.0	2095.0
+cast	2560x1080	Rin/Locked/Label	凌 RIN  /  首次通关解锁	44	32	1751.0	2093.0
+cast	2560x1080	Rin/Copy/Beat	刀 JJ → I → 枪 JJ → I → 刀 U	56	32	1616.5	2133.5
+cast	2560x1080	Hint	难度 1    /    A / D  切台    J  确认    ESC  返回	68	34	664.0	2104.0
+ninth	1280x720	Ninth/Key	O	4	36	56.0	113.3
+ninth	1280x720	Ninth/Label	九局下半	16	19	107.3	355.3
+ninth	1280x720	Ninth/State	再按 O  ·  正拍窗口	32	16	107.3	355.3
+ninth	1920x1080	Ninth/Key	O	4	54	84.0	170.0
+ninth	1920x1080	Ninth/Label	九局下半	16	29	161.0	533.0
+ninth	1920x1080	Ninth/State	再按 O  ·  正拍窗口	32	25	161.0	533.0
+ninth	1024x768	Ninth/Key	O	4	28	44.8	90.7
+ninth	1024x768	Ninth/Label	九局下半	16	15	85.9	284.3
+ninth	1024x768	Ninth/State	再按 O  ·  正拍窗口	32	13	85.9	284.3
+ninth	1280x800	Ninth/Key	O	4	36	56.0	113.3
+ninth	1280x800	Ninth/Label	九局下半	16	19	107.3	355.3
+ninth	1280x800	Ninth/State	再按 O  ·  正拍窗口	32	16	107.3	355.3
+ninth	2560x1080	Ninth/Key	O	4	54	404.0	490.0
+ninth	2560x1080	Ninth/Label	九局下半	16	29	481.0	853.0
+ninth	2560x1080	Ninth/State	再按 O  ·  正拍窗口	32	25	481.0	853.0
+coast	1280x720	Nodes/Sunpier/Label	朝阳栈桥	16	20	78.0	184.7
+coast	1280x720	Nodes/Sunpier/State/Label	前方地点	16	14	74.7	185.3
+coast	1280x720	Nodes/Market/Label	盐风市集	16	20	324.0	430.7
+coast	1280x720	Nodes/Market/State/Label	前方地点	16	14	320.7	431.3
+coast	1280x720	Nodes/Ridge/Label	风机山道	16	20	324.0	430.7
+coast	1280x720	Nodes/Ridge/State/Label	前方地点	16	14	320.7	431.3
+coast	1280x720	Nodes/Sail/Label	彩帆船坞	16	20	590.0	696.7
+coast	1280x720	Nodes/Sail/State/Label	前方地点	16	14	586.7	697.3
+coast	1280x720	Nodes/Surf/Label	浪池乐园	16	20	590.0	696.7
+coast	1280x720	Nodes/Surf/State/Label	前方地点	16	14	586.7	697.3
+coast	1280x720	Nodes/Depot/Label	云轨车库	16	20	590.0	696.7
+coast	1280x720	Nodes/Depot/State/Label	前方地点	16	14	586.7	697.3
+coast	1280x720	Nodes/Bloom/Label	日镜花田	16	20	590.0	696.7
+coast	1280x720	Nodes/Bloom/State/Label	前方地点	16	14	586.7	697.3
+coast	1280x720	Nodes/Parade/Label	追日大道	16	20	848.7	955.3
+coast	1280x720	Nodes/Parade/State/Label	前方地点	16	14	845.3	956.0
+coast	1280x720	Nodes/Corona/Label	日冕剧场	16	20	1096.0	1202.7
+coast	1280x720	Nodes/Corona/State/Label	前方地点	16	14	1092.7	1203.3
+coast	1280x720	Chapter8	第 08 关	16	16	55.7	165.7
+coast	1280x720	Chapter12	第 12 关	16	16	1077.7	1187.7
+coast	1280x720	Detail/Name	朝阳栈桥	16	26	72.0	350.7
+coast	1280x720	Detail/State	前方地点   ·   第 8 关	32	18	462.7	738.7
+coast	1280x720	Detail/Tactic	先认出回旋轮，越过第一趟别急着落回原排。	80	17	77.0	747.0
+coast	1280x720	Detail/Next	出口  盐风市集 / 风机山道	44	16	75.3	748.7
+coast	1280x720	Pending/Fallback/Notice	巡演地图	16	20	998.0	1206.0
+coast	1280x720	OtherCity	TAB  ←  返回首城	32	18	937.3	1230.7
+coast	1920x1080	Nodes/Sunpier/Label	朝阳栈桥	16	31	117.0	277.0
+coast	1920x1080	Nodes/Sunpier/State/Label	前方地点	16	22	112.0	278.0
+coast	1920x1080	Nodes/Market/Label	盐风市集	16	31	486.0	646.0
+coast	1920x1080	Nodes/Market/State/Label	前方地点	16	22	481.0	647.0
+coast	1920x1080	Nodes/Ridge/Label	风机山道	16	31	486.0	646.0
+coast	1920x1080	Nodes/Ridge/State/Label	前方地点	16	22	481.0	647.0
+coast	1920x1080	Nodes/Sail/Label	彩帆船坞	16	31	885.0	1045.0
+coast	1920x1080	Nodes/Sail/State/Label	前方地点	16	22	880.0	1046.0
+coast	1920x1080	Nodes/Surf/Label	浪池乐园	16	31	885.0	1045.0
+coast	1920x1080	Nodes/Surf/State/Label	前方地点	16	22	880.0	1046.0
+coast	1920x1080	Nodes/Depot/Label	云轨车库	16	31	885.0	1045.0
+coast	1920x1080	Nodes/Depot/State/Label	前方地点	16	22	880.0	1046.0
+coast	1920x1080	Nodes/Bloom/Label	日镜花田	16	31	885.0	1045.0
+coast	1920x1080	Nodes/Bloom/State/Label	前方地点	16	22	880.0	1046.0
+coast	1920x1080	Nodes/Parade/Label	追日大道	16	31	1273.0	1433.0
+coast	1920x1080	Nodes/Parade/State/Label	前方地点	16	22	1268.0	1434.0
+coast	1920x1080	Nodes/Corona/Label	日冕剧场	16	31	1644.0	1804.0
+coast	1920x1080	Nodes/Corona/State/Label	前方地点	16	22	1639.0	1805.0
+coast	1920x1080	Chapter8	第 08 关	16	25	83.5	248.5
+coast	1920x1080	Chapter12	第 12 关	16	25	1616.5	1781.5
+coast	1920x1080	Detail/Name	朝阳栈桥	16	39	108.0	526.0
+coast	1920x1080	Detail/State	前方地点   ·   第 8 关	32	28	694.0	1108.0
+coast	1920x1080	Detail/Tactic	先认出回旋轮，越过第一趟别急着落回原排。	80	26	115.5	1120.5
+coast	1920x1080	Detail/Next	出口  盐风市集 / 风机山道	44	25	113.0	1123.0
+coast	1920x1080	Pending/Fallback/Notice	巡演地图	16	31	1497.0	1809.0
+coast	1920x1080	OtherCity	TAB  ←  返回首城	32	27	1406.0	1846.0
+coast	1024x768	Nodes/Sunpier/Label	朝阳栈桥	16	16	62.4	147.7
+coast	1024x768	Nodes/Sunpier/State/Label	前方地点	16	11	59.7	148.3
+coast	1024x768	Nodes/Market/Label	盐风市集	16	16	259.2	344.5
+coast	1024x768	Nodes/Market/State/Label	前方地点	16	11	256.5	345.1
+coast	1024x768	Nodes/Ridge/Label	风机山道	16	16	259.2	344.5
+coast	1024x768	Nodes/Ridge/State/Label	前方地点	16	11	256.5	345.1
+coast	1024x768	Nodes/Sail/Label	彩帆船坞	16	16	472.0	557.3
+coast	1024x768	Nodes/Sail/State/Label	前方地点	16	11	469.3	557.9
+coast	1024x768	Nodes/Surf/Label	浪池乐园	16	16	472.0	557.3
+coast	1024x768	Nodes/Surf/State/Label	前方地点	16	11	469.3	557.9
+coast	1024x768	Nodes/Depot/Label	云轨车库	16	16	472.0	557.3
+coast	1024x768	Nodes/Depot/State/Label	前方地点	16	11	469.3	557.9
+coast	1024x768	Nodes/Bloom/Label	日镜花田	16	16	472.0	557.3
+coast	1024x768	Nodes/Bloom/State/Label	前方地点	16	11	469.3	557.9
+coast	1024x768	Nodes/Parade/Label	追日大道	16	16	678.9	764.3
+coast	1024x768	Nodes/Parade/State/Label	前方地点	16	11	676.3	764.8
+coast	1024x768	Nodes/Corona/Label	日冕剧场	16	16	876.8	962.1
+coast	1024x768	Nodes/Corona/State/Label	前方地点	16	11	874.1	962.7
+coast	1024x768	Chapter8	第 08 关	16	13	44.5	132.5
+coast	1024x768	Chapter12	第 12 关	16	13	862.1	950.1
+coast	1024x768	Detail/Name	朝阳栈桥	16	20	57.6	280.5
+coast	1024x768	Detail/State	前方地点   ·   第 8 关	32	14	370.1	590.9
+coast	1024x768	Detail/Tactic	先认出回旋轮，越过第一趟别急着落回原排。	80	13	61.6	597.6
+coast	1024x768	Detail/Next	出口  盐风市集 / 风机山道	44	13	60.3	598.9
+coast	1024x768	Pending/Fallback/Notice	巡演地图	16	16	798.4	964.8
+coast	1024x768	OtherCity	TAB  ←  返回首城	32	14	749.9	984.5
+coast	1280x800	Nodes/Sunpier/Label	朝阳栈桥	16	20	78.0	184.7
+coast	1280x800	Nodes/Sunpier/State/Label	前方地点	16	14	74.7	185.3
+coast	1280x800	Nodes/Market/Label	盐风市集	16	20	324.0	430.7
+coast	1280x800	Nodes/Market/State/Label	前方地点	16	14	320.7	431.3
+coast	1280x800	Nodes/Ridge/Label	风机山道	16	20	324.0	430.7
+coast	1280x800	Nodes/Ridge/State/Label	前方地点	16	14	320.7	431.3
+coast	1280x800	Nodes/Sail/Label	彩帆船坞	16	20	590.0	696.7
+coast	1280x800	Nodes/Sail/State/Label	前方地点	16	14	586.7	697.3
+coast	1280x800	Nodes/Surf/Label	浪池乐园	16	20	590.0	696.7
+coast	1280x800	Nodes/Surf/State/Label	前方地点	16	14	586.7	697.3
+coast	1280x800	Nodes/Depot/Label	云轨车库	16	20	590.0	696.7
+coast	1280x800	Nodes/Depot/State/Label	前方地点	16	14	586.7	697.3
+coast	1280x800	Nodes/Bloom/Label	日镜花田	16	20	590.0	696.7
+coast	1280x800	Nodes/Bloom/State/Label	前方地点	16	14	586.7	697.3
+coast	1280x800	Nodes/Parade/Label	追日大道	16	20	848.7	955.3
+coast	1280x800	Nodes/Parade/State/Label	前方地点	16	14	845.3	956.0
+coast	1280x800	Nodes/Corona/Label	日冕剧场	16	20	1096.0	1202.7
+coast	1280x800	Nodes/Corona/State/Label	前方地点	16	14	1092.7	1203.3
+coast	1280x800	Chapter8	第 08 关	16	16	55.7	165.7
+coast	1280x800	Chapter12	第 12 关	16	16	1077.7	1187.7
+coast	1280x800	Detail/Name	朝阳栈桥	16	26	72.0	350.7
+coast	1280x800	Detail/State	前方地点   ·   第 8 关	32	18	462.7	738.7
+coast	1280x800	Detail/Tactic	先认出回旋轮，越过第一趟别急着落回原排。	80	17	77.0	747.0
+coast	1280x800	Detail/Next	出口  盐风市集 / 风机山道	44	16	75.3	748.7
+coast	1280x800	Pending/Fallback/Notice	巡演地图	16	20	998.0	1206.0
+coast	1280x800	OtherCity	TAB  ←  返回首城	32	18	937.3	1230.7
+coast	2560x1080	Nodes/Sunpier/Label	朝阳栈桥	16	31	437.0	597.0
+coast	2560x1080	Nodes/Sunpier/State/Label	前方地点	16	22	432.0	598.0
+coast	2560x1080	Nodes/Market/Label	盐风市集	16	31	806.0	966.0
+coast	2560x1080	Nodes/Market/State/Label	前方地点	16	22	801.0	967.0
+coast	2560x1080	Nodes/Ridge/Label	风机山道	16	31	806.0	966.0
+coast	2560x1080	Nodes/Ridge/State/Label	前方地点	16	22	801.0	967.0
+coast	2560x1080	Nodes/Sail/Label	彩帆船坞	16	31	1205.0	1365.0
+coast	2560x1080	Nodes/Sail/State/Label	前方地点	16	22	1200.0	1366.0
+coast	2560x1080	Nodes/Surf/Label	浪池乐园	16	31	1205.0	1365.0
+coast	2560x1080	Nodes/Surf/State/Label	前方地点	16	22	1200.0	1366.0
+coast	2560x1080	Nodes/Depot/Label	云轨车库	16	31	1205.0	1365.0
+coast	2560x1080	Nodes/Depot/State/Label	前方地点	16	22	1200.0	1366.0
+coast	2560x1080	Nodes/Bloom/Label	日镜花田	16	31	1205.0	1365.0
+coast	2560x1080	Nodes/Bloom/State/Label	前方地点	16	22	1200.0	1366.0
+coast	2560x1080	Nodes/Parade/Label	追日大道	16	31	1593.0	1753.0
+coast	2560x1080	Nodes/Parade/State/Label	前方地点	16	22	1588.0	1754.0
+coast	2560x1080	Nodes/Corona/Label	日冕剧场	16	31	1964.0	2124.0
+coast	2560x1080	Nodes/Corona/State/Label	前方地点	16	22	1959.0	2125.0
+coast	2560x1080	Chapter8	第 08 关	16	25	403.5	568.5
+coast	2560x1080	Chapter12	第 12 关	16	25	1936.5	2101.5
+coast	2560x1080	Detail/Name	朝阳栈桥	16	39	428.0	846.0
+coast	2560x1080	Detail/State	前方地点   ·   第 8 关	32	28	1014.0	1428.0
+coast	2560x1080	Detail/Tactic	先认出回旋轮，越过第一趟别急着落回原排。	80	26	435.5	1440.5
+coast	2560x1080	Detail/Next	出口  盐风市集 / 风机山道	44	25	433.0	1443.0
+coast	2560x1080	Pending/Fallback/Notice	巡演地图	16	31	1817.0	2129.0
+coast	2560x1080	OtherCity	TAB  ←  返回首城	32	27	1726.0	2166.0
+night-fork	1280x720	LaneA/RouteVisual/Name	涂鸦后巷	16	50	133.2	385.7
+night-fork	1280x720	LaneB/RouteVisual/Name	深夜站台	16	50	894.3	1146.8
+night-fork	1280x720	LaneA/RouteVisual/Channel	CITY 01    /    NIGHT FM	56	22	138.2	388.3
+night-fork	1280x720	LaneB/RouteVisual/Channel	CITY 01    /    NIGHT FM	56	22	891.7	1141.8
+night-fork	1920x1080	LaneA/RouteVisual/Name	涂鸦后巷	16	76	199.7	578.5
+night-fork	1920x1080	LaneB/RouteVisual/Name	深夜站台	16	76	1341.5	1720.3
+night-fork	1920x1080	LaneA/RouteVisual/Channel	CITY 01    /    NIGHT FM	56	34	207.2	582.4
+night-fork	1920x1080	LaneB/RouteVisual/Channel	CITY 01    /    NIGHT FM	56	34	1337.6	1712.8
+night-fork	1024x768	LaneA/RouteVisual/Name	涂鸦后巷	16	40	106.5	308.5
+night-fork	1024x768	LaneB/RouteVisual/Name	深夜站台	16	40	715.5	917.5
+night-fork	1024x768	LaneA/RouteVisual/Channel	CITY 01    /    NIGHT FM	56	18	110.5	310.6
+night-fork	1024x768	LaneB/RouteVisual/Channel	CITY 01    /    NIGHT FM	56	18	713.4	913.5
+night-fork	1280x800	LaneA/RouteVisual/Name	涂鸦后巷	16	50	133.2	385.7
+night-fork	1280x800	LaneB/RouteVisual/Name	深夜站台	16	50	894.3	1146.8
+night-fork	1280x800	LaneA/RouteVisual/Channel	CITY 01    /    NIGHT FM	56	22	138.2	388.3
+night-fork	1280x800	LaneB/RouteVisual/Channel	CITY 01    /    NIGHT FM	56	22	891.7	1141.8
+night-fork	2560x1080	LaneA/RouteVisual/Name	涂鸦后巷	16	76	519.7	898.5
+night-fork	2560x1080	LaneB/RouteVisual/Name	深夜站台	16	76	1661.5	2040.3
+night-fork	2560x1080	LaneA/RouteVisual/Channel	CITY 01    /    NIGHT FM	56	34	527.2	902.4
+night-fork	2560x1080	LaneB/RouteVisual/Channel	CITY 01    /    NIGHT FM	56	34	1657.6	2032.8
+night-route	1280x720	Pending/Name	曳光	8	18	892.0	1070.7
+night-route	1280x720	Pending/State	暂选 · 未装入	24	16	887.0	1075.7
+night-route	1280x720	Detail/Name	涂鸦后巷	16	22	172.0	434.7
+night-route	1280x720	Detail/Tactic	板仔 ×2  ·  高音头 ×1/滑过一侧的冲撞，从背后拆散夹击。/近战夹击	120	14	170.7	624.0
+night-route	1920x1080	Pending/Name	曳光	8	28	1338.0	1606.0
+night-route	1920x1080	Pending/State	暂选 · 未装入	24	25	1330.5	1613.5
+night-route	1920x1080	Detail/Name	涂鸦后巷	16	33	258.0	652.0
+night-route	1920x1080	Detail/Tactic	板仔 ×2  ·  高音头 ×1/滑过一侧的冲撞，从背后拆散夹击。/近战夹击	120	21	256.0	936.0
+night-route	1024x768	Pending/Name	曳光	8	15	713.6	856.5
+night-route	1024x768	Pending/State	暂选 · 未装入	24	13	709.6	860.5
+night-route	1024x768	Detail/Name	涂鸦后巷	16	17	137.6	347.7
+night-route	1024x768	Detail/Tactic	板仔 ×2  ·  高音头 ×1/滑过一侧的冲撞，从背后拆散夹击。/近战夹击	120	11	136.5	499.2
+night-route	1280x800	Pending/Name	曳光	8	18	892.0	1070.7
+night-route	1280x800	Pending/State	暂选 · 未装入	24	16	887.0	1075.7
+night-route	1280x800	Detail/Name	涂鸦后巷	16	22	172.0	434.7
+night-route	1280x800	Detail/Tactic	板仔 ×2  ·  高音头 ×1/滑过一侧的冲撞，从背后拆散夹击。/近战夹击	120	14	170.7	624.0
+night-route	2560x1080	Pending/Name	曳光	8	28	1658.0	1926.0
+night-route	2560x1080	Pending/State	暂选 · 未装入	24	25	1650.5	1933.5
+night-route	2560x1080	Detail/Name	涂鸦后巷	16	33	578.0	972.0
+night-route	2560x1080	Detail/Tactic	板仔 ×2  ·  高音头 ×1/滑过一侧的冲撞，从背后拆散夹击。/近战夹击	120	21	576.0	1256.0
+notice	1280x720	Player/RinWeapon/Blade/Label	长刀	8	17	43.0	103.7
+notice	1280x720	Player/HalfCost/Label	I  半格换武	20	14	214.0	352.7
+notice	1280x720	RivalNotice/Name	飞轮手 SKIP	28	21	134.3	340.3
+notice	1280x720	RivalNotice/Kind	敌人	8	20	52.3	127.7
+notice	1920x1080	Player/RinWeapon/Blade/Label	长刀	8	26	64.5	155.5
+notice	1920x1080	Player/HalfCost/Label	I  半格换武	20	22	321.0	529.0
+notice	1920x1080	RivalNotice/Name	飞轮手 SKIP	28	32	201.5	510.5
+notice	1920x1080	RivalNotice/Kind	敌人	8	30	78.5	191.5
+notice	1024x768	Player/RinWeapon/Blade/Label	长刀	8	13	34.4	82.9
+notice	1024x768	Player/HalfCost/Label	I  半格换武	20	11	171.2	282.1
+notice	1024x768	RivalNotice/Name	飞轮手 SKIP	28	17	107.5	272.3
+notice	1024x768	RivalNotice/Kind	敌人	8	16	41.9	102.1
+notice	1280x800	Player/RinWeapon/Blade/Label	长刀	8	17	43.0	103.7
+notice	1280x800	Player/HalfCost/Label	I  半格换武	20	14	214.0	352.7
+notice	1280x800	RivalNotice/Name	飞轮手 SKIP	28	21	134.3	340.3
+notice	1280x800	RivalNotice/Kind	敌人	8	20	52.3	127.7
+notice	2560x1080	Player/RinWeapon/Blade/Label	长刀	8	26	384.5	475.5
+notice	2560x1080	Player/HalfCost/Label	I  半格换武	20	22	641.0	849.0
+notice	2560x1080	RivalNotice/Name	飞轮手 SKIP	28	32	521.5	830.5
+notice	2560x1080	RivalNotice/Kind	敌人	8	30	398.5	511.5
+day-fork	1280x720	LaneA/RouteVisual/Name	盐风市集	16	50	133.2	385.7
+day-fork	1280x720	LaneB/RouteVisual/Name	风机山道	16	50	894.3	1146.8
+day-fork	1280x720	LaneA/RouteVisual/Channel	CITY 02    /    COAST FM	56	22	138.2	388.3
+day-fork	1280x720	LaneB/RouteVisual/Channel	CITY 02    /    COAST FM	56	22	891.7	1141.8
+day-fork	1920x1080	LaneA/RouteVisual/Name	盐风市集	16	76	199.7	578.5
+day-fork	1920x1080	LaneB/RouteVisual/Name	风机山道	16	76	1341.5	1720.3
+day-fork	1920x1080	LaneA/RouteVisual/Channel	CITY 02    /    COAST FM	56	34	207.2	582.4
+day-fork	1920x1080	LaneB/RouteVisual/Channel	CITY 02    /    COAST FM	56	34	1337.6	1712.8
+day-fork	1024x768	LaneA/RouteVisual/Name	盐风市集	16	40	106.5	308.5
+day-fork	1024x768	LaneB/RouteVisual/Name	风机山道	16	40	715.5	917.5
+day-fork	1024x768	LaneA/RouteVisual/Channel	CITY 02    /    COAST FM	56	18	110.5	310.6
+day-fork	1024x768	LaneB/RouteVisual/Channel	CITY 02    /    COAST FM	56	18	713.4	913.5
+day-fork	1280x800	LaneA/RouteVisual/Name	盐风市集	16	50	133.2	385.7
+day-fork	1280x800	LaneB/RouteVisual/Name	风机山道	16	50	894.3	1146.8
+day-fork	1280x800	LaneA/RouteVisual/Channel	CITY 02    /    COAST FM	56	22	138.2	388.3
+day-fork	1280x800	LaneB/RouteVisual/Channel	CITY 02    /    COAST FM	56	22	891.7	1141.8
+day-fork	2560x1080	LaneA/RouteVisual/Name	盐风市集	16	76	519.7	898.5
+day-fork	2560x1080	LaneB/RouteVisual/Name	风机山道	16	76	1661.5	2040.3
+day-fork	2560x1080	LaneA/RouteVisual/Channel	CITY 02    /    COAST FM	56	34	527.2	902.4
+day-fork	2560x1080	LaneB/RouteVisual/Channel	CITY 02    /    COAST FM	56	34	1657.6	2032.8
+day-route	1280x720	Pending/Name	余响	8	18	1016.7	1195.3
+day-route	1280x720	Pending/State	暂选 · 未装入	24	16	1011.7	1200.3
+day-route	1280x720	Detail/Name	盐风市集	16	26	72.0	350.7
+day-route	1280x720	Detail/Tactic	板仔 ×1  ·  拖钩手 ×1  ·  飞轮手 SKIP ×1  ·  沿巷换排，绕开钩索再打飞轮手。	144	17	77.0	747.0
+day-route	1920x1080	Pending/Name	余响	8	28	1525.0	1793.0
+day-route	1920x1080	Pending/State	暂选 · 未装入	24	25	1517.5	1800.5
+day-route	1920x1080	Detail/Name	盐风市集	16	39	108.0	526.0
+day-route	1920x1080	Detail/Tactic	板仔 ×1  ·  拖钩手 ×1  ·  飞轮手 SKIP ×1  ·  沿巷换排，绕开钩索再打飞轮手。	144	26	115.5	1120.5
+day-route	1024x768	Pending/Name	余响	8	15	813.3	956.3
+day-route	1024x768	Pending/State	暂选 · 未装入	24	13	809.3	960.3
+day-route	1024x768	Detail/Name	盐风市集	16	20	57.6	280.5
+day-route	1024x768	Detail/Tactic	板仔 ×1  ·  拖钩手 ×1  ·  飞轮手 SKIP ×1  ·  沿巷换排，绕开钩索再打飞轮手。	144	13	61.6	597.6
+day-route	1280x800	Pending/Name	余响	8	18	1016.7	1195.3
+day-route	1280x800	Pending/State	暂选 · 未装入	24	16	1011.7	1200.3
+day-route	1280x800	Detail/Name	盐风市集	16	26	72.0	350.7
+day-route	1280x800	Detail/Tactic	板仔 ×1  ·  拖钩手 ×1  ·  飞轮手 SKIP ×1  ·  沿巷换排，绕开钩索再打飞轮手。	144	17	77.0	747.0
+day-route	2560x1080	Pending/Name	余响	8	28	1845.0	2113.0
+day-route	2560x1080	Pending/State	暂选 · 未装入	24	25	1837.5	2120.5
+day-route	2560x1080	Detail/Name	盐风市集	16	39	428.0	846.0
+day-route	2560x1080	Detail/Tactic	板仔 ×1  ·  拖钩手 ×1  ·  飞轮手 SKIP ×1  ·  沿巷换排，绕开钩索再打飞轮手。	144	26	435.5	1440.5
+result	1280x720	Stop10/Label	10   朝阳栈桥	24	18	614.3	776.3
+result	1280x720	Stop14/Label	14   日冕剧场	24	18	802.3	964.3
+result	1280x720	Progress	地点  14 / 14    ·    唱片  13 / 13	60	19	584.0	1177.3
+result	1280x720	ReleaseSummary	难度 2   ·   获得 110 票根   ·   解锁难度 3	68	18	556.3	1205.0
+result	1280x720	Records	快匣 / 余响 / 切分 / 返场秀	48	18	657.3	1104.0
+result	1280x720	Page	2 / 2	12	19	1056.0	1156.0
+result	1920x1080	Stop10/Label	10   朝阳栈桥	24	28	921.5	1164.5
+result	1920x1080	Stop14/Label	14   日冕剧场	24	28	1203.5	1446.5
+result	1920x1080	Progress	地点  14 / 14    ·    唱片  13 / 13	60	29	876.0	1766.0
+result	1920x1080	ReleaseSummary	难度 2   ·   获得 110 票根   ·   解锁难度 3	68	28	834.5	1807.5
+result	1920x1080	Records	快匣 / 余响 / 切分 / 返场秀	48	28	986.0	1656.0
+result	1920x1080	Page	2 / 2	12	29	1584.0	1734.0
+result	1024x768	Stop10/Label	10   朝阳栈桥	24	14	491.5	621.1
+result	1024x768	Stop14/Label	14   日冕剧场	24	14	641.9	771.5
+result	1024x768	Progress	地点  14 / 14    ·    唱片  13 / 13	60	15	467.2	941.9
+result	1024x768	ReleaseSummary	难度 2   ·   获得 110 票根   ·   解锁难度 3	68	14	445.1	964.0
+result	1024x768	Records	快匣 / 余响 / 切分 / 返场秀	48	14	525.9	883.2
+result	1024x768	Page	2 / 2	12	15	844.8	924.8
+result	1280x800	Stop10/Label	10   朝阳栈桥	24	18	614.3	776.3
+result	1280x800	Stop14/Label	14   日冕剧场	24	18	802.3	964.3
+result	1280x800	Progress	地点  14 / 14    ·    唱片  13 / 13	60	19	584.0	1177.3
+result	1280x800	ReleaseSummary	难度 2   ·   获得 110 票根   ·   解锁难度 3	68	18	556.3	1205.0
+result	1280x800	Records	快匣 / 余响 / 切分 / 返场秀	48	18	657.3	1104.0
+result	1280x800	Page	2 / 2	12	19	1056.0	1156.0
+result	2560x1080	Stop10/Label	10   朝阳栈桥	24	28	1241.5	1484.5
+result	2560x1080	Stop14/Label	14   日冕剧场	24	28	1523.5	1766.5
+result	2560x1080	Progress	地点  14 / 14    ·    唱片  13 / 13	60	29	1196.0	2086.0
+result	2560x1080	ReleaseSummary	难度 2   ·   获得 110 票根   ·   解锁难度 3	68	28	1154.5	2127.5
+result	2560x1080	Records	快匣 / 余响 / 切分 / 返场秀	48	28	1306.0	1976.0
+result	2560x1080	Page	2 / 2	12	29	1904.0	2054.0
+crate	1280x720	Page	2 / 2	12	19	787.3	886.0
+crate	1280x720	Previous/Label	上页	8	16	972.8	1068.5
+crate	1280x720	Hint	方向键浏览    TAB 翻页    ESC 返回	60	20	336.7	810.0
+crate	1920x1080	Page	2 / 2	12	29	1181.0	1329.0
+crate	1920x1080	Previous/Label	上页	8	25	1459.2	1602.8
+crate	1920x1080	Hint	方向键浏览    TAB 翻页    ESC 返回	60	30	505.0	1215.0
+crate	1024x768	Page	2 / 2	12	15	629.9	708.8
+crate	1024x768	Previous/Label	上页	8	13	778.3	854.8
+crate	1024x768	Hint	方向键浏览    TAB 翻页    ESC 返回	60	16	269.3	648.0
+crate	1280x800	Page	2 / 2	12	19	787.3	886.0
+crate	1280x800	Previous/Label	上页	8	16	972.8	1068.5
+crate	1280x800	Hint	方向键浏览    TAB 翻页    ESC 返回	60	20	336.7	810.0
+crate	2560x1080	Page	2 / 2	12	29	1501.0	1649.0
+crate	2560x1080	Previous/Label	上页	8	25	1779.2	1922.8
+crate	2560x1080	Hint	方向键浏览    TAB 翻页    ESC 返回	60	30	825.0	1535.0

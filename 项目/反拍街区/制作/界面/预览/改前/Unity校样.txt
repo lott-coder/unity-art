@@ -1,0 +1,55 @@
+Clear 0.76s 4 curves
+Drop 0.24s 8 curves
+Duet 0.48s 3 curves
+Focus 0.12s 4 curves
+Hit 0.1s 3 curves
+Page 0.2s 2 curves
+Promote 0.28s 6 curves
+TitleIdle 6s 5 curves
+Wipe 0.4s 3 curves
+FIT 1920x1080-Draft Description 19 lines=1 你和分身先后打中同一人，额外震开附近敌人一次。
+FIT 1920x1080-Draft Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1920x1080-Draft Description 23 lines=1 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1920x1080-Drop Description 19 lines=1 你和分身先后打中同一人，额外震开附近敌人一次。
+FIT 1920x1080-Drop Description 18 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1920x1080-Drop Description 23 lines=1 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1920x1080-Route Danger 31 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT 1920x1080-Victory Crate 19 lines=1 本局混音    /    阿拍
+FIT 1920x1080-Defeat Crate 19 lines=1 本局混音    /    阿拍
+FIT 1280x720-Draft Description 12 lines=1 你和分身先后打中同一人，额外震开附近敌人一次。
+FIT 1280x720-Draft Description 12 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1280x720-Draft Description 15 lines=1 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1280x720-Drop Description 12 lines=1 你和分身先后打中同一人，额外震开附近敌人一次。
+FIT 1280x720-Drop Description 12 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1280x720-Drop Description 15 lines=1 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1280x720-Route Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT 1280x720-Victory Crate 12 lines=1 本局混音    /    阿拍
+FIT 1280x720-Defeat Crate 12 lines=1 本局混音    /    阿拍
+FIT 1280x800-Draft Description 12 lines=1 你和分身先后打中同一人，额外震开附近敌人一次。
+FIT 1280x800-Draft Description 12 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1280x800-Draft Description 15 lines=1 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1280x800-Drop Description 12 lines=1 你和分身先后打中同一人，额外震开附近敌人一次。
+FIT 1280x800-Drop Description 12 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1280x800-Drop Description 15 lines=1 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1280x800-Route Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT 1280x800-Victory Crate 12 lines=1 本局混音    /    阿拍
+FIT 1280x800-Defeat Crate 12 lines=1 本局混音    /    阿拍
+FIT 1680x720-Draft Description 12 lines=1 你和分身先后打中同一人，额外震开附近敌人一次。
+FIT 1680x720-Draft Description 12 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1680x720-Draft Description 15 lines=1 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1680x720-Drop Description 12 lines=1 你和分身先后打中同一人，额外震开附近敌人一次。
+FIT 1680x720-Drop Description 12 lines=2 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1680x720-Drop Description 15 lines=1 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1680x720-Route Danger 20 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT 1680x720-Victory Crate 12 lines=1 本局混音    /    阿拍
+FIT 1680x720-Defeat Crate 12 lines=1 本局混音    /    阿拍
+FIT 1024x768-Draft Description 10 lines=1 你和分身先后打中同一人，额外震开附近敌人一次。
+FIT 1024x768-Draft Description 9 lines=1 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1024x768-Draft Description 12 lines=1 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1024x768-Drop Description 10 lines=1 你和分身先后打中同一人，额外震开附近敌人一次。
+FIT 1024x768-Drop Description 9 lines=1 挑空后立刻跳起追击，第一脚会让对手在空中多停一拍。
+FIT 1024x768-Drop Description 12 lines=1 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 1024x768-Route Danger 16 lines=2 板仔从两头夹击。用 W / S 错开冲撞，再回身反打。
+FIT 1024x768-Victory Crate 10 lines=1 本局混音    /    阿拍
+FIT 1024x768-Defeat Crate 10 lines=1 本局混音    /    阿拍
+rays 115 / texts 820

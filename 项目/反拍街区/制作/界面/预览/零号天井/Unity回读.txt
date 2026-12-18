@@ -1,0 +1,33 @@
+FIT  Name 33 lines=1 天穹总台
+FIT  Next 23 lines=2 来路  汇流广场
+出口  巡演终点
+FIT  Name 33 lines=1 天穹总台
+FIT  Next 23 lines=2 来路  汇流广场
+出口  巡演终点
+FIT 全图-第七关终点 Name 22 lines=1 天穹总台
+FIT 全图-第七关终点 Next 15 lines=2 来路  汇流广场
+出口  巡演终点
+FIT  Name 22 lines=1 天穹总台
+FIT  Next 15 lines=2 来路  汇流广场
+出口  巡演终点
+FIT  Name 17 lines=1 天穹总台
+FIT  Next 12 lines=2 来路  汇流广场
+出口  巡演终点
+FIT  Name 17 lines=1 天穹总台
+FIT  Next 12 lines=2 来路  汇流广场
+出口  巡演终点
+FIT  Name 22 lines=1 天穹总台
+FIT  Next 15 lines=2 来路  汇流广场
+出口  巡演终点
+FIT  Name 22 lines=1 天穹总台
+FIT  Next 15 lines=2 来路  汇流广场
+出口  巡演终点
+FIT  Name 22 lines=1 天穹总台
+FIT  Next 15 lines=2 来路  汇流广场
+出口  巡演终点
+FIT  Name 22 lines=1 天穹总台
+FIT  Next 15 lines=2 来路  汇流广场
+出口  巡演终点
+Five aspect ratios; 35 rendered states; 395 transformation frame samples; 23 animation bindings; 160 button-center rays; 990 text fields.
+Manual fixture data and SampleAnimation in isolated Unity. Footprint compared to the original boss HUD backing in each format. No gameplay, final arena shot, combat VFX or sound.
+Failures 0

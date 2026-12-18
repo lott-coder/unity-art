@@ -1,0 +1,1 @@
+Unity 2021.3.53f1 sampled 470 crossing frames and 175 fork frames across five aspect ratios. Checked relay hierarchy, sprite continuity and alpha; failures 0. Real runtime and reversals not exercised.

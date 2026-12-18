@@ -1,0 +1,9 @@
+2021.3.53f1 | Intel(R) UHD Graphics 730 | Direct3D11 | Gamma
+ZeroCourt | X64 | 30 action frames at 60 Hz, sample 0..end incl. | 7 layers | 27 renderers | 5 ambient x2 + pause | 124 offset probes | textures 63779232
+Handoff prior vs ZeroRift F0, 24650 changed pixels (local loops at different phases)
+ZeroRift | X64 | 78 action frames at 60 Hz, sample 0..end incl. | 7 layers | 48 renderers | 6 ambient x2 + pause | 316 offset probes | textures 82417536
+Aligned ambient phases at handoff to ZeroRift | 0 RGB components, max 0/255
+Handoff prior vs ZeroCourtLive F0, 21039 changed pixels (local loops at different phases)
+ZeroCourtLive | X64 | 92 action frames at 60 Hz, sample 0..end incl. | 7 layers | 43 renderers | 13 ambient x2 + pause | 372 offset probes | textures 111660352
+Aligned ambient phases at handoff to ZeroCourtLive | 0 RGB components, max 0/255
+Ground identical F0..30, F0..78 (480x270 rows 139..228 incl.)

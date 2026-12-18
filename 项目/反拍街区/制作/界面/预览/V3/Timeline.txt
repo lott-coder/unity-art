@@ -1,0 +1,61 @@
+0 / 0.00  Opening
+62 / 2.07  Title 1
+86 / 2.87  Title 2
+111 / 3.70  Title 1
+131 / 4.37  Manual enter 0 to 1
+174 / 5.80  Manual reverse 0 to 1
+206 / 6.87  Title 2
+209 / 6.97  Title 1
+212 / 7.07  Title 0
+215 / 7.17  Title 1
+218 / 7.27  Title 0
+240 / 8.00  Launch enter 0 to 1
+307 / 10.23  Draft 1
+320 / 10.67  Draft 2
+336 / 11.20  Draft 0
+342 / 11.40  Draft 1
+356 / 11.87  Fork1 enter 0 to 1
+394 / 13.13  Route 1
+410 / 13.67  Route 0
+415 / 13.83  Route 1
+423 / 14.10  Fork1B reverse 0 to 1
+453 / 15.10  Draft 2
+465 / 15.50  Fork2 enter 0 to 0.65
+478 / 15.93  Fork2 reverse 0.35 to 1
+499 / 16.63  Draft 1
+510 / 17.00  Fork1 enter 0 to 1
+540 / 18.00  Route 1
+557 / 18.57  Install
+593 / 19.77  Pause
+593 / 19.77  Pause 0
+622 / 20.73  Pause 1
+638 / 21.27  Pause 2
+657 / 21.90  Pause 3
+676 / 22.53  Pause 4
+698 / 23.27  Pause 3
+701 / 23.37  Pause 2
+704 / 23.47  Pause 1
+720 / 24.00  Guide enter 0 to 1
+756 / 25.20  Moves 1
+768 / 25.60  Moves 2
+780 / 26.00  Moves 3
+792 / 26.40  Moves 4
+804 / 26.80  Moves 0
+816 / 27.20  Guide reverse 0 to 1
+847 / 28.23  Pause 2
+866 / 28.87  Crate enter 0 to 1
+893 / 29.77  Collection 1
+905 / 30.17  Collection 2
+917 / 30.57  Collection 3
+929 / 30.97  Collection 4
+941 / 31.37  Collection 0
+953 / 31.77  Crate reverse 0 to 1
+983 / 32.77  Pause 1
+992 / 33.07  Guide enter 0 to 0.39
+1000 / 33.33  Guide reverse 0.61 to 1
+1020 / 34.00  Result
+1075 / 35.83  Result 1
+1094 / 36.47  Result 0
+1110 / 37.00  Result 1
+1125 / 37.50  Return enter 0 to 1
+1168 / 38.93  END

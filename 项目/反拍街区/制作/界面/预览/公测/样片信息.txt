@@ -1,0 +1,3 @@
+1280×720 / 30 fps / 736 frames / 24.53s / 静音
+SHA256 b3ffb326c9dfda591c245c3851fb8dbd66e2c9eddd148a99df76717d9ff6ae72
+仅 Unity 独立原生校样。包含主角岗透明 Select 帧，菜单输入、存档、配表示例状态由校样摆设。

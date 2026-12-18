@@ -1,0 +1,9 @@
+0 | 36 ticks | all aspects, paused, Home-End-Home, Space, replay, ambient after end OK
+1 | 42 ticks | all aspects, paused, Home-End-Home, Space, replay, ambient after end OK
+2 | 48 ticks | all aspects, paused, Home-End-Home, Space, replay, ambient after end OK
+3 | 36 ticks | all aspects, paused, Home-End-Home, Space, replay, ambient after end OK
+4 | 42 ticks | all aspects, paused, Home-End-Home, Space, replay, ambient after end OK
+5 | 48 ticks | all aspects, paused, Home-End-Home, Space, replay, ambient after end OK
+0 13 of 13 stills switched and decoded
+3 13 of 13 stills switched and decoded
+390 px no overflow. No page errors.

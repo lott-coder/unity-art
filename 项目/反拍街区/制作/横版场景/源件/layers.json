@@ -1,0 +1,322 @@
+{
+  "stages": [
+    {
+      "n": "Street",
+      "anim": "Arrow",
+      "seconds": 3.125,
+      "cols": 5,
+      "w": 352,
+      "h": 180,
+      "cells": 15,
+      "layers": [
+        {
+          "name": "Street_Sky",
+          "px": 960,
+          "py": 144,
+          "ppu": 108,
+          "sort": -200
+        },
+        {
+          "name": "Street_Streetwall",
+          "px": 960,
+          "py": 144,
+          "ppu": 108,
+          "sort": -190
+        },
+        {
+          "name": "Street_Ground",
+          "px": 960,
+          "py": 744,
+          "ppu": 108,
+          "sort": -170
+        },
+        {
+          "name": "Street_Rim",
+          "px": 960,
+          "py": 1096,
+          "ppu": 108,
+          "sort": -160
+        },
+        {
+          "name": "Wings",
+          "px": -204,
+          "py": 540,
+          "ppu": 108,
+          "sort": -150
+        },
+        {
+          "name": "Street_Arrow",
+          "px": 1568,
+          "py": 130,
+          "ppu": 108,
+          "sort": -180
+        }
+      ]
+    },
+    {
+      "n": "Alley",
+      "anim": "Cooler",
+      "seconds": 2,
+      "cols": 5,
+      "w": 208,
+      "h": 176,
+      "cells": 16,
+      "layers": [
+        {
+          "name": "Alley_Sky",
+          "px": 960,
+          "py": 144,
+          "ppu": 108,
+          "sort": -200
+        },
+        {
+          "name": "Alley_Streetwall",
+          "px": 960,
+          "py": 144,
+          "ppu": 108,
+          "sort": -190
+        },
+        {
+          "name": "Alley_Ground",
+          "px": 960,
+          "py": 744,
+          "ppu": 108,
+          "sort": -170
+        },
+        {
+          "name": "Alley_Rim",
+          "px": 960,
+          "py": 1096,
+          "ppu": 108,
+          "sort": -160
+        },
+        {
+          "name": "Wings",
+          "px": -204,
+          "py": 540,
+          "ppu": 108,
+          "sort": -150
+        },
+        {
+          "name": "Alley_Cooler",
+          "px": 1800,
+          "py": 80,
+          "ppu": 108,
+          "sort": -180
+        }
+      ]
+    },
+    {
+      "n": "Platform",
+      "anim": "Sweep",
+      "seconds": 6,
+      "cols": 5,
+      "w": 240,
+      "h": 216,
+      "cells": 24,
+      "layers": [
+        {
+          "name": "Platform_Sky",
+          "px": 960,
+          "py": 144,
+          "ppu": 108,
+          "sort": -200
+        },
+        {
+          "name": "Platform_Streetwall",
+          "px": 960,
+          "py": 144,
+          "ppu": 108,
+          "sort": -190
+        },
+        {
+          "name": "Platform_Ground",
+          "px": 960,
+          "py": 744,
+          "ppu": 108,
+          "sort": -170
+        },
+        {
+          "name": "Platform_Rim",
+          "px": 960,
+          "py": 1096,
+          "ppu": 108,
+          "sort": -160
+        },
+        {
+          "name": "Wings",
+          "px": -204,
+          "py": 540,
+          "ppu": 108,
+          "sort": -150
+        },
+        {
+          "name": "Platform_Sweep",
+          "px": 1556,
+          "py": 212,
+          "ppu": 108,
+          "sort": -180
+        }
+      ]
+    },
+    {
+      "n": "Roof",
+      "anim": "Wind",
+      "seconds": 2.5,
+      "cols": 5,
+      "w": 265,
+      "h": 192,
+      "cells": 20,
+      "layers": [
+        {
+          "name": "Roof_Sky",
+          "px": 960,
+          "py": 144,
+          "ppu": 108,
+          "sort": -200
+        },
+        {
+          "name": "Roof_Streetwall",
+          "px": 960,
+          "py": 144,
+          "ppu": 108,
+          "sort": -190
+        },
+        {
+          "name": "Roof_Ground",
+          "px": 960,
+          "py": 744,
+          "ppu": 108,
+          "sort": -170
+        },
+        {
+          "name": "Roof_Rim",
+          "px": 960,
+          "py": 1096,
+          "ppu": 108,
+          "sort": -160
+        },
+        {
+          "name": "Wings",
+          "px": -204,
+          "py": 540,
+          "ppu": 108,
+          "sort": -150
+        },
+        {
+          "name": "Roof_Wind",
+          "px": 592.5,
+          "py": 184,
+          "ppu": 108,
+          "sort": -180
+        }
+      ]
+    },
+    {
+      "n": "Radio",
+      "anim": "Carrier",
+      "seconds": 3.75,
+      "cols": 4,
+      "w": 444,
+      "h": 66,
+      "cells": 18,
+      "layers": [
+        {
+          "name": "Radio_Sky",
+          "px": 960,
+          "py": 144,
+          "ppu": 108,
+          "sort": -200
+        },
+        {
+          "name": "Radio_Streetwall",
+          "px": 960,
+          "py": 144,
+          "ppu": 108,
+          "sort": -190
+        },
+        {
+          "name": "Radio_Ground",
+          "px": 960,
+          "py": 744,
+          "ppu": 108,
+          "sort": -170
+        },
+        {
+          "name": "Radio_Rim",
+          "px": 960,
+          "py": 1096,
+          "ppu": 108,
+          "sort": -160
+        },
+        {
+          "name": "Wings",
+          "px": -204,
+          "py": 540,
+          "ppu": 108,
+          "sort": -150
+        },
+        {
+          "name": "Radio_Carrier",
+          "px": 960,
+          "py": 348,
+          "ppu": 81,
+          "sort": -180
+        }
+      ]
+    },
+    {
+      "n": "OnAir",
+      "anim": "Signal",
+      "seconds": 2.5,
+      "cols": 4,
+      "w": 444,
+      "h": 66,
+      "cells": 24,
+      "layers": [
+        {
+          "name": "OnAir_Sky",
+          "px": 960,
+          "py": 144,
+          "ppu": 108,
+          "sort": -200
+        },
+        {
+          "name": "OnAir_Streetwall",
+          "px": 960,
+          "py": 144,
+          "ppu": 108,
+          "sort": -190
+        },
+        {
+          "name": "OnAir_Ground",
+          "px": 960,
+          "py": 744,
+          "ppu": 108,
+          "sort": -170
+        },
+        {
+          "name": "OnAir_Rim",
+          "px": 960,
+          "py": 1096,
+          "ppu": 108,
+          "sort": -160
+        },
+        {
+          "name": "Wings",
+          "px": -204,
+          "py": 540,
+          "ppu": 108,
+          "sort": -150
+        },
+        {
+          "name": "OnAir_Signal",
+          "px": 960,
+          "py": 348,
+          "ppu": 81,
+          "sort": -180
+        }
+      ]
+    }
+  ]
+}

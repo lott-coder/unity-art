@@ -1,0 +1,27 @@
+2021.3.53f1 | Intel(R) UHD Graphics 730 | Direct3D11
+Sluice 01_Undertow lowest Y = 2.416667
+Sluice 02_UndertowB lowest Y = 2.416667
+Sluice 03_Gauge lowest Y = 0.8174075
+Sluice | 7 tracks, 3 animated, all cels visited, two loops each, pause/resume | camera X 0 | 81 frames at 3 aspects x 3 offsets x 9 times | reset matched | 56766720 texture bytes
+Sluice_Sky 3024x792 BC7
+Sluice_Streetwall 3024x792 BC7
+Sluice_Ground 3024x496 BC7
+Sluice_Rim 3024x468 BC7
+Wings 480x1584 RGBA32
+Undertow 1680x624 RGBA32
+UndertowB 1680x624 RGBA32
+Gauge 1700x1360 RGBA32
+Spire 01_Iris lowest Y = 0.2638889
+Spire 02_Facet lowest Y = 1.556481
+Spire 03_Nimbus lowest Y = 1.028241
+Spire 04_Facet lowest Y = 1.556481
+Spire 05_Nimbus lowest Y = 1.028241
+Spire | 7 tracks, 5 animated, all cels visited, two loops each, pause/resume | camera X 0 | 81 frames at 3 aspects x 3 offsets x 9 times | reset matched | 54736768 texture bytes
+Spire_Sky 3024x792 BC7
+Spire_Streetwall 3024x792 BC7
+Spire_Ground 3024x496 BC7
+Spire_Rim 3024x468 BC7
+Wings 480x1584 RGBA32
+Iris 2112x1300 RGBA32
+Facet 590x728 RGBA32
+Nimbus 1944x504 RGBA32

@@ -1,0 +1,284 @@
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Name 33 lines=1 霓潮码头
+FIT  Tactic 21 lines=3 拖钩手 ×2 · 板仔 ×1
+错线骗出钩索，趁收钩打出反击。
+错线脱钩
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Name 33 lines=1 霓虹高架
+FIT  Tactic 21 lines=3 切光手 ×2 · 高音头 ×1
+切光手会锁住脚下，离开光标再反扑。
+追踪落点
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Name 33 lines=1 泄洪音闸
+FIT  Tactic 21 lines=3 单场首领战  /  怒潮 SURGE
+冷库球场与船坞擂台均进泄洪音闸。
+击败怒潮后通往汇流广场。
+FIT  Next 23 lines=2 来路  冷库球场
+出口  汇流广场
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Name 33 lines=1 云上棱塔
+FIT  Tactic 21 lines=3 单场首领战  /  折光 PRISM
+镜幕影棚与天线剧场均进云上棱塔。
+击败折光后通往汇流广场。
+FIT  Next 23 lines=2 来路  镜幕影棚
+出口  汇流广场
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Name 33 lines=1 天穹总台
+FIT  Tactic 21 lines=3 静默 ZERO  /  天穹总台
+留一次位移应对穿线回冲。
+终局夺台
+FIT  Next 23 lines=2 来路  汇流广场
+出口  巡演终点
+FIT  Usage 25 lines=2 命中取消耗一格。分身留在原处打完收招。
+FIT 潮汐线-落稳 Head 15 lines=1 ›
+FIT 潮汐线-落稳 Head 15 lines=1 ›
+FIT 潮汐线-落稳 Head 15 lines=1 ›
+FIT 潮汐线-落稳 Head 15 lines=1 ›
+FIT 潮汐线-落稳 Head 15 lines=1 ›
+FIT 潮汐线-落稳 Name 22 lines=1 霓潮码头
+FIT 潮汐线-落稳 Tactic 14 lines=3 拖钩手 ×2 · 板仔 ×1
+错线骗出钩索，趁收钩打出反击。
+错线脱钩
+FIT 天际线-落稳 Head 15 lines=1 ›
+FIT 天际线-落稳 Head 15 lines=1 ›
+FIT 天际线-落稳 Head 15 lines=1 ›
+FIT 天际线-落稳 Head 15 lines=1 ›
+FIT 天际线-落稳 Head 15 lines=1 ›
+FIT 天际线-落稳 Name 22 lines=1 霓虹高架
+FIT 天际线-落稳 Tactic 14 lines=3 切光手 ×2 · 高音头 ×1
+切光手会锁住脚下，离开光标再反扑。
+追踪落点
+FIT 第05关-泄洪音闸 Head 15 lines=1 ›
+FIT 第05关-泄洪音闸 Head 15 lines=1 ›
+FIT 第05关-泄洪音闸 Head 15 lines=1 ›
+FIT 第05关-泄洪音闸 Head 15 lines=1 ›
+FIT 第05关-泄洪音闸 Head 15 lines=1 ›
+FIT 第05关-泄洪音闸 Head 15 lines=1 ›
+FIT 第05关-泄洪音闸 Name 22 lines=1 泄洪音闸
+FIT 第05关-泄洪音闸 Tactic 14 lines=3 单场首领战  /  怒潮 SURGE
+冷库球场与船坞擂台均进泄洪音闸。
+击败怒潮后通往汇流广场。
+FIT 第05关-泄洪音闸 Next 15 lines=2 来路  冷库球场
+出口  汇流广场
+FIT 第05关-云上棱塔 Head 15 lines=1 ›
+FIT 第05关-云上棱塔 Head 15 lines=1 ›
+FIT 第05关-云上棱塔 Head 15 lines=1 ›
+FIT 第05关-云上棱塔 Head 15 lines=1 ›
+FIT 第05关-云上棱塔 Head 15 lines=1 ›
+FIT 第05关-云上棱塔 Head 15 lines=1 ›
+FIT 第05关-云上棱塔 Name 22 lines=1 云上棱塔
+FIT 第05关-云上棱塔 Tactic 14 lines=3 单场首领战  /  折光 PRISM
+镜幕影棚与天线剧场均进云上棱塔。
+击败折光后通往汇流广场。
+FIT 第05关-云上棱塔 Next 15 lines=2 来路  镜幕影棚
+出口  汇流广场
+FIT 七关-九站复盘 Head 15 lines=1 ›
+FIT 七关-九站复盘 Head 15 lines=1 ›
+FIT 七关-九站复盘 Head 15 lines=1 ›
+FIT 七关-九站复盘 Head 15 lines=1 ›
+FIT 七关-九站复盘 Head 15 lines=1 ›
+FIT 七关-九站复盘 Head 15 lines=1 ›
+FIT 七关-九站复盘 Head 15 lines=1 ›
+FIT 七关-九站复盘 Head 15 lines=1 ›
+FIT 七关-九站复盘 Name 22 lines=1 天穹总台
+FIT 七关-九站复盘 Tactic 14 lines=3 静默 ZERO  /  天穹总台
+留一次位移应对穿线回冲。
+终局夺台
+FIT 七关-九站复盘 Next 15 lines=2 来路  汇流广场
+出口  巡演终点
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Name 17 lines=1 霓潮码头
+FIT  Tactic 11 lines=3 拖钩手 ×2 · 板仔 ×1
+错线骗出钩索，趁收钩打出反击。
+错线脱钩
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Name 17 lines=1 霓虹高架
+FIT  Tactic 11 lines=3 切光手 ×2 · 高音头 ×1
+切光手会锁住脚下，离开光标再反扑。
+追踪落点
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Name 17 lines=1 泄洪音闸
+FIT  Tactic 11 lines=3 单场首领战  /  怒潮 SURGE
+冷库球场与船坞擂台均进泄洪音闸。
+击败怒潮后通往汇流广场。
+FIT  Next 12 lines=2 来路  冷库球场
+出口  汇流广场
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Name 17 lines=1 云上棱塔
+FIT  Tactic 11 lines=3 单场首领战  /  折光 PRISM
+镜幕影棚与天线剧场均进云上棱塔。
+击败折光后通往汇流广场。
+FIT  Next 12 lines=2 来路  镜幕影棚
+出口  汇流广场
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Name 17 lines=1 天穹总台
+FIT  Tactic 11 lines=3 静默 ZERO  /  天穹总台
+留一次位移应对穿线回冲。
+终局夺台
+FIT  Next 12 lines=2 来路  汇流广场
+出口  巡演终点
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Name 22 lines=1 霓潮码头
+FIT  Tactic 14 lines=3 拖钩手 ×2 · 板仔 ×1
+错线骗出钩索，趁收钩打出反击。
+错线脱钩
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Name 22 lines=1 霓虹高架
+FIT  Tactic 14 lines=3 切光手 ×2 · 高音头 ×1
+切光手会锁住脚下，离开光标再反扑。
+追踪落点
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Name 22 lines=1 泄洪音闸
+FIT  Tactic 14 lines=3 单场首领战  /  怒潮 SURGE
+冷库球场与船坞擂台均进泄洪音闸。
+击败怒潮后通往汇流广场。
+FIT  Next 15 lines=2 来路  冷库球场
+出口  汇流广场
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Name 22 lines=1 云上棱塔
+FIT  Tactic 14 lines=3 单场首领战  /  折光 PRISM
+镜幕影棚与天线剧场均进云上棱塔。
+击败折光后通往汇流广场。
+FIT  Next 15 lines=2 来路  镜幕影棚
+出口  汇流广场
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Name 22 lines=1 天穹总台
+FIT  Tactic 14 lines=3 静默 ZERO  /  天穹总台
+留一次位移应对穿线回冲。
+终局夺台
+FIT  Next 15 lines=2 来路  汇流广场
+出口  巡演终点
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Name 22 lines=1 霓潮码头
+FIT  Tactic 14 lines=3 拖钩手 ×2 · 板仔 ×1
+错线骗出钩索，趁收钩打出反击。
+错线脱钩
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Name 22 lines=1 霓虹高架
+FIT  Tactic 14 lines=3 切光手 ×2 · 高音头 ×1
+切光手会锁住脚下，离开光标再反扑。
+追踪落点
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Name 22 lines=1 泄洪音闸
+FIT  Tactic 14 lines=3 单场首领战  /  怒潮 SURGE
+冷库球场与船坞擂台均进泄洪音闸。
+击败怒潮后通往汇流广场。
+FIT  Next 15 lines=2 来路  冷库球场
+出口  汇流广场
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Name 22 lines=1 云上棱塔
+FIT  Tactic 14 lines=3 单场首领战  /  折光 PRISM
+镜幕影棚与天线剧场均进云上棱塔。
+击败折光后通往汇流广场。
+FIT  Next 15 lines=2 来路  镜幕影棚
+出口  汇流广场
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Name 22 lines=1 天穹总台
+FIT  Tactic 14 lines=3 静默 ZERO  /  天穹总台
+留一次位移应对穿线回冲。
+终局夺台
+FIT  Next 15 lines=2 来路  汇流广场
+出口  巡演终点
+Five formats. 105 fast focus samples; 390 reverse pose comparisons; 1290 cover and continuity checks; 330 node/edge reads; 4440 added animation bindings; 889 button rays; 4137 fields.
+Isolated art readback with fixture data. No retail input, performance or sound validation.
+Failures 0

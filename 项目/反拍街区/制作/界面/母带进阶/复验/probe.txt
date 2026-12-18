@@ -1,0 +1,9 @@
+direct -> MTStrike01 y=19.93909 a=1
+animator -> MTStrike26 y=19.93909 a=1
+disabled -> MTStrike26 y=19.93909 a=1
+double -> MTStrike26 y=19.93909 a=1
+Draft/Card1/Name BackbeatSans Normal
+TourCrate/Slot1/Name BackbeatSans Normal
+MasterTree/Rin/Detail/Kind Arial Normal
+HUD/Proc1/State BackbeatSans Normal
+Cast/Apai/Copy/Sample BackbeatSans Normal

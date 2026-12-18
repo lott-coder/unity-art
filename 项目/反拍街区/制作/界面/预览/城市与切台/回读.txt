@@ -1,0 +1,183 @@
+FIT  Name 33 lines=1 街口热身
+FIT  Tactic 25 lines=2 拿回第一段电波。试试挑飞，再跳起追击。
+热身
+FIT  Next 23 lines=2 去向  /  涂鸦后巷 · 深夜站台
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Name 33 lines=1 霓潮码头
+FIT  Tactic 21 lines=3 拖钩手 ×2 · 板仔 ×1
+错线骗出钩索，趁收钩打出反击。
+错线脱钩
+FIT  Next 23 lines=2 来路  电台总控
+出口  冷库球场 / 船坞擂台
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Name 33 lines=1 霓虹高架
+FIT  Tactic 21 lines=3 切光手 ×2 · 高音头 ×1
+切光手会锁住脚下，离开光标再反扑。
+追踪落点
+FIT  Next 23 lines=2 来路  电台总控
+出口  镜幕影棚 / 天线剧场
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Head 24 lines=1 ›
+FIT  Name 33 lines=1 天穹总台
+FIT  Tactic 25 lines=2 留一次位移应对 ZERO 的穿线回冲。
+终局夺台
+FIT 城市-标题全览 Name 22 lines=1 街口热身
+FIT 城市-标题全览 Tactic 16 lines=2 拿回第一段电波。试试挑飞，再跳起追击。
+热身
+FIT 城市-标题全览 Next 15 lines=2 去向  /  涂鸦后巷 · 深夜站台
+FIT 城市-潮汐频段 Head 15 lines=1 ›
+FIT 城市-潮汐频段 Head 15 lines=1 ›
+FIT 城市-潮汐频段 Head 15 lines=1 ›
+FIT 城市-潮汐频段 Head 15 lines=1 ›
+FIT 城市-潮汐频段 Head 15 lines=1 ›
+FIT 城市-潮汐频段 Name 22 lines=1 霓潮码头
+FIT 城市-潮汐频段 Tactic 14 lines=3 拖钩手 ×2 · 板仔 ×1
+错线骗出钩索，趁收钩打出反击。
+错线脱钩
+FIT 城市-潮汐频段 Next 15 lines=2 来路  电台总控
+出口  冷库球场 / 船坞擂台
+FIT 城市-天际频段 Head 15 lines=1 ›
+FIT 城市-天际频段 Head 15 lines=1 ›
+FIT 城市-天际频段 Head 15 lines=1 ›
+FIT 城市-天际频段 Head 15 lines=1 ›
+FIT 城市-天际频段 Head 15 lines=1 ›
+FIT 城市-天际频段 Name 22 lines=1 霓虹高架
+FIT 城市-天际频段 Tactic 14 lines=3 切光手 ×2 · 高音头 ×1
+切光手会锁住脚下，离开光标再反扑。
+追踪落点
+FIT 城市-天际频段 Next 15 lines=2 来路  电台总控
+出口  镜幕影棚 / 天线剧场
+FIT 城市-八地复盘 Head 15 lines=1 ›
+FIT 城市-八地复盘 Head 15 lines=1 ›
+FIT 城市-八地复盘 Head 15 lines=1 ›
+FIT 城市-八地复盘 Head 15 lines=1 ›
+FIT 城市-八地复盘 Head 15 lines=1 ›
+FIT 城市-八地复盘 Head 15 lines=1 ›
+FIT 城市-八地复盘 Head 15 lines=1 ›
+FIT 城市-八地复盘 Name 22 lines=1 天穹总台
+FIT 城市-八地复盘 Tactic 16 lines=2 留一次位移应对 ZERO 的穿线回冲。
+终局夺台
+FIT  Name 17 lines=1 街口热身
+FIT  Tactic 13 lines=2 拿回第一段电波。试试挑飞，再跳起追击。
+热身
+FIT  Next 12 lines=2 去向  /  涂鸦后巷 · 深夜站台
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Name 17 lines=1 霓潮码头
+FIT  Tactic 11 lines=3 拖钩手 ×2 · 板仔 ×1
+错线骗出钩索，趁收钩打出反击。
+错线脱钩
+FIT  Next 12 lines=2 来路  电台总控
+出口  冷库球场 / 船坞擂台
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Name 17 lines=1 霓虹高架
+FIT  Tactic 11 lines=3 切光手 ×2 · 高音头 ×1
+切光手会锁住脚下，离开光标再反扑。
+追踪落点
+FIT  Next 12 lines=2 来路  电台总控
+出口  镜幕影棚 / 天线剧场
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Head 12 lines=1 ›
+FIT  Name 17 lines=1 天穹总台
+FIT  Tactic 13 lines=2 留一次位移应对 ZERO 的穿线回冲。
+终局夺台
+FIT  Name 22 lines=1 街口热身
+FIT  Tactic 16 lines=2 拿回第一段电波。试试挑飞，再跳起追击。
+热身
+FIT  Next 15 lines=2 去向  /  涂鸦后巷 · 深夜站台
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Name 22 lines=1 霓潮码头
+FIT  Tactic 14 lines=3 拖钩手 ×2 · 板仔 ×1
+错线骗出钩索，趁收钩打出反击。
+错线脱钩
+FIT  Next 15 lines=2 来路  电台总控
+出口  冷库球场 / 船坞擂台
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Name 22 lines=1 霓虹高架
+FIT  Tactic 14 lines=3 切光手 ×2 · 高音头 ×1
+切光手会锁住脚下，离开光标再反扑。
+追踪落点
+FIT  Next 15 lines=2 来路  电台总控
+出口  镜幕影棚 / 天线剧场
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Name 22 lines=1 天穹总台
+FIT  Tactic 16 lines=2 留一次位移应对 ZERO 的穿线回冲。
+终局夺台
+FIT  Name 22 lines=1 街口热身
+FIT  Tactic 16 lines=2 拿回第一段电波。试试挑飞，再跳起追击。
+热身
+FIT  Next 15 lines=2 去向  /  涂鸦后巷 · 深夜站台
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Name 22 lines=1 霓潮码头
+FIT  Tactic 14 lines=3 拖钩手 ×2 · 板仔 ×1
+错线骗出钩索，趁收钩打出反击。
+错线脱钩
+FIT  Next 15 lines=2 来路  电台总控
+出口  冷库球场 / 船坞擂台
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Name 22 lines=1 霓虹高架
+FIT  Tactic 14 lines=3 切光手 ×2 · 高音头 ×1
+切光手会锁住脚下，离开光标再反扑。
+追踪落点
+FIT  Next 15 lines=2 来路  电台总控
+出口  镜幕影棚 / 天线剧场
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Head 15 lines=1 ›
+FIT  Name 22 lines=1 天穹总台
+FIT  Tactic 16 lines=2 留一次位移应对 ZERO 的穿线回冲。
+终局夺台
+Five formats. 310 rays; 1245 fields; 1080 cross samples; 1080 reverse comparisons; 10220 binding reads; 180 docks.
+Isolated Unity asset playback. Manual SampleAnimation and fixture data; no production input or audio.
+Failures 0

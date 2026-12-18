@@ -1,0 +1,37 @@
+Read-only tour and asset check. D:\やりたい放題\2D肉鸽
+15 / Sunpier / 朝阳栈桥 / 列车到站 / 车票长廊 / 日出信号 / 3dc9cab9c817f45fdd2d86bec846ebbe3a85c1edaacff8ba563ea420ee58177e
+16 / Market / 盐风市集 / 彩棚窄巷 / 盐铺路口 / 风帆集会 / d2a22c9c25097515ba1ef3b2ae602b842a9ac5b1bf89a017206af5df29028a1f
+17 / Ridge / 风机山道 / 山腰弯道 / 风塔坡 / 云台路口 / 0b20c17b2797977857cee6e06b07a24c521184a9c31a7532a3734efd09e78eda
+18 / Sail / 彩帆船坞 / 浮桥木箱 / 帆影吊台 / 出海口 / 3a95f93d733ceac208c90db27331336e3914b791c888897896336ec631341b23
+19 / Surf / 浪池乐园 / 漂流入口 / 浪尖跳台 / 滑道终点 / b5be263f3e159ae36f5f654e7fcbde279808814d3047606174c7a862e90075b3
+20 / Depot / 云轨车库 / 检修库 / 悬吊轨道 / 列车头 / 388db164275af4510ed91215808a90fddfa4d049ef008516d109a8f65404bfc9
+21 / Bloom / 日镜花田 / 镜田小径 / 追光花阵 / 天顶镜 / b1e18e8d292d5d66448b355452d4884a979104c173904dfe0a15153a517a94bd
+22 / Parade / 追日大道 / 金穗花车 / 鼓队环岛 / 日轮前庭 / 748d7520b6e3a81276de4b28c37fe3916804bcefba2be35d52c3a2d1318bfeda
+23 / Corona / 日冕剧场 / 日食舞台 / 41bb1b0c63bdb0613d0293a8f0705f231c1141077db279c006005b1d5ce935ad
+23 live / CoronaLive / 全城复明 / 太阳归来 / 17929c5a69a8d1286fa716a2470ec6f3fe7966299e5cc9dcf5231b1f95f86f6f
+Configuration, rank 1 / 8 paths / 9 stops / 23 encounters
+Configuration, rank 2-5 / 32 paths / 14 stops / 36 encounters
+Sunpier > Market > Sail > Parade > Corona
+Sunpier > Market > Surf > Parade > Corona
+Sunpier > Ridge > Depot > Parade > Corona
+Sunpier > Ridge > Bloom > Parade > Corona
+StageView: CoronaLive string present false / Broadcast string present true
+
+d45e4cd93e74c5667f9db3df2be5b144f2f23197130ec8cf3a452b9c27ec3b5f  Assets/Resources/Backbeat/Config/tbtour.json  L8,20,32,44,56,68,80,92,104,116,128,140,152,164,176,188,200,212,224,236,248,260,272,284
+b5f0f47e70990ce5e0e2cc6c13989f26b3cc306f287460633c4228e2d9bd7d86  Assets/Resources/Backbeat/Config/tbvenue.json  L8,17,26,35,44,53,62,71,80,89,98,107,116,125,134,143,152,161,170,179,188,197,206,215,224,233,242,251,260,269,278,287,296,305,314,323,332,341,350,359,368,377,386,395,404,413,422,431,440,449,458
+028a9524ad12383d1b28f767264cccd025b0b83516fc302ba074e63e678f1b10  Assets/Resources/Backbeat/Config/tbsegment.json  L8,17,26,35,44,53,62,71,80,89,98,107,116
+370b02a19b8ab3f9d8ad5b9245bbfd8b89f9fa2551ac2be517accc38bd8764b6  Assets/Resources/Backbeat/Config/tblineup.json  L1489
+84af19bb0e2033c8f0bd23ed3891fa9db5de26a76e08687db6f45b55bcc572ac  Assets/Resources/Backbeat/Config/tbdifficulty.json  L13
+736e79d1cc0081e4061bb5f7c995e1eadfc4ec0c42d88a4caf2e6e064a486238  Assets/Resources/Backbeat/Config/tbrival.json  L
+d0b4a25d5c3b0c04fb8a79ed1979023eac36c34b2ed1b84bb0e9c25f0c0dcc3e  Assets/Resources/Backbeat/Config/tbhazard.json  L201,212,223
+0faa5f8a81a9251c884e6fff4db12b540a7f5e9005cdccd4f2578b289cd89361  Assets/Resources/Backbeat/Config/tbmix.json  L472,479,486,493,500,507
+5ebf31f2efde63ef3bb2600a23b5733545aa9cd46d60dd6aff0affb39c34b03f  Assets/Backbeat/Adventure/AdventureRun.cs  L100,101,102,103,214,263,274
+74030392108fb786018d73941c24a6139dbcc27d29d2b19dce2802fe52f0f980  Assets/Backbeat/Adventure/Encounter.cs  L10,11
+6c1f86000e0f2273b904a4c6f3aa2479950d877cd5d2dc37293d7d5d9bdca91d  Assets/Backbeat/Adventure/StreetProgress.cs  L15
+02d2b5f9fb692180e77843e34049eeda69ed73cd20d8fbdfbb0751dd8dee427b  Assets/Backbeat/Battle/BattleRound.cs  L12,27,294
+f5c14f888c417c37a6b514c63ce78a3a460859b5683c9f702fe4ea76d6dc0d8b  Assets/Backbeat/Battle/StageView.cs  L70,73,98,99,100,101,104,105,106,107,118,122,161,247,281,282,284,292,293,304,310
+00d7a95f9f6510cce5bc1bf79f580267003262c0adaf76a2d04e59bb68f03f1d  Assets/Backbeat/Battle/StreetBattle.cs  L14,79,85,98,99
+cbbf85aaaafd81e7ecd162f107d2b9bff02092f95c886bc8b747c613c10ac4f7  Assets/Backbeat/Battle/BackbeatStage.cs  L35,45,453,457
+4286099b0b401d0d49874674fc2ee70bb8dc5b66f4de44ff3b175553351364df  Assets/Backbeat/Battle/SunHazards.cs  L12,49,52,54,55,57,58,60
+4c8a33383fbc80798e94c70e92859172b3ce15177da9a4dfabc46d00a0201d67  Assets/Backbeat/Battle/SunReleaseView.cs  L12,28,29,51,55,57,61,62,65,67,69,70,72,84,85,97,98,99
+fac642a451f98293307205e69eff85ab7e56e40e9b889b3f6101535693f18934  Assets/Backbeat/Config/TourCatalog.cs  L28,77,78,80,165,170,173

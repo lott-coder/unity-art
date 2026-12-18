@@ -1,0 +1,18 @@
+[
+  {
+    "key": "Steam",
+    "w": 240,
+    "h": 192,
+    "seconds": 3.2,
+    "cells": 24,
+    "cols": 6
+  },
+  {
+    "key": "Beacon",
+    "w": 468,
+    "h": 62,
+    "seconds": 2.4,
+    "cells": 24,
+    "cols": 4
+  }
+]

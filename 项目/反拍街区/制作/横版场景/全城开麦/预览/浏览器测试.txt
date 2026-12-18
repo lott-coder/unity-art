@@ -1,0 +1,10 @@
+0 ratio 21:9 4:3 16:9 | click stops, then A 64 > 62.27
+1 ratio 21:9 4:3 16:9 | click stops, then A 64 > 62.27
+2 ratio 21:9 4:3 16:9 | click stops, then A 64 > 62.27
+3 ratio 21:9 4:3 16:9 | click stops, then A 64 > 62.27
+4 ratio 21:9 4:3 16:9 | click stops, then A 64 > 62.27
+5 ratio 21:9 4:3 16:9 | click stops, then A 64 > 62.27
+6 ratio 21:9 4:3 16:9 | click stops, then A 64 > 62.27
+7 ratio 21:9 4:3 16:9 | click stops, then A 64 > 62.27
+8 ratio 21:9 4:3 16:9 | click stops, then A 64 > 62.27
+Summit / on-air return at X=64 passed. Drag left, pause passed.

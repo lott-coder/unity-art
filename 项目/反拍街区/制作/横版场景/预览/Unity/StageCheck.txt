@@ -1,0 +1,7 @@
+Unity 2021.3.53f1 | Direct3D11 | Intel(R) UHD Graphics 730
+Street | 7 sprites | 15 cels x 2 cycles (clip + Animator, pause + resume) | 3.125 s | 27615360 bytes RGBA | 16:9 center, 21:9 and 4:3 pan +/-1 with shake
+Alley | 7 sprites | 16 cels x 2 cycles (clip + Animator, pause + resume) | 2 s | 26737920 bytes RGBA | 16:9 center, 21:9 and 4:3 pan +/-1 with shake
+Platform | 7 sprites | 24 cels x 2 cycles (clip + Animator, pause + resume) | 6 s | 29053120 bytes RGBA | 16:9 center, 21:9 and 4:3 pan +/-1 with shake
+Roof | 7 sprites | 20 cels x 2 cycles (clip + Animator, pause + resume) | 2.5 s | 27903040 bytes RGBA | 16:9 center, 21:9 and 4:3 pan +/-1 with shake
+Radio | 7 sprites | 18 cels x 2 cycles (clip + Animator, pause + resume) | 3.75 s | 26193920 bytes RGBA | 16:9 center, 21:9 and 4:3 pan +/-1 with shake
+OnAir | 7 sprites | 24 cels x 2 cycles (clip + Animator, pause + resume) | 2.5 s | 26695680 bytes RGBA | 16:9 center, 21:9 and 4:3 pan +/-1 with shake

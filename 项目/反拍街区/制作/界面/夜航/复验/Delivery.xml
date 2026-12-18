@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="10" result="Passed" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-24 13:06:03Z" end-time="2026-12-24 13:08:04Z" duration="121.7488822">
+  <test-suite type="TestSuite" id="1000" name="Bench" fullname="Bench" runstate="Runnable" testcasecount="326" result="Passed" start-time="2026-12-24 13:06:03Z" end-time="2026-12-24 13:08:04Z" duration="121.748882" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1405" name="Backbeat.Battle.Tests.dll" fullname="D:/Test/BB_NightAir_01a2a7f6/Bench/Library/ScriptAssemblies/Backbeat.Battle.Tests.dll" runstate="Runnable" testcasecount="275" result="Passed" start-time="2026-12-24 13:06:03Z" end-time="2026-12-24 13:08:04Z" duration="121.732151" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="54684" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1406" name="Backbeat" fullname="Backbeat" runstate="Runnable" testcasecount="275" result="Passed" start-time="2026-12-24 13:06:03Z" end-time="2026-12-24 13:08:04Z" duration="121.726372" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1407" name="Battle" fullname="Backbeat.Battle" runstate="Runnable" testcasecount="275" result="Passed" start-time="2026-12-24 13:06:03Z" end-time="2026-12-24 13:08:04Z" duration="121.721349" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1408" name="Tests" fullname="Backbeat.Battle.Tests" runstate="Runnable" testcasecount="275" result="Passed" start-time="2026-12-24 13:06:03Z" end-time="2026-12-24 13:08:04Z" duration="121.717412" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1223" name="LaunchEntryTests" fullname="Backbeat.Battle.Tests.LaunchEntryTests" classname="Backbeat.Battle.Tests.LaunchEntryTests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-12-24 13:06:03Z" end-time="2026-12-24 13:08:04Z" duration="121.704000" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1233" name="CoastFilm" fullname="Backbeat.Battle.Tests.LaunchEntryTests.CoastFilm" methodname="CoastFilm" classname="Backbeat.Battle.Tests.LaunchEntryTests" runstate="Runnable" seed="1986415091" result="Passed" start-time="2026-12-24 13:06:03Z" end-time="2026-12-24 13:06:55Z" duration="52.093693" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1229" name="DayBranchesFailureAndReplacement" fullname="Backbeat.Battle.Tests.LaunchEntryTests.DayBranchesFailureAndReplacement" methodname="DayBranchesFailureAndReplacement" classname="Backbeat.Battle.Tests.LaunchEntryTests" runstate="Runnable" seed="1478598985" result="Passed" start-time="2026-12-24 13:06:55Z" end-time="2026-12-24 13:06:58Z" duration="3.279565" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1226" name="EveryRecordHasArtworkAndReleaseSignalsUseTheFourLiveSlots" fullname="Backbeat.Battle.Tests.LaunchEntryTests.EveryRecordHasArtworkAndReleaseSignalsUseTheFourLiveSlots" methodname="EveryRecordHasArtworkAndReleaseSignalsUseTheFourLiveSlots" classname="Backbeat.Battle.Tests.LaunchEntryTests" runstate="Runnable" seed="874119842" result="Passed" start-time="2026-12-24 13:06:58Z" end-time="2026-12-24 13:06:59Z" duration="0.661291" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1228" name="FirstVictoryOpensSecondCityThenColdResumeAndReview" fullname="Backbeat.Battle.Tests.LaunchEntryTests.FirstVictoryOpensSecondCityThenColdResumeAndReview" methodname="FirstVictoryOpensSecondCityThenColdResumeAndReview" classname="Backbeat.Battle.Tests.LaunchEntryTests" runstate="Runnable" seed="1509492865" result="Passed" start-time="2026-12-24 13:06:59Z" end-time="2026-12-24 13:07:04Z" duration="4.961360" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+                <output><![CDATA[Entry rank 1 Street HP 150 I 100 O 0
+Entry rank 1 Alley HP 150 I 100 O 0
+Entry rank 1 Roof HP 150 I 100 O 0
+Entry rank 1 Radio HP 150 I 100 O 0
+Entry rank 1 Harbor HP 150 I 100 O 0
+Entry rank 1 Rink HP 166 I 100 O 0
+Entry rank 1 Sluice HP 166 I 100 O 0
+Entry rank 1 Plaza HP 182 I 100 O 0
+Entry rank 1 Summit HP 182 I 100 O 0
+Entry rank 2 Street HP 140 I 100 O 0
+Entry rank 2 Platform HP 140 I 100 O 0
+Entry rank 2 Roof HP 140 I 100 O 0
+Entry rank 2 Radio HP 140 I 100 O 0
+Entry rank 2 Overpass HP 140 I 100 O 0
+Entry rank 2 Theater HP 156 I 100 O 0
+Entry rank 2 Spire HP 156 I 100 O 0
+Entry rank 2 Plaza HP 172 I 100 O 0
+Entry rank 2 Summit HP 182 I 100 O 0
+Entry rank 2 Sunpier HP 182 I 50 O 0
+Entry rank 2 Ridge HP 182 I 100 O 0
+Entry rank 2 Bloom HP 182 I 100 O 0
+Entry rank 2 Parade HP 194 I 100 O 0
+Entry rank 2 Corona HP 194 I 100 O 50
+Entry routes Alley-Platform / Harbor-Overpass / Rink-Dock / Mirror-Theater / Market-Ridge / Depot-Bloom
+]]></output>
+              </test-case>
+              <test-case id="1224" name="IntroCastForkAndCrossingShareTheLiveStation" fullname="Backbeat.Battle.Tests.LaunchEntryTests.IntroCastForkAndCrossingShareTheLiveStation" methodname="IntroCastForkAndCrossingShareTheLiveStation" classname="Backbeat.Battle.Tests.LaunchEntryTests" runstate="Runnable" seed="169630589" result="Passed" start-time="2026-12-24 13:07:04Z" end-time="2026-12-24 13:07:52Z" duration="48.352580" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+                <output><![CDATA[Entry audio 48000 Hz Stereo
+Entry take 1671 ticks, exit Draft
+]]></output>
+              </test-case>
+              <test-case id="1225" name="LockedArtistAndIntentionalPaymentAndSnapshot" fullname="Backbeat.Battle.Tests.LaunchEntryTests.LockedArtistAndIntentionalPaymentAndSnapshot" methodname="LockedArtistAndIntentionalPaymentAndSnapshot" classname="Backbeat.Battle.Tests.LaunchEntryTests" runstate="Runnable" seed="1655949753" result="Passed" start-time="2026-12-24 13:07:52Z" end-time="2026-12-24 13:07:54Z" duration="1.576689" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1232" name="OpticalReadback" fullname="Backbeat.Battle.Tests.LaunchEntryTests.OpticalReadback" methodname="OpticalReadback" classname="Backbeat.Battle.Tests.LaunchEntryTests" runstate="Runnable" seed="633408877" result="Passed" start-time="2026-12-24 13:07:54Z" end-time="2026-12-24 13:08:03Z" duration="9.087578" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1231" name="ThreeWayRapidFocusAndReversalsKeepExactPose" fullname="Backbeat.Battle.Tests.LaunchEntryTests.ThreeWayRapidFocusAndReversalsKeepExactPose" methodname="ThreeWayRapidFocusAndReversalsKeepExactPose" classname="Backbeat.Battle.Tests.LaunchEntryTests" runstate="Runnable" seed="1525924191" result="Passed" start-time="2026-12-24 13:08:03Z" end-time="2026-12-24 13:08:03Z" duration="0.519386" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1230" name="TwoBeatsAndNinthUseLiveActionFrames" fullname="Backbeat.Battle.Tests.LaunchEntryTests.TwoBeatsAndNinthUseLiveActionFrames" methodname="TwoBeatsAndNinthUseLiveActionFrames" classname="Backbeat.Battle.Tests.LaunchEntryTests" runstate="Runnable" seed="1035513867" result="Passed" start-time="2026-12-24 13:08:03Z" end-time="2026-12-24 13:08:04Z" duration="0.628018" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1227" name="UnreadableSlotNeedsConsentAndIsNeverReplacedByPreview" fullname="Backbeat.Battle.Tests.LaunchEntryTests.UnreadableSlotNeedsConsentAndIsNeverReplacedByPreview" methodname="UnreadableSlotNeedsConsentAndIsNeverReplacedByPreview" classname="Backbeat.Battle.Tests.LaunchEntryTests" runstate="Runnable" seed="833422237" result="Passed" start-time="2026-12-24 13:08:04Z" end-time="2026-12-24 13:08:04Z" duration="0.529166" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

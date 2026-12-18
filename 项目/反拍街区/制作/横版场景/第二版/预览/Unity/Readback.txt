@@ -1,0 +1,50 @@
+2021.3.53f1 | Intel(R) UHD Graphics 730 | Direct3D11
+Street | 7 tracks, 5 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 56953056 texture bytes
+Street_Sky 4832x660 BC7
+Street_Streetwall 7712x660 BC7
+Street_Ground 7452x372 BC7
+Street_Rim 7976x352 BC7
+Wings 480x1584 RGBA32
+Alley_Cooler 1060x720 RGBA32
+Street_Arrow 1780x552 RGBA32
+Steam 1464x784 RGBA32
+Alley | 7 tracks, 5 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 49091984 texture bytes
+Alley_Sky 4832x660 BC7
+Alley_Streetwall 7712x660 BC7
+Alley_Ground 7452x372 BC7
+Alley_Rim 7976x352 BC7
+Wings 480x1584 RGBA32
+Alley_Cooler 1060x720 RGBA32
+Steam 1464x784 RGBA32
+Platform | 7 tracks, 3 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 50521360 texture bytes
+Platform_Sky 4832x660 BC7
+Platform_Streetwall 7712x660 BC7
+Platform_Ground 7452x372 BC7
+Platform_Rim 7976x352 BC7
+Wings 480x1584 RGBA32
+Platform_Sweep 1220x1100 RGBA32
+Beacon 1888x396 RGBA32
+Roof | 7 tracks, 7 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 63510192 texture bytes
+Roof_Sky 4832x660 BC7
+Roof_Streetwall 7712x660 BC7
+Roof_Ground 7452x372 BC7
+Roof_Rim 7976x352 BC7
+Wings 480x1584 RGBA32
+Alley_Cooler 1060x720 RGBA32
+Roof_Wind 1345x784 RGBA32
+Steam 1464x784 RGBA32
+Beacon 1888x396 RGBA32
+Radio | 7 tracks, 2 animated, two loops each, pause/resume | camera 0..28 | 58 width/height probes | 4 retraced | 28825664 texture bytes
+Radio_Sky 3532x660 BC7
+Radio_Streetwall 4792x660 BC7
+Radio_Ground 4536x372 BC7
+Radio_Rim 4772x352 BC7
+Wings 480x1584 RGBA32
+Radio_Carrier 1792x350 RGBA32
+OnAir | 7 tracks, 2 animated, two loops each, pause/resume | camera 0..28 | 58 width/height probes | 4 retraced | 29829184 texture bytes
+OnAir_Sky 3532x660 BC7
+OnAir_Streetwall 4792x660 BC7
+OnAir_Ground 4536x372 BC7
+OnAir_Rim 4772x352 BC7
+Wings 480x1584 RGBA32
+OnAir_Signal 1792x420 RGBA32

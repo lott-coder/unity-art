@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-Hans"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第五关 · 分线决战 ｜ 反拍街区</title>
+<style>
+:root{color-scheme:dark;--hi:#83ece3;--sub:#efab71;--fg:#f1f0ff}
+body[data-stage="1"]{--hi:#e4afff;--sub:#8cdef9}
+*{box-sizing:border-box}
+body{margin:0;background:#090917;color:var(--fg);font:15px "Microsoft YaHei",sans-serif}
+main{max-width:1536px;margin:auto;padding:17px 3.2vw 18px}
+header,.row,nav,section,.tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.row{justify-content:space-between}
+h1{font:bold italic 33px Impact,Arial,sans-serif;letter-spacing:.045em;margin:0}
+h1 small{font:700 16px "Microsoft YaHei";letter-spacing:.16em;white-space:nowrap;color:#b8b6cd}
+strong{color:var(--hi)} nav{gap:6px}button{border:1px solid #413f59;background:#171628;color:#d9d9f2;padding:8px 14px;font:700 14px "Microsoft YaHei",sans-serif;cursor:pointer;border-radius:4px}
+button:focus-visible{outline:3px solid var(--sub);outline-offset:2px}
+button[aria-pressed=true]{background:var(--hi);color:#0f0b1c;border-color:var(--hi)}
+button:hover{border-color:var(--hi)}
+#view{position:relative;display:grid;place-items:center;margin:14px 0;background:#04040e;box-shadow:0 0 0 1px #35334f}
+canvas,img{display:block;max-height:calc(100dvh - 220px);max-width:100%;width:auto;height:auto}
+[hidden]{display:none!important}
+#badge{font-weight:bold;color:var(--sub);font-size:17px}
+span{font-size:14px;color:#c4c0de}section{margin-top:11px}section button{padding:6px 13px}
+p{font-size:13px;line-height:1.65;margin:10px 0 0;color:#aca9c4}
+@media(max-width:880px){h1{font-size:26px}header,.row{gap:12px}main{padding:15px 3%}button{padding:8px 9px;font-size:13px}#view{margin:12px 0}canvas,img{max-height:66dvh}.tools,section{gap:6px}}
+</style>
+<main>
+<header><h1>BACK<strong>BEAT</strong>　<small>第五关 · 分线决战</small></h1>
+<nav><button>13　泄洪音闸</button><button>14　云上棱塔</button></nav></header>
+<div id="view"><canvas width="1920" height="1080" aria-label="擂台环境动画"></canvas><img hidden alt="Unity 定帧试排"></div>
+<div class="row"><div><span id="badge"></span>　<span id="note"></span></div>
+<div class="tools" id="display"><button id="motion">暂停动画</button><button id="reset">回到首帧</button>
+<div class="tools" id="size"><button>16:9</button><button>21:9</button><button>4:3</button></div></div>
+</div>
+<section id="samples"></section>
+<p id="help"></p>
+</main>
+<script src="源件/arena.js"></script>
+<script>
+const $=s=>document.querySelector(s),{runs,details}=StageKit,canvas=$('canvas'),ctx=canvas.getContext('2d'),still=$('img')
+const clips=Object.fromEntries(details.map(d=>[d.key,d]))
+const text=[['潮汐线 · 怒潮 SURGE','泄洪鼓台','破堤鼓','回灌'],['天际线 · 折光 PRISM','棱镜舞台','双曝','横裁','纵裁']]
+const keys=[['SurgeRoll','SurgeFlood'],['PrismPair','PrismRow','PrismColumn']]
+let index=0,serial=0,files,scene,mode=0,timer=0,prior=0,aspect=0,moving=!matchMedia('(prefers-reduced-motion: reduce)').matches
+function mark(name,k){document.querySelectorAll(name+' button').forEach((a,i)=>a.setAttribute('aria-pressed',i===k))}
+function select(name,fn){document.querySelectorAll(name+' button').forEach((b,i)=>b.onclick=()=>fn(i))}
+function paint(){
+ if(!scene||mode)return
+ const dx=(canvas.width-1920)/2,dy=(canvas.height-1080)/2
+ ctx.setTransform(1,0,0,1,dx,dy)
+ for(const f of scene.frames){
+ ctx.drawImage(files[f.name],...f.box)
+ if(f.name==='Streetwall')for(let v of scene.live){
+ let a=clips[v.key],w=a.w*v.s,h=a.h*v.s,n=Math.floor(timer%a.seconds/a.seconds*a.cells)
+ ctx.drawImage(files[v.key],2+n%a.cols*(a.w+4),2+Math.floor(n/a.cols)*(a.h+4),a.w,a.h,v.x-w/2,v.y-h/2,w,h)
+ }}
+ ctx.drawImage(files.Wing,-444,-252);ctx.save();ctx.translate(1920,0);ctx.scale(-1,1);ctx.drawImage(files.Wing,-444,-252);ctx.restore()
+}
+function display(k){
+ mode=k;mark('#samples',k)
+ canvas.hidden=!!k;still.hidden=!k;$('#display').hidden=!!k
+ const count=keys[index].length*2,tag=$('#samples').children[k].textContent
+ const name=k>count?scene.n+(k===count+1?'-break':'-rebound'):(k%2?'Warn':'Fire')+keys[index][(k-1)>>1]
+ if(k)still.src='预览/合景/'+name+'.png'
+ $('#note').textContent=text[index][1]+(k?'　·　'+tag+'　/　Unity 定帧':'　·　单屏　X = 0')
+ $('#help').textContent=k?'角色、首领和招式取自工程原件，固定姿势与位置合景。点「环境」返回动态舞台。':'空格暂停或继续，左右键切换擂台。点招式可看 16:9 合景定帧。'
+ paint()
+}
+function ratio(k){
+ aspect=k;[canvas.width,canvas.height]=[[1920,1080],[2520,1080],[1920,1440]][k];mark('#size',k);paint()
+}
+function move(v){moving=v;$('#motion').textContent=v?'暂停动画':'继续动画'}
+async function change(k){
+ let ticket=++serial,run=runs[k]
+ let arr=run.frames.map(f=>[f.name,'源件/烘焙/'+run.n+'_'+f.name+'.png'])
+ for(let id of new Set(run.live.map(z=>z.key)))arr.push([id,'源件/烘焙/'+id+'.png'])
+ arr.push(['Wing','../源件/烘焙/Wings.png'])
+ let pics=await Promise.all(arr.map(async ([n,f])=>{let im=new Image();im.src=f;await im.decode();return [n,im]}))
+ if(ticket!==serial)return
+ files=Object.fromEntries(pics);scene=run;index=k;document.body.dataset.stage=k;timer=0;mark('nav',k)
+ $('#badge').textContent=text[k][0]
+ let area=$('#samples');area.replaceChildren()
+ for(let label of ['环境',...text[k].slice(2).flatMap(n=>[n+'预告',n+'出手']),'破势','弹墙']){
+ let b=document.createElement('button');b.textContent=label;area.appendChild(b)}
+ select('#samples',display);display(0)
+}
+function tick(now){
+ if(moving&&!mode&&scene){timer+=Math.min(.1,(now-prior)/1000);paint()}
+ prior=now;requestAnimationFrame(tick)
+}
+select('nav',change);select('#size',ratio);ratio(0);move(moving);change(0)
+$('#motion').onclick=()=>move(!moving);$('#reset').onclick=()=>{move(false);timer=0;paint()}
+window.onkeydown=e=>{if(e.repeat||!scene)return
+ if(e.code==='Space'&&!mode){e.preventDefault();move(!moving)}
+ if(e.code==='ArrowRight'||e.code==='ArrowLeft'){e.preventDefault();change(1-index)}}
+requestAnimationFrame(tick)
+</script></html>

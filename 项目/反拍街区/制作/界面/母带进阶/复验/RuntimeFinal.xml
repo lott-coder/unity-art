@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="4" result="Passed" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-24 15:56:25Z" end-time="2026-12-24 15:56:26Z" duration="1.1659428">
+  <test-suite type="TestSuite" id="1000" name="Bench" fullname="Bench" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-24 15:56:25Z" end-time="2026-12-24 15:56:26Z" duration="1.165943" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1006" name="OnlyBoothTests.dll" fullname="D:/Test/BB_Master_01a2a7f6/Bench/Library/ScriptAssemblies/OnlyBoothTests.dll" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-24 15:56:25Z" end-time="2026-12-24 15:56:26Z" duration="1.157617" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="49076" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="MasterUiRuntime" fullname="MasterUiRuntime" classname="MasterUiRuntime" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-24 15:56:25Z" end-time="2026-12-24 15:56:26Z" duration="1.156356" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1005" name="AnchorsAndUpgrades" fullname="MasterUiRuntime.AnchorsAndUpgrades" methodname="AnchorsAndUpgrades" classname="MasterUiRuntime" runstate="Runnable" seed="615853289" result="Passed" start-time="2026-12-24 15:56:25Z" end-time="2026-12-24 15:56:26Z" duration="0.489994" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1003" name="EveryCrownOnEverySlot" fullname="MasterUiRuntime.EveryCrownOnEverySlot" methodname="EveryCrownOnEverySlot" classname="MasterUiRuntime" runstate="Runnable" seed="984546809" result="Passed" start-time="2026-12-24 15:56:26Z" end-time="2026-12-24 15:56:26Z" duration="0.263381" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1002" name="PortraitReturnAndQuickTurn" fullname="MasterUiRuntime.PortraitReturnAndQuickTurn" methodname="PortraitReturnAndQuickTurn" classname="MasterUiRuntime" runstate="Runnable" seed="1911127013" result="Passed" start-time="2026-12-24 15:56:26Z" end-time="2026-12-24 15:56:26Z" duration="0.232726" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+        <test-case id="1004" name="TestFullDiscLibrary" fullname="MasterUiRuntime.TestFullDiscLibrary" methodname="TestFullDiscLibrary" classname="MasterUiRuntime" runstate="Runnable" seed="2065668074" result="Passed" start-time="2026-12-24 15:56:26Z" end-time="2026-12-24 15:56:26Z" duration="0.158896" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+          </properties>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,11 @@
+Entry rank 1 Summit HP 182 I 100 O 0
+Entry rank 2 Summit HP 182 I 100 O 0
+Entry rank 2 Sunpier HP 182 I 50 O 0
+Entry rank 2 Corona HP 194 I 100 O 50
+Entry audio 48000 Hz Stereo
+Entry take 1671 ticks, exit Draft
+Entry rank 1 Summit HP 182 I 100 O 0
+Entry rank 2 Summit HP 182 I 100 O 0
+Entry rank 2 Sunpier HP 182 I 50 O 0
+Entry rank 2 Corona HP 194 I 100 O 50
+Entry take 1671 ticks, exit Draft

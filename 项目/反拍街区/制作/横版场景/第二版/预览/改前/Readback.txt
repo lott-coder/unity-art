@@ -1,0 +1,50 @@
+2021.3.53f1 | Intel(R) UHD Graphics 730 | Direct3D11
+Street | 7 tracks, 5 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 136648280 texture bytes
+Street_Sky 4830x660 RGB24
+Street_Streetwall 7710x660 RGBA32
+Street_Ground 7452x369 RGBA32
+Street_Rim 7974x351 RGBA32
+Wings 480x1584 RGBA32
+Alley_Cooler 1060x720 RGBA32
+Street_Arrow 1780x552 RGBA32
+Steam 1464x784 RGBA32
+Alley | 7 tracks, 5 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 128787208 texture bytes
+Alley_Sky 4830x660 RGB24
+Alley_Streetwall 7710x660 RGBA32
+Alley_Ground 7452x369 RGBA32
+Alley_Rim 7974x351 RGBA32
+Wings 480x1584 RGBA32
+Alley_Cooler 1060x720 RGBA32
+Steam 1464x784 RGBA32
+Platform | 7 tracks, 3 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 130216584 texture bytes
+Platform_Sky 4830x660 RGB24
+Platform_Streetwall 7710x660 RGBA32
+Platform_Ground 7452x369 RGBA32
+Platform_Rim 7974x351 RGBA32
+Wings 480x1584 RGBA32
+Platform_Sweep 1220x1100 RGBA32
+Beacon 1888x396 RGBA32
+Roof | 7 tracks, 7 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 143205416 texture bytes
+Roof_Sky 4830x660 RGB24
+Roof_Streetwall 7710x660 RGBA32
+Roof_Ground 7452x369 RGBA32
+Roof_Rim 7974x351 RGBA32
+Wings 480x1584 RGBA32
+Alley_Cooler 1060x720 RGBA32
+Roof_Wind 1345x784 RGBA32
+Steam 1464x784 RGBA32
+Beacon 1888x396 RGBA32
+Radio | 7 tracks, 2 animated, two loops each, pause/resume | camera 0..28 | 58 width/height probes | 4 retraced | 79487944 texture bytes
+Radio_Sky 3530x660 RGB24
+Radio_Streetwall 4790x660 RGBA32
+Radio_Ground 4536x369 RGBA32
+Radio_Rim 4770x351 RGBA32
+Wings 480x1584 RGBA32
+Radio_Carrier 1792x350 RGBA32
+OnAir | 7 tracks, 2 animated, two loops each, pause/resume | camera 0..28 | 58 width/height probes | 4 retraced | 80491464 texture bytes
+OnAir_Sky 3530x660 RGB24
+OnAir_Streetwall 4790x660 RGBA32
+OnAir_Ground 4536x369 RGBA32
+OnAir_Rim 4770x351 RGBA32
+Wings 480x1584 RGBA32
+OnAir_Signal 1792x420 RGBA32

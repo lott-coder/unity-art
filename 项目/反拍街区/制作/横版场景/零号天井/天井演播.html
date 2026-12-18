@@ -1,0 +1,65 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>零号天井 ｜ BACKBEAT</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#080815;color:#dadbef;font:14px "Microsoft YaHei",sans-serif;--hi:#acbfff}body[data-p="1"]{--hi:#ff9abc}body[data-p="2"]{--hi:#ffd687}
+main{margin:auto;padding:14px 3%;max-width:1630px}
+header,nav,section,footer,div{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,footer{justify-content:space-between}h1{font:italic 32px Impact,sans-serif;margin:0}h1 b{color:var(--hi);font-weight:400}h1 small{font:700 18px "Microsoft YaHei";color:#e9eaff}
+button{font:700 14px "Microsoft YaHei",sans-serif;cursor:pointer;padding:8px 15px;color:#e6e3fb;background:#18182c;border-radius:4px;border:1px solid #40415e}button:hover,button:focus-visible{outline:2px solid var(--hi)}[aria-pressed=true]{color:#0c0a1e;background:var(--hi);border-color:var(--hi)}
+figure{margin:14px auto;display:grid;place-items:center;background:#03030a;box-shadow:0 0 0 1px #34324d}
+canvas{display:block;max-width:100%;max-height:calc(100dvh - 194px)}
+section{flex:1}input{flex:1;min-width:112px;accent-color:var(--hi)}output{font:bold 16px monospace;color:var(--hi)}
+p{margin:14px 0 5px;color:#b4b3d3}strong{color:var(--hi)}
+@media(max-width:855px){h1{font-size:24px}header,footer,nav,section,div{gap:6px}button{font-size:13px;padding:7px}canvas{max-height:60dvh}section{flex-basis:100%}output{font-size:14px}}
+</style>
+<main><header><h1>BACK<b>BEAT</b>　<small>零号天井</small></h1>
+<nav><button>升空 · 静默</button><button>崩环 · 绝响</button><button>胜利 · 全城复播</button></nav></header>
+<figure><canvas width="1920" height="1080" aria-label="零号天井独立舞台"></canvas></figure>
+<footer><section><button id="play">暂停</button><button id="reset">重演</button><input type="range" min="0" max="78" aria-label="片段帧"><output>0 / 78</output></section>
+<div><button>16:9</button><button>21:9</button><button>4:3</button></div></footer>
+<p><strong>第七关　1303　X＝64</strong>　<span>正在装入分层</span>　空格暂停，可拖动进度条看单帧。环境演示不含角色及战斗判定。</p>
+</main>
+<script src="源件/kit.js"></script>
+<script>
+const {runs,plates,details}=window.Kit,$=s=>document.querySelector(s),c=$('canvas'),ctx=c.getContext('2d'),range=$('input'),pic={}
+let i=0,run,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,t=0,last=performance.now(),ready=false
+const desc=['升空梯开启，发射环锁死。','第一条生命耗尽，连续 78 帧展开，城灯仍然熄灭。','第二条生命耗尽后，中城、码头、高架依次回应。']
+const plate=Object.fromEntries(plates.map(a=>[a.id,a.box])),dyn=Object.fromEntries(details.map(a=>[a.key,a]))
+function pose(part,f){let z=part.keys,k=z.findIndex(r=>r.f>f)
+ if(k===-1)return z.at(-1);if(k===0)return z[0]
+ let a=z[k-1],b=z[k],v=(f-a.f)/(b.f-a.f),out={};for(let id in a)out[id]=a[id]+v*(b[id]-a[id]);return out}
+function draw(){
+ if(!run||!ready)return
+ let f=Math.min(run.ticks,t*60)
+ ctx.setTransform(1,0,0,1,(c.width-1920)/2,(c.height-1080)/2)
+ for(let part of run.parts){
+  let id=part.id,o=pose(part,f),el=pic[id];if(o.a===0)continue
+  ctx.save();if(dyn[id]&&part.keys.length>1){o={...o,s:o.s*o.a,a:id==='Static'?(o.y===208?.52:o.y===236?.59:.63):1}}ctx.globalAlpha=o.a;ctx.translate(o.x,o.y);ctx.rotate(o.r*Math.PI/180);ctx.scale(part.flip?-o.s:o.s,o.s)
+  if(plate[id])ctx.drawImage(el,...plate[id])
+  else if(id==='Wings')ctx.drawImage(el,-240,-792)
+  else{let a=dyn[id],k=Math.floor(t%a.seconds/a.seconds*a.cells)
+   ctx.drawImage(el,2+k%a.cols*(a.w+4),2+Math.floor(k/a.cols)*(a.h+4),a.w,a.h,-a.w/2,-a.h/2,a.w,a.h)}
+  ctx.restore()
+ }
+ range.value=f;$('output').value=String(Math.floor(f)).padStart(2,'0')+' / '+run.ticks+' F'
+}
+function active(tag,v){document.querySelectorAll(tag+' button').forEach((b,j)=>b.setAttribute('aria-pressed',j===v))}
+function play(s){playing=s;$('#play').textContent=s?'暂停':'播放'}
+function mode(k){i=k;run=runs[k];range.max=run.ticks;t=0;active('nav',k);document.body.dataset.p=k;$('span').textContent=desc[k];draw()}
+function aspect(k){[c.width,c.height]=[[1920,1080],[2520,1080],[1920,1440]][k];active('div',k);draw()}
+async function boot(){
+ let sources=plates.map(a=>[a.id,'源件/烘焙/ZC_'+a.id+'.png'])
+ for(let d of details)sources.push([d.key,(d.key.startsWith('ZC_')?'源件/烘焙/':'../全城开麦/源件/烘焙/')+d.key+'.png'])
+ sources.push(['Wings','../源件/烘焙/Wings.png'])
+ await Promise.all(sources.map(async([id,path])=>{let el=new Image();el.src=path;await el.decode();pic[id]=el}))
+ for(let r of runs)r.parts.sort((a,b)=>a.sort-b.sort)
+ ready=true;aspect(0);mode(0);play(playing);last=performance.now();requestAnimationFrame(tick)
+}
+function tick(now){if(playing){t+=Math.min(.1,(now-last)/1000);draw()}last=now;requestAnimationFrame(tick)}
+document.querySelectorAll('nav button').forEach((b,k)=>b.onclick=()=>{mode(k);play(true)})
+document.querySelectorAll('div button').forEach((b,k)=>b.onclick=()=>aspect(k))
+range.oninput=()=>{play(false);t=range.value/60;draw()}
+$('#reset').onclick=()=>{mode(i);play(true)}
+$('#play').onclick=()=>play(!playing)
+window.onkeydown=e=>{if(e.code==='Space'&&!e.repeat){e.preventDefault();play(!playing)}}
+boot().catch(err=>{$('span').textContent='请保留场景源件的目录结构。';throw err})
+</script></html>

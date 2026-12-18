@@ -1,0 +1,44 @@
+66B81B88127297A33C71CC31BD3CDECA4D568799602F200FD4C5A847E5E0B370  C:\Users\Administrator\AppData\Local\Temp\MasterDuet70d8\Build.log
+879  Exception: floor changed TideHall f 1
+887  Exiting without the bug reporter. Application will terminate with return code 1
+21F9572D19AEF3FB1BDF8A512C4BAE8FAF26AC9A65789FB65ECC0BE5FDC94558  C:\Users\Administrator\AppData\Local\Temp\MasterDuet70d8\Diag.log
+243  TideHall 1 components 125 max 1 rect 37 139 83 163
+567  Reviewed TideHall
+963  Reviewed TideHallPhase
+1404  TideHallClear 48 components 2900 max 1 rect 37 139 442 172
+1413  Exception: end hold TideHallClear
+1420  Exiting without the bug reporter. Application will terminate with return code 1
+05AB2C3C71EDAE505C80DA31D71C96B418ECECC7537FB12F74C8B6A471FB37F2  C:\Users\Administrator\AppData\Local\Temp\MasterDuet70d8\Run.log
+526  Reviewed TideHall
+536  Reviewed TideHallPhase
+546  Reviewed TideHallClear
+556  Reviewed StormDeck
+566  Reviewed StormDeckPhase
+576  Reviewed StormDeckClear
+783  Exiting without the bug reporter. Application will terminate with return code 0
+AE2B51EB43CB845A39BFC0332AFB8781E09F2006598FFA7397EA4F6D61DAB05E  C:\Users\Administrator\AppData\Local\Temp\MasterDuet70d8\Depth.log
+253  No intrusion, paused & replayed TideHall
+262  No intrusion, paused & replayed TideHallPhase
+271  No intrusion, paused & replayed TideHallClear
+280  No intrusion, paused & replayed StormDeck
+289  No intrusion, paused & replayed StormDeckPhase
+298  No intrusion, paused & replayed StormDeckClear
+475  Exiting without the bug reporter. Application will terminate with return code 0
+0203FF3D227E13E91C116D794699643AC9F9B493A767D7CAC68BD771085B3DB7  C:\Users\Administrator\AppData\Local\Temp\MasterDuet70d8\Reel.log
+228  Explicit sample on disabled root TideHall 90 ticks
+237  Explicit sample on disabled root TideHallPhase 90 ticks
+246  Explicit sample on disabled root TideHallClear 90 ticks
+255  Explicit sample on disabled root StormDeck 90 ticks
+264  Explicit sample on disabled root StormDeckPhase 90 ticks
+273  Explicit sample on disabled root StormDeckClear 90 ticks
+432  Exiting without the bug reporter. Application will terminate with return code 0
+9680D7C7F7D37436A09D7CD28CC3CA1C5E4F4742E9D455CE42581001E39807EF  C:\Users\Administrator\AppData\Local\Temp\MasterDuet70d8\Fit01.log
+361  pass 14 frames Lyra=False Volt=False
+541  Exiting without the bug reporter. Application will terminate with return code 0
+B85462E10D5D4B9B2B501EE489750B98011E63EA46F04B2B13BA2F46EA531FA5  C:\Users\Administrator\AppData\Local\Temp\MasterDuet70d8\Fit02.log
+248  pass 14 frames Lyra=False Volt=False
+425  Exiting without the bug reporter. Application will terminate with return code 0
+4B75F38E2E48D731815DF2557E0EF046A3E69B48762842D769CC702E2009FF5C  C:\Users\Administrator\AppData\Local\Temp\MasterDuet70d8\Fit.log
+301  pass 26 frames Lyra=True Volt=True
+479  Exiting without the bug reporter. Application will terminate with return code 0
+2026-12-24T23:41:05 C:\Users\Administrator\AppData\Local\Temp\MasterDuet70d8 removed after both ownership files verified, no linked directories or running editor, 122 delivery files checked before recycling.

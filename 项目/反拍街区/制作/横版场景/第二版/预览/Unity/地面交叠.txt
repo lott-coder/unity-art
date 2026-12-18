@@ -1,0 +1,22 @@
+Unity 1920x1080. Ground intersection, y in [550,919). 108 screen pixels/world unit.
+scene  from..to  strip (px)  changed RGB components  max difference /255  mean absolute difference /255
+Street  0..16  192x369  0  0  0.000000
+Street  16..32  192x369  0  0  0.000000
+Street  32..48  192x369  0  0  0.000000
+Street  48..64  192x369  0  0  0.000000
+Alley  0..16  192x369  0  0  0.000000
+Alley  16..32  192x369  0  0  0.000000
+Alley  32..48  192x369  0  0  0.000000
+Alley  48..64  192x369  0  0  0.000000
+Platform  0..16  192x369  0  0  0.000000
+Platform  16..32  192x369  0  0  0.000000
+Platform  32..48  192x369  0  0  0.000000
+Platform  48..64  192x369  0  0  0.000000
+Roof  0..16  192x369  0  0  0.000000
+Roof  16..32  192x369  0  0  0.000000
+Roof  32..48  192x369  0  0  0.000000
+Roof  48..64  192x369  0  0  0.000000
+Radio  0..14  408x369  0  0  0.000000
+Radio  14..28  408x369  0  0  0.000000
+OnAir  0..14  408x369  0  0  0.000000
+OnAir  14..28  408x369  0  0  0.000000

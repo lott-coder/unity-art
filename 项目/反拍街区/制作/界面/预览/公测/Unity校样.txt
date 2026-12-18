@@ -1,0 +1,55 @@
+FIT  Copy 38 lines=2 新开巡演会覆盖当前存档。取消可保留这次巡演。
+FIT  Index 67 lines=1 01
+FIT  Index 67 lines=1 02
+FIT  Index 67 lines=1 01
+FIT  Index 67 lines=1 02
+FIT  Description 28 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT  Description 28 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Usage 25 lines=2 命中取消耗一格。分身留在原处打完收招。
+FIT  Usage 25 lines=2 实际起手第 16–28 行动帧新按 K。早按走普通接招。
+FIT  Usage 25 lines=2 满 32 行动帧成强击。32–44 帧松手打正拍。
+FIT  Label 57 lines=1 信号转播
+FIT 03-可取消的覆盖确认 Copy 25 lines=2 新开巡演会覆盖当前存档。取消可保留这次巡演。
+FIT 04-阿拍 Index 45 lines=1 01
+FIT 04-阿拍 Index 45 lines=1 02
+FIT 05-弥音 Index 45 lines=1 01
+FIT 05-弥音 Index 45 lines=1 02
+FIT 11-稀有盘候选 Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT 11-稀有盘候选 Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT 15-弥音招式 Usage 16 lines=2 实际起手第 16–28 行动帧新按 K。早按走普通接招。
+FIT 15-弥音招式 Usage 16 lines=2 满 32 行动帧成强击。32–44 帧松手打正拍。
+FIT 18-DROP中途转播 Label 37 lines=1 信号转播
+FIT  Copy 20 lines=2 新开巡演会覆盖当前存档。取消可保留这次巡演。
+FIT  Index 36 lines=1 01
+FIT  Index 36 lines=1 02
+FIT  Index 36 lines=1 01
+FIT  Index 36 lines=1 02
+FIT  Description 14 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT  Description 14 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Usage 13 lines=2 实际起手第 16–28 行动帧新按 K。早按走普通接招。
+FIT  Usage 13 lines=2 满 32 行动帧成强击。32–44 帧松手打正拍。
+FIT  Label 29 lines=1 信号转播
+FIT  Copy 25 lines=2 新开巡演会覆盖当前存档。取消可保留这次巡演。
+FIT  Index 45 lines=1 01
+FIT  Index 45 lines=1 02
+FIT  Index 45 lines=1 01
+FIT  Index 45 lines=1 02
+FIT  Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT  Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Usage 16 lines=2 实际起手第 16–28 行动帧新按 K。早按走普通接招。
+FIT  Usage 16 lines=2 满 32 行动帧成强击。32–44 帧松手打正拍。
+FIT  Label 37 lines=1 信号转播
+FIT  Copy 25 lines=2 新开巡演会覆盖当前存档。取消可保留这次巡演。
+FIT  Index 45 lines=1 01
+FIT  Index 45 lines=1 02
+FIT  Index 45 lines=1 01
+FIT  Index 45 lines=1 02
+FIT  Description 18 lines=2 你和分身先后打中同一人，触发一次近距离冲击。
+FIT  Description 18 lines=2 倒立风车收招时，把卷中的人拉回你脚边。
+FIT  Usage 16 lines=2 实际起手第 16–28 行动帧新按 K。早按走普通接招。
+FIT  Usage 16 lines=2 满 32 行动帧成强击。32–44 帧松手打正拍。
+FIT  Label 37 lines=1 信号转播
+Public native independent canvas. Sizes 1920x1080 1280x720 1024x768 1280x800 1680x720.
+Capture values are fixture data. No retail input, persistence, audio, official scene or raster timing.
+Edge 16 / node 13 / rays 595 / text 3215 / crossing samples 665 / reversals 665
+Failures 0

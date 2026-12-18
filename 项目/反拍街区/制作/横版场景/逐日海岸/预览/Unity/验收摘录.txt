@@ -1,0 +1,68 @@
+2026-12-24 / 逐日海岸 / Unity 2021.3.53f1 / Gamma / Direct3D 11
+本次自建后台 Press，标记 SunPier70d8-1224。最终装配、旗手调整轴心后合景、沿街视频。
+
+C:\Users\Administrator\AppData\Local\Temp\SunPier70d8\Release.log  SHA256 034EE44990E1D51CF3645FCA647F5E4C9C913C7A1B5012AB0596BF5B4610E1E1
+L17  -forgetProjectPath
+L25  CoastPress.Build
+L75  Initialize engine version: 2021.3.53f1 (5c710799360e)
+L82      Renderer: Intel(R) UHD Graphics 730 (ID=0x4682)
+L333  CoastPress:Build () (at Assets/Editor/CoastPress.cs:101)
+L367  CoastPress:Build () (at Assets/Editor/CoastPress.cs:101)
+L401  CoastPress:Build () (at Assets/Editor/CoastPress.cs:101)
+L435  CoastPress:Build () (at Assets/Editor/CoastPress.cs:101)
+L469  CoastPress:Build () (at Assets/Editor/CoastPress.cs:101)
+L503  CoastPress:Build () (at Assets/Editor/CoastPress.cs:101)
+L537  CoastPress:Build () (at Assets/Editor/CoastPress.cs:101)
+L606  CoastPress:Build () (at Assets/Editor/CoastPress.cs:101)
+L640  CoastPress:Build () (at Assets/Editor/CoastPress.cs:101)
+L679  CoastPress:Build () (at Assets/Editor/CoastPress.cs:101)
+L737  One shot OK Sunpier frames 112 plus hold
+L744  CoastPress:Build () (at Assets/Editor/CoastPress.cs:102)
+L748  One shot OK CoronaLive frames 96 plus hold
+L755  CoastPress:Build () (at Assets/Editor/CoastPress.cs:102)
+L759  Routes OK
+L859  CoastPress:Build () (at Assets/Editor/CoastPress.cs:102)
+L1034  Exiting batchmode successfully now!
+L1035  Exiting without the bug reporter. Application will terminate with return code 0
+
+C:\Users\Administrator\AppData\Local\Temp\SunPier70d8\Pivot.log  SHA256 1CEC4F8D86517D422B4582710F2A63E90E4EA0F472FFC621CAADE6286700376E
+L17  -forgetProjectPath
+L25  CoastFit.Proof
+L75  Initialize engine version: 2021.3.53f1 (5c710799360e)
+L82      Renderer: Intel(R) UHD Graphics 730 (ID=0x4682)
+L237  shot pass 24 frames
+L413  Exiting batchmode successfully now!
+L414  Exiting without the bug reporter. Application will terminate with return code 0
+
+C:\Users\Administrator\AppData\Local\Temp\SunPier70d8\FinalReel.log  SHA256 6BD801D57CD477E8466E399D97BC4555FCB83D1AE474F6986706BB0130337ACE
+L17  -forgetProjectPath
+L25  CoastFit.Reel
+L75  Initialize engine version: 2021.3.53f1 (5c710799360e)
+L82      Renderer: Intel(R) UHD Graphics 730 (ID=0x4682)
+L228  Reel Sunpier 130
+L237  Reel Market 72
+L246  Reel Ridge 72
+L255  Reel Sail 72
+L264  Reel Surf 72
+L273  Reel Depot 72
+L282  Reel Bloom 72
+L291  Reel Parade 72
+L300  Reel Corona 38
+L309  Reel CoronaLive 93
+L467  Exiting batchmode successfully now!
+L468  Exiting without the bug reporter. Application will terminate with return code 0
+
+1280x720, 765 RGB24 frames, 30fps, 25.50 sec. H.264 yuv420p, silent. Full decode test passed.
+C:\Users\Administrator\AppData\Local\Temp\SunPier70d8\coast.rgb  2115072000 bytes  SHA256 CAE9E14BC8804AC98DD1E2C51C79E96FC7088D1F0F7F10AA533919F1EBFE36D1
+D:\DevelopTools\Unity资深美术\项目\反拍街区\制作\横版场景\逐日海岸\预览\逐日海岸.mp4  9954593 bytes  SHA256 F41E25FD4CAB904E145E28F981FC64365174C42F58F0C8699BFC741308C99FCF
+两级归属、目录边界、重解析点和 Unity 退出核对后，仅将本次临时工作目录 C:\Users\Administrator\AppData\Local\Temp\SunPier70d8 及自建 Press 项目移入回收站。复查原路径不存在。
+
+同日新驱动落盘后独立补验，贴图和场地从正式目录按清单拷入。
+C:\Users\Administrator\AppData\Local\Temp\SunFit70d8\LiveFit.log  SHA256 AA40C039434030A21AB807F3FAC57EECDEC418475C115645050F68FE9AE5CEA6
+L17  -forgetProjectPath
+L25  LiveFit.Proof
+L77  Initialize engine version: 2021.3.53f1 (5c710799360e)
+L84      Renderer: Intel(R) UHD Graphics 730 (ID=0x4682)
+L606  shot pass 24 frames
+L788  Exiting without the bug reporter. Application will terminate with return code 0
+确认补验 Press 与外层工作目录 C:\Users\Administrator\AppData\Local\Temp\SunFit70d8 两级标记 SunFit70d8-1224、路径、链接与退出情况后，仅本次临时目录移入回收站，复查原路径不存在。

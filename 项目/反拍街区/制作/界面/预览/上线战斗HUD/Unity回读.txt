@@ -1,0 +1,1 @@
+Isolated Unity UGUI render. Five formats, two flat contrasting backdrops, 40 HUD combinations, ten distinct disc sprites. Checks 3392, failures 0. Fixed data and manually shown UI only. No live scene, inputs, actual timed cues, audio or performance measured.

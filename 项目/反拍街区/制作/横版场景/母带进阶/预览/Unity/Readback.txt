@@ -1,0 +1,16 @@
+2021.3.53f1 | Intel(R) UHD Graphics 730 | Direct3D11 | Gamma
+TideHall | X0 | 36 action frames at 60 Hz, sample 0..end incl. | 7 layers | 37 renderers | 14 ambient x2 + pause | 148 offset probes | textures 60419488
+Handoff prior vs TideHallPhase F0, 105298 changed pixels (local loops at different phases)
+TideHallPhase | X0 | 42 action frames at 60 Hz, sample 0..end incl. | 7 layers | 37 renderers | 14 ambient x2 + pause | 172 offset probes | textures 60419488
+Aligned ambient phases at handoff to TideHallPhase | 0 RGB components, max 0/255
+Handoff prior vs TideHallClear F0, 89876 changed pixels (local loops at different phases)
+TideHallClear | X0 | 48 action frames at 60 Hz, sample 0..end incl. | 7 layers | 37 renderers | 14 ambient x2 + pause | 196 offset probes | textures 60419488
+Aligned ambient phases at handoff to TideHallClear | 0 RGB components, max 0/255
+StormDeck | X0 | 36 action frames at 60 Hz, sample 0..end incl. | 7 layers | 33 renderers | 10 ambient x2 + pause | 148 offset probes | textures 76065104
+Handoff prior vs StormDeckPhase F0, 57916 changed pixels (local loops at different phases)
+StormDeckPhase | X0 | 42 action frames at 60 Hz, sample 0..end incl. | 7 layers | 33 renderers | 10 ambient x2 + pause | 172 offset probes | textures 76065104
+Aligned ambient phases at handoff to StormDeckPhase | 0 RGB components, max 0/255
+Handoff prior vs StormDeckClear F0, 134700 changed pixels (local loops at different phases)
+StormDeckClear | X0 | 48 action frames at 60 Hz, sample 0..end incl. | 7 layers | 33 renderers | 10 ambient x2 + pause | 196 offset probes | textures 76065104
+Aligned ambient phases at handoff to StormDeckClear | 0 RGB components, max 0/255
+Ground identical inside each venue F0..36, F0..42, F0..48 (480x270 rows 139..228 incl.)

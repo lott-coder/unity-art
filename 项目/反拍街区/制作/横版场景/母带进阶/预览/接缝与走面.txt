@@ -1,0 +1,10 @@
+Y550..918 inclusive all columns identical × 7 TideHall-00.png TideHall-08.png TideHall-16.png TideHall-21.png TideHall-24.png TideHall-30.png TideHall-36.png
+Aligned 1920 × 1080 ambient F0, previous end = TideHallPhase start
+Y550..918 inclusive all columns identical × 8 TideHallPhase-00.png TideHallPhase-08.png TideHallPhase-16.png TideHallPhase-21.png TideHallPhase-24.png TideHallPhase-30.png TideHallPhase-36.png TideHallPhase-42.png
+Aligned 1920 × 1080 ambient F0, previous end = TideHallClear start
+Y550..918 inclusive all columns identical × 8 TideHallClear-00.png TideHallClear-08.png TideHallClear-16.png TideHallClear-21.png TideHallClear-24.png TideHallClear-30.png TideHallClear-36.png TideHallClear-48.png
+Y550..918 inclusive all columns identical × 7 StormDeck-00.png StormDeck-08.png StormDeck-16.png StormDeck-21.png StormDeck-24.png StormDeck-30.png StormDeck-36.png
+Aligned 1920 × 1080 ambient F0, previous end = StormDeckPhase start
+Y550..918 inclusive all columns identical × 8 StormDeckPhase-00.png StormDeckPhase-08.png StormDeckPhase-16.png StormDeckPhase-21.png StormDeckPhase-24.png StormDeckPhase-30.png StormDeckPhase-36.png StormDeckPhase-42.png
+Aligned 1920 × 1080 ambient F0, previous end = StormDeckClear start
+Y550..918 inclusive all columns identical × 8 StormDeckClear-00.png StormDeckClear-08.png StormDeckClear-16.png StormDeckClear-21.png StormDeckClear-24.png StormDeckClear-30.png StormDeckClear-36.png StormDeckClear-48.png

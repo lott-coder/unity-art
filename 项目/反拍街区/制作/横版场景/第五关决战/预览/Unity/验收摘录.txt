@@ -1,0 +1,23 @@
+C:\Users\Administrator\AppData\Local\Temp\BackbeatGate70d8\Run.log  4CE525CEA30884ABA5DDC1B1A53C08854259A9FD5FDCDE8879E914FDA22DBAA7
+L76 Initialize engine version: 2021.3.53f1 (5c710799360e)
+L279 Assembling Sluice
+L318 Assembling Spire
+L369 Routes OK
+L578 Exiting without the bug reporter. Application will terminate with return code 0
+C:\Users\Administrator\AppData\Local\Temp\BackbeatGate70d8\Fit.log  75EA7207E794AF536F835D8F5F1D474210413E57CAF76A269A46602BEA9B2C01
+L76 Initialize engine version: 2021.3.53f1 (5c710799360e)
+L229 Shot WarnSurgeRoll
+L239 Shot FireSurgeRoll
+L249 Shot WarnSurgeFlood
+L259 Shot FireSurgeFlood
+L269 Shot WarnPrismPair
+L279 Shot FirePrismPair
+L289 Shot WarnPrismRow
+L299 Shot FirePrismRow
+L309 Shot WarnPrismColumn
+L319 Shot FirePrismColumn
+L329 Shot Sluice-rebound
+L339 Shot Sluice-break
+L349 Shot Spire-rebound
+L359 Shot Spire-break
+L519 Exiting without the bug reporter. Application will terminate with return code 0

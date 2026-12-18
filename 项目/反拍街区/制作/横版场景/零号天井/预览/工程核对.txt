@@ -1,0 +1,56 @@
+0  ch.1  Street  街口热身  0 唱片店门口 / 32 挂鞋路口 / 64 电台路标  d5a295ccb89242cf9eb24ee31607a9912f745df9cae870020fc675f6dffce4df
+1  ch.1  Alley  涂鸦后巷  0 喷漆巷口 / 32 消防梯 / 64 皇冠涂鸦墙  d3d9693a54071ccea8c09da11ddcd75999e0ecd158fae2d8f73192c99160459d
+2  ch.1  Platform  深夜站台  0 夜班闸口 / 32 站钟下方 / 64 二号站台  e7832a80e37e7dab0ae51d795e4e28fcfd69cfbd482100d3d83674a4922233df
+3  ch.2  Roof  天台混战  0 水塔 / 32 卫星天线 / 64 消音塔  14842a2381629771e4dafe526fa1f802c713a58972126cc2fa7fcf4daf11c8df
+4  ch.2  Radio  电台总控  28 直播间  8e41b9315f57bb2ef0168513ad34420f3f150502bd39375e1efc5822656f4e51
+5  ch.3  Harbor  霓潮码头  0 货轮灯塔 / 32 吊臂栈桥 / 64 集装箱阵  2fb690c5c1b94ff9fadbfee09111dd6301ce3aa7202f4d79fbdf5a13be246194
+6  ch.4  Rink  冷库球场  0 结霜入口 / 32 冷雾看台 / 64 冰面本垒  230090ab58c7c56fba124bb88a4e844f8ee59325b76e16be2ce8c1cf9b17f845
+7  ch.4  Dock  船坞擂台  0 干船坞 / 32 链条吊桥 / 64 锚王拳台  032311ec0ca0a0e77b43f98147824adf1014c6dec6ce32badf4026059af5e934
+8  ch.3  Overpass  霓虹高架  0 高架匝道 / 32 尾灯长河 / 64 跨城天桥  3a6c3ab6710daf6aee9b8a381b7ded5f7e1e76f3e7e5627e22840bc3134bf30b
+9  ch.4  Mirror  镜幕影棚  0 剪辑门 / 32 镜阵长廊 / 64 万花筒台  9ecd2a07b7659fcf0930c0e18eca6466e76f73f599d887b6612040d6e0bf66c0
+10  ch.4  Theater  天线剧场  0 票亭 / 32 悬空看台 / 64 信号舞台  f4a5fdf330647dd9914ddd3a14bf1b69c002fd2202c457ebe42fdb97823e24e6
+11  ch.6  Plaza  汇流广场  0 两线换乘口 / 32 街舞喷泉 / 64 转播车阵  1011c783cd0212523958bb9ae2654fd3cd43e3fd7148f38c3a8c68b082e8683a
+12  ch.7  Summit  天穹总台  0 升空梯 / 32 断讯廊 / 64 零号天井  70a7ff8c1cafd04e2f61553afef121827dc537182efd0c210861e96fd81dfec9
+Gate 13 single spawn 怒潮 SURGE at X=3.8
+13  ch.5  Sluice  泄洪音闸  0 泄洪鼓台  97e0e6134ce65ca4ad94fe4344830393004bdb04c8a412a8f04d175105718417
+Gate 14 single spawn 折光 PRISM at X=3.9
+14  ch.5  Spire  云上棱塔  0 棱镜舞台  ccee59f415b182a32aac99c1d103651707374731a915e0fb7202f3e55a5de57b
+1303 | ZeroCourt | center X64 | 30 frames | ae832c168b2186553e4fd80869b42dde600280bb449cf7e33784376ab27d07a0
+1303 | ZeroRift | center X64 | 78 frames | 45459de0374274be07aae939ba8f5ffc6ad2de7985f9abac16680f73d8f3b008
+1303 | ZeroCourtLive | center X64 | 92 frames | 6133026fe1bf89e52fa893d14bb839c784652da95daaf26e0e4e8b4804e17907
+Broadcast e243f92f16ce346650ef7748a7a8377ecb204b962b8c746a90c69a3938da1406
+
+Configuration only. 15 locations, 18 edges, 8 paths. 9 stops and 23 engagements per path.
+Street > Alley > Roof > Radio > Harbor > Rink > Sluice > Plaza > Summit    23
+Street > Alley > Roof > Radio > Harbor > Dock > Sluice > Plaza > Summit    23
+Street > Alley > Roof > Radio > Overpass > Mirror > Spire > Plaza > Summit    23
+Street > Alley > Roof > Radio > Overpass > Theater > Spire > Plaza > Summit    23
+Street > Platform > Roof > Radio > Harbor > Rink > Sluice > Plaza > Summit    23
+Street > Platform > Roof > Radio > Harbor > Dock > Sluice > Plaza > Summit    23
+Street > Platform > Roof > Radio > Overpass > Mirror > Spire > Plaza > Summit    23
+Street > Platform > Roof > Radio > Overpass > Theater > Spire > Plaza > Summit    23
+
+Read-only sources | project D:\やりたい放題\2D肉鸽
+70545cabaf68ef8a7580931da512e8e8df0319ff53d01096efdeeb5a639592a6  Assets/Resources/Backbeat/Config/tbtour.json  L8,20,32,44,56,68,80,92,104,116,128,140,152,164,176
+028a9524ad12383d1b28f767264cccd025b0b83516fc302ba074e63e678f1b10  Assets/Resources/Backbeat/Config/tbsegment.json  L8,17,26,35,44,53,62,71,80,89,98,107,116
+6cff19e1ef3eb4d336e2e5e8982b261b97064fa2403240412dd82e21ca46ae30  Assets/Resources/Backbeat/Config/tbvenue.json  L8,17,26,35,44,53,62,71,80,89,98,107,116,125,134,143,152,161,170,179,188,197,206,210,215,224,233
+27eacf7d388096ee270814fae58fcfc971285ac0d73148fc2578065faf376176  Assets/Resources/Backbeat/Config/tblineup.json  L652,653,664,675
+5dda5091f50ea84e33775e068993a7b513768af6d4b1d75ad51540cc87ee269f  Assets/Resources/Backbeat/Config/tbrival.json  L29,34
+e5475815aa381b093baca054bcc0a1e765d8dd90e55bb7bb0602b4e93393d87d  Assets/Resources/Backbeat/Config/tbhazard.json  L102,113,124,135,146,157,168
+9d8e843c32b1968d43084a4c95986ca7bf4b2cf024842719684b1961d961068d  Assets/Resources/Backbeat/Config/tbmix.json  L248,255,262,269,276,283,290,304,311,318,325,332,339
+c838dffd05c2576f5e5e25213f4bd463ebfd18d2c21716f11eb54571ad532e38  Assets/Backbeat/Adventure/Encounter.cs  L9,73,79
+8630d15f3e8c4780f539a5b852d1aba5bd5b3864254b304a716ad0fc552f569c  Assets/Backbeat/Adventure/StreetProgress.cs  L15,73,102
+ad76c6260484a814fb261c8f5af2dc8c35b071d23e44b9c9f2011eebe94f487e  Assets/Backbeat/Adventure/AdventureRun.cs  L179,238
+c39d7864c3a0924f8573ff7f6949867264c8610a64404fea5d09b2f6bb9b2342  Assets/Backbeat/Battle/Actors.cs  L16,17,24,44,49,125,131,187
+894543b5b462ac47fe6031ba06fe3c8b2b8288bac6b8ecd245c0965e60e59400  Assets/Backbeat/Config/TourCatalog.cs  L10,40,62,63,64,121,153,154,219
+d15dbfd0ad663ae806b795a6ceea9176e7ad9cdde695fe0e31a0f73de5816ead  Assets/Backbeat/Battle/StageView.cs  L62,65,67,71,76,78,82,83,87,90,91,92,93,96,97,98,99,114,143,144,218,249,250,252,254,256,257,260,261,270,280
+46ff51911086f9995d391472d24a6885e0ecfa93d58702acc49df13931fc9ffa  Assets/Backbeat/Battle/ZeroCourtView.cs  L9,10,11,16,21,67,68,69,70,71,75,76,78,103,110,113,118,128
+c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42  Assets/Backbeat/Battle/ZeroFinale.cs  L9,10,11,12,13,14,16,20,25,30,32,35,36,48,61,65,71,74,75,79,82,83,84
+b0f3c739e742a22903da796530766039176492d483c09c0525ab2ea2b24b3d82  Assets/Backbeat/Battle/StreetBattle.cs  L56,73,79,80,120
+07ae2eb5975cf33f9009bf83b517e895da196282b538442860540782bb6b34cf  Assets/Backbeat/Battle/BattleRound.cs  L12,25,78,129,145,163,165,171,208,276,280
+618d496351932b79f2aee9c22f547a185ce4da0534371ff590201b20c9f286f8  Assets/Backbeat/Battle/BackbeatStage.cs  L31,33,428,432
+68d2ef5fb6ac11b72d5e1e74182d44d568f7a8ab768a0e2bd7b1c8c31504ec89  Assets/Backbeat/Battle/CollisionCombat.cs  L8
+362d86ade069e42d8672155bf5ff62d17ee6bf0c7f10de4eb2ef1a89c9eab2cf  Assets/Backbeat/Battle/GateHazards.cs  L41,46,48,54,57
+efa893904f97c37ed6bd86e4029a18fa3d3fe6c7bdcc9dc81cf1f309fd718d6a  Assets/Backbeat/Battle/PublicStageView.cs  L33,34,44,67,69,70,96
+6512c4eef14cb0ad4b2af2aba74dd59dce8c3fd1c578fa61fc7bb77c61e7a4d8  Assets/Backbeat/Battle/CastView.cs  L27,29,32,163,184,188,206,208,213,220,226
+4cf7fef965d92443a42ba801ae06e1b858a58eacfd246d79b64b9fb6e2a647a6  Assets/Backbeat/Battle/Effects.cs  L34,71,78

@@ -1,0 +1,83 @@
+// Only in the isolated copy, compiled into its existing play tests. Never deploy.
+using Backbeat.Adventure;
+using System;
+using System.IO;
+using System.Collections;
+using System.Collections.Generic;
+using System.Linq;
+using NUnit.Framework;
+using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.TestTools;
+namespace Backbeat.Battle.Tests {
+ public sealed partial class LaunchEntryTests {
+ int sampleTick;
+ string outdir=>Environment.GetEnvironmentVariable("BACKBEAT_ENTRY_EVIDENCE");
+ string phase;
+ IEnumerator ReadShots(string label,int count,KeyCode start=KeyCode.None){
+  int j0=sampleTick;
+  if(label!="")File.AppendAllText(Path.Combine(outdir,"cuts.tsv"),$"{sampleTick}\t{label}\t{stage.Page}\n");
+  for(int i=0;i<count;i++){
+   Key(i==0?start:KeyCode.None);
+   yield return null;
+   if(stage.Page==ScreenId.Cast && !stage.Changing && stage.Selection<3){
+    var frame=GameObject.Find("Cast").transform;int active=new[]{"Apai","Mio","Rin"}.Count(n=>frame.Find(n+"/Mark").gameObject.activeInHierarchy);
+    Assert.AreEqual(1,active,"tick "+sampleTick+" selection "+stage.Selection);
+   }
+   if((sampleTick&1)==0)TourEntryTests.Capture(stage,"F"+(sampleTick/2).ToString("0000"));
+   sampleTick++;
+  }
+ }
+ [UnityTest]public IEnumerator CoastFilm(){
+  Directory.CreateDirectory(outdir); File.WriteAllText(Path.Combine(outdir,"cuts.tsv"),"frame\tinput\tfrom\n");
+  int rate=Time.captureFramerate;Time.captureFramerate=60;
+  try{
+   PriorVictory();yield return Load();
+   yield return ReadShots("回台",12);
+   yield return ReadShots("调频",10,KeyCode.D);yield return ReadShots("",10,KeyCode.D);yield return ReadShots("工坊入口",25,KeyCode.D);Capture("gate");
+   yield return ReadShots("工坊",44,KeyCode.J);Assert.AreEqual(ScreenId.MasterStudio,stage.Page);
+   yield return ReadShots("",16,KeyCode.S);yield return ReadShots("",14,KeyCode.D);yield return ReadShots("穿云",31,KeyCode.D);
+   yield return ReadShots("学习",43,KeyCode.J);yield return ReadShots("",14,KeyCode.D);yield return ReadShots("付票",31,KeyCode.J);
+   yield return ReadShots("装配",41,KeyCode.J);Assert.True(studio.AlternateEquipped(Artist.Rin));Capture("equipped");
+   Key(KeyCode.Escape);Settle(ScreenId.Title);Go(1);
+   yield return ReadShots("开播",21);
+   yield return ReadShots("开档",48,KeyCode.J);Assert.AreEqual(ScreenId.Difficulty,stage.Page);
+   yield return ReadShots("选档",17,KeyCode.A);
+   yield return ReadShots("",24,KeyCode.D);
+   Assert.AreEqual(1,stage.Selection);Capture("rank2");
+   yield return ReadShots("三人",79,KeyCode.J);Assert.AreEqual(ScreenId.Cast,stage.Page);Capture("apai");
+   yield return ReadShots("弥音",60,KeyCode.D);Capture("mio");
+   yield return ReadShots("快拨",4,KeyCode.D);yield return ReadShots("",4,KeyCode.A);
+   yield return ReadShots("",5,KeyCode.A);yield return ReadShots("",6,KeyCode.D);
+   yield return ReadShots("凌",64,KeyCode.D);Capture("rinIdle");
+   yield return ReadShots("确认回拨",22,KeyCode.J);yield return ReadShots("",38,KeyCode.Escape);
+   Assert.AreEqual(ScreenId.Cast,stage.Page);Assert.AreEqual(2,stage.Selection);
+   yield return ReadShots("确认首盘",55,KeyCode.J);Assert.AreEqual(ScreenId.Draft,stage.Page);Assert.False(stage.Changing);
+   yield return ReadShots("首盘",21);Pick(0,ScreenId.Fight);
+   ClearCurrent(true);
+   yield return ReadShots("暂选",24,KeyCode.D);yield return ReadShots("第一城",68,KeyCode.J);
+   yield return ReadShots("另一出口",21,KeyCode.D);
+   yield return ReadShots("退盘",63,KeyCode.Escape);
+   Assert.AreEqual(1,stage.Selection);Assert.AreEqual(ScreenId.Draft,stage.Page);
+   yield return ReadShots("",14);
+   Install(0);
+   int limit=16;
+   while(stage.Round.Location!=Stage.Summit&&--limit>0){ClearCurrent(true);Install(0);yield return null;}
+   var battle=stage.Round;
+   for(int i=0;i<1800&&battle.Result==Result.Playing;i++){foreach(var foe in battle.Enemies)foe.Hp=0;battle.Tick(Vector2.right);if(i%60==0)stage.Draw();}
+   for(int i=0;i<176&&!stage.Changing;i++)Key();
+   Assert.True(stage.Changing);
+   yield return ReadShots("乘车过海",115);Assert.AreEqual(ScreenId.Draft,stage.Page);
+   Install(0);ClearCurrent(true);
+   yield return ReadShots("第十一张",20,KeyCode.D);yield return ReadShots("海岸",106,KeyCode.J);
+   Assert.AreEqual(ScreenId.CityMap,stage.Page);Capture("market");
+   Assert.That(At("CoastMap/Detail/Name").GetComponent<Text>().cachedTextGenerator.vertexCount,Is.GreaterThan(4));
+   yield return ReadShots("山道",35,KeyCode.D);
+   yield return ReadShots("海岸回拨",81,KeyCode.Escape);
+   Assert.AreEqual(ScreenId.Draft,stage.Page);Assert.AreEqual(1,stage.Selection);
+   yield return ReadShots("原位",20);
+   File.AppendAllText(Path.Combine(outdir,"cuts.tsv"),sampleTick+"\tend\t"+stage.Page+"\n");
+  }finally{Time.captureFramerate=rate;}
+ }
+ }
+}

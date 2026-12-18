@@ -1,0 +1,14 @@
+Target D:\やりたい放題\2D肉鸽
+预览\Unity\成品SHA256.txt  100 SHA256 OK
+第二版\预览\Unity\成品SHA256.txt  74 SHA256 OK
+全城开麦\预览\Unity\成品SHA256.txt  174 SHA256 OK
+第五关决战\预览\Unity\成品SHA256.txt  56 SHA256 OK
+零号天井\预览\Unity\成品SHA256.txt  72 SHA256 OK
+零号天井\预览\合景原件.txt  196 SHA256 OK
+8 HUD/pose image references OK (offline overlay)
+36 unique new GUIDs in Assets
+25 matching PNGs and corresponding editable SVG files
+ZeroCourt  27 renderers, 7 layers, 30 ticks. Live-only pieces isolated.
+ZeroRift  48 renderers, 7 layers, 78 ticks. Live-only pieces isolated.
+ZeroCourtLive  43 renderers, 7 layers, 92 ticks. Live-only pieces isolated.
+MP4 matches captured digest

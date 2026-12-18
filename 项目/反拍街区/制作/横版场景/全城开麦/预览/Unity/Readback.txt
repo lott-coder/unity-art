@@ -1,0 +1,78 @@
+2021.3.53f1 | Intel(R) UHD Graphics 730 | Direct3D11
+Harbor | 7 tracks, 9 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 50082144 texture bytes
+Harbor_Sky 4832x660 BC7
+Harbor_Streetwall 7712x660 BC7
+Harbor_Ground 7452x372 BC7
+Harbor_Rim 7976x352 BC7
+Wings 480x1584 RGBA32
+Lantern 2196x416 RGBA32
+Runner 2736x176 RGBA32
+Ripple 1950x328 RGBA32
+Rink | 7 tracks, 8 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 51638288 texture bytes
+Rink_Sky 4832x660 BC7
+Rink_Streetwall 7712x660 BC7
+Rink_Ground 7452x372 BC7
+Rink_Rim 7976x352 BC7
+Wings 480x1584 RGBA32
+Rime 2748x636 RGBA32
+Runner 2736x176 RGBA32
+Dock | 7 tracks, 5 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 46019984 texture bytes
+Dock_Sky 4832x660 BC7
+Dock_Streetwall 7712x660 BC7
+Dock_Ground 7452x372 BC7
+Dock_Rim 7976x352 BC7
+Wings 480x1584 RGBA32
+Cinder 1080x968 RGBA32
+Runner 2736x176 RGBA32
+Overpass | 7 tracks, 5 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 45261760 texture bytes
+Overpass_Sky 4832x660 BC7
+Overpass_Streetwall 7712x660 BC7
+Overpass_Ground 7452x372 BC7
+Overpass_Rim 7976x352 BC7
+Wings 480x1584 RGBA32
+Tail 3378x424 RGBA32
+Mirror | 7 tracks, 7 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 60238224 texture bytes
+Mirror_Sky 4832x660 BC7
+Mirror_Streetwall 7712x660 BC7
+Mirror_Ground 7452x372 BC7
+Mirror_Rim 7976x352 BC7
+Wings 480x1584 RGBA32
+Glint 1002x768 RGBA32
+Prism 1780x1424 RGBA32
+Theater | 7 tracks, 6 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 42817424 texture bytes
+Theater_Sky 4832x660 BC7
+Theater_Streetwall 7712x660 BC7
+Theater_Ground 7452x372 BC7
+Theater_Rim 7976x352 BC7
+Wings 480x1584 RGBA32
+Runner 2736x176 RGBA32
+Pulse 960x672 RGBA32
+Plaza | 7 tracks, 6 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 57864848 texture bytes
+Plaza_Sky 4832x660 BC7
+Plaza_Streetwall 7712x660 BC7
+Plaza_Ground 7452x372 BC7
+Plaza_Rim 7976x352 BC7
+Wings 480x1584 RGBA32
+Runner 2736x176 RGBA32
+Spray 1355x916 RGBA32
+Ripple 1950x328 RGBA32
+Pulse 960x672 RGBA32
+Summit | 7 tracks, 10 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 67986144 texture bytes
+Summit_Sky 4832x660 BC7
+Summit_Streetwall 7712x660 BC7
+Summit_Ground 7452x372 BC7
+Summit_Rim 7976x352 BC7
+Wings 480x1584 RGBA32
+Runner 2736x176 RGBA32
+Static 1266x592 RGBA32
+Null 2136x1424 RGBA32
+Broadcast | 7 tracks, 15 animated, two loops each, pause/resume | camera 0..64 | 130 width/height probes | 9 retraced | 80981552 texture bytes
+Broadcast_Sky 4832x660 BC7
+Broadcast_Streetwall 7712x660 BC7
+Broadcast_Ground 7452x372 BC7
+Broadcast_Rim 7976x352 BC7
+Wings 480x1584 RGBA32
+Runner 2736x176 RGBA32
+Pulse 960x672 RGBA32
+Salute 1968x1136 RGBA32
+Halo 1780x1424 RGBA32

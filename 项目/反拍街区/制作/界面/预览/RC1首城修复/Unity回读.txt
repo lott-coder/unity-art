@@ -1,0 +1,1 @@
+Unity 2021.3.53f1 isolated manual sampling. 140 fork samples across five sizes and four label pairs. Single exit hides both lane panels. Errors 0. Runtime binding, reverse input, time remapping and audio are not exercised.
