@@ -1,5 +1,6 @@
 * text=auto
 *.blend binary
+*.spineproj binary
 *.fbx binary
 *.glb binary
 *.png binary
