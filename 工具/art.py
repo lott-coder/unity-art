@@ -108,9 +108,11 @@ PLACEHOLDER = re.compile("【[^】\n]+】")
 
 def documents(root):
     """Only walk the workbench documents, never the legacy art or production trees."""
+    from art_search import skill_paths
+
     yield root / "README.md"
     yield root / "AGENTS.md"
-    yield root / ".agents/skills/unity-art/SKILL.md"
+    yield from skill_paths(root)
     yield root / "工具/README.md"
     yield root / "项目/README.md"
     yield from (root / "项目").glob("*/项目卡.md")
@@ -160,10 +162,22 @@ def local_links(root, document, body, issues, notices=None, resolve=Path.resolve
             yield target
 
 
-def search_documents(root):
+def context_documents(root, project):
+    """Limit context to sources that can appear on its reading list."""
+    yield from (root / "规范").rglob("*.md")
+    yield from (root / "knowledge/工作台").rglob("*.md")
+    if project:
+        yield root / "项目" / project / "项目卡.md"
+        for folder in LAYERS:
+            yield from (root / folder / project).rglob("*.md")
+
+
+def search_documents(root, pages=None):
     """Add only Markdown handoffs directly referenced by a card in its project."""
     resolve = cache(Path.resolve)
-    for path in documents(root):
+    if pages is None:
+        pages = documents(root)
+    for path in pages:
         yield path
         if (path.name == "项目卡.md" and path.parent.parent == root / "项目"
                 and path.is_file() and resolve(path) == path):
@@ -174,7 +188,7 @@ def search_documents(root):
 
 
 def check(root, notices=None):
-    from art_search import SKILL, headings, routes, slug
+    from art_search import SKILL, headings, routes, skill_paths, slug
 
     issues, graph = [], {}
     anchors = {}
@@ -188,6 +202,7 @@ def check(root, notices=None):
     # Shared references recur across documents. Re-resolve them on the next check.
     resolve = cache(Path.resolve)
     pending = sorted(set(documents(root)), reverse=True)
+    guides = {p for p in pending if p.is_relative_to(root / "规范")}
     while pending:
         path = pending.pop()
         if path in graph:
@@ -198,11 +213,14 @@ def check(root, notices=None):
         body = path.read_text(encoding="utf-8-sig")
         graph[path] = set(local_links(root, path, body, issues, notices, resolve, anchor_set))
         rel = path.relative_to(root)
-        if rel.as_posix() == SKILL and "name: unity-art" in body:
+        if rel.parts[:2] == (".agents", "skills") and path.name == "SKILL.md":
+            if f"name: {path.parent.name}" not in body.splitlines():
+                issues.append(f"{rel} 技能名与目录不符")
             try:
                 table = list(routes(body))
-                if not table or any(not ref.startswith("../../../规范/") for _, links in table
-                                    for _, ref in links):
+                targets = (resolve(path.parent / unquote(ref.split("#")[0]))
+                           for _, links in table for _, ref in links)
+                if not table or any(target not in guides for target in targets):
                     issues.append(f"{rel} 任务表缺失或未指向执行规范")
             except ValueError as error:
                 issues.append(f"{rel} {error}")
@@ -226,6 +244,15 @@ def check(root, notices=None):
             if ids and not any(t.is_relative_to(root / "change" / rel.parts[1])
                                and t.suffix == ".md" for t in graph[path]):
                 issues.append(f"{rel} 缺少同项目变更链接")
+
+    home = root / SKILL
+    for path in skill_paths(root):
+        if path == home:
+            continue
+        if path not in graph.get(home, ()):
+            issues.append(f"{path.relative_to(root)} 未从总入口导航到")
+        if home not in graph.get(path, ()):
+            issues.append(f"{path.relative_to(root)} 缺少共用流程入口")
 
     # A module index may link to its own subpages. Cycles do not hide orphans.
     for layer in LAYERS:
@@ -272,11 +299,13 @@ def main():
             print(f"已新建 {path}。新项目填写项目卡后，在项目/README.md 增加入口。")
             return 0
         if options.command != "check":
-            from art_search import query
+            from art_search import permissions, query
 
             if options.project is not None:
                 options.project = resolve_project(ROOT, options.project)
-            for line in query(ROOT, search_documents(ROOT), options):
+            options.project, rule = permissions(ROOT, options.project)
+            pages = context_documents(ROOT, options.project) if options.command == "context" else None
+            for line in query(ROOT, search_documents(ROOT, pages), options, rule):
                 print(line)
             return 0
         notices = set()

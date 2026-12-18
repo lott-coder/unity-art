@@ -1,0 +1,42 @@
+Fennec.png
+size: 1536, 932
+filter: Linear, Linear
+pma: false
+head
+  bounds: 12, 12, 474, 360
+coat
+  bounds: 498, 12, 300, 300
+nearEar
+  bounds: 810, 12, 252, 288
+farEar
+  bounds: 1074, 12, 252, 288
+plume
+  bounds: 12, 384, 426, 282
+nearArm
+  bounds: 450, 384, 144, 228
+farArm
+  bounds: 606, 384, 144, 228
+flightglass
+  bounds: 762, 384, 321, 168
+satchel
+  bounds: 1095, 384, 165, 162
+collar
+  bounds: 12, 678, 294, 126
+open
+  bounds: 318, 678, 102, 123
+closed
+  bounds: 432, 678, 102, 123
+ribbon
+  bounds: 546, 678, 504, 114
+nearThigh
+  bounds: 1062, 678, 168, 108
+farThigh
+  bounds: 1242, 678, 168, 108
+nearBoot
+  bounds: 12, 816, 159, 102
+farBoot
+  bounds: 183, 816, 159, 102
+nearShin
+  bounds: 354, 816, 162, 90
+farShin
+  bounds: 528, 816, 162, 90

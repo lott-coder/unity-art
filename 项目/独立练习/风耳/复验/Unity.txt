@@ -1,0 +1,11 @@
+2021.3.53f1 Direct3D11 Gamma
+Spine/Skeleton StraightAlphaInput True
+texture 1536x932 scale 0.01
+bones 27 slots 18 IK 2
+idle 
+together push@0.72,touch@1.44
+follow push@0.72,touch@1.44
+1.4 cut 0 push
+1.4 cut 1 push,touch
+clear 96.00002 -> 96.00002
+empty 96.00002 -> 0

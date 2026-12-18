@@ -1,0 +1,162 @@
+{
+  "bones": 27,
+  "slots": 18,
+  "ik": 2,
+  "meshPoints": 39,
+  "triangles": 48,
+  "setupDifference": {
+    "idle": 0,
+    "together": 0,
+    "follow": 0
+  },
+  "minAreaRatio": 0.701507,
+  "maxAreaRatio": 1.217789,
+  "maxNonScarfOriginDiff": 0,
+  "maxReflectionError": 0,
+  "maxIKError": 0.000001,
+  "maxPlantedAnchorError": 0.000001,
+  "tipDelta": 74.375323,
+  "time": 1.6,
+  "clear": [
+    95.999998,
+    95.999998
+  ],
+  "empty": [
+    95.999998,
+    0
+  ],
+  "tests": [
+    {
+      "rate": 30,
+      "cut": 2.4,
+      "threshold": 0,
+      "events": [
+        [
+          "push",
+          0.72
+        ],
+        [
+          "touch",
+          1.44
+        ]
+      ],
+      "flightAtEnd": 0
+    },
+    {
+      "rate": 30,
+      "cut": 1.4,
+      "threshold": 0,
+      "events": [
+        [
+          "push",
+          0.72
+        ]
+      ],
+      "flightAtEnd": 0
+    },
+    {
+      "rate": 30,
+      "cut": 1.4,
+      "threshold": 1,
+      "events": [
+        [
+          "push",
+          0.72
+        ],
+        [
+          "touch",
+          1.44
+        ]
+      ],
+      "flightAtEnd": 0
+    },
+    {
+      "rate": 60,
+      "cut": 2.4,
+      "threshold": 0,
+      "events": [
+        [
+          "push",
+          0.72
+        ],
+        [
+          "touch",
+          1.44
+        ]
+      ],
+      "flightAtEnd": 0
+    },
+    {
+      "rate": 60,
+      "cut": 1.4,
+      "threshold": 0,
+      "events": [
+        [
+          "push",
+          0.72
+        ]
+      ],
+      "flightAtEnd": 0
+    },
+    {
+      "rate": 60,
+      "cut": 1.4,
+      "threshold": 1,
+      "events": [
+        [
+          "push",
+          0.72
+        ],
+        [
+          "touch",
+          1.44
+        ]
+      ],
+      "flightAtEnd": 0
+    },
+    {
+      "rate": 120,
+      "cut": 2.4,
+      "threshold": 0,
+      "events": [
+        [
+          "push",
+          0.72
+        ],
+        [
+          "touch",
+          1.44
+        ]
+      ],
+      "flightAtEnd": 0
+    },
+    {
+      "rate": 120,
+      "cut": 1.4,
+      "threshold": 0,
+      "events": [
+        [
+          "push",
+          0.72
+        ]
+      ],
+      "flightAtEnd": 0
+    },
+    {
+      "rate": 120,
+      "cut": 1.4,
+      "threshold": 1,
+      "events": [
+        [
+          "push",
+          0.72
+        ],
+        [
+          "touch",
+          1.44
+        ]
+      ],
+      "flightAtEnd": 0
+    }
+  ]
+}

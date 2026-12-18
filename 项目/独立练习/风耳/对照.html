@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>风耳 · 围巾的跟随节奏</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #12262f;
+      color: #fff0d4;
+      font:
+        16px "Microsoft YaHei",
+        sans-serif;
+      display: grid;
+      place-content: center;
+      min-height: 100svh;
+    }
+    main {
+      width: min(100vw, 139vh, 1440px);
+      margin: auto;
+    }
+    canvas {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    nav {
+      margin: 0 3.05% 15px;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    button,
+    select {
+      border: 1px solid #57737a;
+      background: #1c3945;
+      border-radius: 8px;
+      color: inherit;
+      cursor: pointer;
+      font: inherit;
+      padding: 8px 14px;
+    }
+    button:hover,
+    select:hover {
+      background: #2c4e58;
+    }
+    button[aria-pressed="true"],
+    button#toggle {
+      background: #fad288;
+      color: #12262f;
+      border-color: transparent;
+    }
+    input {
+      flex: 1;
+      min-width: 120px;
+      accent-color: #fad288;
+    }
+    footer {
+      margin: 0 3.05% 18px;
+      font-size: 14px;
+      color: #a9c1c2;
+    }
+    a {
+      color: #addcd6;
+    }
+    @media (max-width: 700px) {
+      button,
+      select {
+        font-size: 13px;
+        padding: 7px;
+      }
+      nav {
+        gap: 6px;
+      }
+      input {
+        order: -1;
+        flex-basis: 100%;
+      }
+      footer {
+        font-size: 12px;
+        line-height: 1.8;
+      }
+    }
+  </style>
+  <main>
+    <canvas
+      width="1440"
+      height="900"
+      aria-label="同一只耳廓狐跃起，左边围巾同步旋转，右边各段延迟跟随。"
+    ></canvas>
+    <nav>
+      <button id="toggle">暂停</button><button id="prev" aria-label="上一帧">◀</button>
+      <input aria-label="跳跃帧号" type="range" min="0" max="71" value="0" /><button
+        id="next"
+        aria-label="下一帧"
+      >
+        ▶
+      </button>
+      <button id="peak">落地后 0.16 秒</button
+      ><select aria-label="速度">
+        <option value="1">原速</option>
+        <option value=".5">半速</option>
+        <option value=".25">四分之一速</option>
+      </select>
+      <button id="sample" aria-pressed="false">采样对照</button
+      ><button id="mesh" aria-pressed="false">围巾网格</button
+      ><button id="flip" aria-pressed="false">翻面</button>
+    </nav>
+    <footer id="note">载入本地回放…</footer>
+  </main>
+  <script src="./预览/poses.js"></script>
+  <script>
+    const $ = (x) => document.querySelector(x),
+      c = $("canvas"),
+      g = c.getContext("2d"),
+      tracks = ["together", "follow"],
+      imgs = {},
+      ink = "#12262f",
+      sand = "#fff0d4",
+      aqua = "#81ddcc",
+      margin = 44;
+    const box = (x, y, w, h, r, color) => {
+      g.fillStyle = color;
+      g.beginPath();
+      g.roundRect(x, y, w, h, r);
+      g.fill();
+    };
+    function dot(x, y, r, f) {
+      g.fillStyle = f;
+      g.beginPath();
+      g.arc(x, y, r, 0, Math.PI * 2);
+      g.fill();
+    }
+    function path(d, f) {
+      g.fillStyle = f;
+      g.fill(new Path2D(d));
+    }
+    function line(x, y, u, v, col, w = 1) {
+      g.beginPath();
+      g.strokeStyle = col;
+      g.lineWidth = w;
+      g.moveTo(x, y);
+      g.lineTo(u, v);
+      g.stroke();
+    }
+    function text(s, x, y, px, col = sand, b = 600, align = "left", font = '"Microsoft YaHei"') {
+      g.textAlign = align;
+      g.fillStyle = col;
+      g.font = b + " " + px + "px " + font + ",sans-serif";
+      g.fillText(s, x, y);
+    }
+    function hills() {
+      const sky = g.createLinearGradient(0, 0, 0, 644);
+      sky.addColorStop(0, "#80c9c8");
+      sky.addColorStop(0.52, "#ffe5bb");
+      sky.addColorStop(1, "#efb57d");
+      box(0, 0, 664, 644, 0, sky);
+      dot(529, 178, 95, "#fff6d72a");
+      dot(529, 178, 79, "#fff6d755");
+      dot(529, 178, 64, "#fff5cf");
+      path(
+        "M0 161L56 154Q90 111 164 140L265 151L137 155L190 163L45 169L0 168ZM664 205L614 201Q550 181 510 197L416 205L584 209L541 214L664 217Z",
+        "#fff6d787",
+      );
+      path(
+        "M0 360L93 327L132 329L175 286L247 352L304 333L430 264L495 350L563 312L601 315L664 260V516H0Z",
+        "#e6baa0",
+      );
+      path(
+        "M0 308L61 330L84 384L198 337L276 368L375 325L498 368L582 327L619 336L664 300V540H0Z",
+        "#cd9e91",
+      );
+      path("M0 384Q106 337 250 401T664 361V551H0Z", "#b98174");
+      path("M0 404Q190 462 332 425T664 384V567H0Z", "#f7c47e");
+      path("M0 432Q193 406 355 469Q503 512 664 403V594H0Z", "#dfa06e");
+      path("M0 470Q99 421 326 475T664 447V570H0Z", "#b9745b");
+      path("M0 468Q105 455 159 476T341 494Q477 456 664 469V644H0Z", "#77535a");
+      path("M0 511Q391 494 664 513V644H0Z", "#ffc677");
+      path("M0 553Q250 529 664 543V644H0Z", "#f0ad67");
+      path("M0 599Q187 579 317 602L664 571V644H0Z", "#e19b5a");
+      for (let i = 0; i < 64; i++) {
+        const x = (i * 191) % 667,
+          y = 522 + ((i * 59) % 117);
+        line(x, y, x + 5 + (i % 22), y, i % 3 === 0 ? "#97534849" : "#ffdf956d", 1 + (i % 3));
+      }
+      for (let x of [26, 626]) {
+        g.save();
+        g.translate(x, 516);
+        for (let i = -3; i < 4; i++) {
+          g.save();
+          g.rotate(i * 0.25);
+          path(
+            "M0 0Q-2 -16 -7 -" + (24 + Math.abs(i * 5)) + "Q7 -18 0 0",
+            i % 2 ? "#935345" : "#bf6847",
+          );
+          g.restore();
+        }
+        g.restore();
+      }
+      for (let [x, y, v] of [
+        [73, 220, 1],
+        [116, 197, 0.65],
+        [600, 280, 0.6],
+      ]) {
+        g.save();
+        g.translate(x, y);
+        g.scale(v, v);
+        path("M-14 -6Q-4 -6 0 0Q4 -8 19 -8Q5 -4 1 4Z", "#596469");
+        g.restore();
+      }
+    }
+    function stage(x, n, no, i, net, flip) {
+      g.save();
+      g.translate(x, 114);
+      g.beginPath();
+      g.roundRect(0, 0, 664, 644, 23);
+      g.clip();
+      hills();
+      let [chain, points, height] = poses[n][i],
+        s = 1 - height / 155;
+      g.fillStyle = "rgba(104,43,46," + (0.19 + 0.2 * s) + ")";
+      g.beginPath();
+      g.ellipse(399, 548, 116 * s + 25, 11 + 8 * s, 0, 0, Math.PI * 2);
+      g.fill();
+      g.save();
+      g.translate(332, 548);
+      g.scale(flip ? -1.29 : 1.29, 1.29);
+      g.translate(-247, -410);
+      let t = i % 12;
+      g.drawImage(
+        imgs[n + Math.floor(i / 12)],
+        (t % 4) * 800,
+        Math.floor(t / 4) * 860,
+        800,
+        860,
+        0,
+        0,
+        400,
+        430,
+      );
+      if (net) {
+        let pt = (k) => [247 + points[k * 2], 410 - points[k * 2 + 1]];
+        for (let j = 0; j < poses.tris.length; j += 3) {
+          let tr = poses.tris.slice(j, j + 3);
+          g.beginPath();
+          g.moveTo(...pt(tr[0]));
+          g.lineTo(...pt(tr[1]));
+          g.lineTo(...pt(tr[2]));
+          g.closePath();
+          g.fillStyle = "#023e52aa";
+          g.fill();
+          g.strokeStyle = "#bbffffa0";
+          g.lineWidth = 0.65;
+          g.stroke();
+        }
+        let last;
+        for (let [x, y] of chain) {
+          let q = [247 + x, 410 - y];
+          if (last) line(...last, ...q, "#ffdb63", 2.2);
+          last = q;
+        }
+        for (let [x, y] of chain) {
+          dot(247 + x, 410 - y, 4, ink);
+          dot(247 + x, 410 - y, 2.5, "#ffdb63");
+        }
+      }
+      g.restore();
+      g.save();
+      if (flip) g.translate(424, 0);
+      box(22, 21, 193, 52, 26, ink);
+      dot(50, 47, 18, no ? aqua : "#ffd686");
+      text(no ? "B" : "A", 50, 54, 20, ink, 800, "center", "Arial");
+      text(
+        compare ? (no ? "每秒 30 帧" : "每秒 10 帧") : no ? "延迟跟随" : "四段同步",
+        79,
+        55,
+        23,
+        sand,
+        600,
+      );
+      g.restore();
+      text(
+        compare
+          ? no
+            ? "保留全部采样"
+            : "每三帧取一帧，保持至下一次"
+          : no
+            ? "每段晚约 0.10 秒转动"
+            : "四段朝向同时变化",
+        332,
+        617,
+        23,
+        "#542e31",
+        600,
+        "center",
+      );
+      g.restore();
+    }
+    window.draw = (i, net = false, flip = false, speed = 1, sample = compare) => {
+      compare = sample;
+      box(0, 0, 1440, 900, 0, ink);
+      g.imageSmoothingQuality = "high";
+      path("M47 38L109 29L92 53L111 76L47 85L63 60Z", "#ec5845");
+      path("M66 40L77 38L65 80L54 82Z", "#ffd17e");
+      text("风耳", 132, 77, 48);
+      line(263, 41, 263, 83, "#56737a", 2);
+      text(compare ? "同一动作的采样频率" : "围巾如何跟随跳跃", 296, 76, 34, sand, 600);
+      text(
+        "SPINE   /   2D     •     " + (net ? "MESH" : "MOTION"),
+        1396,
+        52,
+        18,
+        aqua,
+        700,
+        "right",
+        "Arial",
+      );
+      text(
+        compare ? "同一条跟随动画，只改换帧频率" : "同一套动作，改变布料的跟随时间",
+        1396,
+        85,
+        20,
+        "#d0e5e0",
+        400,
+        "right",
+      );
+      stage(44, tracks[compare ? 1 : 0], 0, compare ? i - (i % 3) : i, net, flip);
+      stage(732, tracks[1], 1, i, net, flip);
+      let time = i / 30;
+      let lineX = (t) => 62 + (1010 * t) / 2.4;
+      line(62, 815, 1072, 815, "#3e5760", 5);
+      line(62, 815, lineX(time), 815, "#ffa961", 5);
+      for (let [t, label] of [
+        [0, "准备"],
+        [0.54, "蓄力"],
+        [0.72, "离地"],
+        [1.08, "腾空"],
+        [1.44, "触地"],
+        [1.6, "缓冲"],
+        [2.34, "回稳"],
+      ]) {
+        let x = lineX(t);
+        dot(x, 815, 5, "#ffe3ab");
+        text(label, x, 860, 19, "#c6d9da", 400, "center");
+      }
+      dot(lineX(time), 815, 10, "#ffa961");
+      dot(lineX(time), 815, 5, ink);
+      text(time.toFixed(2) + "  s", 1140, 839, 34, sand, 600, "left", "Consolas");
+      box(1290, 803, 105, 47, 12, "#244953");
+      text(speed + "×", 1342, 835, 24, aqua, 700, "center", "Arial");
+    };
+    let compare = false,
+      cursor = 0,
+      run = true,
+      rate = 1,
+      overlay = false,
+      flip = false,
+      last = 0;
+    const sync = () => {
+      draw(Math.floor(cursor), overlay, flip, rate);
+      $("input").value = Math.floor(cursor);
+      $("#toggle").textContent = run ? "暂停" : "播放";
+    };
+    function seek(x) {
+      run = false;
+      cursor = (x + 72) % 72;
+      sync();
+    }
+    function tick(now) {
+      if (run) {
+        cursor = (cursor + Math.min(now - last, 80) * 0.03 * rate) % 72;
+        sync();
+      }
+      last = now;
+      requestAnimationFrame(tick);
+    }
+    Promise.all(
+      tracks.flatMap((n) =>
+        Array.from({ length: 6 }, async (_, i) => {
+          let im = new Image();
+          imgs[n + i] = im;
+          im.src = "./预览/" + n + i + ".webp";
+          await im.decode();
+        }),
+      ),
+    )
+      .then(() => {
+        $("#note").textContent = "空格播放与暂停，方向键逐帧。离线回放每秒 30 帧，网格取自骨架采样。";
+        $("#toggle").onclick = () => {
+          run = !run;
+          sync();
+        };
+        $("#prev").onclick = () => seek(Math.floor(cursor) - 1);
+        $("#next").onclick = () => seek(Math.floor(cursor) + 1);
+        $("#peak").onclick = () => seek(48);
+        $("input").oninput = (e) => seek(+e.target.value);
+        $("select").onchange = (e) => {
+          rate = +e.target.value;
+          sync();
+        };
+        $("#sample").onclick = () => {
+          $("#sample").setAttribute("aria-pressed", (compare = !compare));
+          $("#peak").textContent = compare ? "上升段 · 帧号 23" : "落地后 0.16 秒";
+          $("#peak").onclick = () => seek(compare ? 23 : 48);
+          $("#note").textContent = compare
+            ? "两边都播放 B 版的离线帧，左侧每 0.10 秒换图。只比较时间采样，无法据此比较引擎性能。"
+            : "空格播放与暂停，方向键逐帧。离线回放每秒 30 帧，网格取自骨架采样。";
+          sync();
+        };
+        $("#mesh").onclick = () => {
+          $("#mesh").setAttribute("aria-pressed", (overlay = !overlay));
+          sync();
+        };
+        $("#flip").onclick = () => {
+          $("#flip").setAttribute("aria-pressed", (flip = !flip));
+          sync();
+        };
+        window.onkeydown = (e) => {
+          if (e.target.matches("input,select,button")) return;
+          if (e.code === "Space") {
+            e.preventDefault();
+            $("#toggle").click();
+          }
+          if (e.key === "ArrowRight") $("#next").click();
+          if (e.key === "ArrowLeft") $("#prev").click();
+        };
+        if (location.search.includes("film")) {
+          run = false;
+          sync();
+        } else requestAnimationFrame(tick);
+        window.ready = true;
+      })
+      .catch(() => ($("#note").textContent = "载入失败，请保留同目录下的预览文件夹。"));
+  </script>
+</html>

@@ -1,0 +1,60 @@
+using UnityEngine;
+using UnityEditor;
+using Spine.Unity;
+using System;
+using System.IO;
+using System.Collections.Generic;
+using System.Globalization;
+public static class Verify {
+ const string prefix="Assets/Fennec/Fennec";
+ public static void Run() {
+ CultureInfo.CurrentCulture=CultureInfo.InvariantCulture;
+ var dir=Path.GetFullPath(Path.Combine(Application.dataPath,"../../UnityProof"));
+ Directory.CreateDirectory(dir);
+ var ti=(TextureImporter)AssetImporter.GetAtPath(prefix+".png");
+ ti.alphaIsTransparency=true;ti.mipmapEnabled=false;ti.textureCompression=TextureImporterCompression.Uncompressed;
+ ti.npotScale=TextureImporterNPOTScale.None;ti.maxTextureSize=2048;ti.SaveAndReimport();
+ Spine.Unity.Editor.AssetUtility.ImportSpineContent(new[]{prefix+".png",prefix+".atlas.txt",prefix+".json"},null,true);
+ AssetDatabase.SaveAssets();
+ var asset=AssetDatabase.LoadAssetAtPath<SkeletonDataAsset>(prefix+"_SkeletonData.asset");
+ if(!asset)throw new Exception("SkeletonData asset missing");
+ var data=asset.GetSkeletonData(false);
+ var mat=asset.atlasAssets[0].PrimaryMaterial;mat.SetFloat("_StraightAlphaInput",1f);mat.EnableKeyword("_STRAIGHT_ALPHA_INPUT");
+ var cam=new GameObject("Camera").AddComponent<Camera>();
+ cam.orthographic=true;cam.orthographicSize=215*asset.scale;cam.transform.position=new Vector3(-47*asset.scale,195*asset.scale,-10);cam.backgroundColor=new Color32(186,216,210,255);cam.clearFlags=CameraClearFlags.SolidColor;
+ var rt=new RenderTexture(800,860,24);cam.targetTexture=rt;var img=new Texture2D(800,860,TextureFormat.RGB24,false);
+ var rows=new List<string>{"clip,t,hipY,flightY,tipX,tipY,vertices,eye"};
+ var log=new List<string>{Application.unityVersion+" "+SystemInfo.graphicsDeviceType+" "+QualitySettings.activeColorSpace,mat.shader.name+" StraightAlphaInput "+mat.IsKeywordEnabled("_STRAIGHT_ALPHA_INPUT"),"texture "+mat.mainTexture.width+"x"+mat.mainTexture.height+" scale "+asset.scale,"bones "+data.Bones.Count+" slots "+data.Slots.Count+" IK "+data.IkConstraints.Count};
+ foreach(string n in new[]{"idle","together","follow"}){
+ var actor=SkeletonAnimation.NewSkeletonAnimationGameObject(asset);
+ var sk=actor.Skeleton;var state=actor.AnimationState;var got=new List<string>();state.Event+=(entry,e)=>got.Add(e.Data.Name+"@"+e.Time);
+ state.SetAnimation(0,n,false);int count=n=="idle"?96:144;
+ for(int i=0;i<=count;i++){
+ actor.Update(i==0?0f:1f/60f);actor.LateUpdateMesh();
+ var mesh=actor.GetComponent<MeshFilter>().sharedMesh;
+ var tip=sk.FindBone("tip");
+ rows.Add(string.Join(",",n,i/60f,sk.FindBone("hips").WorldY/asset.scale,sk.FindBone("flight").WorldY/asset.scale,tip.WorldX/asset.scale,tip.WorldY/asset.scale,mesh.vertexCount,sk.FindSlot("eye").Attachment.Name));
+ if(i==0||i==65||i==96||i==88){
+ cam.Render();RenderTexture.active=rt;img.ReadPixels(new Rect(0,0,800,860),0,0);img.Apply();RenderTexture.active=null;
+ File.WriteAllBytes(Path.Combine(dir,n+"-"+i+".png"),img.EncodeToPNG());
+ }
+ }
+ log.Add(n+" "+string.Join(",",got));if(n!="idle"&&got.Count!=2)throw new Exception("event count");
+ UnityEngine.Object.DestroyImmediate(actor.gameObject);
+ }
+ foreach(float threshold in new[]{0f,1f}){
+ var sk=new Spine.Skeleton(data);var st=new Spine.AnimationState(new Spine.AnimationStateData(data));
+ var got=new List<string>();st.Event+=(entry,e)=>got.Add(e.Data.Name);
+ var tr=st.SetAnimation(0,"follow",false);tr.EventThreshold=threshold;
+ for(int i=1;i<=180;i++){if(i==85)st.SetAnimation(0,"idle",true).MixDuration=.2f;st.Update(1f/60);st.Apply(sk);}
+ log.Add("1.4 cut "+threshold+" "+string.Join(",",got));
+ }
+ foreach(bool clear in new[]{true,false}){
+ var sk=new Spine.Skeleton(data);var st=new Spine.AnimationState(new Spine.AnimationStateData(data));
+ st.SetAnimation(0,"follow",false);st.Update(1.08f);st.Apply(sk);var f=sk.FindBone("flight");float height=f.Y;
+ if(clear)st.ClearTrack(0);else st.SetEmptyAnimation(0,.2f);for(int j=0;j<20;j++){st.Update(1f/60);st.Apply(sk);}
+ log.Add((clear?"clear ":"empty ")+height/asset.scale+" -> "+f.Y/asset.scale);
+ }
+ File.WriteAllLines(Path.Combine(dir,"Unity.csv"),rows);File.WriteAllLines(Path.Combine(dir,"Unity.txt"),log);Debug.Log("FENNEC_OK "+rows.Count);
+ }
+}

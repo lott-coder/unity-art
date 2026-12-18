@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unity 场景与灯光"
+  short_description: "在 Unity 关卡中验证空间、模块拼接、灯光与连续镜头下的可读性"
+  default_prompt: "使用 $unity-art-environment 沿玩家路线复查场景视线、模块拼接与光照。"
