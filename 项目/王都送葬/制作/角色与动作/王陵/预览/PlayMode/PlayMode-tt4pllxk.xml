@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="36" result="Passed" total="36" passed="36" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-15 14:47:41Z" end-time="2026-12-15 14:48:06Z" duration="24.7807143">
+  <test-suite type="TestSuite" id="1000" name="王都送葬" fullname="王都送葬" runstate="Runnable" testcasecount="36" result="Passed" start-time="2026-12-15 14:47:41Z" end-time="2026-12-15 14:48:06Z" duration="24.780714" total="36" passed="36" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1038" name="Procession.Play.dll" fullname="D:/やりたい放題/类魂游戏_clone_0/Library/ScriptAssemblies/Procession.Play.dll" runstate="Runnable" testcasecount="36" result="Passed" start-time="2026-12-15 14:47:41Z" end-time="2026-12-15 14:48:06Z" duration="24.773960" total="36" passed="36" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="24968" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1039" name="Procession" fullname="Procession" runstate="Runnable" testcasecount="36" result="Passed" start-time="2026-12-15 14:47:41Z" end-time="2026-12-15 14:48:06Z" duration="24.773255" total="36" passed="36" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1040" name="Tests" fullname="Procession.Tests" runstate="Runnable" testcasecount="36" result="Passed" start-time="2026-12-15 14:47:41Z" end-time="2026-12-15 14:48:06Z" duration="24.772958" total="36" passed="36" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="ParishPlay" fullname="Procession.Tests.ParishPlay" classname="Procession.Tests.ParishPlay" runstate="Runnable" testcasecount="36" result="Passed" start-time="2026-12-15 14:47:41Z" end-time="2026-12-15 14:48:06Z" duration="24.771622" total="36" passed="36" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1020" name="ArtsAndActionCommitment" fullname="Procession.Tests.ParishPlay.ArtsAndActionCommitment" methodname="ArtsAndActionCommitment" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="1200743959" result="Passed" start-time="2026-12-15 14:47:41Z" end-time="2026-12-15 14:47:42Z" duration="1.490553" asserts="0">
+              <properties />
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+]]></output>
+            </test-case>
+            <test-case id="1012" name="BorrowUnderArchesParryShieldAndExpiry" fullname="Procession.Tests.ParishPlay.BorrowUnderArchesParryShieldAndExpiry" methodname="BorrowUnderArchesParryShieldAndExpiry" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="289418078" result="Passed" start-time="2026-12-15 14:47:42Z" end-time="2026-12-15 14:47:43Z" duration="0.241060" asserts="0">
+              <properties />
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+]]></output>
+            </test-case>
+            <test-case id="1022" name="BossBracePursuitAndImpactClasses" fullname="Procession.Tests.ParishPlay.BossBracePursuitAndImpactClasses" methodname="BossBracePursuitAndImpactClasses" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="1306433149" result="Passed" start-time="2026-12-15 14:47:43Z" end-time="2026-12-15 14:47:43Z" duration="0.236030" asserts="0">
+              <properties />
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+]]></output>
+            </test-case>
+            <test-case id="1007" name="Burial" fullname="Procession.Tests.ParishPlay.Burial" methodname="Burial" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="676073486" result="Passed" start-time="2026-12-15 14:47:43Z" end-time="2026-12-15 14:47:44Z" duration="1.077926" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+defeated 3 hero (3.35, 8.00, -6.02) Free 120 STA 21.12057 time 14.28222 Explore boss (2.28, 8.00, -5.77) 0
+23-remains (-0.90, 8.00, -5.02) hp 120 camera (-0.90, 10.38, -9.28)
+24-offering (-0.90, 8.00, -5.02) hp 120 camera (-0.90, 10.38, -9.28)
+25-commit-1 (-0.90, 8.00, -5.02) hp 120 camera (-0.90, 10.38, -9.28)
+26-seal-1 (-0.90, 8.00, -5.02) hp 120 camera (-0.90, 10.38, -9.28)
+27-end-1 (0.00, 8.00, 54.86) hp 120 camera (-1.40, 10.00, 50.00)
+00-title (0.00, 8.00, 53.75) hp 120 camera (0.00, 10.38, 49.50)
+]]></output>
+            </test-case>
+            <test-case id="1027" name="CoffinToSeaAndBack" fullname="Procession.Tests.ParishPlay.CoffinToSeaAndBack" methodname="CoffinToSeaAndBack" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="1519719353" result="Passed" start-time="2026-12-15 14:47:44Z" end-time="2026-12-15 14:47:47Z" duration="2.636571" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+note-1 (-15.00, 0.00, -30.00) hp 120 camera (-15.00, 2.38, -34.25)
+note-2 (-18.60, 0.00, -17.69) hp 120 camera (-18.60, 2.38, -21.94)
+defeated 1 hero (-14.90, 0.00, -10.46) Free 120 STA 64.0906 time 16.69218 Explore boss (-1.00, 8.00, -5.00) 450
+defeated 2 hero (-15.00, 3.46, 0.66) Free 120 STA 81.31187 time 22.34419 Explore boss (-1.00, 8.00, -5.00) 450
+note-3 (-2.08, 4.00, 9.00) hp 120 camera (-2.08, 6.38, 4.74)
+note-4 (17.18, 8.00, -2.99) hp 120 camera (17.18, 10.38, -7.25)
+defeated 3 hero (3.43, 8.00, -5.97) Free 120 STA 40.25058 time 54.09328 Explore boss (2.36, 8.00, -5.73) 0
+Chain state hero (-0.01, 8.00, 2.93) Free 120 STA 100 time 57.67295 Explore boss (2.36, 8.00, -5.73) 0 quake 10.5
+note-5 (0.00, 8.00, 14.82) hp 120 camera (0.00, 10.38, 10.56)
+31-gate (0.00, 8.00, 54.86) hp 120 camera (-1.40, 10.00, 50.00)
+note-6 (0.00, 8.00, 65.96) hp 120 camera (0.00, 10.38, 70.22)
+32-fork (0.00, 8.00, 79.98) hp 120 camera (-1.45, 10.46, 76.00)
+33-ford (0.00, 5.25, 99.82) hp 120 camera (-4.24, 7.63, 99.45)
+34-oars (5.82, 5.88, 99.99) hp 120 camera (1.55, 8.11, 99.62)
+River defeated hero (11.24, 7.74, 100.97) Light 120 STA 27.63002 time 95.01846 Explore boss (2.36, 8.00, -5.73) 0 vs 4 Dying hp 0 at (12.19, 8.00, 101.14) gear 0 HUD
+35-sluice (19.00, 8.00, 108.37) hp 120 camera (19.00, 10.38, 104.12)
+36-drain (19.00, 8.00, 108.37) hp 120 camera (4.36, 13.80, 97.60)
+37-retry (-1.45, 4.00, 113.35) hp 120 camera (-1.45, 6.38, 109.10)
+38-oath (-0.01, 7.00, 126.92) hp 120 camera (-0.01, 9.57, 121.79)
+River defeated hero (-0.01, 7.00, 135.09) Light 120 STA 10.82005 time 132.0427 Explore boss (-1.00, 8.00, -5.00) 0 vs 5 Dying hp 0 at (-0.01, 7.00, 133.81) gear 0 HUD
+note-7 (2.68, 7.00, 147.55) hp 120 camera (2.68, 9.25, 151.18)
+39-decision (0.14, 7.00, 147.83) hp 120 camera (0.14, 9.38, 143.58)
+40-confirm (0.14, 7.00, 147.83) hp 120 camera (0.14, 9.38, 143.58)
+41-sea-lower (0.14, 7.00, 147.83) hp 120 camera (-0.45, 9.75, 140.00)
+41b-sea-water (0.14, 7.00, 147.83) hp 120 camera (1.09, 10.20, 139.01)
+42-sea-wake (0.14, 7.00, 147.83) hp 120 camera (-4.39, 15.51, 141.09)
+42b-sea-sail (0.14, 7.00, 147.83) hp 120 camera (-3.42, 14.71, 141.92)
+43-sea-distance (0.14, 7.00, 147.83) hp 120 camera (-1.47, 13.06, 143.35)
+43b-sea-return (0.14, 7.00, 147.83) hp 120 camera (1.22, 10.37, 140.83)
+44-afterword (0.14, 7.00, 147.83) hp 120 camera (1.80, 9.75, 140.00)
+00-title (-1.45, 4.00, 113.35) hp 120 camera (-1.45, 6.38, 109.10)
+]]></output>
+            </test-case>
+            <test-case id="1002" name="CollectRestEquipTravelAndReturn" fullname="Procession.Tests.ParishPlay.CollectRestEquipTravelAndReturn" methodname="CollectRestEquipTravelAndReturn" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="72721815" result="Passed" start-time="2026-12-15 14:47:47Z" end-time="2026-12-15 14:47:48Z" duration="1.270045" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+14-casket (-15.00, 0.00, -30.00) hp 120 camera (-13.02, 2.53, -33.73)
+note-1 (-15.00, 0.00, -30.00) hp 120 camera (-13.00, 2.38, -33.76)
+14-discovery (-15.15, 0.00, -25.02) hp 120 camera (-10.89, 2.38, -25.02)
+14-rest (-15.15, 0.00, -25.02) hp 120 camera (-15.15, 2.38, -29.27)
+14-arch (-18.61, 0.00, -17.69) hp 120 camera (-22.75, 2.82, -17.69)
+note-2 (-18.61, 0.00, -17.69) hp 120 camera (-22.87, 2.38, -17.69)
+defeated 1 hero (-14.92, 0.00, -10.46) Free 120 STA 64.0906 time 16.35218 Explore boss (-1.00, 8.00, -5.00) 450
+defeated 2 hero (-15.00, 3.50, 0.75) Free 120 STA 81.31187 time 22.0042 Explore boss (-1.00, 8.00, -5.00) 450
+note-3 (-2.08, 4.00, 9.00) hp 120 camera (-2.08, 6.38, 4.74)
+note-4 (17.18, 8.00, -2.99) hp 120 camera (17.18, 10.38, -7.25)
+15-arts-0 (15.00, 8.00, -7.08) hp 120 camera (15.00, 10.38, -11.33)
+15-arts-1 (15.00, 8.00, -7.08) hp 120 camera (15.00, 10.38, -11.33)
+15-arts-2 (15.00, 8.00, -7.08) hp 120 camera (15.00, 10.38, -11.33)
+16-wallet (15.00, 8.00, -7.08) hp 120 camera (19.25, 10.38, -7.08)
+00-title (-15.00, 0.00, -26.25) hp 120 camera (-15.00, 2.38, -30.50)
+defeated 1 hero (-15.00, 0.00, -10.63) Free 120 STA 64.0906 time 7.472016 Explore boss (-1.00, 8.00, -5.00) 450
+]]></output>
+            </test-case>
+            <test-case id="1028" name="CourtyardToCity" fullname="Procession.Tests.ParishPlay.CourtyardToCity" methodname="CourtyardToCity" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="1642950871" result="Passed" start-time="2026-12-15 14:47:48Z" end-time="2026-12-15 14:47:49Z" duration="1.204931" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+River defeated hero (22.46, 8.00, 98.54) Light 120 STA 26.6101 time 21.36037 Explore boss (-1.00, 8.00, -5.00) 0 vs 4 Dying hp 0 at (21.65, 8.00, 99.08) gear 0 HUD
+00-title (0.00, 8.00, 53.75) hp 120 camera (0.00, 10.38, 49.50)
+River defeated hero (-0.01, 7.00, 135.09) Light 120 STA 0.4000435 time 36.1499 Explore boss (-1.00, 8.00, -5.00) 0 vs 5 Dying hp 0 at (-0.01, 7.00, 133.81) gear 0 HUD
+45-city (0.00, 7.00, 147.83) hp 120 camera (-5.50, 10.96, 144.56)
+46-city-bell (0.00, 7.00, 147.83) hp 120 camera (-2.83, 10.76, 142.21)
+00-title (-1.45, 4.00, 113.35) hp 120 camera (-1.45, 6.38, 109.10)
+]]></output>
+            </test-case>
+            <test-case id="1033" name="DaggerRoute" fullname="Procession.Tests.ParishPlay.DaggerRoute" methodname="DaggerRoute" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="1082600469" result="Passed" start-time="2026-12-15 14:47:49Z" end-time="2026-12-15 14:47:50Z" duration="1.031853" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+River defeated hero (-15.00, 0.00, -10.39) Light 120 STA 34 time 12.43018 Explore boss (-1.00, 8.00, -5.00) 450 vs 1 Dying hp 0 at (-15.00, 0.00, -9.42) gear 1 HUD
+River defeated hero (-15.00, 3.84, 1.61) Execute 120 STA 56 time 18.83118 Explore boss (-1.00, 8.00, -5.00) 450 vs 2 Dying hp 0 at (-15.00, 4.00, 2.58) gear 1 HUD
+River defeated hero (3.04, 8.00, -5.88) Light 120 STA 9.319933 time 48.47939 Explore boss (1.79, 8.00, -5.61) 0 vs 3 Dying hp 0 at (1.79, 8.00, -5.61) gear 1 HUD
+River defeated hero (12.01, 8.00, 101.13) Light 120 STA 8.170025 time 88.44462 Explore boss (1.79, 8.00, -5.61) 0 vs 4 Dying hp 0 at (12.96, 8.00, 101.30) gear 1 HUD
+River defeated hero (-0.01, 7.00, 126.06) Execute 120 STA 30.64994 time 126.883 Explore boss (-1.00, 8.00, -5.00) 0 vs 5 Dying hp 0 at (-0.01, 7.00, 127.21) gear 1 HUD
+00-title (-1.45, 4.00, 113.35) hp 120 camera (-1.45, 6.38, 109.10)
+]]></output>
+            </test-case>
+            <test-case id="1004" name="DeathReclaimOverwriteAndBossDoor" fullname="Procession.Tests.ParishPlay.DeathReclaimOverwriteAndBossDoor" methodname="DeathReclaimOverwriteAndBossDoor" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="321566023" result="Passed" start-time="2026-12-15 14:47:50Z" end-time="2026-12-15 14:47:51Z" duration="0.822439" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+21-loss (8.10, 8.00, -7.14) hp 0 camera (12.36, 10.38, -7.14)
+00-title (15.00, 8.00, -8.25) hp 120 camera (15.00, 10.38, -12.50)
+22-pickup (10.62, 8.00, -7.02) hp 120 camera (14.87, 10.38, -7.02)
+00-title (15.00, 8.00, -8.25) hp 120 camera (15.00, 10.38, -12.50)
+]]></output>
+            </test-case>
+            <test-case id="1031" name="DualBorrowInterruptionAndPad" fullname="Procession.Tests.ParishPlay.DualBorrowInterruptionAndPad" methodname="DualBorrowInterruptionAndPad" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="479594635" result="Passed" start-time="2026-12-15 14:47:51Z" end-time="2026-12-15 14:47:51Z" duration="0.563059" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+49-double (0.00, 7.00, 132.00) hp 120 camera (0.04, 9.64, 126.86)
+50-crash (0.00, 7.00, 132.00) hp 120 camera (0.00, 9.57, 126.86)
+51-stable (8.00, 7.00, 137.00) hp 120 camera (8.00, 9.57, 131.86)
+]]></output>
+            </test-case>
+            <test-case id="1037" name="EveryVowCanChooseEitherEnding" fullname="Procession.Tests.ParishPlay.EveryVowCanChooseEitherEnding" methodname="EveryVowCanChooseEitherEnding" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="329510630" result="Passed" start-time="2026-12-15 14:47:51Z" end-time="2026-12-15 14:47:52Z" duration="0.350428" asserts="0">
+              <properties />
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+]]></output>
+            </test-case>
+            <test-case id="1029" name="ExistingGrowthImportsClipsAndSettings" fullname="Procession.Tests.ParishPlay.ExistingGrowthImportsClipsAndSettings" methodname="ExistingGrowthImportsClipsAndSettings" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="1698237038" result="Passed" start-time="2026-12-15 14:47:52Z" end-time="2026-12-15 14:47:52Z" duration="0.684961" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+00-title (0.00, 8.00, 53.75) hp 132 camera (0.00, 10.38, 49.50)
+47-wall (2.73, 8.00, 66.99) hp 132 camera (3.61, 11.15, 66.99)
+48-wall (-2.95, 8.00, 68.95) hp 132 camera (-3.61, 11.39, 68.95)
+]]></output>
+            </test-case>
+            <test-case id="1021" name="GuardBreakParryAndHitCancel" fullname="Procession.Tests.ParishPlay.GuardBreakParryAndHitCancel" methodname="GuardBreakParryAndHitCancel" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="1691557131" result="Passed" start-time="2026-12-15 14:47:52Z" end-time="2026-12-15 14:47:53Z" duration="0.262259" asserts="0">
+              <properties />
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+]]></output>
+            </test-case>
+            <test-case id="1024" name="HitStopAndInterruptedTelegraph" fullname="Procession.Tests.ParishPlay.HitStopAndInterruptedTelegraph" methodname="HitStopAndInterruptedTelegraph" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="679391176" result="Passed" start-time="2026-12-15 14:47:53Z" end-time="2026-12-15 14:47:53Z" duration="0.288049" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+13-delay (1.39, 8.00, -5.00) hp 120 camera (5.55, 10.75, -5.00)
+]]></output>
+            </test-case>
+            <test-case id="1032" name="HostileStarAndDeathReturn" fullname="Procession.Tests.ParishPlay.HostileStarAndDeathReturn" methodname="HostileStarAndDeathReturn" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="1904761105" result="Passed" start-time="2026-12-15 14:47:53Z" end-time="2026-12-15 14:47:53Z" duration="0.338902" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+52-enemy-star (0.00, 7.00, 126.40) hp 120 camera (0.00, 10.01, 121.38)
+]]></output>
+            </test-case>
+            <test-case id="1008" name="Inheritance" fullname="Procession.Tests.ParishPlay.Inheritance" methodname="Inheritance" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="834610598" result="Passed" start-time="2026-12-15 14:47:53Z" end-time="2026-12-15 14:47:54Z" duration="0.926327" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+defeated 3 hero (3.35, 8.00, -6.02) Free 120 STA 21.12057 time 14.28222 Explore boss (2.28, 8.00, -5.77) 0
+23-remains (-0.90, 8.00, -5.02) hp 120 camera (-0.90, 10.38, -9.28)
+24-offering (-0.90, 8.00, -5.02) hp 120 camera (-0.90, 10.38, -9.28)
+25-commit-2 (-0.90, 8.00, -5.02) hp 120 camera (-0.90, 10.38, -9.28)
+26-seal-2 (-0.90, 8.00, -5.02) hp 120 camera (-0.90, 10.38, -9.28)
+27-end-2 (0.00, 8.00, 54.86) hp 120 camera (-1.40, 10.00, 50.00)
+00-title (0.00, 8.00, 53.75) hp 120 camera (0.00, 10.38, 49.50)
+]]></output>
+            </test-case>
+            <test-case id="1026" name="InterruptedToppleIsRecoverable" fullname="Procession.Tests.ParishPlay.InterruptedToppleIsRecoverable" methodname="InterruptedToppleIsRecoverable" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="830054541" result="Passed" start-time="2026-12-15 14:47:54Z" end-time="2026-12-15 14:47:55Z" duration="0.527164" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+00-title (15.00, 8.00, -8.25) hp 120 camera (15.00, 10.38, -12.50)
+]]></output>
+            </test-case>
+            <test-case id="1011" name="LearnedMovesCoverFlanksBackAndHalo" fullname="Procession.Tests.ParishPlay.LearnedMovesCoverFlanksBackAndHalo" methodname="LearnedMovesCoverFlanksBackAndHalo" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="2085976271" result="Passed" start-time="2026-12-15 14:47:55Z" end-time="2026-12-15 14:47:55Z" duration="0.440561" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+Dedicated alternate clips: Reap=True Stitch=True Repulse=True
+28-reap (-15.00, 0.00, -16.41) hp 120 camera (-18.22, 3.11, -18.84)
+29-stitch (-1.00, 8.00, -6.40) hp 120 camera (-2.40, 10.27, -7.49)
+30-repulse (-1.00, 8.00, -6.89) hp 120 camera (-3.61, 11.04, -10.00)
+]]></output>
+            </test-case>
+            <test-case id="1006" name="LegacyGateWinKeepsOriginalAndPermitsRite" fullname="Procession.Tests.ParishPlay.LegacyGateWinKeepsOriginalAndPermitsRite" methodname="LegacyGateWinKeepsOriginalAndPermitsRite" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="542637864" result="Passed" start-time="2026-12-15 14:47:55Z" end-time="2026-12-15 14:47:56Z" duration="0.721098" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+00-title (0.00, 8.00, 53.75) hp 120 camera (0.00, 10.38, 49.50)
+00-title (0.00, 8.00, 53.75) hp 120 camera (0.00, 10.38, 49.50)
+]]></output>
+            </test-case>
+            <test-case id="1025" name="LockSwitchAndReleaseAtWall" fullname="Procession.Tests.ParishPlay.LockSwitchAndReleaseAtWall" methodname="LockSwitchAndReleaseAtWall" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="977065838" result="Passed" start-time="2026-12-15 14:47:56Z" end-time="2026-12-15 14:47:56Z" duration="0.275375" asserts="0">
+              <properties />
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+05-wall (-12.88, 0.00, -21.00) hp 120 camera (-12.53, 3.03, -21.00)
+]]></output>
+            </test-case>
+            <test-case id="1036" name="LureFerrymanIntoBreakingWave" fullname="Procession.Tests.ParishPlay.LureFerrymanIntoBreakingWave" methodname="LureFerrymanIntoBreakingWave" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="1731084392" result="Passed" start-time="2026-12-15 14:47:56Z" end-time="2026-12-15 14:47:57Z" duration="0.356095" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+53-surge (0.18, 5.25, 100.00) hp 120 camera (-4.05, 7.62, 100.00)
+]]></output>
+            </test-case>
+            <test-case id="1018" name="MenuRoundTrip" fullname="Procession.Tests.ParishPlay.MenuRoundTrip" methodname="MenuRoundTrip" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="1628853656" result="Passed" start-time="2026-12-15 14:47:57Z" end-time="2026-12-15 14:47:57Z" duration="0.553941" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+00-pause (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+00-settings (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+00-title (-15.00, 0.00, -26.25) hp 120 camera (-15.00, 2.38, -30.50)
+]]></output>
+            </test-case>
+            <test-case id="1023" name="NoAutomaticDamageAndPersistentOutcomes" fullname="Procession.Tests.ParishPlay.NoAutomaticDamageAndPersistentOutcomes" methodname="NoAutomaticDamageAndPersistentOutcomes" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="938802914" result="Passed" start-time="2026-12-15 14:47:57Z" end-time="2026-12-15 14:47:58Z" duration="0.573855" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+00-title (15.00, 8.00, -8.25) hp 120 camera (15.00, 10.38, -12.50)
+12-star (14.91, 8.00, -8.19) hp 120 camera (19.17, 10.38, -8.19)
+]]></output>
+            </test-case>
+            <test-case id="1009" name="Profanation" fullname="Procession.Tests.ParishPlay.Profanation" methodname="Profanation" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="336935882" result="Passed" start-time="2026-12-15 14:47:58Z" end-time="2026-12-15 14:47:59Z" duration="0.924044" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+defeated 3 hero (3.35, 8.00, -6.02) Free 120 STA 21.12057 time 14.28222 Explore boss (2.28, 8.00, -5.77) 0
+23-remains (-0.90, 8.00, -5.02) hp 120 camera (-0.90, 10.38, -9.28)
+24-offering (-0.90, 8.00, -5.02) hp 120 camera (-0.90, 10.38, -9.28)
+25-commit-3 (-0.90, 8.00, -5.02) hp 120 camera (-0.90, 10.38, -9.28)
+26-seal-3 (-0.90, 8.00, -5.02) hp 120 camera (-0.90, 10.38, -9.28)
+27-end-3 (0.00, 8.00, 54.86) hp 120 camera (-1.40, 10.00, 50.00)
+00-title (0.00, 8.00, 53.75) hp 120 camera (0.00, 10.38, 49.50)
+]]></output>
+            </test-case>
+            <test-case id="1014" name="ReadAndBuyWithKeyboardNavigation" fullname="Procession.Tests.ParishPlay.ReadAndBuyWithKeyboardNavigation" methodname="ReadAndBuyWithKeyboardNavigation" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="261101187" result="Passed" start-time="2026-12-15 14:47:59Z" end-time="2026-12-15 14:47:59Z" duration="0.531165" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+defeated 1 hero (-15.00, 0.00, -10.35) Free 120 STA 64.0906 time 13.17213 Explore boss (-1.00, 8.00, -5.00) 450
+00-title (-15.00, 0.00, -26.25) hp 132 camera (-15.00, 2.38, -30.50)
+]]></output>
+            </test-case>
+            <test-case id="1016" name="ReadingClearsOnDeathAndBindsFutureSites" fullname="Procession.Tests.ParishPlay.ReadingClearsOnDeathAndBindsFutureSites" methodname="ReadingClearsOnDeathAndBindsFutureSites" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="1774912456" result="Passed" start-time="2026-12-15 14:47:59Z" end-time="2026-12-15 14:48:00Z" duration="0.351198" asserts="0">
+              <properties />
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+note-6 (1.60, 8.00, 66.00) hp 120 camera (1.60, 10.38, 61.75)
+note-7 (2.70, 7.00, 147.65) hp 120 camera (2.70, 9.38, 143.40)
+]]></output>
+            </test-case>
+            <test-case id="1035" name="RealActorsScoreAndQueuedArts" fullname="Procession.Tests.ParishPlay.RealActorsScoreAndQueuedArts" methodname="RealActorsScoreAndQueuedArts" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="1859583739" result="Passed" start-time="2026-12-15 14:48:00Z" end-time="2026-12-15 14:48:00Z" duration="0.230202" asserts="0">
+              <properties />
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+]]></output>
+            </test-case>
+            <test-case id="1030" name="RiverSurgeShelterDodgeAndBorrow" fullname="Procession.Tests.ParishPlay.RiverSurgeShelterDodgeAndBorrow" methodname="RiverSurgeShelterDodgeAndBorrow" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="1804372825" result="Passed" start-time="2026-12-15 14:48:00Z" end-time="2026-12-15 14:48:00Z" duration="0.231987" asserts="0">
+              <properties />
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+]]></output>
+            </test-case>
+            <test-case id="1017" name="RouteThroughTheSameBell" fullname="Procession.Tests.ParishPlay.RouteThroughTheSameBell" methodname="RouteThroughTheSameBell" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="1601873627" result="Passed" start-time="2026-12-15 14:48:00Z" end-time="2026-12-15 14:48:02Z" duration="1.735115" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+01-wake (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+02-avenue (-15.00, 0.00, -26.25) hp 120 camera (-15.00, 1.86, -30.58)
+02-vista (-15.00, 0.00, -26.25) hp 120 camera (-23.00, 17.00, -22.00)
+03-omen (-15.00, 0.00, -17.15) hp 120 camera (-17.06, 0.58, -20.87)
+defeated 1 hero (-15.01, 0.00, -10.38) Free 120 STA 64.0906 time 12.12216 Explore boss (-1.00, 8.00, -5.00) 450
+04-shield (-15.00, 1.74, -3.64) hp 120 camera (-15.00, 4.13, -7.90)
+defeated 2 hero (-15.00, 3.80, 1.49) Free 120 STA 81.31187 time 17.41416 Explore boss (-1.00, 8.00, -5.00) 450
+05-bell (-5.17, 4.00, 9.00) hp 120 camera (-7.34, 4.28, 9.00)
+06-gate (8.20, 8.00, -7.01) hp 120 camera (13.33, 10.57, -7.01)
+defeated 3 hero (3.43, 8.00, -5.97) Free 120 STA 22.24057 time 84.9453 Explore boss (2.36, 8.00, -5.73) 0
+06-chain (0.05, 8.00, 2.87) hp 120 camera (0.05, 10.38, -1.38)
+07-fall (0.00, 8.00, 1.35) hp 120 camera (-23.38, 17.31, -1.54)
+08-crossing (0.00, 8.00, 1.35) hp 120 camera (0.00, 9.86, -2.98)
+09-bridge (0.00, 8.00, 23.92) hp 120 camera (0.00, 9.63, 19.57)
+10-shrine (0.00, 8.00, 54.86) hp 120 camera (0.00, 8.27, 52.01)
+11-ending (0.00, 8.00, 54.86) hp 120 camera (-1.40, 10.00, 50.00)
+00-title (0.00, 8.00, 53.75) hp 120 camera (0.00, 10.38, 49.50)
+whole route complete hero (0.00, 8.00, 53.93) Free 120 STA 100 time 23.06041 Explore boss (-1.00, 8.00, -5.00) 0
+]]></output>
+            </test-case>
+            <test-case id="1003" name="SharedPricesCommitFailureCapAndRebirth" fullname="Procession.Tests.ParishPlay.SharedPricesCommitFailureCapAndRebirth" methodname="SharedPricesCommitFailureCapAndRebirth" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="989047831" result="Passed" start-time="2026-12-15 14:48:02Z" end-time="2026-12-15 14:48:02Z" duration="0.669698" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+17-growth (-15.00, 0.00, -25.08) hp 120 camera (-15.00, 2.38, -29.34)
+18-cost (-15.00, 0.00, -25.08) hp 120 camera (-15.00, 2.38, -29.34)
+19-full (-15.00, 0.00, -25.08) hp 144 camera (-15.00, 2.38, -29.34)
+00-title (-15.00, 0.00, -26.25) hp 144 camera (-15.00, 2.38, -30.50)
+20-pause-loss (-15.00, 0.00, -26.25) hp 144 camera (-15.00, 2.38, -30.50)
+]]></output>
+            </test-case>
+            <test-case id="1010" name="StackedDamageAndIndependentPoise" fullname="Procession.Tests.ParishPlay.StackedDamageAndIndependentPoise" methodname="StackedDamageAndIndependentPoise" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="2009348294" result="Passed" start-time="2026-12-15 14:48:02Z" end-time="2026-12-15 14:48:03Z" duration="0.221257" asserts="0">
+              <properties />
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+]]></output>
+            </test-case>
+            <test-case id="1034" name="StaffRoute" fullname="Procession.Tests.ParishPlay.StaffRoute" methodname="StaffRoute" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="323217866" result="Passed" start-time="2026-12-15 14:48:03Z" end-time="2026-12-15 14:48:04Z" duration="1.085513" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+River defeated hero (-15.00, 0.00, -11.56) Light 120 STA 25.28003 time 13.08019 Explore boss (-1.00, 8.00, -5.00) 450 vs 1 Dying hp 0 at (-15.00, 0.00, -9.70) gear 2 HUD
+River defeated hero (-15.00, 2.04, -2.89) Execute 120 STA 33.28003 time 21.62105 Explore boss (-1.00, 8.00, -5.00) 450 vs 2 Dying hp 0 at (-15.00, 2.62, -1.44) gear 2 HUD
+River defeated hero (7.27, 8.00, -6.81) Light 120 STA 3.210052 time 54.50831 Explore boss (6.02, 8.00, -6.53) 0 vs 3 Dying hp 0 at (6.02, 8.00, -6.53) gear 2 HUD
+River defeated hero (7.78, 6.55, 100.39) Light 120 STA 4.130026 time 94.39496 Explore boss (6.02, 8.00, -6.53) 0 vs 4 Dying hp 0 at (9.35, 7.09, 100.66) gear 2 HUD
+River defeated hero (-0.01, 7.00, 130.82) Light 83 STA 3.609966 time 138.5263 Explore boss (-1.00, 8.00, -5.00) 0 vs 5 Dying hp 0 at (-0.01, 7.00, 129.54) gear 2 HUD
+00-title (-1.45, 4.00, 113.35) hp 120 camera (-1.45, 6.38, 109.10)
+]]></output>
+            </test-case>
+            <test-case id="1013" name="StarSeedIgniteNaturalBurstAndKill" fullname="Procession.Tests.ParishPlay.StarSeedIgniteNaturalBurstAndKill" methodname="StarSeedIgniteNaturalBurstAndKill" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="315119247" result="Passed" start-time="2026-12-15 14:48:04Z" end-time="2026-12-15 14:48:04Z" duration="0.244959" asserts="0">
+              <properties />
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+]]></output>
+            </test-case>
+            <test-case id="1019" name="StepBorrowRollShelterAndExpiry" fullname="Procession.Tests.ParishPlay.StepBorrowRollShelterAndExpiry" methodname="StepBorrowRollShelterAndExpiry" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="522533472" result="Passed" start-time="2026-12-15 14:48:04Z" end-time="2026-12-15 14:48:04Z" duration="0.245436" asserts="0">
+              <properties />
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+]]></output>
+            </test-case>
+            <test-case id="1005" name="TowerMoveAndDeferredVow" fullname="Procession.Tests.ParishPlay.TowerMoveAndDeferredVow" methodname="TowerMoveAndDeferredVow" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="1888995202" result="Passed" start-time="2026-12-15 14:48:04Z" end-time="2026-12-15 14:48:05Z" duration="0.900956" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+00-title (15.00, 8.00, -8.25) hp 120 camera (15.00, 10.38, -12.50)
+note-5 (0.00, 8.00, 14.87) hp 120 camera (3.44, 10.38, 12.37)
+00-title (0.00, 8.00, 53.75) hp 120 camera (0.00, 10.38, 49.50)
+]]></output>
+            </test-case>
+            <test-case id="1015" name="UnsteadyLedgeDropCanBeWalkedBackTo" fullname="Procession.Tests.ParishPlay.UnsteadyLedgeDropCanBeWalkedBackTo" methodname="UnsteadyLedgeDropCanBeWalkedBackTo" classname="Procession.Tests.ParishPlay" runstate="Runnable" seed="1162196879" result="Passed" start-time="2026-12-15 14:48:05Z" end-time="2026-12-15 14:48:06Z" duration="0.506893" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[00-title (-15.00, 0.00, -30.00) hp 120 camera (-11.40, 3.30, -35.40)
+00-title (-15.00, 0.00, -26.25) hp 120 camera (-15.00, 2.38, -30.50)
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

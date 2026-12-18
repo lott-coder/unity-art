@@ -1,0 +1,51 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Head,Microsoft YaHei,31,&H00A9D6EF,&H00000000,&H00251C12,&H00000000,1,0,0,0,100,100,1,0,1,1,0,7,46,40,28,1
+Style: Section,Microsoft YaHei,19,&H00DFE2E3,&H00000000,&H001B120F,&H00000000,0,0,0,0,100,100,1,0,1,1,0,7,48,40,74,1
+Style: Foot,Microsoft YaHei,17,&H00CECAC3,&H00000000,&H00150F0A,&H00000000,0,0,0,0,100,100,1,0,1,1,0,3,38,42,28,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.10,Head,,0,0,0,,01   /   墓河
+Dialogue: 0,0:00:00.00,0:00:02.10,Section,,0,0,0,,积水下的铜环引向合流处
+Dialogue: 0,0:00:00.00,0:00:02.10,Foot,,0,0,0,,王都送葬    ·    墓河与日棺       /       Unity 原速排演     30 fps
+Dialogue: 0,0:00:02.10,0:00:03.70,Head,,0,0,0,,02   /   高处
+Dialogue: 0,0:00:02.10,0:00:03.70,Section,,0,0,0,,石台银纹常亮
+Dialogue: 0,0:00:02.10,0:00:03.70,Foot,,0,0,0,,王都送葬    ·    墓河与日棺       /       Unity 原速排演     30 fps
+Dialogue: 0,0:00:03.70,0:00:07.33,Head,,0,0,0,,03   /   低滩
+Dialogue: 0,0:00:03.70,0:00:07.33,Section,,0,0,0,,抽水   /   落足   /   追击视线
+Dialogue: 0,0:00:03.70,0:00:07.33,Foot,,0,0,0,,王都送葬    ·    墓河与日棺       /       Unity 原速排演     30 fps    ·    奥铎代测敌方遮挡
+Dialogue: 0,0:00:07.33,0:00:08.80,Head,,0,0,0,,04   /   开闸
+Dialogue: 0,0:00:07.33,0:00:08.80,Section,,0,0,0,,闸板抬升   /   出水
+Dialogue: 0,0:00:07.33,0:00:08.80,Foot,,0,0,0,,王都送葬    ·    墓河与日棺       /       Unity 原速排演     30 fps
+Dialogue: 0,0:00:08.80,0:00:14.20,Head,,0,0,0,,05   /   退水
+Dialogue: 0,0:00:08.80,0:00:14.20,Section,,0,0,0,,退至低水位   /   露出石路
+Dialogue: 0,0:00:08.80,0:00:14.20,Foot,,0,0,0,,王都送葬    ·    墓河与日棺       /       Unity 原速排演     30 fps
+Dialogue: 0,0:00:14.20,0:00:17.50,Head,,0,0,0,,06   /   无昼   /   留星
+Dialogue: 0,0:00:14.20,0:00:17.50,Section,,0,0,0,,蓝白星心与绛色菱眼   /   错身   /   临爆
+Dialogue: 0,0:00:14.20,0:00:17.50,Foot,,0,0,0,,王都送葬    ·    墓河与日棺       /       Unity 原速排演     30 fps    ·    奥铎代测敌方遮挡
+Dialogue: 0,0:00:17.50,0:00:19.80,Head,,0,0,0,,07   /   稳身被打断
+Dialogue: 0,0:00:17.50,0:00:19.80,Section,,0,0,0,,换剑铁屑   /   足边双弧   /   碎屑散开
+Dialogue: 0,0:00:17.50,0:00:19.80,Foot,,0,0,0,,王都送葬    ·    墓河与日棺       /       Unity 原速排演     30 fps    ·    奥铎代测敌方遮挡
+Dialogue: 0,0:00:19.80,0:00:25.40,Head,,0,0,0,,08   /   同拍借步
+Dialogue: 0,0:00:19.80,0:00:25.40,Section,,0,0,0,,玩家举金拱   /   无昼落三钉   /   强化重砸
+Dialogue: 0,0:00:19.80,0:00:25.40,Foot,,0,0,0,,王都送葬    ·    墓河与日棺       /       Unity 原速排演     30 fps    ·    奥铎代测敌方遮挡
+Dialogue: 0,0:00:25.40,0:00:26.77,Head,,0,0,0,,09   /   截丧
+Dialogue: 0,0:00:25.40,0:00:26.77,Section,,0,0,0,,出手的腰线   /   收势前退光
+Dialogue: 0,0:00:25.40,0:00:26.77,Foot,,0,0,0,,王都送葬    ·    墓河与日棺       /       Unity 原速排演     30 fps    ·    奥铎代测敌方遮挡
+Dialogue: 0,0:00:26.77,0:00:28.00,Head,,0,0,0,,10   /   缝影
+Dialogue: 0,0:00:26.77,0:00:28.00,Section,,0,0,0,,贴身三刺   /   末刺交叉
+Dialogue: 0,0:00:26.77,0:00:28.00,Foot,,0,0,0,,王都送葬    ·    墓河与日棺       /       Unity 原速排演     30 fps    ·    奥铎代测敌方遮挡
+Dialogue: 0,0:00:28.00,0:00:29.50,Head,,0,0,0,,11   /   还光
+Dialogue: 0,0:00:28.00,0:00:29.50,Section,,0,0,0,,钟口向外扩开   /   保留上身动作
+Dialogue: 0,0:00:28.00,0:00:29.50,Foot,,0,0,0,,王都送葬    ·    墓河与日棺       /       Unity 原速排演     30 fps    ·    奥铎代测敌方遮挡
+Dialogue: 0,0:00:29.50,0:00:47.37,Head,,0,0,0,,12   /   留钟王都
+Dialogue: 0,0:00:29.50,0:00:47.37,Section,,0,0,0,,悬尘落定   /   静场   /   回钟
+Dialogue: 0,0:00:29.50,0:00:47.37,Foot,,0,0,0,,王都送葬    ·    墓河与日棺       /       Unity 原速排演     30 fps
+Dialogue: 0,0:00:47.37,0:00:55.40,Head,,0,0,0,,13   /   送钟黑海
+Dialogue: 0,0:00:47.37,0:00:55.40,Section,,0,0,0,,远舟水线   /   尾迹向近岸散开   /   海面余光
+Dialogue: 0,0:00:47.37,0:00:55.40,Foot,,0,0,0,,王都送葬    ·    墓河与日棺       /       Unity 原速排演     30 fps

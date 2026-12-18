@@ -1,0 +1,37 @@
+D:\DevelopTools\Unity资深美术\.vector-index\ProcessionFX_01a279b0\verify.log  SHA256 efbc104bcef005f3d79896d3b500ce8ea0e871e93062d0f185592671c5ceb1e4
+26  Successfully changed project path to: D:\DevelopTools\Unity资深美术\.vector-index\ProcessionFX_01a279b0
+122      Version:  Direct3D 11.0 [level 11.1]
+123      Renderer: Intel(R) UHD Graphics 730 (ID=0x4682)
+443  PassFX build 30
+459  PassFX validated 30
+475  PassFX angles
+491  PassFX city HangingParish(Clone) Genuflection Eclipse
+502  PassFX actual parish
+517  PassFX city HangingParish(Clone) Genuflection Eclipse
+528  PassFX duel
+734  Exiting batchmode successfully now!
+423–438   16 distinct .mat
+297–387   16 distinct .png
+
+D:\DevelopTools\Unity资深美术\.vector-index\ProcessionFX_01a279b0\movie.log  SHA256 fa6f4cd8b112ca9f729d0015009cf07ee0c2c2fc1d1613e0a87890b7e754a143
+26  Successfully changed project path to: D:\DevelopTools\Unity资深美术\.vector-index\ProcessionFX_01a279b0
+122      Version:  Direct3D 11.0 [level 11.1]
+123      Renderer: Intel(R) UHD Graphics 730 (ID=0x4682)
+278  PassFX city HangingParish(Clone) Genuflection Eclipse
+289  PassFX bridge
+304  PassFX reel frames 1082
+487  Exiting batchmode successfully now!
+
+D:\DevelopTools\Unity资深美术\.vector-index\ProcessionFX_01a279b0\targetExport.log  SHA256 502c6a37b9091cf8f3afeacaa62bab387370388ce98b95a1996dc0e91c5a7d19
+27  Successfully changed project path to: D:\やりたい放題\类魂游戏_clone_1
+131      Renderer: Null Device
+755  Exiting batchmode successfully now!
+300–495   16 distinct .mat
+306–489   30 distinct .prefab
+303–483   16 distinct .png
+
+D:\DevelopTools\Unity资深美术\.vector-index\ProcessionFX_01a279b0\finalExport.log  SHA256 8d14bcca37eddc1888c1484f752cde72be5bad92138ede0926f49fee55bc13fe
+27  Successfully changed project path to: D:\やりたい放題\类魂游戏_clone_1
+131      Renderer: Null Device
+593  Exiting batchmode successfully now!
+274–340   2 distinct .mat

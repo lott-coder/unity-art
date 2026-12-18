@@ -1,0 +1,261 @@
+[
+ {
+  "path": "D:\\DevelopTools\\Unity资深策划\\spec\\王都送葬\\行军与归葬.md",
+  "sha256": "a40e35d2c649a7915cb2ab6e8e3d0dcdc1ad36f224579dcadc6bd323dff10cae",
+  "lines": {
+   "## R8": [
+    67
+   ],
+   "摆渡人": [
+    69
+   ],
+   "无昼": [
+    71,
+    73
+   ],
+   "黑海": [
+    7,
+    73
+   ]
+  }
+ },
+ {
+  "path": "D:\\やりたい放題\\类魂游戏\\Assets\\Procession\\Runtime\\Resonance.cs",
+  "sha256": "b0fe5bad060ad9ba63c6c64b02516dc6bdbb665ad26686de463abac0f9a7c01d",
+  "lines": {
+   "Resources.Load<AudioClip>": [
+    60
+   ],
+   "Omen": [
+    77
+   ],
+   "GateBreath": [],
+   "OathBorrow": [],
+   "EndStay": [],
+   "EndSea": []
+  }
+ },
+ {
+  "path": "D:\\やりたい放題\\类魂游戏\\Assets\\Procession\\Runtime\\Giant.cs",
+  "sha256": "06e1700594468c425a7d64b0069f12b5024b9bdd3f5aed9e693a7e6faf5fbdfb",
+  "lines": {
+   "Omen =": [
+    8
+   ],
+   "Cue.Quake": [
+    23
+   ],
+   "Cue.Parry": [
+    26
+   ]
+  }
+ },
+ {
+  "path": "D:\\やりたい放題\\类魂游戏\\ProjectSettings\\ProjectVersion.txt",
+  "sha256": "cce6b935ed1ca3183b5e68520a2e1f2c095ae53b71090c116c84ea710dc25302",
+  "lines": {
+   "m_EditorVersion:": [
+    1
+   ]
+  }
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\源件\\catalog.py",
+  "sha256": "4fc4f30e9d18e5d2797d80f9f9b1ca4a27403de563761cfca6df4fa4a560eb5c",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\源件\\city.py",
+  "sha256": "d984a98f3de3585ec5c4d9996a283b1e7059255ff66d6fdf07148a5923d99b12",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\源件\\combat.py",
+  "sha256": "ce27d37596e703fbbf08f88d282524a65b0fddd05f50ac44c6717deec0eed0af",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\源件\\evidence.py",
+  "sha256": "f7ad955d6bd5813501ab6184090efb1d602f2cdcedd457fba3d3f0ec3a9b4a24",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\源件\\instruments.py",
+  "sha256": "99760b19be8d8c19d5b621bf52425e28a00f08184411ee12b43ffdd1e0b860df",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\源件\\listen.py",
+  "sha256": "208c58ef9ae88f210b88384dcd05270d23d89ab11920a08b2291e6d241f4d018",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\源件\\materials.py",
+  "sha256": "6810154e37ac29cb4c66557f0ea419274a3bcc76c5121624c8f045e2f6eea1e0",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\源件\\orchestra.py",
+  "sha256": "5f712a49aefda3ef8d0483cfa89771d10890e40e53d23228f6b21ca5729735ee",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\源件\\publish.py",
+  "sha256": "9ccab7f9da2f5b34ea676c76ed6a8dc73506b057445724cde775dcf8c2ebb2ab",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\源件\\ritual.py",
+  "sha256": "0266ba90ee53b382ab6545d6f8b0360098484124cedf9cecf976d180dce3bb0f",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\源件\\score.py",
+  "sha256": "aca148a202a733a254f486c631b6c0e4d00b3e1ec1a5fc44372989d6950c413e",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\源件\\studio.py",
+  "sha256": "d27b275b634afbda490237c018ac08f43aeeab7d96e6d9f92b2a9c1295004e4c",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\源件\\verify.py",
+  "sha256": "596a7458dec530fc226b113c766ae3fe78ead5274d0d4b5a32157036c9583e81",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\续篇\\源件\\alive.py",
+  "sha256": "715c9b38b4f0f66a2323edd364243bcfed45280ac15011cffde06a2d094d5af2",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\续篇\\源件\\chapter.py",
+  "sha256": "7b72535170a41367015d7871c52d2e980792aea1b1ae55bc2dc33379a26590dc",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\续篇\\源件\\ClipReadback.cs.txt",
+  "sha256": "7daf53614c8f09f0e43b0f3a3299447054449555f96ad4c8acae7ed44c9859f5",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\续篇\\源件\\ledger.py",
+  "sha256": "ee9b180b47cb2deafa696b1e4fad737b0f9550f2d37b396b4f5246f1522b188b",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\续篇\\源件\\mirror.py",
+  "sha256": "148c5cc3f08749f145cffabca26c758f7ef90ae8a8a86cf4b1c732443ffd5de4",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\续篇\\源件\\music.py",
+  "sha256": "385afaf261e7fd19be5b1040c4700e2a59fe528a09fbfdc473be74a848fcc7d4",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\续篇\\源件\\player.py",
+  "sha256": "aef5c42e257d75d902ba51130c595a0564dea68677faebe693d6ecff01fac45d",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\续篇\\源件\\review.py",
+  "sha256": "d6e542460603941fbf1c9cc4d51765f95ea5fd4ca5609172fa01c65b4f7df26e",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\续篇\\源件\\unity_check.py",
+  "sha256": "656af4901467a0e010969d9958122654f8ad81623ffc9587fa40e364809f82d8",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\续篇\\源件\\waters.py",
+  "sha256": "86a51eebfe23f6608f8a19da7d3174eac6c690dddc2d2dc292555357ce7de6cd",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\源件\\乐器\\索引.json",
+  "sha256": "235b46c35374327fa3707d3ec85de4afb120a952b829990359ece152fa3f77b2",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\源件\\乐器\\LICENSE.txt",
+  "sha256": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\源件\\乐器\\来源.md",
+  "sha256": "8fbf399338661e6c76585ad9e75eb10324f823935168e0567553293a83f200a0",
+  "lines": {}
+ },
+ {
+  "path": "D:\\やりたい放題\\HD2DTest\\Assets\\River\\Sound.cs",
+  "sha256": "29d09845aca0aeb03049ad71f4c28bb6926ae08b1e8fb23216c98346aee1356f",
+  "lines": {
+   "finaleTrack": [
+    12,
+    91,
+    108
+   ],
+   "Solo(ending": [
+    109
+   ],
+   "ending.Stop": [
+    89,
+    94
+   ]
+  }
+ },
+ {
+  "path": "D:\\やりたい放題\\HD2DTest\\Assets\\River\\Letters.cs",
+  "sha256": "e144c9dfca3f65182fe17e5d56a9e7cee5529bf58828891357a1b0685a961af9",
+  "lines": {
+   "EndLanterns": [
+    92
+   ]
+  }
+ },
+ {
+  "path": "D:\\やりたい放題\\HD2DTest\\Assets\\River\\TourCheck.cs",
+  "sha256": "da82ae59ca67a08ac6f0e32c6936f4069b1cd1d9de261f012ebb1791cfa2a637",
+  "lines": {
+   "closing song": [
+    197
+   ],
+   "postgame": [
+    202
+   ]
+  }
+ },
+ {
+  "path": "D:\\やりたい放題\\HD2DTest\\Assets\\Resources\\RiverAudio\\EndLetters.wav",
+  "sha256": "f5eac047ba48caa9e668dacd4b83b1bb06d8a7aeb3dfddbd2aab5c0d0701eaf3",
+  "lines": {}
+ },
+ {
+  "path": "D:\\やりたい放題\\HD2DTest\\Assets\\Resources\\RiverAudio\\EndLanterns.wav",
+  "sha256": "e515a438a2756ed72f2d64afd0c28db0ff9cca35df8df067c84a90f99371f91c",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\音频校验.csv",
+  "sha256": "75954496d40844e725fb71278c35435851a2caaa1cfd4d861b3f3f729ca6a3c3",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\续篇\\音频校验.csv",
+  "sha256": "54594a38d605b12d4f6a122856813aff4a9c61d907df2ddf4acd1cbec86e48ae",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\续篇\\Unity回读.csv",
+  "sha256": "42911d6ccc10ace73f433a5a41671a4d565ee08f8278b2885c274d43be549d56",
+  "lines": {}
+ },
+ {
+  "path": "D:\\DevelopTools\\Unity资深美术\\项目\\王都送葬\\制作\\声音\\续篇\\对照\\测量.json",
+  "sha256": "8bec9af54f8e67fce645a0cdbc1239bf921f0703bdc6e69730ed2afd043fd1b1",
+  "lines": {}
+ }
+]

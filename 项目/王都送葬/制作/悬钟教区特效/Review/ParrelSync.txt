@@ -1,0 +1,9 @@
+ParrelSync log SHA256 8D14BCCA37EDDC1888C1484F752CDE72BE5BAD92138EDE0926F49FEE55BC13FE
+Export SHA256 8F6AEBC165F0EFD38E7D34FF382904E25BF9A2A28216395E82720A89DCBFB815
+Compared 128 files. Project, original delivery and exported payload match. 32 unique local material/texture links. Built-in shader GUID 0000000000000000f000000000000000.
+0027  Successfully changed project path to: D:\やりたい放題\类魂游戏_clone_1
+0274  Start importing Assets/Procession/Resources/VFX/Materials/Hollow.mat using Guid(027185789cca2124c9b3b7cf94afc923)
+0275  Start importing Assets/Procession/Resources/VFX/Materials/Seam.mat using Guid(868053a8e57c49442bfc15c1004d6952)
+0337  [Worker1] Start importing Assets/Procession/Resources/VFX/Materials/Seam.mat using Guid(868053a8e57c49442bfc15c1004d6952)
+0340  [Worker0] Start importing Assets/Procession/Resources/VFX/Materials/Hollow.mat using Guid(027185789cca2124c9b3b7cf94afc923)
+0593  Exiting batchmode successfully now!

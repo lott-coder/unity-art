@@ -1,0 +1,3048 @@
+{
+ "parts": [
+  {
+   "path": "Street",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Wall",
+     "verts": 4366,
+     "tris": 5268
+    },
+    {
+     "mat": "Floor",
+     "verts": 24,
+     "tris": 12
+    },
+    {
+     "mat": "Pale",
+     "verts": 9480,
+     "tris": 13732
+    },
+    {
+     "mat": "Gold",
+     "verts": 5348,
+     "tris": 7196
+    },
+    {
+     "mat": "Iron",
+     "verts": 48,
+     "tris": 24
+    },
+    {
+     "mat": "Dark",
+     "verts": 2304,
+     "tris": 3504
+    },
+    {
+     "mat": "Roof",
+     "verts": 720,
+     "tris": 1024
+    }
+   ]
+  },
+  {
+   "path": "Footfall",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Wall",
+     "verts": 96,
+     "tris": 48
+    },
+    {
+     "mat": "Floor",
+     "verts": 96,
+     "tris": 48
+    },
+    {
+     "mat": "Pale",
+     "verts": 1200,
+     "tris": 600
+    },
+    {
+     "mat": "Gold",
+     "verts": 7068,
+     "tris": 9840
+    },
+    {
+     "mat": "Iron",
+     "verts": 2853,
+     "tris": 3864
+    }
+   ]
+  },
+  {
+   "path": "Masonry",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Wall",
+     "verts": 7246,
+     "tris": 8736
+    },
+    {
+     "mat": "Pale",
+     "verts": 4164,
+     "tris": 3516
+    },
+    {
+     "mat": "Gold",
+     "verts": 5310,
+     "tris": 6908
+    },
+    {
+     "mat": "Dark",
+     "verts": 2232,
+     "tris": 2684
+    },
+    {
+     "mat": "Roof",
+     "verts": 90,
+     "tris": 128
+    },
+    {
+     "mat": "Red",
+     "verts": 3060,
+     "tris": 5440
+    }
+   ]
+  },
+  {
+   "path": "UpperWalk",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Wall",
+     "verts": 4472,
+     "tris": 5428
+    },
+    {
+     "mat": "Floor",
+     "verts": 120,
+     "tris": 60
+    },
+    {
+     "mat": "Pale",
+     "verts": 4632,
+     "tris": 5028
+    },
+    {
+     "mat": "Gold",
+     "verts": 2200,
+     "tris": 2436
+    },
+    {
+     "mat": "Dark",
+     "verts": 504,
+     "tris": 252
+    }
+   ]
+  },
+  {
+   "path": "Refuge0",
+   "p": [
+    -15,
+    0,
+    -21
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Wall",
+     "verts": 496,
+     "tris": 568
+    },
+    {
+     "mat": "Pale",
+     "verts": 2628,
+     "tris": 3880
+    },
+    {
+     "mat": "Gold",
+     "verts": 7122,
+     "tris": 10496
+    },
+    {
+     "mat": "Roof",
+     "verts": 180,
+     "tris": 256
+    },
+    {
+     "mat": "Wax",
+     "verts": 320,
+     "tris": 420
+    },
+    {
+     "mat": "Glow",
+     "verts": 450,
+     "tris": 640
+    },
+    {
+     "mat": "Dark",
+     "verts": 1760,
+     "tris": 1432
+    },
+    {
+     "mat": "Cold",
+     "verts": 391,
+     "tris": 600
+    },
+    {
+     "mat": "Silver",
+     "verts": 2308,
+     "tris": 3624
+    }
+   ]
+  },
+  {
+   "path": "Refuge1",
+   "p": [
+    -15,
+    0,
+    -10
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Wall",
+     "verts": 496,
+     "tris": 568
+    },
+    {
+     "mat": "Pale",
+     "verts": 2628,
+     "tris": 3880
+    },
+    {
+     "mat": "Gold",
+     "verts": 7122,
+     "tris": 10496
+    },
+    {
+     "mat": "Roof",
+     "verts": 180,
+     "tris": 256
+    },
+    {
+     "mat": "Wax",
+     "verts": 320,
+     "tris": 420
+    },
+    {
+     "mat": "Glow",
+     "verts": 450,
+     "tris": 640
+    },
+    {
+     "mat": "Dark",
+     "verts": 1760,
+     "tris": 1432
+    },
+    {
+     "mat": "Cold",
+     "verts": 391,
+     "tris": 600
+    },
+    {
+     "mat": "Silver",
+     "verts": 2308,
+     "tris": 3624
+    }
+   ]
+  },
+  {
+   "path": "Refuge2",
+   "p": [
+    -15,
+    4,
+    3.7
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Wall",
+     "verts": 496,
+     "tris": 568
+    },
+    {
+     "mat": "Pale",
+     "verts": 2628,
+     "tris": 3880
+    },
+    {
+     "mat": "Gold",
+     "verts": 7122,
+     "tris": 10496
+    },
+    {
+     "mat": "Roof",
+     "verts": 180,
+     "tris": 256
+    },
+    {
+     "mat": "Wax",
+     "verts": 320,
+     "tris": 420
+    },
+    {
+     "mat": "Glow",
+     "verts": 450,
+     "tris": 640
+    },
+    {
+     "mat": "Dark",
+     "verts": 1760,
+     "tris": 1432
+    },
+    {
+     "mat": "Cold",
+     "verts": 391,
+     "tris": 600
+    },
+    {
+     "mat": "Silver",
+     "verts": 2308,
+     "tris": 3624
+    }
+   ]
+  },
+  {
+   "path": "Refuge3",
+   "p": [
+    15,
+    8,
+    -2
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Wall",
+     "verts": 496,
+     "tris": 568
+    },
+    {
+     "mat": "Pale",
+     "verts": 2628,
+     "tris": 3880
+    },
+    {
+     "mat": "Gold",
+     "verts": 7122,
+     "tris": 10496
+    },
+    {
+     "mat": "Roof",
+     "verts": 180,
+     "tris": 256
+    },
+    {
+     "mat": "Wax",
+     "verts": 320,
+     "tris": 420
+    },
+    {
+     "mat": "Glow",
+     "verts": 450,
+     "tris": 640
+    },
+    {
+     "mat": "Dark",
+     "verts": 1760,
+     "tris": 1432
+    },
+    {
+     "mat": "Cold",
+     "verts": 391,
+     "tris": 600
+    },
+    {
+     "mat": "Silver",
+     "verts": 2308,
+     "tris": 3624
+    }
+   ]
+  },
+  {
+   "path": "Refuge4",
+   "p": [
+    -6,
+    8,
+    -6
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Wall",
+     "verts": 496,
+     "tris": 568
+    },
+    {
+     "mat": "Pale",
+     "verts": 2628,
+     "tris": 3880
+    },
+    {
+     "mat": "Gold",
+     "verts": 7122,
+     "tris": 10496
+    },
+    {
+     "mat": "Roof",
+     "verts": 180,
+     "tris": 256
+    },
+    {
+     "mat": "Wax",
+     "verts": 320,
+     "tris": 420
+    },
+    {
+     "mat": "Glow",
+     "verts": 450,
+     "tris": 640
+    },
+    {
+     "mat": "Dark",
+     "verts": 1760,
+     "tris": 1432
+    },
+    {
+     "mat": "Cold",
+     "verts": 391,
+     "tris": 600
+    },
+    {
+     "mat": "Silver",
+     "verts": 2308,
+     "tris": 3624
+    }
+   ]
+  },
+  {
+   "path": "Tower",
+   "p": [
+    0,
+    8,
+    12
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Wall",
+     "verts": 2496,
+     "tris": 2704
+    },
+    {
+     "mat": "Floor",
+     "verts": 24,
+     "tris": 12
+    },
+    {
+     "mat": "Pale",
+     "verts": 13528,
+     "tris": 18356
+    },
+    {
+     "mat": "Gold",
+     "verts": 53332,
+     "tris": 81484
+    },
+    {
+     "mat": "Iron",
+     "verts": 3628,
+     "tris": 4808
+    },
+    {
+     "mat": "Wax",
+     "verts": 1152,
+     "tris": 1536
+    },
+    {
+     "mat": "Glow",
+     "verts": 1152,
+     "tris": 1536
+    },
+    {
+     "mat": "Roof",
+     "verts": 180,
+     "tris": 256
+    },
+    {
+     "mat": "Dark",
+     "verts": 19936,
+     "tris": 19344
+    },
+    {
+     "mat": "Red",
+     "verts": 2448,
+     "tris": 4352
+    }
+   ]
+  },
+  {
+   "path": "Tower/Bell",
+   "p": [
+    -1.8,
+    4.47,
+    -1.44
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Bell",
+     "verts": 2165,
+     "tris": 4032
+    },
+    {
+     "mat": "Iron",
+     "verts": 1984,
+     "tris": 3708
+    },
+    {
+     "mat": "Gold",
+     "verts": 6491,
+     "tris": 9388
+    }
+   ]
+  },
+  {
+   "path": "Belfry",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Wall",
+     "verts": 216,
+     "tris": 320
+    },
+    {
+     "mat": "Pale",
+     "verts": 1008,
+     "tris": 1408
+    },
+    {
+     "mat": "Gold",
+     "verts": 2592,
+     "tris": 3696
+    }
+   ]
+  },
+  {
+   "path": "Approach",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": false,
+   "slots": [
+    {
+     "mat": "Wall",
+     "verts": 616,
+     "tris": 660
+    },
+    {
+     "mat": "Dock",
+     "verts": 24,
+     "tris": 12
+    },
+    {
+     "mat": "Pale",
+     "verts": 288,
+     "tris": 144
+    },
+    {
+     "mat": "Gold",
+     "verts": 312,
+     "tris": 288
+    },
+    {
+     "mat": "Iron",
+     "verts": 48,
+     "tris": 24
+    },
+    {
+     "mat": "Dark",
+     "verts": 96,
+     "tris": 48
+    }
+   ]
+  },
+  {
+   "path": "Shortcut",
+   "p": [
+    15,
+    8,
+    -12
+   ],
+   "angle": [
+    68,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Wall",
+     "verts": 24,
+     "tris": 12
+    },
+    {
+     "mat": "Dock",
+     "verts": 24,
+     "tris": 12
+    },
+    {
+     "mat": "Pale",
+     "verts": 48,
+     "tris": 24
+    },
+    {
+     "mat": "Gold",
+     "verts": 880,
+     "tris": 792
+    },
+    {
+     "mat": "Iron",
+     "verts": 192,
+     "tris": 96
+    }
+   ]
+  },
+  {
+   "path": "Crank",
+   "p": [
+    15,
+    8,
+    -11
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Wall",
+     "verts": 108,
+     "tris": 160
+    },
+    {
+     "mat": "Pale",
+     "verts": 504,
+     "tris": 704
+    },
+    {
+     "mat": "Gold",
+     "verts": 510,
+     "tris": 616
+    },
+    {
+     "mat": "Roof",
+     "verts": 90,
+     "tris": 128
+    },
+    {
+     "mat": "Iron",
+     "verts": 96,
+     "tris": 48
+    }
+   ]
+  },
+  {
+   "path": "Crank/Wheel",
+   "p": [
+    1.73,
+    0.846,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Dock",
+     "verts": 68,
+     "tris": 96
+    },
+    {
+     "mat": "Iron",
+     "verts": 1323,
+     "tris": 2160
+    },
+    {
+     "mat": "Gold",
+     "verts": 912,
+     "tris": 1344
+    }
+   ]
+  },
+  {
+   "path": "Coffin",
+   "p": [
+    -15,
+    0,
+    -30
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Dark",
+     "verts": 24,
+     "tris": 12
+    },
+    {
+     "mat": "Pale",
+     "verts": 96,
+     "tris": 48
+    },
+    {
+     "mat": "Gold",
+     "verts": 472,
+     "tris": 456
+    },
+    {
+     "mat": "Iron",
+     "verts": 900,
+     "tris": 1400
+    },
+    {
+     "mat": "Wax",
+     "verts": 512,
+     "tris": 672
+    },
+    {
+     "mat": "Glow",
+     "verts": 720,
+     "tris": 1024
+    }
+   ]
+  },
+  {
+   "path": "Coffin/Lid",
+   "p": [
+    -0.73,
+    0.553,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Dark",
+     "verts": 48,
+     "tris": 24
+    },
+    {
+     "mat": "Gold",
+     "verts": 2380,
+     "tris": 3660
+    },
+    {
+     "mat": "Pale",
+     "verts": 24,
+     "tris": 12
+    }
+   ]
+  },
+  {
+   "path": "Vigil0",
+   "p": [
+    -15,
+    0,
+    -25
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Iron",
+     "verts": 117,
+     "tris": 192
+    },
+    {
+     "mat": "Gold",
+     "verts": 4026,
+     "tris": 6312
+    },
+    {
+     "mat": "Wax",
+     "verts": 448,
+     "tris": 588
+    },
+    {
+     "mat": "Glow",
+     "verts": 630,
+     "tris": 896
+    }
+   ]
+  },
+  {
+   "path": "Vigil0/Flame",
+   "p": [
+    0,
+    0.8,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Glow",
+     "verts": 303,
+     "tris": 440
+    }
+   ]
+  },
+  {
+   "path": "Vigil1",
+   "p": [
+    15,
+    8,
+    -7
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Iron",
+     "verts": 117,
+     "tris": 192
+    },
+    {
+     "mat": "Gold",
+     "verts": 4026,
+     "tris": 6312
+    },
+    {
+     "mat": "Wax",
+     "verts": 448,
+     "tris": 588
+    },
+    {
+     "mat": "Glow",
+     "verts": 630,
+     "tris": 896
+    }
+   ]
+  },
+  {
+   "path": "Vigil1/Flame",
+   "p": [
+    0,
+    0.8,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Glow",
+     "verts": 303,
+     "tris": 440
+    }
+   ]
+  },
+  {
+   "path": "Vigil2",
+   "p": [
+    0,
+    8,
+    55
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Iron",
+     "verts": 117,
+     "tris": 192
+    },
+    {
+     "mat": "Gold",
+     "verts": 4026,
+     "tris": 6312
+    },
+    {
+     "mat": "Wax",
+     "verts": 448,
+     "tris": 588
+    },
+    {
+     "mat": "Glow",
+     "verts": 630,
+     "tris": 896
+    }
+   ]
+  },
+  {
+   "path": "Vigil2/Flame",
+   "p": [
+    0,
+    0.8,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Glow",
+     "verts": 303,
+     "tris": 440
+    }
+   ]
+  },
+  {
+   "path": "Shackle",
+   "p": [
+    0,
+    8,
+    3
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Iron",
+     "verts": 78,
+     "tris": 120
+    },
+    {
+     "mat": "Gold",
+     "verts": 264,
+     "tris": 448
+    }
+   ]
+  },
+  {
+   "path": "Shackle/Bound",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Gold",
+     "verts": 3849,
+     "tris": 5968
+    },
+    {
+     "mat": "Glow",
+     "verts": 44,
+     "tris": 60
+    }
+   ]
+  },
+  {
+   "path": "Shackle/Released",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": false,
+   "slots": [
+    {
+     "mat": "Iron",
+     "verts": 336,
+     "tris": 560
+    }
+   ]
+  },
+  {
+   "path": "Warning",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": []
+  },
+  {
+   "path": "Warning/Slack",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Iron",
+     "verts": 10218,
+     "tris": 15720
+    }
+   ]
+  },
+  {
+   "path": "Warning/Taut",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": false,
+   "slots": [
+    {
+     "mat": "Gold",
+     "verts": 9984,
+     "tris": 15360
+    }
+   ]
+  },
+  {
+   "path": "WarningBells",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Wall",
+     "verts": 108,
+     "tris": 160
+    },
+    {
+     "mat": "Pale",
+     "verts": 504,
+     "tris": 704
+    },
+    {
+     "mat": "Gold",
+     "verts": 1518,
+     "tris": 2384
+    },
+    {
+     "mat": "Roof",
+     "verts": 90,
+     "tris": 128
+    },
+    {
+     "mat": "Iron",
+     "verts": 176,
+     "tris": 240
+    }
+   ]
+  },
+  {
+   "path": "WarningBells/Toll0",
+   "p": [
+    -15,
+    5.46,
+    -11.72
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Bell",
+     "verts": 126,
+     "tris": 200
+    },
+    {
+     "mat": "Gold",
+     "verts": 520,
+     "tris": 828
+    }
+   ]
+  },
+  {
+   "path": "WarningBells/Toll1",
+   "p": [
+    -15,
+    9.42,
+    2.1
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Bell",
+     "verts": 126,
+     "tris": 200
+    },
+    {
+     "mat": "Gold",
+     "verts": 520,
+     "tris": 828
+    }
+   ]
+  },
+  {
+   "path": "WarningBells/Toll2",
+   "p": [
+    -6,
+    13.65,
+    -7.68
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Bell",
+     "verts": 126,
+     "tris": 200
+    },
+    {
+     "mat": "Gold",
+     "verts": 520,
+     "tris": 828
+    }
+   ]
+  },
+  {
+   "path": "WarningBells/Toll3",
+   "p": [
+    15,
+    13.01,
+    -0.36
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Bell",
+     "verts": 126,
+     "tris": 200
+    },
+    {
+     "mat": "Gold",
+     "verts": 520,
+     "tris": 828
+    }
+   ]
+  },
+  {
+   "path": "Curtain",
+   "p": [
+    9,
+    8,
+    -7
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": false,
+   "slots": [
+    {
+     "mat": "Gold",
+     "verts": 7776,
+     "tris": 11520
+    }
+   ]
+  },
+  {
+   "path": "RoyalGate",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Wall",
+     "verts": 11840,
+     "tris": 14156
+    },
+    {
+     "mat": "Floor",
+     "verts": 24,
+     "tris": 12
+    },
+    {
+     "mat": "Pale",
+     "verts": 35964,
+     "tris": 50476
+    },
+    {
+     "mat": "Gold",
+     "verts": 55054,
+     "tris": 77564
+    },
+    {
+     "mat": "Iron",
+     "verts": 288,
+     "tris": 144
+    },
+    {
+     "mat": "Dark",
+     "verts": 21712,
+     "tris": 22016
+    },
+    {
+     "mat": "Roof",
+     "verts": 5625,
+     "tris": 8000
+    },
+    {
+     "mat": "Wax",
+     "verts": 4928,
+     "tris": 6468
+    },
+    {
+     "mat": "Glow",
+     "verts": 6954,
+     "tris": 9868
+    },
+    {
+     "mat": "Shade",
+     "verts": 6120,
+     "tris": 3696
+    },
+    {
+     "mat": "Window",
+     "verts": 8348,
+     "tris": 10272
+    },
+    {
+     "mat": "Dock",
+     "verts": 192,
+     "tris": 96
+    },
+    {
+     "mat": "Red",
+     "verts": 3672,
+     "tris": 6528
+    }
+   ]
+  },
+  {
+   "path": "Sea",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Sea",
+     "verts": 19964,
+     "tris": 39360
+    }
+   ]
+  },
+  {
+   "path": "Horizon0",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Dark",
+     "verts": 400,
+     "tris": 540
+    },
+    {
+     "mat": "Wall",
+     "verts": 1620,
+     "tris": 2400
+    },
+    {
+     "mat": "Roof",
+     "verts": 1350,
+     "tris": 1920
+    }
+   ]
+  },
+  {
+   "path": "Horizon1",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Dark",
+     "verts": 600,
+     "tris": 810
+    },
+    {
+     "mat": "Wall",
+     "verts": 2430,
+     "tris": 3600
+    },
+    {
+     "mat": "Roof",
+     "verts": 2025,
+     "tris": 2880
+    }
+   ]
+  },
+  {
+   "path": "Horizon2",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Dark",
+     "verts": 600,
+     "tris": 810
+    },
+    {
+     "mat": "Wall",
+     "verts": 2430,
+     "tris": 3600
+    },
+    {
+     "mat": "Roof",
+     "verts": 2025,
+     "tris": 2880
+    }
+   ]
+  },
+  {
+   "path": "Horizon3",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Dark",
+     "verts": 600,
+     "tris": 810
+    },
+    {
+     "mat": "Wall",
+     "verts": 2430,
+     "tris": 3600
+    },
+    {
+     "mat": "Roof",
+     "verts": 2025,
+     "tris": 2880
+    }
+   ]
+  },
+  {
+   "path": "Horizon4",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Dark",
+     "verts": 520,
+     "tris": 702
+    },
+    {
+     "mat": "Wall",
+     "verts": 2106,
+     "tris": 3120
+    },
+    {
+     "mat": "Roof",
+     "verts": 1755,
+     "tris": 2496
+    }
+   ]
+  },
+  {
+   "path": "LittoralL",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Wall",
+     "verts": 1902,
+     "tris": 2368
+    },
+    {
+     "mat": "Dark",
+     "verts": 2256,
+     "tris": 2910
+    },
+    {
+     "mat": "Roof",
+     "verts": 3825,
+     "tris": 5440
+    },
+    {
+     "mat": "Shade",
+     "verts": 4896,
+     "tris": 2448
+    },
+    {
+     "mat": "Window",
+     "verts": 2832,
+     "tris": 1416
+    },
+    {
+     "mat": "Pale",
+     "verts": 1836,
+     "tris": 2176
+    }
+   ]
+  },
+  {
+   "path": "LittoralR",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Wall",
+     "verts": 1902,
+     "tris": 2368
+    },
+    {
+     "mat": "Dark",
+     "verts": 2256,
+     "tris": 2910
+    },
+    {
+     "mat": "Roof",
+     "verts": 3825,
+     "tris": 5440
+    },
+    {
+     "mat": "Shade",
+     "verts": 4896,
+     "tris": 2448
+    },
+    {
+     "mat": "Window",
+     "verts": 2520,
+     "tris": 1260
+    },
+    {
+     "mat": "Pale",
+     "verts": 1836,
+     "tris": 2176
+    }
+   ]
+  },
+  {
+   "path": "Temenos",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Wall",
+     "verts": 186,
+     "tris": 252
+    },
+    {
+     "mat": "Pale",
+     "verts": 756,
+     "tris": 1056
+    },
+    {
+     "mat": "Gold",
+     "verts": 1437,
+     "tris": 2028
+    },
+    {
+     "mat": "Roof",
+     "verts": 135,
+     "tris": 192
+    },
+    {
+     "mat": "Red",
+     "verts": 1836,
+     "tris": 3264
+    },
+    {
+     "mat": "Wax",
+     "verts": 3776,
+     "tris": 4956
+    },
+    {
+     "mat": "Glow",
+     "verts": 5310,
+     "tris": 7552
+    },
+    {
+     "mat": "Floor",
+     "verts": 24,
+     "tris": 12
+    }
+   ]
+  },
+  {
+   "path": "Bearer",
+   "p": [
+    47,
+    12.35,
+    24
+   ],
+   "angle": [
+    0,
+    61,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Robe",
+     "verts": 3436,
+     "tris": 5472
+    },
+    {
+     "mat": "Mask",
+     "verts": 6639,
+     "tris": 10384
+    },
+    {
+     "mat": "Gold",
+     "verts": 2308,
+     "tris": 3624
+    },
+    {
+     "mat": "Dark",
+     "verts": 696,
+     "tris": 876
+    },
+    {
+     "mat": "Wall",
+     "verts": 3048,
+     "tris": 4492
+    },
+    {
+     "mat": "Pale",
+     "verts": 1800,
+     "tris": 1792
+    },
+    {
+     "mat": "Roof",
+     "verts": 2070,
+     "tris": 2944
+    },
+    {
+     "mat": "Shade",
+     "verts": 1728,
+     "tris": 864
+    },
+    {
+     "mat": "Window",
+     "verts": 912,
+     "tris": 456
+    }
+   ]
+  },
+  {
+   "path": "Bearer/Head",
+   "p": [
+    0,
+    19.7,
+    -11.12
+   ],
+   "angle": [
+    0,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Mask",
+     "verts": 11615,
+     "tris": 21040
+    },
+    {
+     "mat": "Shade",
+     "verts": 541,
+     "tris": 928
+    },
+    {
+     "mat": "Window",
+     "verts": 70,
+     "tris": 96
+    },
+    {
+     "mat": "Glow",
+     "verts": 120,
+     "tris": 180
+    },
+    {
+     "mat": "Gold",
+     "verts": 8804,
+     "tris": 14040
+    },
+    {
+     "mat": "Robe",
+     "verts": 6163,
+     "tris": 11208
+    }
+   ]
+  },
+  {
+   "path": "Bearer/Stay",
+   "p": [
+    -5,
+    -5,
+    0
+   ],
+   "angle": [
+    28.383009032249337,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Robe",
+     "verts": 685,
+     "tris": 1096
+    },
+    {
+     "mat": "Mask",
+     "verts": 871,
+     "tris": 1392
+    }
+   ]
+  },
+  {
+   "path": "Bearer/Stay/Shin",
+   "p": [
+    0,
+    -15.25,
+    0
+   ],
+   "angle": [
+    -36.86476468859547,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Robe",
+     "verts": 388,
+     "tris": 576
+    },
+    {
+     "mat": "Mask",
+     "verts": 871,
+     "tris": 1392
+    },
+    {
+     "mat": "Gold",
+     "verts": 264,
+     "tris": 448
+    },
+    {
+     "mat": "Dark",
+     "verts": 187,
+     "tris": 320
+    }
+   ]
+  },
+  {
+   "path": "Bearer/Vow",
+   "p": [
+    5,
+    -5,
+    0
+   ],
+   "angle": [
+    1.1077749743457783,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Robe",
+     "verts": 685,
+     "tris": 1096
+    },
+    {
+     "mat": "Mask",
+     "verts": 871,
+     "tris": 1392
+    }
+   ]
+  },
+  {
+   "path": "Bearer/Vow/Shin",
+   "p": [
+    0,
+    -15.25,
+    0
+   ],
+   "angle": [
+    -30.760576717492228,
+    0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Robe",
+     "verts": 388,
+     "tris": 576
+    },
+    {
+     "mat": "Mask",
+     "verts": 871,
+     "tris": 1392
+    },
+    {
+     "mat": "Gold",
+     "verts": 264,
+     "tris": 448
+    },
+    {
+     "mat": "Dark",
+     "verts": 187,
+     "tris": 320
+    }
+   ]
+  },
+  {
+   "path": "Pall02",
+   "p": [
+    -69,
+    -34,
+    69
+   ],
+   "angle": [
+    0,
+    -45.0,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Robe",
+     "verts": 341,
+     "tris": 524
+    },
+    {
+     "mat": "Mask",
+     "verts": 292,
+     "tris": 476
+    },
+    {
+     "mat": "Gold",
+     "verts": 216,
+     "tris": 270
+    },
+    {
+     "mat": "Dark",
+     "verts": 24,
+     "tris": 12
+    },
+    {
+     "mat": "Wall",
+     "verts": 378,
+     "tris": 560
+    },
+    {
+     "mat": "Roof",
+     "verts": 315,
+     "tris": 448
+    }
+   ]
+  },
+  {
+   "path": "Pall03",
+   "p": [
+    -105,
+    -34,
+    37
+   ],
+   "angle": [
+    0,
+    -70.58851314131643,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Robe",
+     "verts": 341,
+     "tris": 524
+    },
+    {
+     "mat": "Mask",
+     "verts": 292,
+     "tris": 476
+    },
+    {
+     "mat": "Gold",
+     "verts": 216,
+     "tris": 270
+    },
+    {
+     "mat": "Dark",
+     "verts": 24,
+     "tris": 12
+    },
+    {
+     "mat": "Wall",
+     "verts": 378,
+     "tris": 560
+    },
+    {
+     "mat": "Roof",
+     "verts": 315,
+     "tris": 448
+    }
+   ]
+  },
+  {
+   "path": "Pall04",
+   "p": [
+    -101,
+    -34,
+    -17
+   ],
+   "angle": [
+    0,
+    -99.55428967240177,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Robe",
+     "verts": 341,
+     "tris": 524
+    },
+    {
+     "mat": "Mask",
+     "verts": 292,
+     "tris": 476
+    },
+    {
+     "mat": "Gold",
+     "verts": 216,
+     "tris": 270
+    },
+    {
+     "mat": "Dark",
+     "verts": 24,
+     "tris": 12
+    },
+    {
+     "mat": "Wall",
+     "verts": 378,
+     "tris": 560
+    },
+    {
+     "mat": "Roof",
+     "verts": 315,
+     "tris": 448
+    }
+   ]
+  },
+  {
+   "path": "Pall05",
+   "p": [
+    -81,
+    -34,
+    -66
+   ],
+   "angle": [
+    0,
+    -129.17365797044425,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Robe",
+     "verts": 341,
+     "tris": 524
+    },
+    {
+     "mat": "Mask",
+     "verts": 292,
+     "tris": 476
+    },
+    {
+     "mat": "Gold",
+     "verts": 216,
+     "tris": 270
+    },
+    {
+     "mat": "Dark",
+     "verts": 24,
+     "tris": 12
+    },
+    {
+     "mat": "Wall",
+     "verts": 378,
+     "tris": 560
+    },
+    {
+     "mat": "Roof",
+     "verts": 315,
+     "tris": 448
+    }
+   ]
+  },
+  {
+   "path": "Pall06",
+   "p": [
+    -43,
+    -34,
+    -106
+   ],
+   "angle": [
+    0,
+    -157.91955483246664,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Robe",
+     "verts": 341,
+     "tris": 524
+    },
+    {
+     "mat": "Mask",
+     "verts": 292,
+     "tris": 476
+    },
+    {
+     "mat": "Gold",
+     "verts": 216,
+     "tris": 270
+    },
+    {
+     "mat": "Dark",
+     "verts": 24,
+     "tris": 12
+    },
+    {
+     "mat": "Wall",
+     "verts": 378,
+     "tris": 560
+    },
+    {
+     "mat": "Roof",
+     "verts": 315,
+     "tris": 448
+    }
+   ]
+  },
+  {
+   "path": "Pall07",
+   "p": [
+    25,
+    -34,
+    -111
+   ],
+   "angle": [
+    0,
+    167.3073344548821,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Robe",
+     "verts": 341,
+     "tris": 524
+    },
+    {
+     "mat": "Mask",
+     "verts": 292,
+     "tris": 476
+    },
+    {
+     "mat": "Gold",
+     "verts": 216,
+     "tris": 270
+    },
+    {
+     "mat": "Dark",
+     "verts": 24,
+     "tris": 12
+    },
+    {
+     "mat": "Wall",
+     "verts": 378,
+     "tris": 560
+    },
+    {
+     "mat": "Roof",
+     "verts": 315,
+     "tris": 448
+    }
+   ]
+  },
+  {
+   "path": "Pall08",
+   "p": [
+    72,
+    -34,
+    -79
+   ],
+   "angle": [
+    0,
+    137.65419551340662,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Robe",
+     "verts": 341,
+     "tris": 524
+    },
+    {
+     "mat": "Mask",
+     "verts": 292,
+     "tris": 476
+    },
+    {
+     "mat": "Gold",
+     "verts": 216,
+     "tris": 270
+    },
+    {
+     "mat": "Dark",
+     "verts": 24,
+     "tris": 12
+    },
+    {
+     "mat": "Wall",
+     "verts": 378,
+     "tris": 560
+    },
+    {
+     "mat": "Roof",
+     "verts": 315,
+     "tris": 448
+    }
+   ]
+  },
+  {
+   "path": "Pall09",
+   "p": [
+    101,
+    -34,
+    -28
+   ],
+   "angle": [
+    0,
+    105.49484859913862,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Robe",
+     "verts": 341,
+     "tris": 524
+    },
+    {
+     "mat": "Mask",
+     "verts": 292,
+     "tris": 476
+    },
+    {
+     "mat": "Gold",
+     "verts": 216,
+     "tris": 270
+    },
+    {
+     "mat": "Dark",
+     "verts": 24,
+     "tris": 12
+    },
+    {
+     "mat": "Wall",
+     "verts": 378,
+     "tris": 560
+    },
+    {
+     "mat": "Roof",
+     "verts": 315,
+     "tris": 448
+    }
+   ]
+  },
+  {
+   "path": "Pall10",
+   "p": [
+    111,
+    -34,
+    19
+   ],
+   "angle": [
+    0,
+    80.28674897505972,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Robe",
+     "verts": 341,
+     "tris": 524
+    },
+    {
+     "mat": "Mask",
+     "verts": 292,
+     "tris": 476
+    },
+    {
+     "mat": "Gold",
+     "verts": 216,
+     "tris": 270
+    },
+    {
+     "mat": "Dark",
+     "verts": 24,
+     "tris": 12
+    },
+    {
+     "mat": "Wall",
+     "verts": 378,
+     "tris": 560
+    },
+    {
+     "mat": "Roof",
+     "verts": 315,
+     "tris": 448
+    }
+   ]
+  },
+  {
+   "path": "Pall11",
+   "p": [
+    87,
+    -34,
+    82
+   ],
+   "angle": [
+    0,
+    46.69464706853716,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Robe",
+     "verts": 341,
+     "tris": 524
+    },
+    {
+     "mat": "Mask",
+     "verts": 292,
+     "tris": 476
+    },
+    {
+     "mat": "Gold",
+     "verts": 216,
+     "tris": 270
+    },
+    {
+     "mat": "Dark",
+     "verts": 24,
+     "tris": 12
+    },
+    {
+     "mat": "Wall",
+     "verts": 378,
+     "tris": 560
+    },
+    {
+     "mat": "Roof",
+     "verts": 315,
+     "tris": 448
+    }
+   ]
+  },
+  {
+   "path": "Pall12",
+   "p": [
+    48,
+    -34,
+    112
+   ],
+   "angle": [
+    0,
+    23.19859051364819,
+    0
+   ],
+   "active": true,
+   "slots": [
+    {
+     "mat": "Robe",
+     "verts": 341,
+     "tris": 524
+    },
+    {
+     "mat": "Mask",
+     "verts": 292,
+     "tris": 476
+    },
+    {
+     "mat": "Gold",
+     "verts": 216,
+     "tris": 270
+    },
+    {
+     "mat": "Dark",
+     "verts": 24,
+     "tris": 12
+    },
+    {
+     "mat": "Wall",
+     "verts": 378,
+     "tris": 560
+    },
+    {
+     "mat": "Roof",
+     "verts": 315,
+     "tris": 448
+    }
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "group": "Refuge0",
+   "p": [
+    -2.22,
+    1.9,
+    -0.93
+   ],
+   "strength": 1.26,
+   "r": 3.3,
+   "c": [
+    0.43,
+    0.73,
+    0.89
+   ]
+  },
+  {
+   "group": "Refuge0",
+   "p": [
+    2.22,
+    1.9,
+    -0.93
+   ],
+   "strength": 1.26,
+   "r": 3.3,
+   "c": [
+    0.43,
+    0.73,
+    0.89
+   ]
+  },
+  {
+   "group": "Refuge1",
+   "p": [
+    -2.22,
+    1.9,
+    -0.93
+   ],
+   "strength": 1.26,
+   "r": 3.3,
+   "c": [
+    0.43,
+    0.73,
+    0.89
+   ]
+  },
+  {
+   "group": "Refuge1",
+   "p": [
+    2.22,
+    1.9,
+    -0.93
+   ],
+   "strength": 1.26,
+   "r": 3.3,
+   "c": [
+    0.43,
+    0.73,
+    0.89
+   ]
+  },
+  {
+   "group": "Refuge2",
+   "p": [
+    -2.22,
+    1.9,
+    -0.93
+   ],
+   "strength": 1.26,
+   "r": 3.3,
+   "c": [
+    0.43,
+    0.73,
+    0.89
+   ]
+  },
+  {
+   "group": "Refuge2",
+   "p": [
+    2.22,
+    1.9,
+    -0.93
+   ],
+   "strength": 1.26,
+   "r": 3.3,
+   "c": [
+    0.43,
+    0.73,
+    0.89
+   ]
+  },
+  {
+   "group": "Refuge3",
+   "p": [
+    -2.22,
+    1.9,
+    -0.93
+   ],
+   "strength": 1.26,
+   "r": 3.3,
+   "c": [
+    0.43,
+    0.73,
+    0.89
+   ]
+  },
+  {
+   "group": "Refuge3",
+   "p": [
+    2.22,
+    1.9,
+    -0.93
+   ],
+   "strength": 1.26,
+   "r": 3.3,
+   "c": [
+    0.43,
+    0.73,
+    0.89
+   ]
+  },
+  {
+   "group": "Refuge4",
+   "p": [
+    -2.22,
+    1.9,
+    -0.93
+   ],
+   "strength": 1.26,
+   "r": 3.3,
+   "c": [
+    0.43,
+    0.73,
+    0.89
+   ]
+  },
+  {
+   "group": "Refuge4",
+   "p": [
+    2.22,
+    1.9,
+    -0.93
+   ],
+   "strength": 1.26,
+   "r": 3.3,
+   "c": [
+    0.43,
+    0.73,
+    0.89
+   ]
+  },
+  {
+   "group": "Tower/Bell",
+   "p": [
+    -0.83,
+    -1.02,
+    -2.31
+   ],
+   "strength": 2.35,
+   "r": 4.67,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "Vigil0/Flame",
+   "p": [
+    0.0,
+    0.64,
+    0.0
+   ],
+   "strength": 4.75,
+   "r": 5.44,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "Vigil1/Flame",
+   "p": [
+    0.0,
+    0.64,
+    0.0
+   ],
+   "strength": 4.75,
+   "r": 5.44,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "Vigil2/Flame",
+   "p": [
+    0.0,
+    0.64,
+    0.0
+   ],
+   "strength": 4.75,
+   "r": 5.44,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "Shackle/Bound",
+   "p": [
+    0.0,
+    1.1,
+    -0.4
+   ],
+   "strength": 2,
+   "r": 3,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "RoyalGate",
+   "p": [
+    -6.9,
+    8.87,
+    49.1
+   ],
+   "strength": 2.6,
+   "r": 5.4,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "RoyalGate",
+   "p": [
+    -7.35,
+    8.87,
+    53.46
+   ],
+   "strength": 2.6,
+   "r": 5.4,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "RoyalGate",
+   "p": [
+    -7.800000000000001,
+    8.87,
+    57.82
+   ],
+   "strength": 2.6,
+   "r": 5.4,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "RoyalGate",
+   "p": [
+    6.9,
+    8.87,
+    49.1
+   ],
+   "strength": 2.6,
+   "r": 5.4,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "RoyalGate",
+   "p": [
+    7.35,
+    8.87,
+    53.46
+   ],
+   "strength": 2.6,
+   "r": 5.4,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "RoyalGate",
+   "p": [
+    7.800000000000001,
+    8.87,
+    57.82
+   ],
+   "strength": 2.6,
+   "r": 5.4,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "RoyalGate",
+   "p": [
+    -2.21,
+    11.0,
+    60.55
+   ],
+   "strength": 3.75,
+   "r": 6.1,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "RoyalGate",
+   "p": [
+    2.21,
+    11.0,
+    60.55
+   ],
+   "strength": 3.75,
+   "r": 6.1,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "RoyalGate",
+   "p": [
+    -2.9538,
+    26.16,
+    60.370000000000005
+   ],
+   "strength": 2.9,
+   "r": 6.3,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "RoyalGate",
+   "p": [
+    2.9538,
+    26.16,
+    60.370000000000005
+   ],
+   "strength": 2.9,
+   "r": 6.3,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "RoyalGate",
+   "p": [
+    -17.7866,
+    31.3,
+    58.85
+   ],
+   "strength": 2.9,
+   "r": 6.3,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "RoyalGate",
+   "p": [
+    -13.6934,
+    31.3,
+    58.85
+   ],
+   "strength": 2.9,
+   "r": 6.3,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "Temenos",
+   "p": [
+    -19.72,
+    1.03,
+    -32.09
+   ],
+   "strength": 2.3,
+   "r": 4.7,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "Temenos",
+   "p": [
+    -9.45,
+    1.03,
+    -32.73
+   ],
+   "strength": 2.3,
+   "r": 4.7,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "Temenos",
+   "p": [
+    -6.1,
+    1.03,
+    -23.0
+   ],
+   "strength": 2.3,
+   "r": 4.7,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "Temenos",
+   "p": [
+    5.78,
+    1.03,
+    -23.41
+   ],
+   "strength": 2.3,
+   "r": 4.7,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "Temenos",
+   "p": [
+    18.91,
+    1.03,
+    -32.0
+   ],
+   "strength": 2.3,
+   "r": 4.7,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "Temenos",
+   "p": [
+    15.34,
+    1.03,
+    -32.0
+   ],
+   "strength": 2.3,
+   "r": 4.7,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "Temenos",
+   "p": [
+    -18.76,
+    0.84,
+    -15.0
+   ],
+   "strength": 2.41,
+   "r": 4.8,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "Temenos",
+   "p": [
+    -18.76,
+    0.84,
+    -6.0
+   ],
+   "strength": 2.41,
+   "r": 4.8,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "Temenos",
+   "p": [
+    19.56,
+    8.84,
+    -6.0
+   ],
+   "strength": 2.41,
+   "r": 4.8,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "Temenos",
+   "p": [
+    -18.76,
+    4.84,
+    2.0
+   ],
+   "strength": 2.41,
+   "r": 4.8,
+   "c": [
+    1,
+    0.52,
+    0.19
+   ]
+  },
+  {
+   "group": "Bearer/Head",
+   "p": [
+    -2.0,
+    1.0,
+    -8.72
+   ],
+   "strength": 3.7,
+   "r": 14.2,
+   "c": [
+    1,
+    0.71,
+    0.44
+   ]
+  },
+  {
+   "group": "Bearer/Head",
+   "p": [
+    4.0,
+    5.0,
+    -5.62
+   ],
+   "strength": 1.13,
+   "r": 13.6,
+   "c": [
+    0.53,
+    0.65,
+    0.97
+   ]
+  }
+ ]
+}

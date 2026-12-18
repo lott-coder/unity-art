@@ -1,0 +1,31 @@
+// Only compiled by the disposable readback project. No generated audio.
+using System;
+using System.IO;
+using System.Text;
+using UnityEditor;
+using UnityEngine;
+public static class ParishReadback
+{
+    public static void CheckAudio()
+    {
+        string name = "Procession/Audio/";
+        var table = new StringBuilder("version,key,guid,frames,rate,channels,mode,format,preload,decoded\n");
+        foreach (string k in File.ReadAllLines("expected.txt"))
+        {
+            var clip = Resources.Load<AudioClip>(name+k);
+            if (clip == null) throw new InvalidDataException("Missing clip "+k);
+            var path = AssetDatabase.GetAssetPath(clip);
+            var imp = AssetImporter.GetAtPath(path) as AudioImporter;
+            string status = "stream";
+            if (clip.loadType == AudioClipLoadType.DecompressOnLoad)
+            {
+                var data = new float[clip.samples*clip.channels];
+                if(!clip.GetData(data,0) || !Array.Exists(data,x=>Math.Abs(x)>.002f)) throw new InvalidDataException("Silent "+k);
+                status = "signal";
+            }
+            table.AppendLine(string.Join(",",Application.unityVersion,k,AssetDatabase.AssetPathToGUID(path),clip.samples,clip.frequency,
+                clip.channels,clip.loadType,imp.defaultSampleSettings.compressionFormat,imp.preloadAudioData,status));
+        }
+        File.WriteAllText("verified.csv",table.ToString(),new UTF8Encoding(false));
+    }
+}

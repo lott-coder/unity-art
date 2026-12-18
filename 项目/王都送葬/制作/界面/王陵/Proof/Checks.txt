@@ -1,0 +1,77 @@
+Channels 283
+HIT Coffin/Open Open
+HIT Title/Continue Continue
+HIT Title/NewGame NewGame
+HIT Title/Settings Settings
+HIT Title/Quit Quit
+HIT Pause/Resume Resume
+HIT Pause/Settings Settings
+HIT Pause/ToTitle ToTitle
+HIT Pause/Quit Quit
+HIT Settings/Volume Volume
+HIT Settings/Sensitivity Sensitivity
+HIT Settings/Rumble Rumble
+HIT Settings/Shake Shake
+HIT Settings/Back Back
+HIT Rest/Rest Rest
+HIT Rest/Grow Grow
+HIT Rest/Arts Arts
+HIT Rest/Leave Leave
+HIT Growth/Health Health
+HIT Growth/Stamina Stamina
+HIT Growth/Power Power
+HIT Growth/Back Back
+HIT Arts/Sword Sword
+HIT Arts/Knife Knife
+HIT Arts/Staff Staff
+HIT Arts/Base Base
+HIT Arts/Alt Alt
+HIT Arts/Back Back
+HIT Inscription/Back Back
+HIT Death/Retry Retry
+HIT Chain/Cancel Cancel
+HIT Chain/Confirm Confirm
+HIT Offering/Bury Bury
+HIT Offering/Inherit Inherit
+HIT Offering/Profane Profane
+HIT Offering/Back Back
+HIT Commit/Cancel Cancel
+HIT Commit/Confirm Confirm
+HIT Confirm/Cancel Cancel
+HIT Confirm/Confirm Confirm
+HIT Chapter/Continue Continue
+HIT Chapter/ToTitle ToTitle
+HIT Passage/Enter Enter
+HIT Passage/LookBack LookBack
+HIT Sluice/Cancel Cancel
+HIT Sluice/Confirm Confirm
+HIT BellChoice/Stay Stay
+HIT BellChoice/Sea Sea
+HIT BellChoice/Back Back
+HIT BellConfirm/Cancel Cancel
+HIT BellConfirm/Confirm Confirm
+HIT Ending/Skip Skip
+HIT Afterword/Roam Roam
+HIT Afterword/Replay Replay
+HIT Afterword/NewGame NewGame
+HIT Afterword/ToTitle ToTitle
+REUSE Confirm for restart and growth
+CAPTION 4:3 label / hint / skip disjoint
+NOTE 1 陪葬名册
+NOTE 2 石匠的刻痕
+NOTE 3 裂钟内壁
+NOTE 4 奥铎的手记
+NOTE 5 裂钟外沿
+NOTE 6 守棺誓词
+NOTE 7 第十三行
+REVERSE 0 0.045 ok
+REVERSE 0 0.159 ok
+REVERSE 0 0.251 ok
+REVERSE 0 0.341 ok
+MODAL Stay blocked underlying choice
+REVERSE 1 0.045 ok
+REVERSE 1 0.159 ok
+REVERSE 1 0.251 ok
+REVERSE 1 0.341 ok
+MODAL Sea blocked underlying choice
+REEL 420 samples at 30 fps, single focus or press per frame

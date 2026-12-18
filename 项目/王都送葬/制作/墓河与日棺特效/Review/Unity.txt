@@ -1,0 +1,38 @@
+D:\DevelopTools\Unity资深美术\.vector-index\RiverFX_01a279b0\syncOriginal.log SHA256 ba88a678db0c88ce94c05f475f458a2e2667e66cc5a653c8694c36cc7be6d16b
+26 Successfully changed project path to: D:\DevelopTools\Unity资深美术\.vector-index\RiverFX_01a279b0
+122     Version:  Direct3D 11.0 [level 11.1]
+123     Renderer: Intel(R) UHD Graphics 730 (ID=0x4682)
+478 PassFX river 29
+494 PassFX validated 29
+510 PassFX city HangingParish(Clone) Genuflection Eclipse
+522 PassFX river views
+728 Exiting batchmode successfully now!
+D:\DevelopTools\Unity资深美术\.vector-index\RiverFX_01a279b0\approved.log SHA256 fc8c1fb7e109988a945303cde42084f2931c2fa8c18f9fcb3c7fd714dce01356
+26 Successfully changed project path to: D:\DevelopTools\Unity资深美术\.vector-index\RiverFX_01a279b0
+122     Version:  Direct3D 11.0 [level 11.1]
+123     Renderer: Intel(R) UHD Graphics 730 (ID=0x4682)
+468 PassFX river 29
+486 PassFX validated 29
+504 PassFX city HangingParish(Clone) Genuflection Eclipse
+518 PassFX river views
+535 PassFX inspected 29
+551 PassFX city HangingParish(Clone) Genuflection Eclipse
+563 PassFX shot 63 01|墓河|积水下的铜环引向合流处
+574 PassFX shot 111 02|高处|石台银纹常亮
+585 PassFX shot 220 03|低滩|抽水   /   落足   /   追击视线
+596 PassFX shot 264 04|开闸|闸板抬升   /   出水
+607 PassFX shot 426 05|退水|退至低水位   /   露出石路
+618 PassFX shot 525 06|无昼   /   留星|蓝白星心与绛色菱眼   /   错身   /   临爆
+629 PassFX shot 594 07|稳身被打断|换剑铁屑   /   足边双弧   /   碎屑散开
+640 PassFX shot 762 08|同拍借步|玩家举金拱   /   无昼落三钉   /   强化重砸
+651 PassFX shot 803 09|截丧|出手的腰线   /   收势前退光
+662 PassFX shot 840 10|缝影|贴身三刺   /   末刺交叉
+673 PassFX shot 885 11|还光|钟口向外扩开   /   保留上身动作
+684 PassFX shot 1421 12|留钟王都|悬尘落定   /   静场   /   回钟
+695 PassFX shot 1662 13|送钟黑海|远舟水线   /   尾迹向近岸散开   /   海面余光
+706 PassFX film 1662 frames
+912 Exiting batchmode successfully now!
+D:\DevelopTools\Unity资深美术\.vector-index\RiverFX_01a279b0\targetExport.log SHA256 84ce110de0bb20caafdd49b39950b3d0b39361bd50d841a372c7f1a1f3462e94
+27 Successfully changed project path to: D:\やりたい放題\类魂游戏_clone_0
+131     Renderer: Null Device
+946 Exiting batchmode successfully now!

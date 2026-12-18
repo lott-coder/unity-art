@@ -1,0 +1,284 @@
+{
+ "clips": [
+  {
+   "name": "Idle",
+   "first": 1,
+   "last": 127,
+   "loop": true,
+   "metres": 0,
+   "seconds": 2.1
+  },
+  {
+   "name": "Walk",
+   "first": 129,
+   "last": 172,
+   "loop": true,
+   "metres": 1.52,
+   "seconds": 0.72
+  },
+  {
+   "name": "Run",
+   "first": 174,
+   "last": 210,
+   "loop": true,
+   "metres": 2.56,
+   "seconds": 0.6
+  },
+  {
+   "name": "StrafeL",
+   "first": 212,
+   "last": 241,
+   "loop": true,
+   "metres": 1.43,
+   "seconds": 0.48
+  },
+  {
+   "name": "StrafeR",
+   "first": 243,
+   "last": 272,
+   "loop": true,
+   "metres": 1.43,
+   "seconds": 0.48
+  },
+  {
+   "name": "Back",
+   "first": 274,
+   "last": 303,
+   "loop": true,
+   "metres": 1.43,
+   "seconds": 0.48
+  },
+  {
+   "name": "TurnL",
+   "first": 305,
+   "last": 327,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.36
+  },
+  {
+   "name": "TurnR",
+   "first": 329,
+   "last": 351,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.36
+  },
+  {
+   "name": "Stop",
+   "first": 353,
+   "last": 373,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.33
+  },
+  {
+   "name": "Hurt",
+   "first": 375,
+   "last": 398,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.39
+  },
+  {
+   "name": "Break",
+   "first": 400,
+   "last": 475,
+   "loop": false,
+   "metres": 0,
+   "seconds": 1.25
+  },
+  {
+   "name": "Stumble",
+   "first": 477,
+   "last": 503,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.43
+  },
+  {
+   "name": "Death",
+   "first": 505,
+   "last": 595,
+   "loop": false,
+   "metres": 0,
+   "seconds": 1.5
+  },
+  {
+   "name": "Switch",
+   "first": 597,
+   "last": 613,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.27
+  },
+  {
+   "name": "Light",
+   "first": 615,
+   "last": 699,
+   "loop": false,
+   "metres": 0,
+   "seconds": 1.4
+  },
+  {
+   "name": "Heavy",
+   "first": 701,
+   "last": 828,
+   "loop": false,
+   "metres": 0,
+   "seconds": 2.12
+  },
+  {
+   "name": "DaggerArt",
+   "first": 830,
+   "last": 885,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.92
+  },
+  {
+   "name": "StaffArt",
+   "first": 887,
+   "last": 963,
+   "loop": false,
+   "metres": 0,
+   "seconds": 1.26
+  },
+  {
+   "name": "Detonate",
+   "first": 965,
+   "last": 987,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.36
+  },
+  {
+   "name": "StaffIdle",
+   "first": 989,
+   "last": 1122,
+   "loop": true,
+   "metres": 0,
+   "seconds": 2.21
+  },
+  {
+   "name": "DaggerIdle",
+   "first": 1124,
+   "last": 1209,
+   "loop": true,
+   "metres": 0,
+   "seconds": 1.42
+  },
+  {
+   "name": "Draw",
+   "first": 1211,
+   "last": 1290,
+   "loop": false,
+   "metres": 0,
+   "seconds": 1.32
+  },
+  {
+   "name": "Brace",
+   "first": 1292,
+   "last": 1342,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.84
+  },
+  {
+   "name": "BraceHold",
+   "first": 1344,
+   "last": 1405,
+   "loop": true,
+   "metres": 0,
+   "seconds": 1.02
+  },
+  {
+   "name": "Borrow",
+   "first": 1407,
+   "last": 1438,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.52
+  },
+  {
+   "name": "Held",
+   "first": 1440,
+   "last": 1511,
+   "loop": true,
+   "metres": 0,
+   "seconds": 1.19
+  },
+  {
+   "name": "Crash",
+   "first": 1513,
+   "last": 1642,
+   "loop": false,
+   "metres": 0,
+   "seconds": 2.15
+  },
+  {
+   "name": "Recover",
+   "first": 1644,
+   "last": 1702,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.96
+  },
+  {
+   "name": "StaffWalk",
+   "first": 1704,
+   "last": 1747,
+   "loop": true,
+   "metres": 1.52,
+   "seconds": 0.72
+  },
+  {
+   "name": "StaffRun",
+   "first": 1749,
+   "last": 1785,
+   "loop": true,
+   "metres": 2.56,
+   "seconds": 0.6
+  },
+  {
+   "name": "DaggerWalk",
+   "first": 1787,
+   "last": 1830,
+   "loop": true,
+   "metres": 1.52,
+   "seconds": 0.72
+  },
+  {
+   "name": "DaggerRun",
+   "first": 1832,
+   "last": 1868,
+   "loop": true,
+   "metres": 2.56,
+   "seconds": 0.6
+  },
+  {
+   "name": "HeldWalk",
+   "first": 1870,
+   "last": 1913,
+   "loop": true,
+   "metres": 1.52,
+   "seconds": 0.72
+  },
+  {
+   "name": "HeldRun",
+   "first": 1915,
+   "last": 1951,
+   "loop": true,
+   "metres": 2.56,
+   "seconds": 0.6
+  },
+  {
+   "name": "Follow",
+   "first": 1953,
+   "last": 2040,
+   "loop": false,
+   "metres": 0,
+   "seconds": 1.45
+  }
+ ]
+}

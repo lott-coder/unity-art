@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>王都送葬　·　悬钟教区</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1016;color:#ded8c7;font:15px/1.7 "Microsoft Yahei",sans-serif}main{max-width:1320px;margin:auto;padding:38px 5% 72px}header,nav,.cap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h1,h2{font-family:STSong,SimSun,serif;font-weight:400;letter-spacing:.13em}h1{font-size:clamp(30px,5vw,62px);margin:8px 0 13px}h2{margin:32px 0 12px;font-size:25px}small,em,a{font-size:13px;color:#bba06f;text-decoration:none;font-style:normal}small{letter-spacing:.23em}header{border-bottom:1px solid #544838;padding-bottom:9px}nav{justify-content:flex-start;gap:7px}video,img{width:100%;display:block}video{margin-top:24px;max-height:76vh;background:#06080b}button{padding:9px 14px;border:1px solid #39404b;background:#11161d;color:#aeb8c3;cursor:pointer}button.on,button:hover{color:#f2d59f;border-color:#b09462;background:#241e17}.lead,.cap{color:#9da4ac;margin:10px 0}.cap span{color:#dbc195}figure{margin:17px 0}#stage{display:block;background:#07090c;width:100%;max-height:72vh;object-fit:contain}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pair em{display:block;margin:6px 0}footer{border-top:1px solid #3d4146;margin-top:28px;padding-top:19px;color:#a3a8b1}a:hover{text-decoration:underline}@media(max-width:660px){.pair{grid-template-columns:1fr}main{padding:22px 4%}button{padding:7px 10px}}
+</style><main><header><small>王 都 送 葬　 /　 第一章</small><small>环境与机关　 ·　 2026.12.15</small></header>
+<h1>悬钟教区</h1>
+<p class="lead">巨人屈膝，钟楼以塔脚为轴跨过裂谷。刚刚从头顶经过的铜钟，如今横在桥的左侧。</p>
+<video controls playsinline preload="metadata" poster="Review/Cathedral_06.jpg" src="Review/Genuflection.mp4"></video>
+<div class="cap"><span>屈膝与落桥　/　Blender 环境镜头</span><em>离线无声预览　 ·　 30 fps</em></div>
+<h2>从灵烛到王陵</h2>
+<p class="lead">Unity 2021.3.53f1　·　目标工程 PlayMode 实玩采样　·　960 × 540</p>
+<nav id="paths"></nav><figure><a id="full" target="_blank"><img id="stage"></a><figcaption class="cap"><span id="what"></span><em id="where"></em></figcaption></figure>
+<h2>钟楼的两面</h2>
+<div class="pair">
+<div><img src="Review/Cathedral_16.jpg"><em>铜钉和钟口豁缝　 ·　 立塔侧视</em></div>
+<div><img src="Review/Cathedral_08.jpg"><em>钟舌朝向来路　 ·　 横塔通行</em></div>
+<div><img src="Review/Cathedral_02.jpg"><em>下街　 ·　 链条下垂</em></div>
+<div><img src="Review/Cathedral_19.jpg"><em>落足预兆　 ·　 链条绷紧，悬钟偏摆</em></div>
+</div>
+<p class="lead">以上四帧来自独立 Unity 试装。下方两帧固定同一个 PlayMode 机位，比较返修前后的遮挡。</p>
+<div class="pair"><div><img src="Review/Revision/Before.png"><em>初装　 ·　 横梁遮住钟身</em></div><div><img src="Review/Revision/After.png"><em>返修　 ·　 西侧改为两端斜撑</em></div></div>
+<footer>从源稿到接入　　<a href="Review/Parish_Concept.png">概念设定</a>　<a href="Review/Section.png">平面与剖面</a>　<a href="Review/Blockout.jpg">灰模走查</a>　<a href="接入.md">节点与驱动</a>　<a href="Review/Audit.json">引用核对</a>　<a href="Review/Release/PlayMode-bvzrht0f/results.xml">测试结果</a></footer>
+</main>
+<script>
+const shots=[['01-wake','苏醒','开棺石台、初火与第一道石拱'],['02-avenue','初火','从灵烛望向下街和王陵西翼'],['02-vista','远眺','隔谷望见王陵、垂直的塔身和负城者'],['03-omen','预兆','绷紧的链条与小钟'],['04-shield','下街','两道拱之间的承重坡面'],['05-wall','贴墙','转向时观察拱柱遮挡'],['05-bell','钟室','从陪葬骑士头顶掠过的裂钟'],['06-gate','绞盘庭','稳固拱脚和露天回扫区'],['06-chain','解链','倒塔前的最后抉择'],['07-fall','屈膝','巨人俯身，裂钟随塔身倾倒'],['08-crossing','桥头','主链已解，搭板连入旧塔'],['09-bridge','横塔','侧拱和日轮成为两侧的窗'],['10-shrine','王陵','门前灵烛和层叠铜门'],['11-ending','章末','抵达后的仪式']];
+let current=8;const nav=document.querySelector('#paths');shots.forEach((v,i)=>{let b=document.createElement('button');b.textContent=v[1];b.onclick=()=>show(i);nav.append(b)});
+function show(i){current=(i+shots.length)%shots.length;let s=shots[current];document.querySelector('#stage').src=document.querySelector('#full').href='Review/Release/'+s[0]+'.png';document.querySelector('#stage').alt=document.querySelector('#what').textContent=s[2];document.querySelector('#where').textContent=(current+1)+' / '+shots.length+'　　← → 切换';[...nav.children].forEach((b,k)=>b.classList.toggle('on',k==current))}show(8);window.addEventListener('keydown',e=>{if(document.activeElement.tagName=='VIDEO')return;if(e.key=='ArrowLeft')show(current-1);if(e.key=='ArrowRight')show(current+1)})
+</script></html>

@@ -1,0 +1,9 @@
+
+Hash
+----
+9B5212E6FE8AF069F53D4BAD32A492E9F07AC78F1D333915A057E3FC38147F90
+
+73 Initialize engine version: 2021.3.53f1 (5c710799360e)
+327 AXIS (47.00, -5.85, 24.00) / (-1.80, 9.44, 16.47)
+337 Verification 62 meshes, 32 colliders, 40 lights
+515 Exiting batchmode successfully now!

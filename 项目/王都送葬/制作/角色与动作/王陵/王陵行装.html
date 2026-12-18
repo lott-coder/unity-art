@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>王陵 · 摆渡人和无昼 | 王都送葬</title>
+<style>
+:root{color-scheme:dark;--gold:#efc47d;--ink:#d8d5cf;--line:#393b42}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#101218;font:15px/1.7 "Microsoft YaHei",sans-serif}
+main{width:min(1280px,94vw);margin:auto;padding:34px 0 80px}
+header,nav,.row,.spread{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.spread{justify-content:space-between}
+small,.tag{font:12px/1.7 Consolas,"Microsoft YaHei",sans-serif;letter-spacing:.13em;color:var(--gold)}a{color:var(--gold);text-underline-offset:5px}
+h1,h2,h3{font-family:"Songti SC","SimSun",serif;letter-spacing:.08em;margin:0;color:#f6efdf}h1{font-size:clamp(25px,3vw,43px);line-height:1.45}
+h2{font-size:24px}h3{font-size:20px}p{margin:9px 0 16px}section{border-top:1px solid var(--line);margin-top:30px;padding-top:20px}
+button,select{font:inherit;color:var(--ink);background:#1c2028;border:1px solid var(--line);padding:.35em .68em;border-radius:3px;cursor:pointer}
+button:hover,button[aria-pressed=true],button:focus-visible{color:var(--gold);border-color:#c49854;background:#30271f}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.film{display:grid;grid-template-columns:minmax(0,1fr) 295px;gap:18px;align-items:start}
+video,img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#191e29}figure{margin:0}
+figcaption{font-size:14px;color:#b5bbc6;padding:7px 0 0}article{padding:0 0 6px}.chap{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:6px 0 13px}.chap button{font-size:14px;text-align:left}
+#legend{font:14px/1.6 Consolas,"Microsoft YaHei";color:#bcc2ca}.transport{margin:10px 0;gap:6px}.transport button,.transport select{font-size:14px}input{accent-color:var(--gold)}
+.comparison{position:relative;--cut:48%;overflow:hidden}.comparison #before{position:absolute;top:0;left:0;clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+.comparison:after{content:"";position:absolute;top:0;bottom:0;border-left:1px solid var(--gold);left:var(--cut);pointer-events:none}
+#split{width:100%;margin:12px 0}#snap a{display:block}
+@media(max-width:910px){.film,.grid{grid-template-columns:1fr}#chapters{display:flex;gap:14px;flex-wrap:wrap}#chapters article{flex:1 1 220px}}
+</style>
+<main>
+<header class="spread"><div><small>王 都 送 葬　 /　王 陵　 •　 人 物 与 动 作</small><h1>摆渡人和守誓者 · 无昼</h1></div>
+<nav><a href="接入.md">接入</a><a href="预览/AllClips.csv">91 段采样表</a><a href="预览/GraveRiver.mp4">短片</a><a href="设定/River.png">初设</a></nav></header>
+<p>宽檐和蓝袍守在闸前。日棺前的空盔与骑士同高，背后的断环在借力时合拢。</p>
+<div class="film">
+<div><video id="player" preload="metadata" playsinline controls poster="预览/RiverFace.png" src="预览/GraveRiver.mp4"></video>
+<div class="row transport"><button id="prev">前一帧</button><button id="next">后一帧</button>
+<select aria-label="播放速度" id="rate"><option value="1">原速</option><option value=".5">半速</option><option value=".25">四分之一速</option></select>
+<label><input type="checkbox" id="repeat">重播本段</label><span id="legend">746 帧 · 30 fps</span></div>
+<figcaption>Unity 独立预览，按动作时钟采样，静音。沿用王陵环境，另设角色补光。跑、滚有演示位移，交锋和错身原地取样。片尾前的无昼收招展示备用 Recover。下方实机图可对照实际驱动和特效。</figcaption>
+</div><aside id="chapters"></aside>
+</div>
+<section><div class="spread"><h2>行装和身势</h2><nav id="poses"></nav></div>
+<p id="caption">从左至右为压低稳身、借步成功、强化重砸。断环尚未补齐时，稳身仍可能被打断。金芒亮起后，普通擦中仍会继续出招。</p>
+<figure><a id="poseLink" href="预览/RiverPower.png"><img id="pose" loading="lazy" src="预览/RiverPower.png" alt="无昼稳身、借步和重砸"></a></figure>
+</section>
+<section>
+<div class="spread"><h2>骑士近景复查</h2><nav id="angles"></nav></div>
+<p>拖动分界线比较同一视角。左侧是首章，右侧是王陵修订。注意高抬膝时的髋甲、披肩上沿和内衬。</p>
+<div class="comparison" id="compare"><img id="after" src="预览/new-Run.png" alt="新稿"><img id="before" src="预览/old-Run.png" alt="前稿"></div>
+<input id="split" aria-label="前后对照分界" type="range" min="0" max="100" value="48">
+<figcaption>平地逐姿势读取主体变形后的最低顶点。跑动最低点从 −6.2 mm 改为 −2.0 mm，翻滚从 −9.1 mm 改为 +1.3 mm。脚步滑动、斜面和状态混合另查。</figcaption></section>
+<section><div class="spread"><h2>实机取景</h2><a href="预览/复验/PlayMode-y2az31k3.xml">36 项 PlayMode 报告</a></div>
+<p>960 × 540，战斗画面来自本次复验。最后两张贴墙图来自后续 <a href="预览/镜头复查/PlayMode-cdf3oqxl.xml">同工程机位测试</a>。点击图片查看原图。</p><div id="snap" class="grid"></div></section>
+</main>
+<script>
+const $=id=>document.getElementById(id), v=$('player')
+const shots=[
+ [0,'守闸'],[63,'横拦'],[114,'延迟重落'],[179,'失稳'],
+ [199,'持杖'],[265,'留星'],[303,'错身'],[331,'追击'],[375,'换大剑'],[415,'普通重击'],[479,'稳身'],[504,'借力'],[520,'强化重砸'],[584,'收招'],
+ [613,'跑步'],[649,'转身'],[656,'翻滚'],[672,'截丧'],[700,'缝影'],[724,'还光']]
+let selected=0
+const frame=()=>Math.min(745,Math.max(0,Math.floor(v.currentTime*30+.0001)))
+function button(parent,label,fn){let b=document.createElement('button');b.innerText=label;b.onclick=fn;parent.append(b);return b}
+function mark(parent,b){for(const item of parent.querySelectorAll('button'))item.setAttribute('aria-pressed',item===b?'true':'false')}
+let group, labels=[]
+function seek(n){v.currentTime=(Math.max(0,Math.min(745,n))+.05)/30}
+shots.forEach(([at,name],i)=>{
+ if([0,4,14].includes(i)){const section=document.createElement('article');section.innerHTML='<small>'+({0:'01　摆渡人',4:'02　无昼',14:'03　陪葬骑士'})[i]+'</small><div class="chap"></div>';$('chapters').append(section);group=section.lastChild}
+ labels.push(button(group,name,()=>{selected=i;seek(at);v.play().catch(()=>{})}))
+})
+function current(n){let i=shots.length-1;while(i>0&&n<shots[i][0])i--;return i}
+function show(){
+ const n=frame(),i=current(n)
+ if(!v.paused&&$('repeat').checked&&i!==selected&&!v.seeking){seek(shots[selected][0])}
+ if(!v.seeking&&labels[i].getAttribute('aria-pressed')!=='true')mark($('chapters'),labels[i])
+ $('legend').textContent=shots[i][1]+'　'+String(n+1).padStart(3,'0')+' / 746'
+ requestAnimationFrame(show)
+}
+$('prev').onclick=()=>{v.pause();seek(frame()-1)}
+$('next').onclick=()=>{v.pause();seek(frame()+1)}
+$('repeat').onchange=()=>{selected=current(frame())}
+v.onended=()=>{if($('repeat').checked){seek(shots[selected][0]);v.play()}}
+$('rate').onchange=()=>v.playbackRate=Number($('rate').value)
+show()
+const poses=[['借力','RiverPower',$('caption').textContent],['三种装备','RiverPhases','持杖、错身前压身与持剑借力。中、右使用备用静姿，实机直接接入错身或重砸。'],['正面','RiverFace','摆渡人和无昼按同一比例展示。'],['侧面','RiverProfile','检查仪仗、肩甲、下摆和分片披肩的前后关系。'],['背面','RiverBack','绳束与宽檐，断日与双片白披挂。'],['收招','RiverWeight','无昼的轻击、普通重击和强化重砸后的低位停留。']]
+for(const [i,[title,key,desc]] of poses.entries()){
+ const b=button($('poses'),title,()=>{mark($('poses'),b);$('pose').src=$('poseLink').href='预览/'+key+'.png';$('pose').alt=title;$('caption').textContent=desc})
+ if(!i)mark($('poses'),b)
+}
+for(const [name,key] of [['跑动','Run'],['转身','TurnR'],['翻滚','Roll'],['重击','Heavy']]){
+ const b=button($('angles'),name,()=>{mark($('angles'),b);$('before').src='预览/old-'+key+'.png';$('after').src='预览/new-'+key+'.png'})
+ if(key==='Run')mark($('angles'),b)
+}
+$('split').oninput=()=>$('compare').style.setProperty('--cut',$('split').value+'%')
+for(let [file,caption] of [
+ ['34-oars','从浅滩看守闸的摆渡人'],['53-surge','引入浅滩，步震发生'],['38-oath','祭场初见无昼'],['49-double','同一落足，双方借步'],['50-crash','日环与胸徽亮起，重砸将至'],['28-reap','截丧 · 近身横扫'],['29-stitch','缝影 · 贴身连刺'],['30-repulse','还光 · 震开近敌'],['52-enemy-star','无昼远距留星'],['51-stable','借力受阻，断环保持暗色'],['47-wall','陵门东侧贴墙 · 后续机位'],['48-wall','陵门西侧贴墙 · 后续机位']]){
+ let fig=document.createElement('figure');let path='预览/'+(file.endsWith('-wall')?'镜头复查':'复验')+'/'+file+'.png'
+ fig.innerHTML='<a href="'+path+'"><img loading="lazy" src="'+path+'" alt="'+caption+'"></a><figcaption>'+caption+'</figcaption>'
+ $('snap').append(fig)
+}
+</script></html>

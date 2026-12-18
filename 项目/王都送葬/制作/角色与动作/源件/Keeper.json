@@ -1,0 +1,116 @@
+{
+ "clips": [
+  {
+   "name": "Idle",
+   "first": 1,
+   "last": 127,
+   "loop": true,
+   "metres": 0,
+   "seconds": 2.1
+  },
+  {
+   "name": "Walk",
+   "first": 129,
+   "last": 175,
+   "loop": true,
+   "metres": 1.52,
+   "seconds": 0.77
+  },
+  {
+   "name": "Run",
+   "first": 177,
+   "last": 216,
+   "loop": true,
+   "metres": 2.27,
+   "seconds": 0.65
+  },
+  {
+   "name": "StrafeL",
+   "first": 218,
+   "last": 247,
+   "loop": true,
+   "metres": 1.43,
+   "seconds": 0.48
+  },
+  {
+   "name": "StrafeR",
+   "first": 249,
+   "last": 278,
+   "loop": true,
+   "metres": 1.43,
+   "seconds": 0.48
+  },
+  {
+   "name": "Back",
+   "first": 280,
+   "last": 309,
+   "loop": true,
+   "metres": 1.43,
+   "seconds": 0.48
+  },
+  {
+   "name": "TurnL",
+   "first": 311,
+   "last": 333,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.36
+  },
+  {
+   "name": "TurnR",
+   "first": 335,
+   "last": 357,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.36
+  },
+  {
+   "name": "Stop",
+   "first": 359,
+   "last": 379,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.33
+  },
+  {
+   "name": "Hurt",
+   "first": 381,
+   "last": 410,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.48
+  },
+  {
+   "name": "Break",
+   "first": 412,
+   "last": 553,
+   "loop": false,
+   "metres": 0,
+   "seconds": 2.35
+  },
+  {
+   "name": "Stumble",
+   "first": 555,
+   "last": 596,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.68
+  },
+  {
+   "name": "Death",
+   "first": 598,
+   "last": 673,
+   "loop": false,
+   "metres": 0,
+   "seconds": 1.25
+  },
+  {
+   "name": "Light",
+   "first": 675,
+   "last": 753,
+   "loop": false,
+   "metres": 0,
+   "seconds": 1.3
+  }
+ ]
+}

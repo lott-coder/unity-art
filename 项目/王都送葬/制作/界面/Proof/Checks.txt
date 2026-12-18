@@ -1,0 +1,63 @@
+CURVES 197
+HIT Coffin/Open Open
+HIT Title/Continue Continue
+HIT Title/NewGame NewGame
+HIT Title/Settings Settings
+HIT Title/Quit Quit
+HIT Pause/Resume Resume
+HIT Pause/Settings Settings
+HIT Pause/ToTitle ToTitle
+HIT Pause/Quit Quit
+HIT Settings/Volume Volume
+HIT Settings/Sensitivity Sensitivity
+HIT Settings/Rumble Rumble
+HIT Settings/Shake Shake
+HIT Settings/Back Back
+HIT Rest/Rest Rest
+HIT Rest/Grow Grow
+HIT Rest/Arts Arts
+HIT Rest/Leave Leave
+HIT Growth/Health Health
+HIT Growth/Stamina Stamina
+HIT Growth/Power Power
+HIT Growth/Back Back
+HIT Arts/Sword Sword
+HIT Arts/Knife Knife
+HIT Arts/Staff Staff
+HIT Arts/Base Base
+HIT Arts/Alt Alt
+HIT Arts/Back Back
+HIT Inscription/Back Back
+HIT Death/Retry Retry
+HIT Chain/Cancel Cancel
+HIT Chain/Confirm Confirm
+HIT Offering/Bury Bury
+HIT Offering/Inherit Inherit
+HIT Offering/Profane Profane
+HIT Offering/Back Back
+HIT Commit/Cancel Cancel
+HIT Commit/Confirm Confirm
+HIT Confirm/Cancel Cancel
+HIT Confirm/Confirm Confirm
+HIT Chapter/Continue Continue
+HIT Chapter/ToTitle ToTitle
+IN_TRANSIT 0
+clip xscale 1 alpha 1
+HIT Commit/Cancel Cancel
+HIT Commit/Confirm Confirm
+REVERSE Bury 0.03 ok
+REVERSE Bury 0.12 ok
+REVERSE Bury 0.19 ok
+REVERSE Bury 0.285 ok
+REVERSE Inherit 0.03 ok
+REVERSE Inherit 0.12 ok
+REVERSE Inherit 0.19 ok
+REVERSE Inherit 0.285 ok
+REVERSE Profane 0.03 ok
+REVERSE Profane 0.12 ok
+REVERSE Profane 0.19 ok
+REVERSE Profane 0.285 ok
+FOCUS Continue ok
+FOCUS NewGame ok
+FOCUS Settings ok
+FOCUS Quit ok

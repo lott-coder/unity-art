@@ -1,0 +1,300 @@
+{
+ "clips": [
+  {
+   "name": "Idle",
+   "first": 1,
+   "last": 127,
+   "loop": true,
+   "metres": 0,
+   "seconds": 2.1
+  },
+  {
+   "name": "Walk",
+   "first": 129,
+   "last": 172,
+   "loop": true,
+   "metres": 1.52,
+   "seconds": 0.72
+  },
+  {
+   "name": "Run",
+   "first": 174,
+   "last": 210,
+   "loop": true,
+   "metres": 2.27,
+   "seconds": 0.6
+  },
+  {
+   "name": "StrafeL",
+   "first": 212,
+   "last": 241,
+   "loop": true,
+   "metres": 1.43,
+   "seconds": 0.48
+  },
+  {
+   "name": "StrafeR",
+   "first": 243,
+   "last": 272,
+   "loop": true,
+   "metres": 1.43,
+   "seconds": 0.48
+  },
+  {
+   "name": "Back",
+   "first": 274,
+   "last": 303,
+   "loop": true,
+   "metres": 1.43,
+   "seconds": 0.48
+  },
+  {
+   "name": "Sprint",
+   "first": 305,
+   "last": 335,
+   "loop": true,
+   "metres": 3.8,
+   "seconds": 0.5
+  },
+  {
+   "name": "TurnL",
+   "first": 337,
+   "last": 359,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.36
+  },
+  {
+   "name": "TurnR",
+   "first": 361,
+   "last": 383,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.36
+  },
+  {
+   "name": "Stop",
+   "first": 385,
+   "last": 405,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.33
+  },
+  {
+   "name": "Hurt",
+   "first": 407,
+   "last": 430,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.39
+  },
+  {
+   "name": "Break",
+   "first": 432,
+   "last": 507,
+   "loop": false,
+   "metres": 0,
+   "seconds": 1.25
+  },
+  {
+   "name": "Stumble",
+   "first": 509,
+   "last": 535,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.43
+  },
+  {
+   "name": "Death",
+   "first": 537,
+   "last": 627,
+   "loop": false,
+   "metres": 0,
+   "seconds": 1.5
+  },
+  {
+   "name": "Guard",
+   "first": 629,
+   "last": 707,
+   "loop": true,
+   "metres": 0,
+   "seconds": 1.3
+  },
+  {
+   "name": "Parry",
+   "first": 709,
+   "last": 720,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.19
+  },
+  {
+   "name": "Borrow",
+   "first": 722,
+   "last": 751,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.49
+  },
+  {
+   "name": "Roll",
+   "first": 753,
+   "last": 785,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.54
+  },
+  {
+   "name": "Rise",
+   "first": 787,
+   "last": 880,
+   "loop": false,
+   "metres": 0,
+   "seconds": 1.55
+  },
+  {
+   "name": "Switch",
+   "first": 882,
+   "last": 898,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.27
+  },
+  {
+   "name": "Heal",
+   "first": 900,
+   "last": 967,
+   "loop": false,
+   "metres": 0,
+   "seconds": 1.12
+  },
+  {
+   "name": "Light",
+   "first": 969,
+   "last": 1010,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.69
+  },
+  {
+   "name": "Light2",
+   "first": 1012,
+   "last": 1053,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.69
+  },
+  {
+   "name": "Execute",
+   "first": 1055,
+   "last": 1115,
+   "loop": false,
+   "metres": 0,
+   "seconds": 1
+  },
+  {
+   "name": "Charge",
+   "first": 1117,
+   "last": 1164,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.78
+  },
+  {
+   "name": "Heavy",
+   "first": 1166,
+   "last": 1218,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.87
+  },
+  {
+   "name": "Art",
+   "first": 1220,
+   "last": 1299,
+   "loop": false,
+   "metres": 0,
+   "seconds": 1.32
+  },
+  {
+   "name": "DaggerLight",
+   "first": 1301,
+   "last": 1324,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.38
+  },
+  {
+   "name": "DaggerCharge",
+   "first": 1326,
+   "last": 1373,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.78
+  },
+  {
+   "name": "DaggerHeavy",
+   "first": 1375,
+   "last": 1427,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.87
+  },
+  {
+   "name": "DaggerArt",
+   "first": 1429,
+   "last": 1469,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.66
+  },
+  {
+   "name": "Follow",
+   "first": 1471,
+   "last": 1506,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.59
+  },
+  {
+   "name": "StaffLight",
+   "first": 1508,
+   "last": 1546,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.63
+  },
+  {
+   "name": "StaffCharge",
+   "first": 1548,
+   "last": 1595,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.78
+  },
+  {
+   "name": "StaffHeavy",
+   "first": 1597,
+   "last": 1649,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.87
+  },
+  {
+   "name": "StaffArt",
+   "first": 1651,
+   "last": 1694,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.72
+  },
+  {
+   "name": "Detonate",
+   "first": 1696,
+   "last": 1718,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.36
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+Asset files 91
+Including imported metadata 185
+Size 20138215 bytes
+Nonzero asset and uGUI references 96 all resolved by GUID
+RGBA32 no-mip estimate 20.35 MiB
+Font map 30928
+Unique non-ASCII characters scanned in table values and runtime literals 404
+Missing characters 

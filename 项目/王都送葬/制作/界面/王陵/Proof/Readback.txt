@@ -1,0 +1,10 @@
+Return of published prefab and the 25 dependencies to the isolated workshop
+Initialize engine version: 2021.3.53f1 (5c710799360e)
+TOLL COMPLETE
+Exiting without the bug reporter. Application will terminate with return code 0
+Playback (muted, 1x) [seconds, decoded frames, dropped frames] 
+[ [ 14, 420, 0 ] ]
+SHA256 readback 
+B2086E4233AADDC24F2488596D9268572E054C3A3E85B1E84C1E07691DC2BA28
+SHA256 original 
+B2086E4233AADDC24F2488596D9268572E054C3A3E85B1E84C1E07691DC2BA28

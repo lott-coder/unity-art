@@ -1,0 +1,15 @@
+Asset files 116
+Including imported metadata 235
+Size 21116440 bytes
+Nonzero asset and uGUI references 121 all resolved by GUID
+RGBA32 no-mip estimate 26.69 MiB
+Font map 30928
+Unique non-ASCII characters in tables, prefab text and runtime literals 515
+Missing characters 
+First-chapter fileIDs retained 1529 of 1529
+All 372 old hierarchy nodes retain paths and component GUIDs
+Only pre-existing duplicate decorative name Pause/Filigree, no button ambiguity
+184 pre-existing files unchanged, including prefab meta
+24 top-level pages, 483 hierarchy paths, 1998 objects
+All 25 new dependencies referenced
+Prefab SHA256 21678d902ad4d4f74176b67d07851aecd7c7bb45b14b1b25c57d2074038a2e1c

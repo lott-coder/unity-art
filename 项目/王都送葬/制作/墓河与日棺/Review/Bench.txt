@@ -1,0 +1,37 @@
+Unity 2021.3.53f1 / Built-in / Gamma / 2026-12-15 / RiverBench
+River04.log sha256 E858CE73F847590069CB1534B949D9359501A90212B7BC6C679D715FF990E2FB
+Archived extract from isolated authoring project before cleanup
+292 Ground 14 sections, 392 probes, max delta 0.0001840591 m, return portal clear
+303 Sequence 617
+314 Verification 28 meshes, 44 colliders, 92 lights
+501 Exiting without the bug reporter. Application will terminate with return code 0
+Lens.log sha256 64C5DFF6C955C67047136848BC4BD6D0A56180EF9F8A4EFB7D49881B6F9A79BF
+Unity 2021.3.53f1 / independent hero scale trial, camera tests 18 and 19 use the wide alternate after measuring
+342 Ground 14 sections, 392 probes, max delta 0.0001840591 m, return portal clear
+353 Lens 0 (0.00, 8.00, 59.00) boom 4.35 at (0.00, 10.38, 54.75)
+364 Lens 1 (0.00, 8.00, 68.00) boom 4.35 at (0.00, 10.38, 72.25)
+375 Lens 2 (0.00, 8.00, 81.00) boom 4.35 at (0.00, 10.38, 76.75)
+386 Lens 3 (0.00, 8.00, 83.20) boom 4.35 at (-0.86, 10.75, 79.13)
+397 Lens 4 (25.00, 8.00, 89.00) boom 4.35 at (25.00, 10.38, 84.75)
+408 Lens 5 (-1.10, 5.25, 98.60) boom 4.35 at (-5.12, 7.63, 97.21)
+419 Lens 6 (-1.00, 5.25, 99.00) boom 4.35 at (-1.00, 8.00, 94.84)
+430 Lens 7 (-1.00, 5.25, 99.00) boom 4.35 at (-1.00, 8.00, 94.84)
+441 Lens 8 (-1.10, 5.25, 98.60) boom 4.35 at (-5.12, 7.63, 97.21)
+452 Lens 9 (14.25, 8.00, 100.11) boom 4.35 at (10.72, 10.38, 97.73)
+463 Lens 10 (19.00, 8.00, 108.50) boom 4.35 at (19.00, 10.38, 104.25)
+474 Lens 11 (19.00, 8.00, 108.50) boom 4.35 at (19.00, 10.38, 104.25)
+485 Lens 12 (-13.00, 5.50, 94.00) boom 4.35 at (-13.00, 8.40, 89.89)
+496 Lens 13 (-12.92, 4.00, 114.00) boom 4.35 at (-17.17, 6.38, 113.93)
+507 Lens 14 (0.00, 4.00, 115.00) boom 4.35 at (0.00, 5.10, 110.67)
+518 Lens 15 (0.00, 7.00, 131.00) boom 4.35 at (0.00, 9.38, 126.75)
+529 Lens 16 (-7.45, 7.00, 138.00) boom 4.35 at (-11.70, 9.38, 138.00)
+540 Lens 17 (0.00, 7.00, 147.92) boom 4.35 at (0.00, 9.38, 143.67)
+551 Lens 18 (0.00, 7.00, 147.92) boom 4.35 at (0.00, 9.38, 143.67)
+562 Lens 19 (0.00, 7.00, 147.92) boom 4.35 at (0.00, 9.38, 143.67)
+573 Lens 20 (0.00, 7.00, 148.00) boom 4.35 at (0.00, 9.38, 143.75)
+584 Lens 21 (2.92, 8.00, 67.00) boom 0.7074256 at (3.61, 9.63, 67.00)
+595 Lens 22 (-3.15, 8.00, 69.00) boom 0.4722873 at (-3.61, 9.58, 69.00)
+606 Lens 23 (20.00, 8.00, 108.00) boom 2.583826 at (21.26, 10.02, 110.19)
+617 Lens 24 (3.86, 5.25, 104.00) boom 4.35 at (1.48, 7.63, 100.47)
+628 Read back 28 renderers, materials and hero; 25 poses
+811 Exiting without the bug reporter. Application will terminate with return code 0

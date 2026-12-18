@@ -1,0 +1,156 @@
+{
+ "clips": [
+  {
+   "name": "Idle",
+   "first": 1,
+   "last": 157,
+   "loop": true,
+   "metres": 0,
+   "seconds": 2.6
+  },
+  {
+   "name": "Walk",
+   "first": 159,
+   "last": 215,
+   "loop": true,
+   "metres": 1.52,
+   "seconds": 0.93
+  },
+  {
+   "name": "Run",
+   "first": 217,
+   "last": 267,
+   "loop": true,
+   "metres": 2.56,
+   "seconds": 0.83
+  },
+  {
+   "name": "StrafeL",
+   "first": 269,
+   "last": 298,
+   "loop": true,
+   "metres": 1.43,
+   "seconds": 0.48
+  },
+  {
+   "name": "StrafeR",
+   "first": 300,
+   "last": 329,
+   "loop": true,
+   "metres": 1.43,
+   "seconds": 0.48
+  },
+  {
+   "name": "Back",
+   "first": 331,
+   "last": 360,
+   "loop": true,
+   "metres": 1.43,
+   "seconds": 0.48
+  },
+  {
+   "name": "TurnL",
+   "first": 362,
+   "last": 384,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.36
+  },
+  {
+   "name": "TurnR",
+   "first": 386,
+   "last": 408,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.36
+  },
+  {
+   "name": "Stop",
+   "first": 410,
+   "last": 430,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.33
+  },
+  {
+   "name": "Hurt",
+   "first": 432,
+   "last": 486,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.9
+  },
+  {
+   "name": "Break",
+   "first": 488,
+   "last": 629,
+   "loop": false,
+   "metres": 0,
+   "seconds": 2.35
+  },
+  {
+   "name": "Stumble",
+   "first": 631,
+   "last": 672,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.68
+  },
+  {
+   "name": "Death",
+   "first": 674,
+   "last": 749,
+   "loop": false,
+   "metres": 0,
+   "seconds": 1.25
+  },
+  {
+   "name": "Heavy",
+   "first": 751,
+   "last": 875,
+   "loop": false,
+   "metres": 0,
+   "seconds": 2.06
+  },
+  {
+   "name": "Delay",
+   "first": 877,
+   "last": 1001,
+   "loop": false,
+   "metres": 0,
+   "seconds": 2.06
+  },
+  {
+   "name": "Sweep",
+   "first": 1003,
+   "last": 1112,
+   "loop": false,
+   "metres": 0,
+   "seconds": 1.82
+  },
+  {
+   "name": "Brace",
+   "first": 1114,
+   "last": 1174,
+   "loop": false,
+   "metres": 0,
+   "seconds": 1
+  },
+  {
+   "name": "Follow",
+   "first": 1176,
+   "last": 1235,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.99
+  },
+  {
+   "name": "Recover",
+   "first": 1237,
+   "last": 1272,
+   "loop": false,
+   "metres": 0,
+   "seconds": 0.59
+  }
+ ]
+}
