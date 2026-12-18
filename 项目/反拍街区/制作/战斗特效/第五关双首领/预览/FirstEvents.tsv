@@ -1,0 +1,8 @@
+Take	Local	World	Cue	Threat	Move	Role	OriginX	MarkX	Line	Second	Wall	HeroHp	BossHp	Poise
+Roll	75	76	TakeHit	SurgeRoll	None	Dancer	2.320	2.320	0.000	False	False	122	640	125
+Flood	68	69	Fire	SurgeFlood	None	Surge	2.320	2.320	0.000	False	False	140	640	125
+Flood	68	69	TakeHit	SurgeFlood	None	Dancer	2.320	2.320	0.000	False	False	119	640	125
+Pair	61	62	Fire	PrismPair	None	Prism	2.320	-2.940	0.000	False	False	140	605	110
+Pair	61	62	TakeHit	PrismPair	None	Dancer	2.320	-2.940	0.000	False	False	122	605	110
+Row	58	59	Fire	PrismRow	None	Prism	2.320	2.320	0.000	False	False	140	605	110
+Row	58	59	TakeHit	PrismRow	None	Dancer	2.320	2.320	0.000	False	False	123	605	110

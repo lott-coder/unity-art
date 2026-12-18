@@ -1,0 +1,49 @@
+take	f	move	age	hx	hy	face	role	ex	ey	z	vz	hp	poise	broken	events	original	shown	echoAge	echo	foe	clip
+ApaiPrism	28	DriveO1	8	0.65	0	1	Prism	2.32	0	0	0	579	85	0	Armored.DriveO1,	Apai_Live_HighUltimate_08	Apai_Live_HighUltimate_08	-1	-	Prism_Gate_PrismRowWindupArmor_17	UltimateGround
+ApaiPrism	45	DriveO2	24	0.65	0	1	Prism	2.32	0	0	0	547	19	0	Armored.DriveO2,	Apai_Live_HighUltimate_24	Apai_Base_Ground_24	24	Apai_Base_EchoGround_24	Prism_Gate_PrismRowWindupArmor_35	UltimateGround
+ApaiPrism	65	DriveO3	44	0.65	0	1	Prism	2.32	0	0.005	7.5	477	0	165	Break.DriveO3,	Apai_Live_HighUltimate_44	Apai_Base_Ground_44	-1	-	Prism_Gate_Flung_00	UltimateGround
+MioPrism	28	BatO1	8	0.65	0	1	Prism	2.32	0	0	0	575	85	0	Armored.BatO1,	Mio_Live_HighUltimate_08	Mio_Live_HighUltimate_08	-1	-	Prism_Gate_PrismRowWindupArmor_17	UltimateGround
+MioPrism	45	BatO2	24	0.65	0	1	Prism	2.32	0	0	0	544	38	0	Armored.BatO2,	Mio_Live_HighUltimate_24	Mio_Base_Ground_24	-1	-	Prism_Gate_PrismRowWindupArmor_35	UltimateGround
+MioPrism	66	BatO3	44	0.65	0	1	Prism	2.32	0	0.005	7.5	479	0	165	Break.BatO3,	Mio_Live_HighUltimate_44	Mio_Base_Ground_44	-1	-	Prism_Gate_Flung_00	UltimateGround
+ApaiSurge	28	DriveO1	8	0.65	0	1	Surge	2.32	0	0	0	614	100	0	Armored.DriveO1,	Apai_Live_HighUltimate_08	Apai_Live_HighUltimate_08	-1	-	Surge_Gate_SurgeFloodWindupArmor_20	UltimateGround
+ApaiSurge	45	DriveO2	24	0.65	0	1	Surge	2.32	0	0	0	582	34	0	Armored.DriveO2,	Apai_Live_HighUltimate_24	Apai_Base_Ground_24	24	Apai_Base_EchoGround_24	Surge_Gate_SurgeFloodWindupArmor_36	UltimateGround
+ApaiSurge	65	DriveO3	44	0.65	0	1	Surge	2.32	0	0.005	7.5	512	0	165	Break.DriveO3,	Apai_Live_HighUltimate_44	Apai_Base_Ground_44	-1	-	Surge_Gate_Flung_00	UltimateGround
+MioSurge	28	BatO1	8	0.65	0	1	Surge	2.32	0	0	0	610	100	0	Armored.BatO1,	Mio_Live_HighUltimate_08	Mio_Live_HighUltimate_08	-1	-	Surge_Gate_SurgeFloodWindupArmor_20	UltimateGround
+MioSurge	45	BatO2	24	0.65	0	1	Surge	2.32	0	0	0	579	53	0	Armored.BatO2,	Mio_Live_HighUltimate_24	Mio_Base_Ground_24	-1	-	Surge_Gate_SurgeFloodWindupArmor_36	UltimateGround
+MioSurge	66	BatO3	44	0.65	0	1	Surge	2.32	0	0	0	514	6	0	Armored.BatO3,	Mio_Live_HighUltimate_44	Mio_Base_Ground_44	-1	-	Surge_Gate_SurgeFloodWindupArmor_56	UltimateGround
+ApaiEarly	28	DriveO1	8	0.65	0	1	Prism	2.32	0	0.005	10.85	579	0	165	Break.DriveO1,	Apai_Live_HighUltimate_08	Apai_Live_HighUltimate_08	-1	-	Prism_Gate_Break_00	
+ApaiEarly	48	DriveO2	24	1.104772	0	1	Prism	2.504772	0	1.884167	4.6	547	0	150	Hit.DriveO2,	Apai_Live_HighUltimate_24	Apai_Live_HighUltimate_24	24	Apai_Live_HighUltimateEcho_24	Prism_Gate_Launch_00	
+ApaiEarly	68	DriveO3	44	0.9059409	0	1	Prism	2.305941	0	2.125	7.5	477	0	133	Hit.DriveO3,	Apai_Live_HighUltimate_44	Apai_Live_HighUltimate_44	-1	-	Prism_Gate_Flung_00	
+MioEarly	28	BatO1	8	0.65	0	1	Prism	2.32	0	0.005	10.85	575	0	165	Break.BatO1,	Mio_Live_HighUltimate_08	Mio_Live_HighUltimate_08	-1	-	Prism_Gate_Break_00	
+MioEarly	48	BatO2	24	1.104772	0	1	Prism	2.504772	0	1.884167	4.6	544	0	150	Hit.BatO2,	Mio_Live_HighUltimate_24	Mio_Live_HighUltimate_24	-1	-	Prism_Gate_Launch_00	
+MioEarly	70	BatO3	44	1.316025	0	1	Prism	2.716025	0	2.021389	7.5	479	0	131	Hit.BatO3,	Mio_Live_HighUltimate_44	Mio_Live_HighUltimate_44	-1	-	Prism_Gate_Flung_00	
+ApaiMiddle	28	DriveO1	8	0.65	0	1	Prism	2.32	0	0	0	579	7	0	Armored.DriveO1,	Apai_Live_HighUltimate_08	Apai_Live_HighUltimate_08	-1	-	Prism_Gate_PrismRowWindupArmor_17	UltimateGround
+ApaiMiddle	45	DriveO2	24	0.65	0	1	Prism	2.32	0	0	0	547	0	165	Break.DriveO2,	Apai_Live_HighUltimate_24	Apai_Base_Ground_24	24	Apai_Base_EchoGround_24	Prism_Gate_Break_00	UltimateGround
+ApaiMiddle	65	DriveO3	44	0.7964362	0	1	Prism	2.196436	0	0.005	7.5	477	0	150	Hit.DriveO3,	Apai_Live_HighUltimate_44	Apai_Base_Ground_44	-1	-	Prism_Gate_Flung_00	UltimateGround
+MioMiddle	28	BatO1	8	0.65	0	1	Prism	2.32	0	0	0	575	7	0	Armored.BatO1,	Mio_Live_HighUltimate_08	Mio_Live_HighUltimate_08	-1	-	Prism_Gate_PrismRowWindupArmor_17	UltimateGround
+MioMiddle	45	BatO2	24	0.65	0	1	Prism	2.32	0	0	0	544	0	165	Break.BatO2,	Mio_Live_HighUltimate_24	Mio_Base_Ground_24	-1	-	Prism_Gate_Break_00	UltimateGround
+MioMiddle	69	BatO3	44	1.051022	0	1	Prism	2.451022	0	0.005	7.5	479	0	146	Hit.BatO3,	Mio_Live_HighUltimate_44	Mio_Base_Ground_44	-1	-	Prism_Gate_Flung_00	UltimateGround
+ApaiLeft	28	DriveO1	8	-0.65	0	-1	Prism	-2.32	0	0	0	579	85	0	Armored.DriveO1,	Apai_Live_HighUltimate_08	Apai_Live_HighUltimate_08	-1	-	Prism_Gate_PrismRowWindupArmor_17	UltimateGround
+ApaiLeft	45	DriveO2	24	-0.65	0	-1	Prism	-2.32	0	0	0	547	19	0	Armored.DriveO2,	Apai_Live_HighUltimate_24	Apai_Base_Ground_24	24	Apai_Base_EchoGround_24	Prism_Gate_PrismRowWindupArmor_35	UltimateGround
+ApaiLeft	65	DriveO3	44	-0.65	0	-1	Prism	-2.32	0	0.005	7.5	477	0	165	Break.DriveO3,	Apai_Live_HighUltimate_44	Apai_Base_Ground_44	-1	-	Prism_Gate_Flung_00	UltimateGround
+MioLeft	28	BatO1	8	-0.65	0	-1	Prism	-2.32	0	0	0	575	85	0	Armored.BatO1,	Mio_Live_HighUltimate_08	Mio_Live_HighUltimate_08	-1	-	Prism_Gate_PrismRowWindupArmor_17	UltimateGround
+MioLeft	45	BatO2	24	-0.65	0	-1	Prism	-2.32	0	0	0	544	38	0	Armored.BatO2,	Mio_Live_HighUltimate_24	Mio_Base_Ground_24	-1	-	Prism_Gate_PrismRowWindupArmor_35	UltimateGround
+MioLeft	66	BatO3	44	-0.65	0	-1	Prism	-2.32	0	0.005	7.5	479	0	165	Break.BatO3,	Mio_Live_HighUltimate_44	Mio_Base_Ground_44	-1	-	Prism_Gate_Flung_00	UltimateGround
+ApaiHold	28	DriveO1	8	0.65	0	1	Prism	2.32	0	0	0	579	215	0	Armored.DriveO1,	Apai_Live_HighUltimate_08	Apai_Live_HighUltimate_08	-1	-	Prism_Gate_PrismRowWindupArmor_17	UltimateGround
+ApaiHold	45	DriveO2	24	0.65	0	1	Prism	2.32	0	0	0	547	149	0	Armored.DriveO2,	Apai_Live_HighUltimate_24	Apai_Base_Ground_24	24	Apai_Base_EchoGround_24	Prism_Gate_PrismRowWindupArmor_35	UltimateGround
+ApaiHold	65	DriveO3	44	0.65	0	1	Prism	2.32	0	0	0	477	102	0	Armored.DriveO3,	Apai_Live_HighUltimate_44	Apai_Base_Ground_44	-1	-	Prism_Gate_PrismRowActiveArmor_04	UltimateGround
+MioHold	28	BatO1	8	0.65	0	1	Prism	2.32	0	0	0	575	215	0	Armored.BatO1,	Mio_Live_HighUltimate_08	Mio_Live_HighUltimate_08	-1	-	Prism_Gate_PrismRowWindupArmor_17	UltimateGround
+MioHold	45	BatO2	24	0.65	0	1	Prism	2.32	0	0	0	544	168	0	Armored.BatO2,	Mio_Live_HighUltimate_24	Mio_Base_Ground_24	-1	-	Prism_Gate_PrismRowWindupArmor_35	UltimateGround
+MioHold	66	BatO3	44	0.65	0	1	Prism	2.32	0	0	0	479	121	0	Armored.BatO3,	Mio_Live_HighUltimate_44	Mio_Base_Ground_44	-1	-	Prism_Gate_PrismRowActiveArmor_08	UltimateGround
+ApaiSilence	28	DriveO1	8	63.53	0	1	Zero	65.2	0	0	0	494	110	0	Armored.DriveO1,	Apai_Live_HighUltimate_08	Apai_Live_HighUltimate_08	-1	-	Zero_City_ZeroRingWindupArmor_06	UltimateGround
+ApaiSilence	45	DriveO2	24	63.53	0	1	Zero	65.2	0	0	0	462	44	0	Armored.DriveO2,	Apai_Live_HighUltimate_24	Apai_Base_Ground_24	24	Apai_Base_EchoGround_24	Zero_City_ZeroRingWindupArmor_23	UltimateGround
+ApaiSilence	65	DriveO3	44	63.53	0	1	Zero	65.2	0	0.005	7.5	392	0	165	Break.DriveO3,	Apai_Live_HighUltimate_44	Apai_Base_Ground_44	-1	-	Zero_City_Flung_00	UltimateGround
+MioSilence	28	BatO1	8	63.53	0	1	Zero	65.2	0	0	0	490	110	0	Armored.BatO1,	Mio_Live_HighUltimate_08	Mio_Live_HighUltimate_08	-1	-	Zero_City_ZeroRingWindupArmor_06	UltimateGround
+MioSilence	45	BatO2	24	63.53	0	1	Zero	65.2	0	0	0	459	63	0	Armored.BatO2,	Mio_Live_HighUltimate_24	Mio_Base_Ground_24	-1	-	Zero_City_ZeroRingWindupArmor_23	UltimateGround
+MioSilence	66	BatO3	44	63.53	0	1	Zero	65.2	0	0	0	394	16	0	Armored.BatO3,	Mio_Live_HighUltimate_44	Mio_Base_Ground_44	-1	-	Zero_City_ZeroRingWindupArmor_42	UltimateGround
+ApaiCrown	28	DriveO1	8	63.53	0	1	Zero	65.2	0	0	0	674	130	0	Armored.DriveO1,	Apai_Live_HighUltimate_08	Apai_Live_HighUltimate_08	-1	-	Zero_Crown_ZeroMuteWindupArmor_06	UltimateGround
+ApaiCrown	45	DriveO2	24	63.53	0	1	Zero	65.2	0	0	0	642	64	0	Armored.DriveO2,	Apai_Live_HighUltimate_24	Apai_Base_Ground_24	24	Apai_Base_EchoGround_24	Zero_Crown_ZeroMuteWindupArmor_20	UltimateGround
+ApaiCrown	65	DriveO3	44	63.53	0	1	Zero	65.2	0	0	0	572	17	0	Armored.DriveO3,	Apai_Live_HighUltimate_44	Apai_Base_Ground_44	-1	-	Zero_Crown_ZeroMuteWindupArmor_44	UltimateGround
+MioCrown	28	BatO1	8	63.53	0	1	Zero	65.2	0	0	0	670	130	0	Armored.BatO1,	Mio_Live_HighUltimate_08	Mio_Live_HighUltimate_08	-1	-	Zero_Crown_ZeroMuteWindupArmor_06	UltimateGround
+MioCrown	45	BatO2	24	63.53	0	1	Zero	65.2	0	0	0	639	83	0	Armored.BatO2,	Mio_Live_HighUltimate_24	Mio_Base_Ground_24	-1	-	Zero_Crown_ZeroMuteWindupArmor_20	UltimateGround
+MioCrown	66	BatO3	44	63.53	0	1	Zero	65.2	0	0	0	574	36	0	Armored.BatO3,	Mio_Live_HighUltimate_44	Mio_Base_Ground_44	-1	-	Zero_Crown_ZeroMuteWindupArmor_44	UltimateGround

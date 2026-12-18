@@ -1,0 +1,16 @@
+// Re-import serialized originals in the disposable verification project only.
+using System;
+using UnityEditor;
+using System.IO;
+using UnityEngine;
+namespace BackbeatArt {
+    public static class CityReload {
+        public static void Take() {
+            const string root="Assets/Resources/Backbeat/Enemies/";
+            foreach(var path in Directory.EnumerateFiles(root+"Art","City_*.png"))
+                AssetDatabase.ImportAsset(path.Replace('\\','/'),ImportAssetOptions.ForceUpdate|ImportAssetOptions.ForceSynchronousImport);
+            Bind.Verify();
+            Backbeat.Battle.BattleRound.CityTake();
+        }
+    }
+}

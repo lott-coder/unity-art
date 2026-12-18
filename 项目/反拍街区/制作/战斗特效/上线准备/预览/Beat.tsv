@@ -1,0 +1,10 @@
+Frame	From	Take	Start	EndExclusive	Speed
+0	native	Edge14	0	90	1.0
+90	native	Edge30	0	90	1.0
+180	native	Early13	0	90	1.0
+270	native	FullNote	0	90	1.0
+360	native	JabSlide	0	90	1.0
+450	native	Spin	0	90	1.0
+540	native	Line	0	90	1.0
+630	native	Charge	0	96	1.0
+726	native	Swing	0	96	1.0

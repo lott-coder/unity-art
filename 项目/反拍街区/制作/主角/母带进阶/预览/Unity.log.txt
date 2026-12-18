@@ -1,0 +1,39 @@
+[%TEMP%/apai_6cad71a1/MasterTree/import.log] 3B689F7053FDE0A217F51375231E0E1513D87CF886EE65D64BF497B42DAFE555
+L3493 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_10.png 1552x1968 RGBA32
+L3515 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_11.png 1560x1288 RGBA32
+L3537 APAI_SHEET Assets/Backbeat/Art/Mio/Mio_11.png 1944x1784 RGBA32
+L3559 APAI_SHEET Assets/Backbeat/Art/Mio/Mio_12.png 1984x1864 RGBA32
+L3581 APAI_SHEET Assets/Backbeat/Art/Mio/Mio_13.png 1968x1592 RGBA32
+L3603 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_8.png 1808x1848 RGBA32
+L3625 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_9.png 1896x1888 RGBA32
+L3647 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_10.png 1896x1968 RGBA32
+L3669 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_11.png 1880x1456 RGBA32
+L4178 MASTER_CHECKED Rin sprites=1169 samples=1972 errors=0
+L4189 MASTER_CHECKED Mio sprites=1169 samples=1646 errors=0
+L4200 MASTER_CHECKED Apai sprites=1169 samples=1332 errors=0
+L4388 Exiting batchmode successfully now!
+L4389 Exiting without the bug reporter. Application will terminate with return code 0
+[%TEMP%/apai_6cad71a1/MasterTree/cold.log] CCD48E39310E73D11FF2B0045ACC5CD0FD49FB6D9E8D7AAE77DD875908D7955B
+L3522 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_10.png 1552x1968 RGBA32
+L3533 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_11.png 1560x1288 RGBA32
+L3544 APAI_SHEET Assets/Backbeat/Art/Mio/Mio_11.png 1944x1784 RGBA32
+L3555 APAI_SHEET Assets/Backbeat/Art/Mio/Mio_12.png 1984x1864 RGBA32
+L3566 APAI_SHEET Assets/Backbeat/Art/Mio/Mio_13.png 1968x1592 RGBA32
+L3577 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_8.png 1808x1848 RGBA32
+L3588 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_9.png 1896x1888 RGBA32
+L3599 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_10.png 1896x1968 RGBA32
+L3610 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_11.png 1880x1456 RGBA32
+L3841 MASTER_CHECKED Rin sprites=1169 samples=1972 errors=0
+L3851 MASTER_CHECKED Mio sprites=1169 samples=1646 errors=0
+L3861 MASTER_CHECKED Apai sprites=1169 samples=1332 errors=0
+L3871 SEAMS Apai passed
+L3880 SEAMS Mio passed
+L3889 SEAMS Rin passed
+L4072 Exiting batchmode successfully now!
+L4073 Exiting without the bug reporter. Application will terminate with return code 0
+[%TEMP%/apai_6cad71a1/MasterTree/review.log] B179079EF5DC8170BEE965C7302FCD8EEC144E16406275CC1D6B2E1E5CD1CAF4
+L244 MASTER_ROOM 3901 entries from 76 clips
+L421 Exiting batchmode successfully now!
+L422 Exiting without the bug reporter. Application will terminate with return code 0
+[%TEMP%/apai_6cad71a1/MasterTree/play.log] 9DD26B302757FC88E92CDF6360D11A2EC1C9CF77FC65BED6792A894D3F063BED
+L356 MASTER_SAMPLE cases=228 held=628 frames=1312 errors=0

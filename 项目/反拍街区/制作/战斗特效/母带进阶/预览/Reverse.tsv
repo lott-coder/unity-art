@@ -1,0 +1,11 @@
+Frame	From	Take	Start	EndExclusive	Speed
+0	coast	NightInkJet	0	74	1.0
+74	coast	NightAxleSlide	0	78	1.0
+152	coast	NightBafflePulse	0	75	1.0
+227	coast	NightKiteDrop	0	74	1.0
+301	coast	NightLyraString	0	122	1.0
+423	coast	NightLyraWell	0	92	1.0
+515	coast	NightLyraBreach	0	82	1.0
+597	coast	NightVoltDive	0	82	1.0
+679	coast	NightVoltRod	0	86	1.0
+765	coast	NightVoltWings	0	94	1.0

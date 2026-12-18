@@ -1,0 +1,3147 @@
+Frame	Take	Local	Visible	HeroPose
+0	Hammer	0		Apai_Idle_00
+1	Hammer	1		Apai_Idle_00
+2	Hammer	2		Apai_Idle_00
+3	Hammer	3		Apai_Idle_00
+4	Hammer	4		Apai_Idle_04
+5	Hammer	5		Apai_Idle_04
+6	Hammer	6		Apai_Idle_04
+7	Hammer	7		Apai_Idle_04
+8	Hammer	8		Apai_Idle_08
+9	Hammer	9		Apai_Idle_08
+10	Hammer	10		Apai_Idle_08
+11	Hammer	11		Apai_Idle_08
+12	Hammer	12		Apai_Idle_00
+13	Hammer	13		Apai_Idle_00
+14	Hammer	14		Apai_Jab_02
+15	Hammer	15		Apai_Jab_02
+16	Hammer	16		Apai_Jab_04
+17	Hammer	17	Hit	Apai_Jab_05
+18	Hammer	18	Hit	Apai_Jab_05
+19	Hammer	19	Hit	Apai_Jab_05
+20	Hammer	20	Hit	Apai_Jab_05
+21	Hammer	21	Hit	Apai_Jab_05
+22	Hammer	22	Hit	Apai_Jab_07
+23	Hammer	23	Hit	Apai_Jab_07
+24	Hammer	24	Hit	Apai_Jab_09
+25	Hammer	25	Hit	Apai_Jab_09
+26	Hammer	26	Hit	Apai_Elbow_02
+27	Hammer	27	Hit	Apai_Elbow_02
+28	Hammer	28	Hit	Apai_Elbow_04
+29	Hammer	29		Apai_Elbow_04
+30	Hammer	30	Elbow	Apai_Elbow_06
+31	Hammer	31	Elbow	Apai_Elbow_06
+32	Hammer	32	Elbow	Apai_Elbow_06
+33	Hammer	33	Elbow	Apai_Elbow_06
+34	Hammer	34	Elbow	Apai_Elbow_06
+35	Hammer	35	Elbow	Apai_Elbow_06
+36	Hammer	36	Elbow	Apai_Elbow_08
+37	Hammer	37	Elbow	Apai_Elbow_10
+38	Hammer	38	Elbow	Apai_R2_Hammer_00
+39	Hammer	39	Elbow	Apai_R2_Hammer_00
+40	Hammer	40	Elbow	Apai_R2_Hammer_02
+41	Hammer	41	Elbow	Apai_R2_Hammer_02
+42	Hammer	42	Elbow	Apai_R2_Hammer_04
+43	Hammer	43		Apai_R2_Hammer_04
+44	Hammer	44		Apai_R2_Hammer_06
+45	Hammer	45		Apai_R2_Hammer_06
+46	Hammer	46		Apai_R2_Hammer_06
+47	Hammer	47		Apai_R2_Hammer_09
+48	Hammer	48		Apai_R2_Hammer_09
+49	Hammer	49		Apai_R2_Hammer_11
+50	Hammer	50		Apai_R2_Hammer_12
+51	Hammer	51		Apai_R2_Hammer_13
+52	Hammer	52	Heavy	Apai_R2_Hammer_14
+53	Hammer	53	Heavy	Apai_R2_Hammer_14
+54	Hammer	54	Heavy	Apai_R2_Hammer_14
+55	Hammer	55	Heavy	Apai_R2_Hammer_14
+56	Hammer	56	Heavy	Apai_R2_Hammer_14
+57	Hammer	57	Heavy	Apai_R2_Hammer_14
+58	Hammer	58	Heavy	Apai_R2_Hammer_14
+59	Hammer	59	Heavy	Apai_R2_Hammer_14
+60	Hammer	60	Heavy	Apai_R2_Hammer_14
+61	Hammer	61	Heavy	Apai_R2_Hammer_14
+62	Hammer	62	Heavy	Apai_R2_Hammer_14
+63	Hammer	63	Heavy	Apai_R2_Hammer_14
+64	Hammer	64	Heavy	Apai_R2_Hammer_14
+65	Hammer	65	Heavy	Apai_R2_Hammer_17
+66	Hammer	66	Heavy	Apai_R2_Hammer_17
+67	Hammer	67	Heavy	Apai_R2_Hammer_17
+68	Hammer	68	Heavy,Slide	Apai_R2_Slide_01
+69	Hammer	69	Heavy,Slide	Apai_R2_Slide_02
+70	Hammer	70	Heavy,Slide	Apai_Slide_03
+71	Hammer	71	Heavy,Slide	Apai_R2_Slide_02
+72	Hammer	72	Heavy,Slide	Apai_R2_Slide_02
+73	Hammer	73	Heavy,Slide	Apai_R2_RushPunch_02
+74	Hammer	74	Heavy,Slide	Apai_R2_RushPunch_02
+75	Hammer	75	Heavy,Slide	Apai_R2_RushPunch_04
+76	Hammer	76	Heavy,Slide	Apai_R2_RushPunch_04
+77	Hammer	77	Heavy,Hit,Slide	Apai_R2_RushPunch_06
+78	Hammer	78	Heavy,Hit,Slide	Apai_R2_RushPunch_06
+79	Hammer	79	Heavy,Hit,Slide	Apai_R2_RushPunch_06
+80	Hammer	80	Heavy,Hit,Slide	Apai_R2_RushPunch_06
+81	Hammer	81	Heavy,Hit,Slide	Apai_R2_RushPunch_06
+82	Hammer	82	Hit,Slide	Apai_R2_RushPunch_08
+83	Hammer	83	Hit,Slide	Apai_R2_RushPunch_09
+84	Hammer	84	Hit,Slide	Apai_R2_RushPunch_10
+85	Hammer	85	Hit	Apai_Idle_00
+86	Hammer	86	Hit	Apai_Idle_00
+87	Hammer	87	Hit	Apai_Jab_02
+88	Hammer	88	Hit	Apai_Jab_02
+89	Hammer	89	Hit	Apai_Jab_04
+90	Hammer	90	Hit	Apai_Jab_05
+91	Hammer	91	Hit	Apai_Jab_05
+92	Hammer	92	Hit	Apai_Jab_05
+93	Hammer	93	Hit	Apai_Jab_05
+94	Hammer	94	Hit	Apai_Jab_05
+95	Hammer	95	Hit	Apai_Jab_07
+96	Hammer	96	Hit	Apai_Jab_07
+97	Hammer	97	Hit	Apai_Jab_09
+98	Hammer	98	Hit	Apai_Jab_09
+99	Hammer	99	Hit	Apai_Jab_09
+100	Hammer	100	Hit	Apai_Jab_12
+101	Hammer	101	Hit	Apai_Jab_12
+102	Hammer	102		Apai_Jab_12
+103	Hammer	103		Apai_Idle_92
+104	Hammer	104		Apai_Idle_92
+105	Hammer	105		Apai_Idle_00
+106	Hammer	106		Apai_Idle_00
+107	Hammer	107		Apai_Idle_00
+108	Hammer	108		Apai_Idle_00
+109	Hammer	109		Apai_Idle_00
+110	Hammer	110		Apai_Idle_00
+111	Hammer	111		Apai_Idle_04
+112	Hammer	112		Apai_Idle_04
+113	Hammer	113		Apai_Idle_04
+114	Hammer	114		Apai_Idle_04
+115	Hammer	115		Apai_Idle_08
+116	Hammer	116		Apai_Idle_08
+117	Hammer	117		Apai_Idle_08
+118	Hammer	118		Apai_Idle_08
+119	Hammer	119		Apai_Idle_12
+120	Hammer	120		Apai_Idle_12
+121	Hammer	121		Apai_Idle_12
+122	Hammer	122		Apai_Idle_12
+123	Hammer	123		Apai_Idle_12
+124	Hammer	124		Apai_Idle_17
+125	Hammer	125		Apai_Idle_17
+126	Hammer	126		Apai_Idle_17
+127	Hammer	127		Apai_Idle_17
+128	Hammer	128		Apai_Idle_21
+129	Hammer	129		Apai_Idle_21
+130	Hammer	130		Apai_Idle_21
+131	Hammer	131		Apai_Idle_00
+132	Hammer	132		Apai_Idle_00
+133	Scoop	0		Apai_Idle_00
+134	Scoop	1		Apai_Idle_00
+135	Scoop	2		Apai_Idle_00
+136	Scoop	3		Apai_Idle_00
+137	Scoop	4		Apai_Idle_04
+138	Scoop	5		Apai_Idle_04
+139	Scoop	6		Apai_Idle_04
+140	Scoop	7		Apai_Idle_04
+141	Scoop	8		Apai_Idle_08
+142	Scoop	9		Apai_Idle_08
+143	Scoop	10		Apai_Idle_08
+144	Scoop	11		Apai_Idle_08
+145	Scoop	12	Slide	Apai_R2_Slide_01
+146	Scoop	13	Slide	Apai_R2_Slide_02
+147	Scoop	14	Slide	Apai_Slide_03
+148	Scoop	15	Slide	Apai_R2_Slide_02
+149	Scoop	16	Slide	Apai_R2_Slide_02
+150	Scoop	17	Slide	Apai_R2_Scoop_02
+151	Scoop	18	Slide	Apai_R2_Scoop_02
+152	Scoop	19	Slide	Apai_R2_Scoop_04
+153	Scoop	20	Slide	Apai_R2_Scoop_04
+154	Scoop	21	Slide	Apai_R2_Scoop_06
+155	Scoop	22	Heavy,Slide	Apai_R2_Scoop_07
+156	Scoop	23	Heavy,Slide	Apai_R2_Scoop_07
+157	Scoop	24	Heavy,Slide	Apai_R2_Scoop_07
+158	Scoop	25	Heavy,Slide	Apai_R2_Scoop_07
+159	Scoop	26	Heavy,Slide	Apai_R2_Scoop_07
+160	Scoop	27	Heavy,Slide	Apai_R2_Scoop_07
+161	Scoop	28	Heavy,Slide	Apai_R2_Scoop_07
+162	Scoop	29	Heavy,Jump,Slide	Apai_R2_Chase_01
+163	Scoop	30	Heavy,Jump,Slide	Apai_AirRight_10
+164	Scoop	31	Heavy,Jump	Apai_AirLeft_09
+165	Scoop	32	Heavy,Jump	Apai_AirLeft_02
+166	Scoop	33	Heavy,Jump	Apai_AirLeft_02
+167	Scoop	34	Heavy,Jump	Apai_AirLeft_04
+168	Scoop	35	Heavy,Hit,Jump	Apai_AirLeft_05
+169	Scoop	36	Heavy,Hit,Jump	Apai_AirLeft_05
+170	Scoop	37	Heavy,Hit,Jump	Apai_AirLeft_05
+171	Scoop	38	Heavy,Hit,Jump	Apai_AirLeft_05
+172	Scoop	39	Heavy,Hit,Jump	Apai_AirLeft_05
+173	Scoop	40	Heavy,Hit,Jump	Apai_AirLeft_05
+174	Scoop	41	Heavy,Hit,Jump	Apai_AirLeft_08
+175	Scoop	42	Heavy,Hit,Jump	Apai_Apex_04
+176	Scoop	43	Heavy,Hit,Jump	Apai_Apex_04
+177	Scoop	44	Heavy,Hit,Jump	Apai_R2_AirHammer_02
+178	Scoop	45	Heavy,Hit,Jump	Apai_R2_AirHammer_02
+179	Scoop	46	Heavy,Hit,Jump	Apai_R2_AirHammer_04
+180	Scoop	47	Jump	Apai_R2_AirHammer_04
+181	Scoop	48		Apai_R2_AirHammer_06
+182	Scoop	49		Apai_R2_AirHammer_07
+183	Scoop	50		Apai_R2_AirHammer_08
+184	Scoop	51	Heavy	Apai_R2_AirHammer_09
+185	Scoop	52	Heavy	Apai_R2_AirHammer_09
+186	Scoop	53	Heavy	Apai_R2_AirHammer_09
+187	Scoop	54	Heavy	Apai_R2_AirHammer_09
+188	Scoop	55	Heavy	Apai_R2_AirHammer_09
+189	Scoop	56	Heavy	Apai_R2_AirHammer_09
+190	Scoop	57	Heavy	Apai_R2_AirHammer_09
+191	Scoop	58	Heavy	Apai_R2_AirHammer_09
+192	Scoop	59	Heavy	Apai_R2_AirHammer_09
+193	Scoop	60	Heavy	Apai_R2_AirHammer_09
+194	Scoop	61	Heavy	Apai_R2_AirHammer_09
+195	Scoop	62	Heavy	Apai_R2_AirHammer_09
+196	Scoop	63	Heavy	Apai_R2_AirHammer_09
+197	Scoop	64	Heavy	Apai_R2_AirHammer_09
+198	Scoop	65	Heavy	Apai_R2_AirHammer_13
+199	Scoop	66	Heavy	Apai_R2_AirHammer_13
+200	Scoop	67	Heavy,Land	Apai_Land_00
+201	Scoop	68	Heavy,Land	Apai_Land_00
+202	Scoop	69	Heavy,Land	Apai_Sweep_03
+203	Scoop	70	Heavy,Land	Apai_Sweep_03
+204	Scoop	71	Heavy,Land	Apai_Idle_32
+205	Scoop	72	Heavy,Land	Apai_Idle_00
+206	Scoop	73	Heavy,Land	Apai_Idle_00
+207	Scoop	74	Heavy,Land	Apai_Idle_00
+208	Scoop	75	Heavy,Land	Apai_Idle_00
+209	Scoop	76	Heavy,Land	Apai_Idle_04
+210	Scoop	77	Land	Apai_Idle_04
+211	Scoop	78	Land	Apai_Idle_04
+212	Scoop	79	Land	Apai_Idle_04
+213	Scoop	80	Land	Apai_Idle_08
+214	Scoop	81	Land	Apai_Idle_08
+215	Scoop	82	Land	Apai_Idle_08
+216	Scoop	83		Apai_Idle_08
+217	Scoop	84		Apai_Idle_12
+218	Scoop	85		Apai_Idle_12
+219	Scoop	86		Apai_Idle_12
+220	Scoop	87		Apai_Idle_12
+221	Scoop	88		Apai_Idle_12
+222	Scoop	89		Apai_Idle_17
+223	Scoop	90		Apai_Idle_17
+224	Scoop	91		Apai_Idle_17
+225	Scoop	92		Apai_Idle_17
+226	Scoop	93		Apai_Idle_21
+227	Scoop	94		Apai_Idle_21
+228	Scoop	95		Apai_Idle_21
+229	Scoop	96		Apai_Idle_00
+230	Scoop	97		Apai_Idle_00
+231	Scoop	98		Apai_Idle_00
+232	Scoop	99		Apai_Idle_00
+233	AirHammer	0		Apai_Idle_00
+234	AirHammer	1		Apai_Idle_00
+235	AirHammer	2		Apai_Idle_00
+236	AirHammer	3		Apai_Idle_00
+237	AirHammer	4		Apai_Idle_04
+238	AirHammer	5		Apai_Idle_04
+239	AirHammer	6		Apai_Idle_04
+240	AirHammer	7		Apai_Idle_04
+241	AirHammer	8		Apai_Idle_08
+242	AirHammer	9		Apai_Idle_08
+243	AirHammer	10		Apai_Idle_08
+244	AirHammer	11		Apai_Idle_08
+245	AirHammer	12	Jump	Apai_Idle_32
+246	AirHammer	13	Jump	Apai_Idle_32
+247	AirHammer	14	Jump	Apai_Jump_02
+248	AirHammer	15	Jump	Apai_AirRight_10
+249	AirHammer	16	Jump	Apai_AirLeft_09
+250	AirHammer	17	Jump	Apai_AirLeft_02
+251	AirHammer	18	Jump	Apai_AirLeft_02
+252	AirHammer	19	Jump	Apai_AirLeft_04
+253	AirHammer	20	Hit,Jump	Apai_AirLeft_05
+254	AirHammer	21	Hit,Jump	Apai_AirLeft_05
+255	AirHammer	22	Hit,Jump	Apai_AirLeft_05
+256	AirHammer	23	Hit,Jump	Apai_AirLeft_05
+257	AirHammer	24	Hit,Jump	Apai_AirLeft_05
+258	AirHammer	25	Hit,Jump	Apai_AirLeft_05
+259	AirHammer	26	Hit,Jump	Apai_AirLeft_08
+260	AirHammer	27	Hit,Jump	Apai_AirLeft_09
+261	AirHammer	28	Hit,Jump	Apai_Apex_04
+262	AirHammer	29	Hit,Jump	Apai_Apex_04
+263	AirHammer	30	Hit,Jump	Apai_R2_AirHammer_02
+264	AirHammer	31	Hit	Apai_R2_AirHammer_02
+265	AirHammer	32		Apai_R2_AirHammer_04
+266	AirHammer	33		Apai_R2_AirHammer_04
+267	AirHammer	34		Apai_R2_AirHammer_06
+268	AirHammer	35		Apai_R2_AirHammer_07
+269	AirHammer	36		Apai_R2_AirHammer_08
+270	AirHammer	37	Heavy	Apai_R2_AirHammer_09
+271	AirHammer	38	Heavy	Apai_R2_AirHammer_09
+272	AirHammer	39	Heavy	Apai_R2_AirHammer_09
+273	AirHammer	40	Heavy	Apai_R2_AirHammer_09
+274	AirHammer	41	Heavy	Apai_R2_AirHammer_09
+275	AirHammer	42	Heavy	Apai_R2_AirHammer_09
+276	AirHammer	43	Heavy	Apai_R2_AirHammer_09
+277	AirHammer	44	Heavy	Apai_R2_AirHammer_09
+278	AirHammer	45	Heavy	Apai_R2_AirHammer_09
+279	AirHammer	46	Heavy	Apai_R2_AirHammer_09
+280	AirHammer	47	Heavy	Apai_R2_AirHammer_09
+281	AirHammer	48	Heavy	Apai_R2_AirHammer_09
+282	AirHammer	49	Heavy	Apai_R2_AirHammer_09
+283	AirHammer	50	Heavy	Apai_R2_AirHammer_09
+284	AirHammer	51	Heavy	Apai_R2_AirHammer_13
+285	AirHammer	52	Heavy	Apai_R2_AirHammer_13
+286	AirHammer	53	Heavy	Apai_R2_AirHammer_13
+287	AirHammer	54	Heavy,Land	Apai_Land_00
+288	AirHammer	55	Heavy,Land	Apai_Land_00
+289	AirHammer	56	Heavy,Land	Apai_Sweep_03
+290	AirHammer	57	Heavy,Land	Apai_Sweep_03
+291	AirHammer	58	Heavy,Land	Apai_Idle_32
+292	AirHammer	59	Heavy,Land	Apai_Idle_00
+293	AirHammer	60	Heavy,Land	Apai_Idle_00
+294	AirHammer	61	Heavy,Land	Apai_Idle_00
+295	AirHammer	62	Heavy,Land	Apai_Idle_00
+296	AirHammer	63	Land	Apai_Idle_04
+297	AirHammer	64	Land	Apai_Idle_04
+298	AirHammer	65	Land	Apai_Idle_04
+299	AirHammer	66	Land	Apai_Idle_04
+300	AirHammer	67	Land	Apai_Idle_08
+301	AirHammer	68	Land	Apai_Idle_08
+302	AirHammer	69	Land	Apai_Idle_08
+303	AirHammer	70		Apai_Idle_08
+304	AirHammer	71		Apai_Idle_12
+305	AirHammer	72		Apai_Idle_12
+306	AirHammer	73		Apai_Idle_12
+307	AirHammer	74		Apai_Idle_12
+308	AirHammer	75		Apai_Idle_12
+309	AirHammer	76		Apai_Idle_17
+310	AirHammer	77		Apai_Idle_17
+311	AirHammer	78		Apai_Idle_17
+312	AirHammer	79		Apai_Idle_17
+313	AirHammer	80		Apai_Idle_21
+314	AirHammer	81		Apai_Idle_21
+315	AirHammer	82		Apai_Idle_21
+316	AirHammer	83		Apai_Idle_00
+317	AirHammer	84		Apai_Idle_00
+318	AirHammer	85		Apai_Idle_00
+319	AirHammer	86		Apai_Idle_00
+320	AirHammer	87		Apai_Idle_28
+321	AirHammer	88		Apai_Idle_28
+322	AirHammer	89		Apai_Idle_28
+323	Guard	0		Apai_Idle_00
+324	Guard	1		Apai_Idle_00
+325	Guard	2		Apai_Idle_00
+326	Guard	3		Apai_Idle_00
+327	Guard	4		Apai_Idle_04
+328	Guard	5		Apai_Idle_04
+329	Guard	6		Apai_Idle_04
+330	Guard	7		Apai_Idle_04
+331	Guard	8		Apai_Idle_08
+332	Guard	9		Apai_Idle_08
+333	Guard	10		Apai_Idle_08
+334	Guard	11		Apai_Idle_08
+335	Guard	12		Apai_Idle_00
+336	Guard	13		Apai_Idle_00
+337	Guard	14		Apai_Idle_00
+338	Guard	15		Apai_Sweep_03
+339	Guard	16		Apai_Sweep_03
+340	Guard	17		Apai_Sweep_03
+341	Guard	18		Apai_Sweep_06
+342	Guard	19		Apai_Sweep_06
+343	Guard	20		Apai_Sweep_08
+344	Guard	21	Block	Apai_Sweep_09
+345	Guard	22	Block	Apai_Sweep_09
+346	Guard	23	Block	Apai_Sweep_09
+347	Guard	24	Block	Apai_Sweep_09
+348	Guard	25	Block	Apai_Sweep_09
+349	Guard	26	Block	Apai_Sweep_12
+350	Guard	27	Block	Apai_Sweep_12
+351	Guard	28	Block	Apai_Sweep_12
+352	Guard	29	Block	Apai_Sweep_15
+353	Guard	30	Block	Apai_Sweep_15
+354	Guard	31	Block	Apai_Sweep_06
+355	Guard	32	Block	Apai_Sweep_06
+356	Guard	33	Block	Apai_Shoulder_04
+357	Guard	34	Block	Apai_Shoulder_04
+358	Guard	35	Block	Apai_Shoulder_06
+359	Guard	36		Apai_Shoulder_06
+360	Guard	37	Block	Apai_Shoulder_08
+361	Guard	38	Block	Apai_Shoulder_08
+362	Guard	39	Block	Apai_Shoulder_08
+363	Guard	40	Block	Apai_Shoulder_08
+364	Guard	41	Block	Apai_Shoulder_08
+365	Guard	42	Block	Apai_Shoulder_11
+366	Guard	43	Block	Apai_Shoulder_11
+367	Guard	44	Block	Apai_Shoulder_13
+368	Guard	45	Block	Apai_Shoulder_13
+369	Guard	46	Block	Apai_Shoulder_13
+370	Guard	47	Block	Apai_Shoulder_04
+371	Guard	48	Block	Apai_Shoulder_04
+372	Guard	49	Block	Apai_Break_05
+373	Guard	50	Block	Apai_Break_05
+374	Guard	51	Block	Apai_Break_07
+375	Guard	52		Apai_Break_07
+376	Guard	53		Apai_Break_07
+377	Guard	54		Apai_Break_10
+378	Guard	55		Apai_Break_11
+379	Guard	56	Break,Break,Heavy	Apai_Break_12
+380	Guard	57	Break,Break,Heavy	Apai_Break_12
+381	Guard	58	Break,Break,Heavy	Apai_Break_12
+382	Guard	59	Break,Break,Heavy	Apai_Break_12
+383	Guard	60	Break,Break,Heavy	Apai_Break_12
+384	Guard	61	Break,Break,Heavy	Apai_Break_12
+385	Guard	62	Break,Break,Heavy	Apai_Break_12
+386	Guard	63	Break,Break,Heavy	Apai_Break_12
+387	Guard	64	Break,Break,Heavy	Apai_Break_12
+388	Guard	65	Break,Break,Heavy	Apai_Break_12
+389	Guard	66	Break,Break,Heavy	Apai_Break_12
+390	Guard	67	Break,Break,Heavy	Apai_Break_12
+391	Guard	68	Break,Break,Heavy	Apai_Break_12
+392	Guard	69	Break,Break,Heavy	Apai_Break_16
+393	Guard	70	Break,Break,Heavy	Apai_Break_16
+394	Guard	71	Break,Break,Heavy	Apai_Break_16
+395	Guard	72	Break,Break,Heavy	Apai_Break_19
+396	Guard	73	Break,Break,Heavy	Apai_Break_19
+397	Guard	74	Break,Break,Heavy	Apai_Break_19
+398	Guard	75	Break,Break,Heavy	Apai_Break_22
+399	Guard	76	Break,Break,Heavy	Apai_Break_22
+400	Guard	77	Break,Break,Heavy	Apai_Break_22
+401	Guard	78	Break,Break,Heavy	Apai_Break_07
+402	Guard	79	Break,Break,Heavy	Apai_Break_07
+403	Guard	80	Break,Break,Heavy	Apai_Break_07
+404	Guard	81	Break,Break	Apai_Sweep_06
+405	Guard	82	Break,Break	Apai_Sweep_06
+406	Guard	83	Break,Break	Apai_Sweep_06
+407	Guard	84		Apai_Idle_32
+408	Guard	85		Apai_Idle_32
+409	Guard	86		Apai_Idle_32
+410	Guard	87		Apai_Idle_00
+411	Guard	88		Apai_Idle_00
+412	Guard	89		Apai_Idle_00
+413	Guard	90		Apai_Idle_00
+414	Guard	91		Apai_Idle_00
+415	Guard	92		Apai_Idle_00
+416	Guard	93		Apai_Idle_04
+417	Guard	94		Apai_Idle_04
+418	Guard	95		Apai_Idle_04
+419	Guard	96		Apai_Idle_04
+420	Guard	97		Apai_Idle_08
+421	Guard	98		Apai_Idle_08
+422	Guard	99		Apai_Idle_08
+423	Guard	100		Apai_Idle_08
+424	Guard	101		Apai_Idle_12
+425	Guard	102		Apai_Idle_12
+426	Guard	103		Apai_Idle_12
+427	Guard	104		Apai_Idle_12
+428	Guard_off	0		Apai_Idle_00
+429	Guard_off	1		Apai_Idle_00
+430	Guard_off	2		Apai_Idle_00
+431	Guard_off	3		Apai_Idle_00
+432	Guard_off	4		Apai_Idle_04
+433	Guard_off	5		Apai_Idle_04
+434	Guard_off	6		Apai_Idle_04
+435	Guard_off	7		Apai_Idle_04
+436	Guard_off	8		Apai_Idle_08
+437	Guard_off	9		Apai_Idle_08
+438	Guard_off	10		Apai_Idle_08
+439	Guard_off	11		Apai_Idle_08
+440	Guard_off	12		Apai_Idle_00
+441	Guard_off	13		Apai_Idle_00
+442	Guard_off	14		Apai_Idle_00
+443	Guard_off	15		Apai_Sweep_03
+444	Guard_off	16		Apai_Sweep_03
+445	Guard_off	17		Apai_Sweep_03
+446	Guard_off	18		Apai_Sweep_06
+447	Guard_off	19		Apai_Sweep_06
+448	Guard_off	20		Apai_Sweep_08
+449	Guard_off	21	Block	Apai_Sweep_09
+450	Guard_off	22	Block	Apai_Sweep_09
+451	Guard_off	23	Block	Apai_Sweep_09
+452	Guard_off	24	Block	Apai_Sweep_09
+453	Guard_off	25	Block	Apai_Sweep_09
+454	Guard_off	26	Block	Apai_Sweep_12
+455	Guard_off	27	Block	Apai_Sweep_12
+456	Guard_off	28	Block	Apai_Sweep_12
+457	Guard_off	29	Block	Apai_Sweep_15
+458	Guard_off	30	Block	Apai_Sweep_15
+459	Guard_off	31	Block	Apai_Sweep_06
+460	Guard_off	32	Block	Apai_Sweep_06
+461	Guard_off	33	Block	Apai_Shoulder_04
+462	Guard_off	34	Block	Apai_Shoulder_04
+463	Guard_off	35	Block	Apai_Shoulder_06
+464	Guard_off	36		Apai_Shoulder_06
+465	Guard_off	37	Block	Apai_Shoulder_08
+466	Guard_off	38	Block	Apai_Shoulder_08
+467	Guard_off	39	Block	Apai_Shoulder_08
+468	Guard_off	40	Block	Apai_Shoulder_08
+469	Guard_off	41	Block	Apai_Shoulder_08
+470	Guard_off	42	Block	Apai_Shoulder_11
+471	Guard_off	43	Block	Apai_Shoulder_11
+472	Guard_off	44	Block	Apai_Shoulder_13
+473	Guard_off	45	Block	Apai_Shoulder_13
+474	Guard_off	46	Block	Apai_Shoulder_13
+475	Guard_off	47	Block	Apai_Shoulder_04
+476	Guard_off	48	Block	Apai_Shoulder_04
+477	Guard_off	49	Block	Apai_Break_05
+478	Guard_off	50	Block	Apai_Break_05
+479	Guard_off	51	Block	Apai_Break_07
+480	Guard_off	52		Apai_Break_07
+481	Guard_off	53		Apai_Break_07
+482	Guard_off	54		Apai_Break_10
+483	Guard_off	55		Apai_Break_11
+484	Guard_off	56	Break	Apai_Break_12
+485	Guard_off	57	Break	Apai_Break_12
+486	Guard_off	58	Break	Apai_Break_12
+487	Guard_off	59	Break	Apai_Break_12
+488	Guard_off	60	Break	Apai_Break_12
+489	Guard_off	61	Break	Apai_Break_12
+490	Guard_off	62	Break	Apai_Break_12
+491	Guard_off	63	Break	Apai_Break_12
+492	Guard_off	64	Break	Apai_Break_12
+493	Guard_off	65	Break	Apai_Break_12
+494	Guard_off	66	Break	Apai_Break_12
+495	Guard_off	67	Break	Apai_Break_12
+496	Guard_off	68	Break	Apai_Break_12
+497	Guard_off	69	Break	Apai_Break_16
+498	Guard_off	70	Break	Apai_Break_16
+499	Guard_off	71	Break	Apai_Break_16
+500	Guard_off	72	Break	Apai_Break_19
+501	Guard_off	73	Break	Apai_Break_19
+502	Guard_off	74	Break	Apai_Break_19
+503	Guard_off	75	Break	Apai_Break_22
+504	Guard_off	76	Break	Apai_Break_22
+505	Guard_off	77	Break	Apai_Break_22
+506	Guard_off	78	Break	Apai_Break_07
+507	Guard_off	79	Break	Apai_Break_07
+508	Guard_off	80	Break	Apai_Break_07
+509	Guard_off	81	Break	Apai_Sweep_06
+510	Guard_off	82	Break	Apai_Sweep_06
+511	Guard_off	83	Break	Apai_Sweep_06
+512	Guard_off	84		Apai_Idle_32
+513	Guard_off	85		Apai_Idle_32
+514	Guard_off	86		Apai_Idle_32
+515	Guard_off	87		Apai_Idle_00
+516	Guard_off	88		Apai_Idle_00
+517	Guard_off	89		Apai_Idle_00
+518	Guard_off	90		Apai_Idle_00
+519	Guard_off	91		Apai_Idle_00
+520	Guard_off	92		Apai_Idle_00
+521	Guard_off	93		Apai_Idle_04
+522	Guard_off	94		Apai_Idle_04
+523	Guard_off	95		Apai_Idle_04
+524	Guard_off	96		Apai_Idle_04
+525	Guard_off	97		Apai_Idle_08
+526	Guard_off	98		Apai_Idle_08
+527	Guard_off	99		Apai_Idle_08
+528	Guard_off	100		Apai_Idle_08
+529	Guard_off	101		Apai_Idle_12
+530	Guard_off	102		Apai_Idle_12
+531	Guard_off	103		Apai_Idle_12
+532	Guard_off	104		Apai_Idle_12
+533	Echo	0		Apai_Idle_00
+534	Echo	1		Apai_Idle_00
+535	Echo	2		Apai_Idle_00
+536	Echo	3		Apai_Idle_00
+537	Echo	4		Apai_Idle_04
+538	Echo	5		Apai_Idle_04
+539	Echo	6		Apai_Idle_04
+540	Echo	7		Apai_Idle_04
+541	Echo	8		Apai_Idle_08
+542	Echo	9		Apai_Idle_08
+543	Echo	10		Apai_Idle_08
+544	Echo	11		Apai_Idle_08
+545	Echo	12		Apai_Idle_00
+546	Echo	13		Apai_Idle_00
+547	Echo	14		Apai_Jab_02
+548	Echo	15		Apai_Jab_02
+549	Echo	16		Apai_Jab_04
+550	Echo	17	Hit	Apai_Jab_05
+551	Echo	18	Hit	Apai_Jab_05
+552	Echo	19	Hit	Apai_Jab_05
+553	Echo	20	Hit	Apai_Jab_05
+554	Echo	21	Hit	Apai_Jab_05
+555	Echo	22	Hit	Apai_Jab_07
+556	Echo	23	Hit	Apai_Jab_07
+557	Echo	24	Hit	Apai_Jab_09
+558	Echo	25	Hit	Apai_Jab_09
+559	Echo	26	Hit	Apai_Elbow_02
+560	Echo	27	Hit	Apai_Elbow_02
+561	Echo	28	Hit	Apai_Elbow_04
+562	Echo	29		Apai_Elbow_04
+563	Echo	30	Elbow	Apai_Elbow_06
+564	Echo	31	Elbow	Apai_Elbow_06
+565	Echo	32	Elbow	Apai_Elbow_06
+566	Echo	33	Elbow	Apai_Elbow_06
+567	Echo	34	Elbow	Apai_Elbow_06
+568	Echo	35	Elbow,Swap	Apai_Elbow_06
+569	Echo	36	Elbow,Swap	Apai_Elbow_06
+570	Echo	37	Elbow,Swap	Apai_Elbow_10
+571	Echo	38	Elbow,Swap	Apai_Idle_32
+572	Echo	39	Elbow,Swap	Apai_R2_Lift_03
+573	Echo	40	Elbow,Swap	Apai_Lift_04
+574	Echo	41	Elbow,Hit,Swap	Apai_Lift_06
+575	Echo	42	Elbow,Hit,Swap	Apai_Lift_06
+576	Echo	43	Elbow,Hit,Swap	Apai_Lift_06
+577	Echo	44	Elbow,Hit,Swap	Apai_Lift_06
+578	Echo	45	Elbow,Hit,Swap	Apai_Lift_07
+579	Echo	46	Dodge,Dodge,EchoHit,EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_09
+580	Echo	47	Dodge,Dodge,EchoHit,EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_09
+581	Echo	48	Dodge,Dodge,EchoHit,EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_09
+582	Echo	49	Dodge,Dodge,EchoHit,EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_09
+583	Echo	50	Dodge,Dodge,EchoHit,EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_09
+584	Echo	51	Dodge,Dodge,EchoHit,EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_09
+585	Echo	52	Dodge,Dodge,EchoHit,EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_09
+586	Echo	53	Dodge,Dodge,EchoHit,EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_09
+587	Echo	54	Dodge,Dodge,EchoHit,EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_09
+588	Echo	55	Dodge,Dodge,EchoHit,EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_12
+589	Echo	56	Dodge,Dodge,EchoHit,EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_12
+590	Echo	57	Dodge,Dodge,EchoHit,EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_12
+591	Echo	58	Dodge,Dodge,EchoHit,EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_15
+592	Echo	59	Dodge,Dodge,EchoHit,EchoHit,Heavy,Pincer,Pincer	Apai_Lift_15
+593	Echo	60	Dodge,Dodge,EchoHit,EchoHit,Heavy,Pincer,Pincer	Apai_Lift_15
+594	Echo	61	Dodge,Dodge,EchoHit,EchoHit,Heavy,Pincer,Pincer	Apai_Lift_07
+595	Echo	62	Dodge,Dodge,EchoHit,EchoHit,Heavy,Pincer,Pincer	Apai_Lift_07
+596	Echo	63	Dodge,Dodge,EchoHit,EchoHit,Heavy,Pincer,Pincer	Apai_Lift_07
+597	Echo	64	Dodge,Dodge,EchoHit,EchoHit,Heavy,Pincer,Pincer	Apai_Lift_06
+598	Echo	65	EchoHit,EchoHit,Heavy,Pincer,Pincer	Apai_Lift_06
+599	Echo	66	EchoHit,EchoHit,Heavy,Pincer,Pincer	Apai_Lift_04
+600	Echo	67	EchoHit,EchoHit,Heavy,Pincer,Pincer	Apai_R2_Lift_03
+601	Echo	68	Pincer,Pincer	Apai_Sweep_03
+602	Echo	69	Pincer,Pincer	Apai_Idle_32
+603	Echo	70	EchoOut,Pincer,Pincer	Apai_Idle_04
+604	Echo	71	EchoOut	Apai_Idle_04
+605	Echo	72	EchoOut	Apai_Idle_08
+606	Echo	73	EchoOut	Apai_Idle_08
+607	Echo	74	EchoOut	Apai_Idle_08
+608	Echo	75	EchoOut	Apai_Idle_08
+609	Echo	76	EchoOut	Apai_Idle_12
+610	Echo	77	EchoOut	Apai_Idle_12
+611	Echo	78	EchoOut	Apai_Idle_12
+612	Echo	79	EchoOut	Apai_Idle_12
+613	Echo	80	EchoOut	Apai_Idle_12
+614	Echo	81	EchoOut	Apai_Idle_17
+615	Echo	82	EchoOut	Apai_Idle_17
+616	Echo	83	EchoOut	Apai_Idle_17
+617	Echo	84		Apai_Idle_17
+618	Echo	85		Apai_Idle_21
+619	Echo	86		Apai_Idle_21
+620	Echo	87		Apai_Idle_21
+621	Echo	88		Apai_Idle_00
+622	Echo	89		Apai_Idle_00
+623	Echo	90		Apai_Idle_00
+624	Echo	91		Apai_Idle_00
+625	Echo	92		Apai_Idle_28
+626	Echo	93		Apai_Idle_28
+627	Echo	94		Apai_Idle_28
+628	Echo	95		Apai_Idle_28
+629	Echo	96		Apai_Idle_32
+630	Echo	97		Apai_Idle_32
+631	Echo	98		Apai_Idle_32
+632	Echo	99		Apai_Idle_32
+633	Echo	100		Apai_Idle_12
+634	Echo	101		Apai_Idle_12
+635	Echo	102		Apai_Idle_12
+636	Echo	103		Apai_Idle_12
+637	Echo	104		Apai_Idle_12
+638	Echo	105		Apai_Idle_41
+639	Echo	106		Apai_Idle_41
+640	Echo	107		Apai_Idle_41
+641	Echo	108		Apai_Idle_00
+642	Echo	109		Apai_Idle_00
+643	Echo	110		Apai_Idle_00
+644	Echo	111		Apai_Idle_00
+645	Echo	112		Apai_Idle_48
+646	Echo_off	0		Apai_Idle_00
+647	Echo_off	1		Apai_Idle_00
+648	Echo_off	2		Apai_Idle_00
+649	Echo_off	3		Apai_Idle_00
+650	Echo_off	4		Apai_Idle_04
+651	Echo_off	5		Apai_Idle_04
+652	Echo_off	6		Apai_Idle_04
+653	Echo_off	7		Apai_Idle_04
+654	Echo_off	8		Apai_Idle_08
+655	Echo_off	9		Apai_Idle_08
+656	Echo_off	10		Apai_Idle_08
+657	Echo_off	11		Apai_Idle_08
+658	Echo_off	12		Apai_Idle_00
+659	Echo_off	13		Apai_Idle_00
+660	Echo_off	14		Apai_Jab_02
+661	Echo_off	15		Apai_Jab_02
+662	Echo_off	16		Apai_Jab_04
+663	Echo_off	17	Hit	Apai_Jab_05
+664	Echo_off	18	Hit	Apai_Jab_05
+665	Echo_off	19	Hit	Apai_Jab_05
+666	Echo_off	20	Hit	Apai_Jab_05
+667	Echo_off	21	Hit	Apai_Jab_05
+668	Echo_off	22	Hit	Apai_Jab_07
+669	Echo_off	23	Hit	Apai_Jab_07
+670	Echo_off	24	Hit	Apai_Jab_09
+671	Echo_off	25	Hit	Apai_Jab_09
+672	Echo_off	26	Hit	Apai_Elbow_02
+673	Echo_off	27	Hit	Apai_Elbow_02
+674	Echo_off	28	Hit	Apai_Elbow_04
+675	Echo_off	29		Apai_Elbow_04
+676	Echo_off	30	Elbow	Apai_Elbow_06
+677	Echo_off	31	Elbow	Apai_Elbow_06
+678	Echo_off	32	Elbow	Apai_Elbow_06
+679	Echo_off	33	Elbow	Apai_Elbow_06
+680	Echo_off	34	Elbow	Apai_Elbow_06
+681	Echo_off	35	Elbow,Swap	Apai_Elbow_06
+682	Echo_off	36	Elbow,Swap	Apai_Elbow_06
+683	Echo_off	37	Elbow,Swap	Apai_Elbow_10
+684	Echo_off	38	Elbow,Swap	Apai_Idle_32
+685	Echo_off	39	Elbow,Swap	Apai_R2_Lift_03
+686	Echo_off	40	Elbow,Swap	Apai_Lift_04
+687	Echo_off	41	Elbow,Hit,Swap	Apai_Lift_06
+688	Echo_off	42	Elbow,Hit,Swap	Apai_Lift_06
+689	Echo_off	43	Elbow,Hit,Swap	Apai_Lift_06
+690	Echo_off	44	Elbow,Hit,Swap	Apai_Lift_06
+691	Echo_off	45	Elbow,Hit,Swap	Apai_Lift_07
+692	Echo_off	46	EchoHit,Hit,Pincer	Apai_Lift_09
+693	Echo_off	47	EchoHit,Hit,Pincer	Apai_Lift_09
+694	Echo_off	48	EchoHit,Hit,Pincer	Apai_Lift_09
+695	Echo_off	49	EchoHit,Hit,Pincer	Apai_Lift_09
+696	Echo_off	50	EchoHit,Hit,Pincer	Apai_Lift_09
+697	Echo_off	51	EchoHit,Hit,Pincer	Apai_Lift_09
+698	Echo_off	52	EchoHit,Hit,Pincer	Apai_Lift_09
+699	Echo_off	53	EchoHit,Hit,Pincer	Apai_Lift_09
+700	Echo_off	54	EchoHit,Hit,Pincer	Apai_Lift_09
+701	Echo_off	55	EchoHit,Hit,Pincer	Apai_Lift_12
+702	Echo_off	56	EchoHit,Hit,Pincer	Apai_Lift_12
+703	Echo_off	57	EchoHit,Hit,Pincer	Apai_Lift_12
+704	Echo_off	58	EchoHit,Hit,Pincer	Apai_Lift_15
+705	Echo_off	59	EchoHit,Pincer	Apai_Lift_15
+706	Echo_off	60	EchoHit,Pincer	Apai_Lift_15
+707	Echo_off	61	EchoHit,Pincer	Apai_Lift_07
+708	Echo_off	62	EchoHit,Pincer	Apai_Lift_07
+709	Echo_off	63	EchoHit,Pincer	Apai_Lift_07
+710	Echo_off	64	EchoHit,Pincer	Apai_Lift_06
+711	Echo_off	65	EchoHit,Pincer	Apai_Lift_06
+712	Echo_off	66	EchoHit,Pincer	Apai_Lift_04
+713	Echo_off	67	EchoHit,Pincer	Apai_R2_Lift_03
+714	Echo_off	68	Pincer	Apai_Sweep_03
+715	Echo_off	69	Pincer	Apai_Idle_32
+716	Echo_off	70	EchoOut,Pincer	Apai_Idle_04
+717	Echo_off	71	EchoOut	Apai_Idle_04
+718	Echo_off	72	EchoOut	Apai_Idle_08
+719	Echo_off	73	EchoOut	Apai_Idle_08
+720	Echo_off	74	EchoOut	Apai_Idle_08
+721	Echo_off	75	EchoOut	Apai_Idle_08
+722	Echo_off	76	EchoOut	Apai_Idle_12
+723	Echo_off	77	EchoOut	Apai_Idle_12
+724	Echo_off	78	EchoOut	Apai_Idle_12
+725	Echo_off	79	EchoOut	Apai_Idle_12
+726	Echo_off	80	EchoOut	Apai_Idle_12
+727	Echo_off	81	EchoOut	Apai_Idle_17
+728	Echo_off	82	EchoOut	Apai_Idle_17
+729	Echo_off	83	EchoOut	Apai_Idle_17
+730	Echo_off	84		Apai_Idle_17
+731	Echo_off	85		Apai_Idle_21
+732	Echo_off	86		Apai_Idle_21
+733	Echo_off	87		Apai_Idle_21
+734	Echo_off	88		Apai_Idle_00
+735	Echo_off	89		Apai_Idle_00
+736	Echo_off	90		Apai_Idle_00
+737	Echo_off	91		Apai_Idle_00
+738	Echo_off	92		Apai_Idle_28
+739	Echo_off	93		Apai_Idle_28
+740	Echo_off	94		Apai_Idle_28
+741	Echo_off	95		Apai_Idle_28
+742	Echo_off	96		Apai_Idle_32
+743	Echo_off	97		Apai_Idle_32
+744	Echo_off	98		Apai_Idle_32
+745	Echo_off	99		Apai_Idle_32
+746	Echo_off	100		Apai_Idle_12
+747	Echo_off	101		Apai_Idle_12
+748	Echo_off	102		Apai_Idle_12
+749	Echo_off	103		Apai_Idle_12
+750	Echo_off	104		Apai_Idle_12
+751	Echo_off	105		Apai_Idle_41
+752	Echo_off	106		Apai_Idle_41
+753	Echo_off	107		Apai_Idle_41
+754	Echo_off	108		Apai_Idle_00
+755	Echo_off	109		Apai_Idle_00
+756	Echo_off	110		Apai_Idle_00
+757	Echo_off	111		Apai_Idle_00
+758	Echo_off	112		Apai_Idle_48
+759	Pitch	0		Apai_Idle_00
+760	Pitch	1		Apai_Idle_00
+761	Pitch	2		Apai_Idle_00
+762	Pitch	3		Apai_Idle_00
+763	Pitch	4		Apai_Idle_04
+764	Pitch	5		Apai_Idle_04
+765	Pitch	6		Apai_Idle_04
+766	Pitch	7		Apai_Idle_04
+767	Pitch	8		Apai_Idle_08
+768	Pitch	9		Apai_Idle_08
+769	Pitch	10		Apai_Idle_08
+770	Pitch	11		Apai_Idle_08
+771	Pitch	12		Apai_Idle_00
+772	Pitch	13		Apai_Idle_00
+773	Pitch	14		Apai_Jab_02
+774	Pitch	15		Apai_Jab_02
+775	Pitch	16		Apai_Jab_04
+776	Pitch	17	Hit	Apai_Jab_05
+777	Pitch	18	Hit	Apai_Jab_05
+778	Pitch	19	Hit	Apai_Jab_05
+779	Pitch	20	Hit	Apai_Jab_05
+780	Pitch	21	Hit	Apai_Jab_05
+781	Pitch	22	Hit	Apai_Jab_07
+782	Pitch	23	Hit	Apai_Jab_07
+783	Pitch	24	Hit	Apai_Jab_09
+784	Pitch	25	Hit	Apai_Jab_09
+785	Pitch	26	Hit	Apai_Elbow_02
+786	Pitch	27	Hit	Apai_Elbow_02
+787	Pitch	28	Hit	Apai_Elbow_04
+788	Pitch	29		Apai_Elbow_04
+789	Pitch	30	Elbow	Apai_Elbow_06
+790	Pitch	31	Elbow	Apai_Elbow_06
+791	Pitch	32	Elbow	Apai_Elbow_06
+792	Pitch	33	Elbow	Apai_Elbow_06
+793	Pitch	34	Elbow	Apai_Elbow_06
+794	Pitch	35	Elbow	Apai_Elbow_06
+795	Pitch	36	Elbow	Apai_Elbow_08
+796	Pitch	37	Elbow	Apai_Elbow_10
+797	Pitch	38	Elbow	Apai_Elbow_10
+798	Pitch	39	Elbow	Apai_Elbow_10
+799	Pitch	40	Elbow	Apai_Idle_32
+800	Pitch	41	Elbow	Apai_R2_Lift_03
+801	Pitch	42	Elbow	Apai_Lift_04
+802	Pitch	43		Apai_Lift_04
+803	Pitch	44		Apai_Lift_06
+804	Pitch	45		Apai_Lift_07
+805	Pitch	46		Apai_Lift_08
+806	Pitch	47	Lift	Apai_Lift_09
+807	Pitch	48	Lift	Apai_Lift_09
+808	Pitch	49	Lift	Apai_Lift_09
+809	Pitch	50	Lift	Apai_Lift_09
+810	Pitch	51	Lift	Apai_Lift_09
+811	Pitch	52	Lift	Apai_Lift_09
+812	Pitch	53	Lift	Apai_Lift_09
+813	Pitch	54	Jump,Lift	Apai_R2_Chase_01
+814	Pitch	55	Jump,Lift	Apai_AirRight_10
+815	Pitch	56	Jump,Lift	Apai_AirLeft_09
+816	Pitch	57	Jump,Lift	Apai_AirLeft_02
+817	Pitch	58	Jump,Lift	Apai_AirLeft_02
+818	Pitch	59	Jump,Lift	Apai_AirLeft_04
+819	Pitch	60	Dodge,Hit,Jump,Lift	Apai_AirLeft_05
+820	Pitch	61	Dodge,Hit,Jump,Lift	Apai_AirLeft_05
+821	Pitch	62	Dodge,Hit,Jump,Lift	Apai_AirLeft_05
+822	Pitch	63	Dodge,Hit,Jump,Lift	Apai_AirLeft_05
+823	Pitch	64	Dodge,Hit,Jump,Lift	Apai_AirLeft_05
+824	Pitch	65	Dodge,Hit,Jump,Lift	Apai_AirLeft_05
+825	Pitch	66	Dodge,Hit,Jump,Lift	Apai_AirLeft_08
+826	Pitch	67	Dodge,Hit,Jump,Lift	Apai_AirLeft_09
+827	Pitch	68	Dodge,Hit,Jump,Lift	Apai_AirLeft_09
+828	Pitch	69	Dodge,Hit,Jump,Lift	Apai_AirRight_02
+829	Pitch	70	Dodge,Hit,Jump,Lift	Apai_AirRight_02
+830	Pitch	71	Dodge,Hit,Jump	Apai_AirRight_04
+831	Pitch	72	Dodge,Jump	Apai_AirRight_04
+832	Pitch	73	Dodge,Hit	Apai_AirRight_06
+833	Pitch	74	Dodge,Hit	Apai_AirRight_06
+834	Pitch	75	Dodge,Hit	Apai_AirRight_06
+835	Pitch	76	Dodge,Hit	Apai_AirRight_06
+836	Pitch	77	Dodge,Hit	Apai_AirRight_06
+837	Pitch	78	Dodge,Hit	Apai_AirRight_06
+838	Pitch	79	Dodge,Hit	Apai_AirRight_06
+839	Pitch	80	Hit	Apai_AirRight_09
+840	Pitch	81	Hit	Apai_AirRight_10
+841	Pitch	82	Hit	Apai_AirRight_10
+842	Pitch	83	Hit	Apai_Bounce_02
+843	Pitch	84	Hit	Apai_Bounce_02
+844	Pitch	85	Hit	Apai_Bounce_04
+845	Pitch	86		Apai_Bounce_04
+846	Pitch	87		Apai_Bounce_06
+847	Pitch	88	Slam	Apai_Bounce_07
+848	Pitch	89	Slam	Apai_Bounce_07
+849	Pitch	90	Slam	Apai_Bounce_07
+850	Pitch	91	Slam	Apai_Bounce_07
+851	Pitch	92	Slam	Apai_Bounce_07
+852	Pitch	93	Slam	Apai_Bounce_07
+853	Pitch	94	Slam	Apai_Bounce_07
+854	Pitch	95	Slam	Apai_Bounce_07
+855	Pitch	96	Slam	Apai_Bounce_07
+856	Pitch	97	Slam	Apai_Bounce_07
+857	Pitch	98	Slam	Apai_Bounce_07
+858	Pitch	99	Slam	Apai_Bounce_11
+859	Pitch	100	Slam	Apai_Bounce_11
+860	Pitch	101	Slam	Apai_Bounce_11
+861	Pitch	102	Bounce,Slam	Apai_Bounce_11
+862	Pitch	103	Bounce,Slam	Apai_Bounce_11
+863	Pitch	104	Bounce,Land,Slam	Apai_Land_00
+864	Pitch	105	Bounce,Land,Slam	Apai_Land_00
+865	Pitch	106	Bounce,Land,Slam	Apai_Sweep_03
+866	Pitch	107	Bounce,Land,Slam	Apai_Sweep_03
+867	Pitch	108	Bounce,Land,Slam	Apai_Idle_32
+868	Pitch	109	Bounce,Land,Slam	Apai_Idle_00
+869	Pitch	110	Bounce,Land	Apai_Idle_00
+870	Pitch	111	Bounce,Land	Apai_Idle_00
+871	Pitch	112	Bounce,Land	Apai_Idle_00
+872	Pitch	113	Bounce,Land	Apai_Idle_04
+873	Pitch	114	Bounce,Land	Apai_Idle_04
+874	Pitch	115	Bounce,Land	Apai_Idle_04
+875	Pitch	116	Bounce,Land	Apai_Idle_04
+876	Pitch	117	Bounce,Land	Apai_Idle_08
+877	Pitch	118	Land	Apai_Idle_08
+878	Pitch	119	Land	Apai_Idle_08
+879	Pitch	120		Apai_Idle_08
+880	Pitch	121		Apai_Idle_12
+881	Pitch	122		Apai_Idle_12
+882	Pitch	123		Apai_Idle_12
+883	Pitch	124		Apai_Idle_12
+884	Pitch	125		Apai_Idle_12
+885	Pitch	126		Apai_Idle_17
+886	Pitch	127		Apai_Idle_17
+887	Pitch	128		Apai_Idle_17
+888	Pitch	129		Apai_Idle_17
+889	Pitch	130		Apai_Idle_21
+890	Pitch	131		Apai_Idle_21
+891	Pitch	132		Apai_Idle_21
+892	Pitch	133		Apai_Idle_00
+893	Pitch	134		Apai_Idle_00
+894	Pitch	135		Apai_Idle_00
+895	Pitch	136		Apai_Idle_00
+896	Pitch	137	Bounce,Dodge	Apai_Idle_28
+897	Pitch	138	Bounce,Dodge	Apai_Idle_28
+898	Pitch	139	Bounce,Dodge	Apai_Idle_28
+899	Pitch	140	Bounce,Dodge	Apai_Idle_28
+900	Pitch	141	Bounce,Dodge	Apai_Idle_32
+901	Pitch	142	Bounce,Dodge	Apai_Idle_32
+902	Pitch	143	Bounce,Dodge	Apai_Idle_32
+903	Pitch	144	Bounce,Dodge	Apai_Idle_32
+904	Pitch	145	Bounce,Dodge	Apai_Idle_12
+905	Pitch	146	Bounce,Dodge	Apai_Idle_12
+906	Pitch	147	Bounce,Dodge	Apai_Idle_12
+907	Pitch	148	Bounce,Dodge	Apai_Idle_12
+908	Pitch	149	Bounce,Dodge	Apai_Idle_12
+909	Pitch	150	Bounce	Apai_Idle_41
+910	Pitch	151	Bounce	Apai_Idle_41
+911	Pitch	152	Bounce	Apai_Idle_41
+912	Pitch	153		Apai_Idle_00
+913	Pitch	154		Apai_Idle_00
+914	Pitch	155		Apai_Idle_00
+915	Pitch	156		Apai_Idle_00
+916	Pitch	157		Apai_Idle_48
+917	Pitch	158		Apai_Idle_48
+918	Pitch	159		Apai_Idle_48
+919	Pitch	160		Apai_Idle_48
+920	Pitch	161		Apai_Idle_04
+921	Pitch	162		Apai_Idle_04
+922	Pitch	163		Apai_Idle_04
+923	Pitch	164		Apai_Idle_04
+924	Pitch	165		Apai_Idle_00
+925	Pitch	166		Apai_Idle_00
+926	Pitch	167		Apai_Idle_00
+927	Pitch	168		Apai_Idle_00
+928	Pitch	169		Apai_Idle_60
+929	Pitch	170		Apai_Idle_60
+930	Pitch	171		Apai_Idle_60
+931	Pitch	172		Apai_Idle_60
+932	Pitch	173		Apai_Idle_64
+933	Pitch	174		Apai_Idle_64
+934	Pitch	175		Apai_Idle_64
+935	Pitch	176		Apai_Idle_64
+936	Pitch	177		Apai_Idle_64
+937	Pitch_off	0		Apai_Idle_00
+938	Pitch_off	1		Apai_Idle_00
+939	Pitch_off	2		Apai_Idle_00
+940	Pitch_off	3		Apai_Idle_00
+941	Pitch_off	4		Apai_Idle_04
+942	Pitch_off	5		Apai_Idle_04
+943	Pitch_off	6		Apai_Idle_04
+944	Pitch_off	7		Apai_Idle_04
+945	Pitch_off	8		Apai_Idle_08
+946	Pitch_off	9		Apai_Idle_08
+947	Pitch_off	10		Apai_Idle_08
+948	Pitch_off	11		Apai_Idle_08
+949	Pitch_off	12		Apai_Idle_00
+950	Pitch_off	13		Apai_Idle_00
+951	Pitch_off	14		Apai_Jab_02
+952	Pitch_off	15		Apai_Jab_02
+953	Pitch_off	16		Apai_Jab_04
+954	Pitch_off	17	Hit	Apai_Jab_05
+955	Pitch_off	18	Hit	Apai_Jab_05
+956	Pitch_off	19	Hit	Apai_Jab_05
+957	Pitch_off	20	Hit	Apai_Jab_05
+958	Pitch_off	21	Hit	Apai_Jab_05
+959	Pitch_off	22	Hit	Apai_Jab_07
+960	Pitch_off	23	Hit	Apai_Jab_07
+961	Pitch_off	24	Hit	Apai_Jab_09
+962	Pitch_off	25	Hit	Apai_Jab_09
+963	Pitch_off	26	Hit	Apai_Elbow_02
+964	Pitch_off	27	Hit	Apai_Elbow_02
+965	Pitch_off	28	Hit	Apai_Elbow_04
+966	Pitch_off	29		Apai_Elbow_04
+967	Pitch_off	30	Elbow	Apai_Elbow_06
+968	Pitch_off	31	Elbow	Apai_Elbow_06
+969	Pitch_off	32	Elbow	Apai_Elbow_06
+970	Pitch_off	33	Elbow	Apai_Elbow_06
+971	Pitch_off	34	Elbow	Apai_Elbow_06
+972	Pitch_off	35	Elbow	Apai_Elbow_06
+973	Pitch_off	36	Elbow	Apai_Elbow_08
+974	Pitch_off	37	Elbow	Apai_Elbow_10
+975	Pitch_off	38	Elbow	Apai_Elbow_10
+976	Pitch_off	39	Elbow	Apai_Elbow_10
+977	Pitch_off	40	Elbow	Apai_Idle_32
+978	Pitch_off	41	Elbow	Apai_R2_Lift_03
+979	Pitch_off	42	Elbow	Apai_Lift_04
+980	Pitch_off	43		Apai_Lift_04
+981	Pitch_off	44		Apai_Lift_06
+982	Pitch_off	45		Apai_Lift_07
+983	Pitch_off	46		Apai_Lift_08
+984	Pitch_off	47	Lift	Apai_Lift_09
+985	Pitch_off	48	Lift	Apai_Lift_09
+986	Pitch_off	49	Lift	Apai_Lift_09
+987	Pitch_off	50	Lift	Apai_Lift_09
+988	Pitch_off	51	Lift	Apai_Lift_09
+989	Pitch_off	52	Lift	Apai_Lift_09
+990	Pitch_off	53	Lift	Apai_Lift_09
+991	Pitch_off	54	Jump,Lift	Apai_R2_Chase_01
+992	Pitch_off	55	Jump,Lift	Apai_AirRight_10
+993	Pitch_off	56	Jump,Lift	Apai_AirLeft_09
+994	Pitch_off	57	Jump,Lift	Apai_AirLeft_02
+995	Pitch_off	58	Jump,Lift	Apai_AirLeft_02
+996	Pitch_off	59	Jump,Lift	Apai_AirLeft_04
+997	Pitch_off	60	Hit,Jump,Lift	Apai_AirLeft_05
+998	Pitch_off	61	Hit,Jump,Lift	Apai_AirLeft_05
+999	Pitch_off	62	Hit,Jump,Lift	Apai_AirLeft_05
+1000	Pitch_off	63	Hit,Jump,Lift	Apai_AirLeft_05
+1001	Pitch_off	64	Hit,Jump,Lift	Apai_AirLeft_05
+1002	Pitch_off	65	Hit,Jump,Lift	Apai_AirLeft_05
+1003	Pitch_off	66	Hit,Jump,Lift	Apai_AirLeft_08
+1004	Pitch_off	67	Hit,Jump,Lift	Apai_AirLeft_09
+1005	Pitch_off	68	Hit,Jump,Lift	Apai_AirLeft_09
+1006	Pitch_off	69	Hit,Jump,Lift	Apai_AirRight_02
+1007	Pitch_off	70	Hit,Jump,Lift	Apai_AirRight_02
+1008	Pitch_off	71	Hit,Jump	Apai_AirRight_04
+1009	Pitch_off	72	Jump	Apai_AirRight_04
+1010	Pitch_off	73	Hit	Apai_AirRight_06
+1011	Pitch_off	74	Hit	Apai_AirRight_06
+1012	Pitch_off	75	Hit	Apai_AirRight_06
+1013	Pitch_off	76	Hit	Apai_AirRight_06
+1014	Pitch_off	77	Hit	Apai_AirRight_06
+1015	Pitch_off	78	Hit	Apai_AirRight_06
+1016	Pitch_off	79	Hit	Apai_AirRight_06
+1017	Pitch_off	80	Hit	Apai_AirRight_09
+1018	Pitch_off	81	Hit	Apai_AirRight_10
+1019	Pitch_off	82	Hit	Apai_AirRight_10
+1020	Pitch_off	83	Hit	Apai_Bounce_02
+1021	Pitch_off	84	Hit	Apai_Bounce_02
+1022	Pitch_off	85	Hit	Apai_Bounce_04
+1023	Pitch_off	86		Apai_Bounce_04
+1024	Pitch_off	87		Apai_Bounce_06
+1025	Pitch_off	88	Slam	Apai_Bounce_07
+1026	Pitch_off	89	Slam	Apai_Bounce_07
+1027	Pitch_off	90	Slam	Apai_Bounce_07
+1028	Pitch_off	91	Slam	Apai_Bounce_07
+1029	Pitch_off	92	Slam	Apai_Bounce_07
+1030	Pitch_off	93	Slam	Apai_Bounce_07
+1031	Pitch_off	94	Slam	Apai_Bounce_07
+1032	Pitch_off	95	Slam	Apai_Bounce_07
+1033	Pitch_off	96	Slam	Apai_Bounce_07
+1034	Pitch_off	97	Slam	Apai_Bounce_07
+1035	Pitch_off	98	Slam	Apai_Bounce_07
+1036	Pitch_off	99	Slam	Apai_Bounce_11
+1037	Pitch_off	100	Slam	Apai_Bounce_11
+1038	Pitch_off	101	Slam	Apai_Bounce_11
+1039	Pitch_off	102	Slam	Apai_Bounce_11
+1040	Pitch_off	103	Slam	Apai_Bounce_11
+1041	Pitch_off	104	Bounce,Land,Slam	Apai_Land_00
+1042	Pitch_off	105	Bounce,Land,Slam	Apai_Land_00
+1043	Pitch_off	106	Bounce,Land,Slam	Apai_Sweep_03
+1044	Pitch_off	107	Bounce,Land,Slam	Apai_Sweep_03
+1045	Pitch_off	108	Bounce,Land,Slam	Apai_Idle_32
+1046	Pitch_off	109	Bounce,Land,Slam	Apai_Idle_00
+1047	Pitch_off	110	Bounce,Land	Apai_Idle_00
+1048	Pitch_off	111	Bounce,Land	Apai_Idle_00
+1049	Pitch_off	112	Bounce,Land	Apai_Idle_00
+1050	Pitch_off	113	Bounce,Land	Apai_Idle_04
+1051	Pitch_off	114	Bounce,Land	Apai_Idle_04
+1052	Pitch_off	115	Bounce,Land	Apai_Idle_04
+1053	Pitch_off	116	Bounce,Land	Apai_Idle_04
+1054	Pitch_off	117	Bounce,Land	Apai_Idle_08
+1055	Pitch_off	118	Bounce,Land	Apai_Idle_08
+1056	Pitch_off	119	Bounce,Land	Apai_Idle_08
+1057	Pitch_off	120		Apai_Idle_08
+1058	Pitch_off	121		Apai_Idle_12
+1059	Pitch_off	122		Apai_Idle_12
+1060	Pitch_off	123		Apai_Idle_12
+1061	Pitch_off	124		Apai_Idle_12
+1062	Pitch_off	125		Apai_Idle_12
+1063	Pitch_off	126		Apai_Idle_17
+1064	Pitch_off	127		Apai_Idle_17
+1065	Pitch_off	128		Apai_Idle_17
+1066	Pitch_off	129		Apai_Idle_17
+1067	Pitch_off	130		Apai_Idle_21
+1068	Pitch_off	131		Apai_Idle_21
+1069	Pitch_off	132		Apai_Idle_21
+1070	Pitch_off	133		Apai_Idle_00
+1071	Pitch_off	134		Apai_Idle_00
+1072	Pitch_off	135		Apai_Idle_00
+1073	Pitch_off	136		Apai_Idle_00
+1074	Pitch_off	137		Apai_Idle_28
+1075	Pitch_off	138		Apai_Idle_28
+1076	Pitch_off	139		Apai_Idle_28
+1077	Pitch_off	140		Apai_Idle_28
+1078	Pitch_off	141		Apai_Idle_32
+1079	Pitch_off	142		Apai_Idle_32
+1080	Pitch_off	143		Apai_Idle_32
+1081	Pitch_off	144		Apai_Idle_32
+1082	Pitch_off	145		Apai_Idle_12
+1083	Pitch_off	146		Apai_Idle_12
+1084	Pitch_off	147		Apai_Idle_12
+1085	Pitch_off	148		Apai_Idle_12
+1086	Pitch_off	149		Apai_Idle_12
+1087	Pitch_off	150		Apai_Idle_41
+1088	Pitch_off	151		Apai_Idle_41
+1089	Pitch_off	152		Apai_Idle_41
+1090	Pitch_off	153		Apai_Idle_00
+1091	Pitch_off	154		Apai_Idle_00
+1092	Pitch_off	155		Apai_Idle_00
+1093	Pitch_off	156		Apai_Idle_00
+1094	Pitch_off	157		Apai_Idle_48
+1095	Pitch_off	158		Apai_Idle_48
+1096	Pitch_off	159		Apai_Idle_48
+1097	Pitch_off	160		Apai_Idle_48
+1098	Pitch_off	161		Apai_Idle_04
+1099	Pitch_off	162		Apai_Idle_04
+1100	Pitch_off	163		Apai_Idle_04
+1101	Pitch_off	164		Apai_Idle_04
+1102	Pitch_off	165		Apai_Idle_00
+1103	Pitch_off	166		Apai_Idle_00
+1104	Pitch_off	167		Apai_Idle_00
+1105	Pitch_off	168		Apai_Idle_00
+1106	Pitch_off	169		Apai_Idle_60
+1107	Pitch_off	170		Apai_Idle_60
+1108	Pitch_off	171		Apai_Idle_60
+1109	Pitch_off	172		Apai_Idle_60
+1110	Pitch_off	173		Apai_Idle_64
+1111	Pitch_off	174		Apai_Idle_64
+1112	Pitch_off	175		Apai_Idle_64
+1113	Pitch_off	176		Apai_Idle_64
+1114	Pitch_off	177		Apai_Idle_64
+1115	Float	0		Apai_Idle_00
+1116	Float	1		Apai_Idle_00
+1117	Float	2		Apai_Idle_00
+1118	Float	3		Apai_Idle_00
+1119	Float	4		Apai_Idle_04
+1120	Float	5		Apai_Idle_04
+1121	Float	6		Apai_Idle_04
+1122	Float	7		Apai_Idle_04
+1123	Float	8		Apai_Idle_08
+1124	Float	9		Apai_Idle_08
+1125	Float	10		Apai_Idle_08
+1126	Float	11		Apai_Idle_08
+1127	Float	12		Apai_Idle_00
+1128	Float	13		Apai_Idle_00
+1129	Float	14		Apai_Jab_02
+1130	Float	15		Apai_Jab_02
+1131	Float	16		Apai_Jab_04
+1132	Float	17	Hit	Apai_Jab_05
+1133	Float	18	Hit	Apai_Jab_05
+1134	Float	19	Hit	Apai_Jab_05
+1135	Float	20	Hit	Apai_Jab_05
+1136	Float	21	Hit	Apai_Jab_05
+1137	Float	22	Hit	Apai_Jab_07
+1138	Float	23	Hit	Apai_Jab_07
+1139	Float	24	Hit	Apai_Jab_09
+1140	Float	25	Hit	Apai_Jab_09
+1141	Float	26	Hit	Apai_Elbow_02
+1142	Float	27	Hit	Apai_Elbow_02
+1143	Float	28	Hit	Apai_Elbow_04
+1144	Float	29		Apai_Elbow_04
+1145	Float	30	Elbow	Apai_Elbow_06
+1146	Float	31	Elbow	Apai_Elbow_06
+1147	Float	32	Elbow	Apai_Elbow_06
+1148	Float	33	Elbow	Apai_Elbow_06
+1149	Float	34	Elbow	Apai_Elbow_06
+1150	Float	35	Elbow	Apai_Elbow_06
+1151	Float	36	Elbow	Apai_Elbow_08
+1152	Float	37	Elbow	Apai_Elbow_10
+1153	Float	38	Elbow	Apai_Elbow_10
+1154	Float	39	Elbow	Apai_Elbow_10
+1155	Float	40	Elbow	Apai_Idle_32
+1156	Float	41	Elbow	Apai_R2_Lift_03
+1157	Float	42	Elbow	Apai_Lift_04
+1158	Float	43		Apai_Lift_04
+1159	Float	44		Apai_Lift_06
+1160	Float	45		Apai_Lift_07
+1161	Float	46		Apai_Lift_08
+1162	Float	47	Lift	Apai_Lift_09
+1163	Float	48	Lift	Apai_Lift_09
+1164	Float	49	Lift	Apai_Lift_09
+1165	Float	50	Lift	Apai_Lift_09
+1166	Float	51	Lift	Apai_Lift_09
+1167	Float	52	Lift	Apai_Lift_09
+1168	Float	53	Lift	Apai_Lift_09
+1169	Float	54	Jump,Lift	Apai_R2_Chase_01
+1170	Float	55	Jump,Lift	Apai_AirRight_10
+1171	Float	56	Jump,Lift	Apai_AirLeft_09
+1172	Float	57	Jump,Lift	Apai_AirLeft_02
+1173	Float	58	Jump,Lift	Apai_AirLeft_02
+1174	Float	59	Jump,Lift	Apai_AirLeft_04
+1175	Float	60	Hit,Jump,Lift	Apai_AirLeft_05
+1176	Float	61	Hit,Jump,Lift	Apai_AirLeft_05
+1177	Float	62	Hit,Jump,Lift	Apai_AirLeft_05
+1178	Float	63	Hit,Jump,Lift	Apai_AirLeft_05
+1179	Float	64	Hit,Jump,Lift	Apai_AirLeft_05
+1180	Float	65	Hit,Jump,Lift	Apai_AirLeft_05
+1181	Float	66	Hit,Jump,Lift	Apai_AirLeft_08
+1182	Float	67	Hit,Jump,Lift	Apai_AirLeft_09
+1183	Float	68	Hit,Jump,Lift	Apai_AirLeft_09
+1184	Float	69	Hit,Jump,Lift	Apai_AirRight_02
+1185	Float	70	Hit,Jump,Lift	Apai_AirRight_02
+1186	Float	71	Hit,Jump	Apai_AirRight_04
+1187	Float	72	Jump	Apai_AirRight_04
+1188	Float	73	Dodge,Hit	Apai_AirRight_06
+1189	Float	74	Dodge,Hit	Apai_AirRight_06
+1190	Float	75	Dodge,Hit	Apai_AirRight_06
+1191	Float	76	Dodge,Hit	Apai_AirRight_06
+1192	Float	77	Dodge,Hit	Apai_AirRight_06
+1193	Float	78	AirSlide,Dodge,Hit	Apai_AirSlide_01
+1194	Float	79	AirSlide,Dodge,Hit	Apai_AirSlide_01
+1195	Float	80	AirSlide,Dodge,Hit	Apai_AirSlide_03
+1196	Float	81	AirSlide,Dodge,Hit	Apai_AirSlide_03
+1197	Float	82	AirSlide,Dodge,Hit	Apai_AirSlide_03
+1198	Float	83	AirSlide,Dodge,Hit	Apai_AirSlide_03
+1199	Float	84	AirSlide,Dodge,Hit	Apai_AirSlide_07
+1200	Float	85	AirSlide,Dodge,Hit	Apai_AirSlide_07
+1201	Float	86	AirSlide,Dodge	Apai_AirSlide_07
+1202	Float	87	AirSlide,Dodge	Apai_AirSlide_10
+1203	Float	88	AirSlide,Dodge	Apai_AirSlide_10
+1204	Float	89	AirSlide,AirSlide,Dodge	Apai_AirSlide_01
+1205	Float	90	AirSlide,AirSlide	Apai_AirSlide_01
+1206	Float	91	AirSlide	Apai_AirSlide_03
+1207	Float	92	AirSlide	Apai_AirSlide_03
+1208	Float	93	AirSlide	Apai_AirSlide_03
+1209	Float	94	AirSlide	Apai_AirSlide_03
+1210	Float	95	AirSlide	Apai_AirSlide_07
+1211	Float	96	AirSlide	Apai_AirSlide_07
+1212	Float	97	AirSlide	Apai_AirSlide_07
+1213	Float	98	AirSlide	Apai_AirSlide_10
+1214	Float	99	AirSlide	Apai_AirSlide_10
+1215	Float	100	AirSlide	Apai_Jump_08
+1216	Float	101	AirSlide	Apai_Jump_08
+1217	Float	102		Apai_Apex_04
+1218	Float	103		Apai_Fall_00
+1219	Float	104		Apai_Fall_00
+1220	Float	105		Apai_Fall_00
+1221	Float	106		Apai_Fall_00
+1222	Float	107		Apai_Fall_00
+1223	Float	108		Apai_Fall_05
+1224	Float	109		Apai_Fall_05
+1225	Float	110		Apai_Fall_05
+1226	Float	111	Land	Apai_Land_00
+1227	Float	112	Land	Apai_Land_00
+1228	Float	113	Land	Apai_Sweep_03
+1229	Float	114	Land	Apai_Sweep_03
+1230	Float	115	Land	Apai_Idle_32
+1231	Float	116	Land	Apai_Idle_00
+1232	Float	117	Land	Apai_Idle_00
+1233	Float	118	Land	Apai_Idle_00
+1234	Float	119	Land	Apai_Idle_00
+1235	Float	120	Land	Apai_Idle_04
+1236	Float	121	Land	Apai_Idle_04
+1237	Float	122	Land	Apai_Idle_04
+1238	Float	123	Land	Apai_Idle_04
+1239	Float	124	Land	Apai_Idle_08
+1240	Float	125	Land	Apai_Idle_08
+1241	Float	126	Land	Apai_Idle_08
+1242	Float	127		Apai_Idle_08
+1243	Float	128		Apai_Idle_12
+1244	Float	129		Apai_Idle_12
+1245	Float	130		Apai_Idle_12
+1246	Float	131		Apai_Idle_12
+1247	Float	132		Apai_Idle_12
+1248	Float_off	0		Apai_Idle_00
+1249	Float_off	1		Apai_Idle_00
+1250	Float_off	2		Apai_Idle_00
+1251	Float_off	3		Apai_Idle_00
+1252	Float_off	4		Apai_Idle_04
+1253	Float_off	5		Apai_Idle_04
+1254	Float_off	6		Apai_Idle_04
+1255	Float_off	7		Apai_Idle_04
+1256	Float_off	8		Apai_Idle_08
+1257	Float_off	9		Apai_Idle_08
+1258	Float_off	10		Apai_Idle_08
+1259	Float_off	11		Apai_Idle_08
+1260	Float_off	12		Apai_Idle_00
+1261	Float_off	13		Apai_Idle_00
+1262	Float_off	14		Apai_Jab_02
+1263	Float_off	15		Apai_Jab_02
+1264	Float_off	16		Apai_Jab_04
+1265	Float_off	17	Hit	Apai_Jab_05
+1266	Float_off	18	Hit	Apai_Jab_05
+1267	Float_off	19	Hit	Apai_Jab_05
+1268	Float_off	20	Hit	Apai_Jab_05
+1269	Float_off	21	Hit	Apai_Jab_05
+1270	Float_off	22	Hit	Apai_Jab_07
+1271	Float_off	23	Hit	Apai_Jab_07
+1272	Float_off	24	Hit	Apai_Jab_09
+1273	Float_off	25	Hit	Apai_Jab_09
+1274	Float_off	26	Hit	Apai_Elbow_02
+1275	Float_off	27	Hit	Apai_Elbow_02
+1276	Float_off	28	Hit	Apai_Elbow_04
+1277	Float_off	29		Apai_Elbow_04
+1278	Float_off	30	Elbow	Apai_Elbow_06
+1279	Float_off	31	Elbow	Apai_Elbow_06
+1280	Float_off	32	Elbow	Apai_Elbow_06
+1281	Float_off	33	Elbow	Apai_Elbow_06
+1282	Float_off	34	Elbow	Apai_Elbow_06
+1283	Float_off	35	Elbow	Apai_Elbow_06
+1284	Float_off	36	Elbow	Apai_Elbow_08
+1285	Float_off	37	Elbow	Apai_Elbow_10
+1286	Float_off	38	Elbow	Apai_Elbow_10
+1287	Float_off	39	Elbow	Apai_Elbow_10
+1288	Float_off	40	Elbow	Apai_Idle_32
+1289	Float_off	41	Elbow	Apai_R2_Lift_03
+1290	Float_off	42	Elbow	Apai_Lift_04
+1291	Float_off	43		Apai_Lift_04
+1292	Float_off	44		Apai_Lift_06
+1293	Float_off	45		Apai_Lift_07
+1294	Float_off	46		Apai_Lift_08
+1295	Float_off	47	Lift	Apai_Lift_09
+1296	Float_off	48	Lift	Apai_Lift_09
+1297	Float_off	49	Lift	Apai_Lift_09
+1298	Float_off	50	Lift	Apai_Lift_09
+1299	Float_off	51	Lift	Apai_Lift_09
+1300	Float_off	52	Lift	Apai_Lift_09
+1301	Float_off	53	Lift	Apai_Lift_09
+1302	Float_off	54	Jump,Lift	Apai_R2_Chase_01
+1303	Float_off	55	Jump,Lift	Apai_AirRight_10
+1304	Float_off	56	Jump,Lift	Apai_AirLeft_09
+1305	Float_off	57	Jump,Lift	Apai_AirLeft_02
+1306	Float_off	58	Jump,Lift	Apai_AirLeft_02
+1307	Float_off	59	Jump,Lift	Apai_AirLeft_04
+1308	Float_off	60	Hit,Jump,Lift	Apai_AirLeft_05
+1309	Float_off	61	Hit,Jump,Lift	Apai_AirLeft_05
+1310	Float_off	62	Hit,Jump,Lift	Apai_AirLeft_05
+1311	Float_off	63	Hit,Jump,Lift	Apai_AirLeft_05
+1312	Float_off	64	Hit,Jump,Lift	Apai_AirLeft_05
+1313	Float_off	65	Hit,Jump,Lift	Apai_AirLeft_05
+1314	Float_off	66	Hit,Jump,Lift	Apai_AirLeft_08
+1315	Float_off	67	Hit,Jump,Lift	Apai_AirLeft_09
+1316	Float_off	68	Hit,Jump,Lift	Apai_AirLeft_09
+1317	Float_off	69	Hit,Jump,Lift	Apai_AirRight_02
+1318	Float_off	70	Hit,Jump,Lift	Apai_AirRight_02
+1319	Float_off	71	Hit,Jump	Apai_AirRight_04
+1320	Float_off	72	Jump	Apai_AirRight_04
+1321	Float_off	73	Hit	Apai_AirRight_06
+1322	Float_off	74	Hit	Apai_AirRight_06
+1323	Float_off	75	Hit	Apai_AirRight_06
+1324	Float_off	76	Hit	Apai_AirRight_06
+1325	Float_off	77	Hit	Apai_AirRight_06
+1326	Float_off	78	AirSlide,Hit	Apai_AirSlide_01
+1327	Float_off	79	AirSlide,Hit	Apai_AirSlide_01
+1328	Float_off	80	AirSlide,Hit	Apai_AirSlide_03
+1329	Float_off	81	AirSlide,Hit	Apai_AirSlide_03
+1330	Float_off	82	AirSlide,Hit	Apai_AirSlide_03
+1331	Float_off	83	AirSlide,Hit	Apai_AirSlide_03
+1332	Float_off	84	AirSlide,Hit	Apai_AirSlide_07
+1333	Float_off	85	AirSlide,Hit	Apai_AirSlide_07
+1334	Float_off	86	AirSlide	Apai_AirSlide_07
+1335	Float_off	87	AirSlide	Apai_AirSlide_10
+1336	Float_off	88	AirSlide	Apai_AirSlide_10
+1337	Float_off	89	AirSlide	Apai_Jump_08
+1338	Float_off	90	AirSlide	Apai_Jump_08
+1339	Float_off	91		Apai_Apex_04
+1340	Float_off	92		Apai_Fall_00
+1341	Float_off	93		Apai_Fall_00
+1342	Float_off	94		Apai_Fall_00
+1343	Float_off	95		Apai_Fall_00
+1344	Float_off	96		Apai_Fall_00
+1345	Float_off	97		Apai_Fall_05
+1346	Float_off	98		Apai_Fall_05
+1347	Float_off	99		Apai_Fall_05
+1348	Float_off	100		Apai_Fall_05
+1349	Float_off	101		Apai_Fall_05
+1350	Float_off	102	Land	Apai_Land_00
+1351	Float_off	103	Land	Apai_Land_00
+1352	Float_off	104	Land	Apai_Sweep_03
+1353	Float_off	105	Land	Apai_Sweep_03
+1354	Float_off	106	Land	Apai_Idle_32
+1355	Float_off	107	Land	Apai_Idle_00
+1356	Float_off	108	Land	Apai_Idle_00
+1357	Float_off	109	Land	Apai_Idle_00
+1358	Float_off	110	Land	Apai_Idle_00
+1359	Float_off	111	Land	Apai_Idle_04
+1360	Float_off	112	Land	Apai_Idle_04
+1361	Float_off	113	Land	Apai_Idle_04
+1362	Float_off	114	Land	Apai_Idle_04
+1363	Float_off	115	Land	Apai_Idle_08
+1364	Float_off	116	Land	Apai_Idle_08
+1365	Float_off	117	Land	Apai_Idle_08
+1366	Float_off	118		Apai_Idle_08
+1367	Float_off	119		Apai_Idle_12
+1368	Float_off	120		Apai_Idle_12
+1369	Float_off	121		Apai_Idle_12
+1370	Float_off	122		Apai_Idle_12
+1371	Float_off	123		Apai_Idle_12
+1372	Float_off	124		Apai_Idle_17
+1373	Float_off	125		Apai_Idle_17
+1374	Float_off	126		Apai_Idle_17
+1375	Float_off	127		Apai_Idle_17
+1376	Float_off	128		Apai_Idle_21
+1377	Float_off	129		Apai_Idle_21
+1378	Float_off	130		Apai_Idle_21
+1379	Float_off	131		Apai_Idle_00
+1380	Float_off	132		Apai_Idle_00
+1381	Twister	0		Apai_Idle_00
+1382	Twister	1		Apai_Idle_00
+1383	Twister	2		Apai_Idle_00
+1384	Twister	3		Apai_Idle_00
+1385	Twister	4		Apai_Idle_04
+1386	Twister	5		Apai_Idle_04
+1387	Twister	6		Apai_Idle_04
+1388	Twister	7		Apai_Idle_04
+1389	Twister	8		Apai_Idle_08
+1390	Twister	9		Apai_Idle_08
+1391	Twister	10		Apai_Idle_08
+1392	Twister	11		Apai_Idle_08
+1393	Twister	12		Apai_Idle_00
+1394	Twister	13		Apai_Idle_00
+1395	Twister	14		Apai_Jab_02
+1396	Twister	15		Apai_Jab_02
+1397	Twister	16		Apai_Jab_04
+1398	Twister	17	Hit	Apai_Jab_05
+1399	Twister	18	Hit	Apai_Jab_05
+1400	Twister	19	Hit	Apai_Jab_05
+1401	Twister	20	Hit	Apai_Jab_05
+1402	Twister	21	Hit	Apai_Jab_05
+1403	Twister	22	Hit	Apai_Jab_07
+1404	Twister	23	Hit	Apai_Jab_07
+1405	Twister	24	Hit	Apai_Jab_09
+1406	Twister	25	Hit	Apai_Jab_09
+1407	Twister	26	Hit	Apai_Idle_32
+1408	Twister	27	Hit	Apai_Idle_32
+1409	Twister	28	Hit	Apai_Sweep_03
+1410	Twister	29		Apai_Sweep_03
+1411	Twister	30		Apai_Duck_06
+1412	Twister	31	Hit	Apai_Duck_07
+1413	Twister	32	Hit	Apai_Duck_07
+1414	Twister	33	Hit	Apai_Duck_07
+1415	Twister	34	Hit	Apai_Duck_07
+1416	Twister	35	Hit	Apai_Duck_07
+1417	Twister	36	Hit	Apai_Duck_07
+1418	Twister	37	Hit	Apai_Duck_10
+1419	Twister	38	Hit	Apai_Duck_10
+1420	Twister	39	Hit,Windmill	Apai_Duck_12
+1421	Twister	40	Hit,Windmill	Apai_Duck_12
+1422	Twister	41	Hit,Windmill	Apai_Windmill_02
+1423	Twister	42	Hit,Windmill	Apai_Windmill_02
+1424	Twister	43	Windmill	Apai_Windmill_04
+1425	Twister	44	Windmill	Apai_Windmill_04
+1426	Twister	45	Windmill	Apai_Windmill_06
+1427	Twister	46	Windmill	Apai_Windmill_06
+1428	Twister	47	Windmill	Apai_Windmill_08
+1429	Twister	48	Windmill	Apai_Windmill_08
+1430	Twister	49	Windmill	Apai_Windmill_10
+1431	Twister	50	Heavy,Heavy,Windmill	Apai_Windmill_11
+1432	Twister	51	Heavy,Heavy,Windmill	Apai_Windmill_11
+1433	Twister	52	Heavy,Heavy,Windmill	Apai_Windmill_11
+1434	Twister	53	Heavy,Heavy,Windmill	Apai_Windmill_11
+1435	Twister	54	Heavy,Heavy,Windmill	Apai_Windmill_11
+1436	Twister	55	Heavy,Heavy,Windmill	Apai_Windmill_11
+1437	Twister	56	Heavy,Heavy,Windmill	Apai_Windmill_11
+1438	Twister	57	Heavy,Heavy,Windmill	Apai_Windmill_11
+1439	Twister	58	Heavy,Heavy,Windmill	Apai_Windmill_13
+1440	Twister	59	Heavy,Heavy,Windmill	Apai_Windmill_13
+1441	Twister	60	Heavy,Heavy,Windmill	Apai_Windmill_15
+1442	Twister	61	Heavy,Heavy,Windmill	Apai_Windmill_15
+1443	Twister	62	Heavy,Heavy,Windmill	Apai_Windmill_17
+1444	Twister	63	Heavy,Heavy,Windmill	Apai_Windmill_17
+1445	Twister	64	Heavy,Heavy	Apai_Windmill_19
+1446	Twister	65	Heavy,Heavy	Apai_Windmill_19
+1447	Twister	66	Dodge,Dodge,Heavy,Heavy	Apai_Windmill_21
+1448	Twister	67	Dodge,Dodge,Heavy,Heavy	Apai_Windmill_21
+1449	Twister	68	Dodge,Dodge,Heavy,Heavy	Apai_Windmill_23
+1450	Twister	69	Dodge,Dodge,Heavy,Heavy	Apai_Windmill_23
+1451	Twister	70	Dodge,Dodge,Heavy,Heavy	Apai_Windmill_25
+1452	Twister	71	Dodge,Dodge,Heavy,Heavy	Apai_Windmill_25
+1453	Twister	72	Dodge,Dodge	Apai_Windmill_27
+1454	Twister	73	Dodge,Dodge	Apai_Exit_28
+1455	Twister	74	Dodge,Dodge	Apai_Exit_29
+1456	Twister	75	Dodge,Dodge	Apai_Exit_30
+1457	Twister	76	Dodge,Dodge	Apai_Exit_31
+1458	Twister	77	Dodge,Dodge	Apai_Exit_32
+1459	Twister	78	Dodge,Dodge	Apai_Exit_33
+1460	Twister	79		Apai_Exit_34
+1461	Twister	80		Apai_Exit_35
+1462	Twister	81		Apai_Exit_36
+1463	Twister	82		Apai_Exit_37
+1464	Twister	83		Apai_Exit_38
+1465	Twister	84		Apai_Exit_39
+1466	Twister	85		Apai_Idle_00
+1467	Twister	86		Apai_Idle_00
+1468	Twister	87		Apai_Idle_00
+1469	Twister	88		Apai_Idle_00
+1470	Twister	89		Apai_Idle_04
+1471	Twister	90		Apai_Idle_04
+1472	Twister	91		Apai_Idle_04
+1473	Twister	92		Apai_Idle_04
+1474	Twister	93		Apai_Idle_08
+1475	Twister	94		Apai_Idle_08
+1476	Twister	95		Apai_Idle_08
+1477	Twister	96		Apai_Idle_08
+1478	Twister	97		Apai_Idle_12
+1479	Twister	98		Apai_Idle_12
+1480	Twister	99		Apai_Idle_12
+1481	Twister	100		Apai_Idle_12
+1482	Twister	101		Apai_Idle_12
+1483	Twister	102		Apai_Idle_17
+1484	Twister	103		Apai_Idle_17
+1485	Twister	104		Apai_Idle_17
+1486	Twister	105		Apai_Idle_17
+1487	Twister	106		Apai_Idle_21
+1488	Twister	107		Apai_Idle_21
+1489	Twister	108		Apai_Idle_21
+1490	Twister	109		Apai_Idle_00
+1491	Twister	110		Apai_Idle_00
+1492	Twister	111		Apai_Idle_00
+1493	Twister	112		Apai_Idle_00
+1494	Twister	113		Apai_Idle_28
+1495	Twister	114		Apai_Idle_28
+1496	Twister	115		Apai_Idle_28
+1497	Twister	116		Apai_Idle_28
+1498	Twister	117		Apai_Idle_32
+1499	Twister	118		Apai_Idle_32
+1500	Twister_off	0		Apai_Idle_00
+1501	Twister_off	1		Apai_Idle_00
+1502	Twister_off	2		Apai_Idle_00
+1503	Twister_off	3		Apai_Idle_00
+1504	Twister_off	4		Apai_Idle_04
+1505	Twister_off	5		Apai_Idle_04
+1506	Twister_off	6		Apai_Idle_04
+1507	Twister_off	7		Apai_Idle_04
+1508	Twister_off	8		Apai_Idle_08
+1509	Twister_off	9		Apai_Idle_08
+1510	Twister_off	10		Apai_Idle_08
+1511	Twister_off	11		Apai_Idle_08
+1512	Twister_off	12		Apai_Idle_00
+1513	Twister_off	13		Apai_Idle_00
+1514	Twister_off	14		Apai_Jab_02
+1515	Twister_off	15		Apai_Jab_02
+1516	Twister_off	16		Apai_Jab_04
+1517	Twister_off	17	Hit	Apai_Jab_05
+1518	Twister_off	18	Hit	Apai_Jab_05
+1519	Twister_off	19	Hit	Apai_Jab_05
+1520	Twister_off	20	Hit	Apai_Jab_05
+1521	Twister_off	21	Hit	Apai_Jab_05
+1522	Twister_off	22	Hit	Apai_Jab_07
+1523	Twister_off	23	Hit	Apai_Jab_07
+1524	Twister_off	24	Hit	Apai_Jab_09
+1525	Twister_off	25	Hit	Apai_Jab_09
+1526	Twister_off	26	Hit	Apai_Idle_32
+1527	Twister_off	27	Hit	Apai_Idle_32
+1528	Twister_off	28	Hit	Apai_Sweep_03
+1529	Twister_off	29		Apai_Sweep_03
+1530	Twister_off	30		Apai_Duck_06
+1531	Twister_off	31	Hit	Apai_Duck_07
+1532	Twister_off	32	Hit	Apai_Duck_07
+1533	Twister_off	33	Hit	Apai_Duck_07
+1534	Twister_off	34	Hit	Apai_Duck_07
+1535	Twister_off	35	Hit	Apai_Duck_07
+1536	Twister_off	36	Hit	Apai_Duck_07
+1537	Twister_off	37	Hit	Apai_Duck_10
+1538	Twister_off	38	Hit	Apai_Duck_10
+1539	Twister_off	39	Hit,Windmill	Apai_Duck_12
+1540	Twister_off	40	Hit,Windmill	Apai_Duck_12
+1541	Twister_off	41	Hit,Windmill	Apai_Windmill_02
+1542	Twister_off	42	Hit,Windmill	Apai_Windmill_02
+1543	Twister_off	43	Windmill	Apai_Windmill_04
+1544	Twister_off	44	Windmill	Apai_Windmill_04
+1545	Twister_off	45	Windmill	Apai_Windmill_06
+1546	Twister_off	46	Windmill	Apai_Windmill_06
+1547	Twister_off	47	Windmill	Apai_Windmill_08
+1548	Twister_off	48	Windmill	Apai_Windmill_08
+1549	Twister_off	49	Windmill	Apai_Windmill_10
+1550	Twister_off	50	Heavy,Heavy,Windmill	Apai_Windmill_11
+1551	Twister_off	51	Heavy,Heavy,Windmill	Apai_Windmill_11
+1552	Twister_off	52	Heavy,Heavy,Windmill	Apai_Windmill_11
+1553	Twister_off	53	Heavy,Heavy,Windmill	Apai_Windmill_11
+1554	Twister_off	54	Heavy,Heavy,Windmill	Apai_Windmill_11
+1555	Twister_off	55	Heavy,Heavy,Windmill	Apai_Windmill_11
+1556	Twister_off	56	Heavy,Heavy,Windmill	Apai_Windmill_11
+1557	Twister_off	57	Heavy,Heavy,Windmill	Apai_Windmill_11
+1558	Twister_off	58	Heavy,Heavy,Windmill	Apai_Windmill_13
+1559	Twister_off	59	Heavy,Heavy,Windmill	Apai_Windmill_13
+1560	Twister_off	60	Heavy,Heavy,Windmill	Apai_Windmill_15
+1561	Twister_off	61	Heavy,Heavy,Windmill	Apai_Windmill_15
+1562	Twister_off	62	Heavy,Heavy,Windmill	Apai_Windmill_17
+1563	Twister_off	63	Heavy,Heavy,Windmill	Apai_Windmill_17
+1564	Twister_off	64	Heavy,Heavy	Apai_Windmill_19
+1565	Twister_off	65	Heavy,Heavy	Apai_Windmill_19
+1566	Twister_off	66	Heavy,Heavy	Apai_Windmill_21
+1567	Twister_off	67	Heavy,Heavy	Apai_Windmill_21
+1568	Twister_off	68	Heavy,Heavy	Apai_Windmill_23
+1569	Twister_off	69	Heavy,Heavy	Apai_Windmill_23
+1570	Twister_off	70	Heavy,Heavy	Apai_Windmill_25
+1571	Twister_off	71	Heavy,Heavy	Apai_Windmill_25
+1572	Twister_off	72		Apai_Windmill_27
+1573	Twister_off	73		Apai_Exit_28
+1574	Twister_off	74		Apai_Exit_29
+1575	Twister_off	75		Apai_Exit_30
+1576	Twister_off	76		Apai_Exit_31
+1577	Twister_off	77		Apai_Exit_32
+1578	Twister_off	78		Apai_Exit_33
+1579	Twister_off	79		Apai_Exit_34
+1580	Twister_off	80		Apai_Exit_35
+1581	Twister_off	81		Apai_Exit_36
+1582	Twister_off	82		Apai_Exit_37
+1583	Twister_off	83		Apai_Exit_38
+1584	Twister_off	84		Apai_Exit_39
+1585	Twister_off	85		Apai_Idle_00
+1586	Twister_off	86		Apai_Idle_00
+1587	Twister_off	87		Apai_Idle_00
+1588	Twister_off	88		Apai_Idle_00
+1589	Twister_off	89		Apai_Idle_04
+1590	Twister_off	90		Apai_Idle_04
+1591	Twister_off	91		Apai_Idle_04
+1592	Twister_off	92		Apai_Idle_04
+1593	Twister_off	93		Apai_Idle_08
+1594	Twister_off	94		Apai_Idle_08
+1595	Twister_off	95		Apai_Idle_08
+1596	Twister_off	96		Apai_Idle_08
+1597	Twister_off	97		Apai_Idle_12
+1598	Twister_off	98		Apai_Idle_12
+1599	Twister_off	99		Apai_Idle_12
+1600	Twister_off	100		Apai_Idle_12
+1601	Twister_off	101		Apai_Idle_12
+1602	Twister_off	102		Apai_Idle_17
+1603	Twister_off	103		Apai_Idle_17
+1604	Twister_off	104		Apai_Idle_17
+1605	Twister_off	105		Apai_Idle_17
+1606	Twister_off	106		Apai_Idle_21
+1607	Twister_off	107		Apai_Idle_21
+1608	Twister_off	108		Apai_Idle_21
+1609	Twister_off	109		Apai_Idle_00
+1610	Twister_off	110		Apai_Idle_00
+1611	Twister_off	111		Apai_Idle_00
+1612	Twister_off	112		Apai_Idle_00
+1613	Twister_off	113		Apai_Idle_28
+1614	Twister_off	114		Apai_Idle_28
+1615	Twister_off	115		Apai_Idle_28
+1616	Twister_off	116		Apai_Idle_28
+1617	Twister_off	117		Apai_Idle_32
+1618	Twister_off	118		Apai_Idle_32
+1619	Sync	0	WarnRush	Apai_Idle_00
+1620	Sync	1	WarnRush	Apai_Idle_00
+1621	Sync	2	WarnRush	Apai_Idle_00
+1622	Sync	3	WarnRush	Apai_Idle_00
+1623	Sync	4	WarnRush	Apai_Idle_04
+1624	Sync	5	WarnRush	Apai_Idle_04
+1625	Sync	6	WarnRush	Apai_Idle_04
+1626	Sync	7	WarnRush	Apai_Idle_04
+1627	Sync	8	WarnRush	Apai_Idle_08
+1628	Sync	9	WarnRush	Apai_Idle_08
+1629	Sync	10	WarnRush	Apai_Idle_08
+1630	Sync	11	WarnRush	Apai_Idle_08
+1631	Sync	12	WarnRush	Apai_Idle_12
+1632	Sync	13	WarnRush	Apai_Idle_12
+1633	Sync	14	WarnRush	Apai_Idle_12
+1634	Sync	15	WarnRush	Apai_Idle_12
+1635	Sync	16	WarnRush	Apai_Idle_12
+1636	Sync	17	WarnRush	Apai_Idle_17
+1637	Sync	18	WarnRush	Apai_Idle_17
+1638	Sync	19	WarnRush	Apai_Idle_17
+1639	Sync	20	WarnRush	Apai_Idle_17
+1640	Sync	21	WarnRush	Apai_Idle_21
+1641	Sync	22	WarnRush	Apai_Idle_21
+1642	Sync	23	WarnRush	Apai_Idle_21
+1643	Sync	24	WarnRush	Apai_Idle_00
+1644	Sync	25	WarnRush	Apai_Idle_00
+1645	Sync	26	WarnRush	Apai_Idle_00
+1646	Sync	27	WarnRush	Apai_Idle_00
+1647	Sync	28	WarnRush	Apai_Idle_28
+1648	Sync	29	Slide,WarnRush	Apai_R2_Slide_01
+1649	Sync	30	Slide,WarnRush	Apai_R2_Slide_02
+1650	Sync	31	Dodge,FireRush,Slide	Apai_Slide_03
+1651	Sync	32	Dodge,FireRush,Slide	Apai_Slide_03
+1652	Sync	33	Dodge,FireRush,Slide	Apai_Slide_03
+1653	Sync	34	Dodge,FireRush,Slide	Apai_Slide_03
+1654	Sync	35	Dodge,FireRush,Slide	Apai_Slide_03
+1655	Sync	36	Dodge,FireRush,Slide	Apai_Slide_03
+1656	Sync	37	Dodge,FireRush,Slide	Apai_Slide_03
+1657	Sync	38	Dodge,FireRush,Slide	Apai_Slide_06
+1658	Sync	39	Dodge,FireRush,Slide	Apai_Slide_06
+1659	Sync	40	Dodge,FireRush,Slide	Apai_Slide_06
+1660	Sync	41	Dodge,FireRush,Slide	Apai_Slide_09
+1661	Sync	42	Dodge,FireRush,Slide	Apai_Slide_09
+1662	Sync	43	Dodge,FireRush,Slide	Apai_Land_00
+1663	Sync	44	Dodge,FireRush,Slide	Apai_Land_00
+1664	Sync	45	Dodge,FireRush,Slide	Apai_Idle_32
+1665	Sync	46	Dodge,FireRush	Apai_Idle_00
+1666	Sync	47	Dodge,FireRush	Apai_Run_00
+1667	Sync	48	FireRush	Apai_Idle_00
+1668	Sync	49	FireRush	Apai_Idle_00
+1669	Sync	50	FireRush	Apai_Idle_00
+1670	Sync	51		Apai_Idle_00
+1671	Sync	52		Apai_Idle_04
+1672	Sync	53		Apai_Idle_04
+1673	Sync	54		Apai_Idle_04
+1674	Sync	55		Apai_Idle_04
+1675	Sync	56		Apai_Idle_08
+1676	Sync	57		Apai_Idle_08
+1677	Sync	58		Apai_Idle_08
+1678	Sync	59		Apai_R2_Hammer_00
+1679	Sync	60		Apai_R2_Hammer_00
+1680	Sync	61		Apai_R2_Hammer_02
+1681	Sync	62		Apai_R2_Hammer_02
+1682	Sync	63		Apai_R2_Hammer_04
+1683	Sync	64		Apai_R2_Hammer_04
+1684	Sync	65		Apai_R2_Hammer_06
+1685	Sync	66		Apai_R2_Hammer_06
+1686	Sync	67		Apai_R2_Hammer_06
+1687	Sync	68		Apai_R2_Hammer_09
+1688	Sync	69		Apai_R2_Hammer_09
+1689	Sync	70		Apai_R2_Hammer_11
+1690	Sync	71		Apai_R2_Hammer_12
+1691	Sync	72		Apai_R2_Hammer_13
+1692	Sync	73	Dodge,Heavy	Apai_R2_Hammer_14
+1693	Sync	74	Dodge,Heavy	Apai_R2_Hammer_14
+1694	Sync	75	Dodge,Heavy	Apai_R2_Hammer_14
+1695	Sync	76	Dodge,Heavy	Apai_R2_Hammer_14
+1696	Sync	77	Dodge,Heavy	Apai_R2_Hammer_14
+1697	Sync	78	Dodge,Heavy	Apai_R2_Hammer_14
+1698	Sync	79	Dodge,Heavy	Apai_R2_Hammer_14
+1699	Sync	80	Dodge,Heavy	Apai_R2_Hammer_14
+1700	Sync	81	Dodge,Heavy	Apai_R2_Hammer_14
+1701	Sync	82	Dodge,Heavy	Apai_R2_Hammer_14
+1702	Sync	83	Dodge,Heavy	Apai_R2_Hammer_14
+1703	Sync	84	Dodge,Heavy	Apai_R2_Hammer_14
+1704	Sync	85	Dodge,Heavy	Apai_R2_Hammer_14
+1705	Sync	86	Dodge,Heavy	Apai_R2_Hammer_17
+1706	Sync	87	Dodge,Heavy	Apai_R2_Hammer_17
+1707	Sync	88	Dodge,Heavy	Apai_R2_Hammer_17
+1708	Sync	89	Dodge,Heavy	Apai_R2_Hammer_20
+1709	Sync	90	Dodge,Heavy	Apai_R2_Hammer_20
+1710	Sync	91	Dodge,Heavy	Apai_R2_Hammer_20
+1711	Sync	92	Dodge,Heavy	Apai_R2_Hammer_20
+1712	Sync	93	Dodge,Heavy	Apai_R2_Hammer_24
+1713	Sync	94	Dodge,Heavy	Apai_R2_Hammer_24
+1714	Sync	95	Dodge,Heavy	Apai_R2_Hammer_24
+1715	Sync	96	Heavy	Apai_R2_Hammer_24
+1716	Sync	97	Heavy	Apai_R2_Hammer_28
+1717	Sync	98	Heavy	Apai_R2_Hammer_28
+1718	Sync	99		Apai_R2_Hammer_28
+1719	Sync	100		Apai_R2_Hammer_28
+1720	Sync	101		Apai_R2_Hammer_32
+1721	Sync	102		Apai_R2_Hammer_32
+1722	Sync	103		Apai_R2_Hammer_32
+1723	Sync	104		Apai_R2_Hammer_35
+1724	Sync	105		Apai_R2_Hammer_35
+1725	Sync	106		Apai_R2_Hammer_35
+1726	Sync	107		Apai_Idle_92
+1727	Sync	108		Apai_Idle_92
+1728	Sync	109		Apai_Idle_92
+1729	Sync	110		Apai_Idle_00
+1730	Sync	111		Apai_Idle_00
+1731	Sync	112		Apai_Idle_00
+1732	Sync	113		Apai_Idle_00
+1733	Sync	114		Apai_Idle_00
+1734	Sync_off	0	WarnRush	Apai_Idle_00
+1735	Sync_off	1	WarnRush	Apai_Idle_00
+1736	Sync_off	2	WarnRush	Apai_Idle_00
+1737	Sync_off	3	WarnRush	Apai_Idle_00
+1738	Sync_off	4	WarnRush	Apai_Idle_04
+1739	Sync_off	5	WarnRush	Apai_Idle_04
+1740	Sync_off	6	WarnRush	Apai_Idle_04
+1741	Sync_off	7	WarnRush	Apai_Idle_04
+1742	Sync_off	8	WarnRush	Apai_Idle_08
+1743	Sync_off	9	WarnRush	Apai_Idle_08
+1744	Sync_off	10	WarnRush	Apai_Idle_08
+1745	Sync_off	11	WarnRush	Apai_Idle_08
+1746	Sync_off	12	WarnRush	Apai_Idle_12
+1747	Sync_off	13	WarnRush	Apai_Idle_12
+1748	Sync_off	14	WarnRush	Apai_Idle_12
+1749	Sync_off	15	WarnRush	Apai_Idle_12
+1750	Sync_off	16	WarnRush	Apai_Idle_12
+1751	Sync_off	17	WarnRush	Apai_Idle_17
+1752	Sync_off	18	WarnRush	Apai_Idle_17
+1753	Sync_off	19	WarnRush	Apai_Idle_17
+1754	Sync_off	20	WarnRush	Apai_Idle_17
+1755	Sync_off	21	WarnRush	Apai_Idle_21
+1756	Sync_off	22	WarnRush	Apai_Idle_21
+1757	Sync_off	23	WarnRush	Apai_Idle_21
+1758	Sync_off	24	WarnRush	Apai_Idle_00
+1759	Sync_off	25	WarnRush	Apai_Idle_00
+1760	Sync_off	26	WarnRush	Apai_Idle_00
+1761	Sync_off	27	WarnRush	Apai_Idle_00
+1762	Sync_off	28	WarnRush	Apai_Idle_28
+1763	Sync_off	29	Slide,WarnRush	Apai_R2_Slide_01
+1764	Sync_off	30	Slide,WarnRush	Apai_R2_Slide_02
+1765	Sync_off	31	Dodge,FireRush,Slide	Apai_Slide_03
+1766	Sync_off	32	Dodge,FireRush,Slide	Apai_Slide_03
+1767	Sync_off	33	Dodge,FireRush,Slide	Apai_Slide_03
+1768	Sync_off	34	Dodge,FireRush,Slide	Apai_Slide_03
+1769	Sync_off	35	Dodge,FireRush,Slide	Apai_Slide_03
+1770	Sync_off	36	Dodge,FireRush,Slide	Apai_Slide_03
+1771	Sync_off	37	Dodge,FireRush,Slide	Apai_Slide_03
+1772	Sync_off	38	Dodge,FireRush,Slide	Apai_Slide_06
+1773	Sync_off	39	Dodge,FireRush,Slide	Apai_Slide_06
+1774	Sync_off	40	Dodge,FireRush,Slide	Apai_Slide_06
+1775	Sync_off	41	Dodge,FireRush,Slide	Apai_Slide_09
+1776	Sync_off	42	Dodge,FireRush,Slide	Apai_Slide_09
+1777	Sync_off	43	Dodge,FireRush,Slide	Apai_Land_00
+1778	Sync_off	44	Dodge,FireRush,Slide	Apai_Land_00
+1779	Sync_off	45	Dodge,FireRush,Slide	Apai_Idle_32
+1780	Sync_off	46	Dodge,FireRush	Apai_Idle_00
+1781	Sync_off	47	Dodge,FireRush	Apai_Run_00
+1782	Sync_off	48	FireRush	Apai_Idle_00
+1783	Sync_off	49	FireRush	Apai_Idle_00
+1784	Sync_off	50	FireRush	Apai_Idle_00
+1785	Sync_off	51		Apai_Idle_00
+1786	Sync_off	52		Apai_Idle_04
+1787	Sync_off	53		Apai_Idle_04
+1788	Sync_off	54		Apai_Idle_04
+1789	Sync_off	55		Apai_Idle_04
+1790	Sync_off	56		Apai_Idle_08
+1791	Sync_off	57		Apai_Idle_08
+1792	Sync_off	58		Apai_Idle_08
+1793	Sync_off	59		Apai_R2_Hammer_00
+1794	Sync_off	60		Apai_R2_Hammer_00
+1795	Sync_off	61		Apai_R2_Hammer_02
+1796	Sync_off	62		Apai_R2_Hammer_02
+1797	Sync_off	63		Apai_R2_Hammer_04
+1798	Sync_off	64		Apai_R2_Hammer_04
+1799	Sync_off	65		Apai_R2_Hammer_06
+1800	Sync_off	66		Apai_R2_Hammer_06
+1801	Sync_off	67		Apai_R2_Hammer_06
+1802	Sync_off	68		Apai_R2_Hammer_09
+1803	Sync_off	69		Apai_R2_Hammer_09
+1804	Sync_off	70		Apai_R2_Hammer_11
+1805	Sync_off	71		Apai_R2_Hammer_12
+1806	Sync_off	72		Apai_R2_Hammer_13
+1807	Sync_off	73	Heavy	Apai_R2_Hammer_14
+1808	Sync_off	74	Heavy	Apai_R2_Hammer_14
+1809	Sync_off	75	Heavy	Apai_R2_Hammer_14
+1810	Sync_off	76	Heavy	Apai_R2_Hammer_14
+1811	Sync_off	77	Heavy	Apai_R2_Hammer_14
+1812	Sync_off	78	Heavy	Apai_R2_Hammer_14
+1813	Sync_off	79	Heavy	Apai_R2_Hammer_14
+1814	Sync_off	80	Heavy	Apai_R2_Hammer_14
+1815	Sync_off	81	Heavy	Apai_R2_Hammer_14
+1816	Sync_off	82	Heavy	Apai_R2_Hammer_14
+1817	Sync_off	83	Heavy	Apai_R2_Hammer_14
+1818	Sync_off	84	Heavy	Apai_R2_Hammer_14
+1819	Sync_off	85	Heavy	Apai_R2_Hammer_14
+1820	Sync_off	86	Heavy	Apai_R2_Hammer_17
+1821	Sync_off	87	Heavy	Apai_R2_Hammer_17
+1822	Sync_off	88	Heavy	Apai_R2_Hammer_17
+1823	Sync_off	89	Heavy	Apai_R2_Hammer_20
+1824	Sync_off	90	Heavy	Apai_R2_Hammer_20
+1825	Sync_off	91	Heavy	Apai_R2_Hammer_20
+1826	Sync_off	92	Heavy	Apai_R2_Hammer_20
+1827	Sync_off	93	Heavy	Apai_R2_Hammer_24
+1828	Sync_off	94	Heavy	Apai_R2_Hammer_24
+1829	Sync_off	95	Heavy	Apai_R2_Hammer_24
+1830	Sync_off	96	Heavy	Apai_R2_Hammer_24
+1831	Sync_off	97	Heavy	Apai_R2_Hammer_28
+1832	Sync_off	98	Heavy	Apai_R2_Hammer_28
+1833	Sync_off	99		Apai_R2_Hammer_28
+1834	Sync_off	100		Apai_R2_Hammer_28
+1835	Sync_off	101		Apai_R2_Hammer_32
+1836	Sync_off	102		Apai_R2_Hammer_32
+1837	Sync_off	103		Apai_R2_Hammer_32
+1838	Sync_off	104		Apai_R2_Hammer_35
+1839	Sync_off	105		Apai_R2_Hammer_35
+1840	Sync_off	106		Apai_R2_Hammer_35
+1841	Sync_off	107		Apai_Idle_92
+1842	Sync_off	108		Apai_Idle_92
+1843	Sync_off	109		Apai_Idle_92
+1844	Sync_off	110		Apai_Idle_00
+1845	Sync_off	111		Apai_Idle_00
+1846	Sync_off	112		Apai_Idle_00
+1847	Sync_off	113		Apai_Idle_00
+1848	Sync_off	114		Apai_Idle_00
+1849	Miss	0		Apai_Idle_00
+1850	Miss	1		Apai_Idle_00
+1851	Miss	2		Apai_Idle_00
+1852	Miss	3		Apai_Idle_00
+1853	Miss	4		Apai_Idle_04
+1854	Miss	5		Apai_Idle_04
+1855	Miss	6		Apai_Idle_04
+1856	Miss	7		Apai_Idle_04
+1857	Miss	8		Apai_Idle_08
+1858	Miss	9		Apai_Idle_08
+1859	Miss	10		Apai_Idle_08
+1860	Miss	11		Apai_Idle_08
+1861	Miss	12		Apai_R2_Hammer_00
+1862	Miss	13		Apai_R2_Hammer_00
+1863	Miss	14		Apai_R2_Hammer_02
+1864	Miss	15		Apai_R2_Hammer_02
+1865	Miss	16		Apai_R2_Hammer_04
+1866	Miss	17		Apai_R2_Hammer_04
+1867	Miss	18		Apai_R2_Hammer_06
+1868	Miss	19		Apai_R2_Hammer_06
+1869	Miss	20		Apai_R2_Hammer_06
+1870	Miss	21		Apai_R2_Hammer_09
+1871	Miss	22		Apai_R2_Hammer_09
+1872	Miss	23		Apai_R2_Hammer_11
+1873	Miss	24		Apai_R2_Hammer_12
+1874	Miss	25		Apai_R2_Hammer_13
+1875	Miss	26		Apai_R2_Hammer_14
+1876	Miss	27		Apai_R2_Hammer_14
+1877	Miss	28		Apai_R2_Hammer_14
+1878	Miss	29		Apai_R2_Hammer_17
+1879	Miss	30		Apai_R2_Hammer_17
+1880	Miss	31		Apai_R2_Hammer_17
+1881	Miss	32		Apai_R2_Hammer_20
+1882	Miss	33		Apai_R2_Hammer_20
+1883	Miss	34		Apai_R2_Hammer_20
+1884	Miss	35		Apai_R2_Hammer_20
+1885	Miss	36		Apai_R2_Hammer_24
+1886	Miss	37		Apai_R2_Hammer_24
+1887	Miss	38		Apai_R2_Hammer_24
+1888	Miss	39		Apai_R2_Hammer_24
+1889	Miss	40		Apai_R2_Hammer_28
+1890	Miss	41		Apai_R2_Hammer_28
+1891	Miss	42		Apai_R2_Hammer_28
+1892	Miss	43		Apai_R2_Hammer_28
+1893	Miss	44		Apai_R2_Hammer_32
+1894	Miss	45		Apai_R2_Hammer_32
+1895	Miss	46		Apai_R2_Hammer_32
+1896	Miss	47		Apai_R2_Hammer_35
+1897	Miss	48		Apai_R2_Hammer_35
+1898	Miss	49		Apai_R2_Hammer_35
+1899	Miss	50		Apai_Idle_92
+1900	Miss	51		Apai_Idle_92
+1901	Miss	52		Apai_Idle_92
+1902	Miss	53		Apai_Idle_00
+1903	Miss	54		Apai_Idle_00
+1904	Miss	55		Apai_Idle_00
+1905	Miss	56		Apai_Idle_00
+1906	Miss	57		Apai_Idle_00
+1907	Miss	58		Apai_Idle_00
+1908	Miss	59		Apai_Idle_04
+1909	Miss	60		Apai_Idle_04
+1910	Miss	61		Apai_Idle_04
+1911	Miss	62		Apai_Idle_04
+1912	Miss	63		Apai_Idle_08
+1913	Miss	64		Apai_Idle_08
+1914	Miss	65		Apai_Idle_08
+1915	Miss	66		Apai_Idle_08
+1916	Miss	67		Apai_Idle_12
+1917	Armor	0		Apai_Idle_00
+1918	Armor	1		Apai_Idle_00
+1919	Armor	2		Apai_Idle_00
+1920	Armor	3		Apai_Idle_00
+1921	Armor	4		Apai_Idle_04
+1922	Armor	5		Apai_Idle_04
+1923	Armor	6		Apai_Idle_04
+1924	Armor	7		Apai_Idle_04
+1925	Armor	8		Apai_Idle_08
+1926	Armor	9		Apai_Idle_08
+1927	Armor	10		Apai_Idle_08
+1928	Armor	11		Apai_Idle_08
+1929	Armor	12		Apai_R2_Hammer_00
+1930	Armor	13		Apai_R2_Hammer_00
+1931	Armor	14		Apai_R2_Hammer_02
+1932	Armor	15		Apai_R2_Hammer_02
+1933	Armor	16		Apai_R2_Hammer_04
+1934	Armor	17		Apai_R2_Hammer_04
+1935	Armor	18		Apai_R2_Hammer_06
+1936	Armor	19		Apai_R2_Hammer_06
+1937	Armor	20		Apai_R2_Hammer_06
+1938	Armor	21		Apai_R2_Hammer_09
+1939	Armor	22		Apai_R2_Hammer_09
+1940	Armor	23		Apai_R2_Hammer_11
+1941	Armor	24		Apai_R2_Hammer_12
+1942	Armor	25		Apai_R2_Hammer_13
+1943	Armor	26	Armored	Apai_R2_Hammer_14
+1944	Armor	27	Armored	Apai_R2_Hammer_14
+1945	Armor	28	Armored	Apai_R2_Hammer_14
+1946	Armor	29	Armored	Apai_R2_Hammer_14
+1947	Armor	30	Armored	Apai_R2_Hammer_14
+1948	Armor	31	Armored	Apai_R2_Hammer_14
+1949	Armor	32	Armored	Apai_R2_Hammer_14
+1950	Armor	33	Armored	Apai_R2_Hammer_14
+1951	Armor	34	Armored	Apai_R2_Hammer_17
+1952	Armor	35	Armored	Apai_R2_Hammer_17
+1953	Armor	36	Armored	Apai_R2_Hammer_17
+1954	Armor	37	Armored	Apai_R2_Hammer_20
+1955	Armor	38	Armored	Apai_R2_Hammer_20
+1956	Armor	39	Armored	Apai_R2_Hammer_20
+1957	Armor	40	Armored	Apai_R2_Hammer_20
+1958	Armor	41	Armored	Apai_R2_Hammer_24
+1959	Armor	42	Armored	Apai_R2_Hammer_24
+1960	Armor	43	Armored	Apai_R2_Hammer_24
+1961	Armor	44		Apai_R2_Hammer_24
+1962	Armor	45		Apai_R2_Hammer_28
+1963	Armor	46		Apai_R2_Hammer_28
+1964	Armor	47		Apai_R2_Hammer_28
+1965	Armor	48		Apai_R2_Hammer_28
+1966	Armor	49		Apai_R2_Hammer_32
+1967	Armor	50		Apai_R2_Hammer_32
+1968	Armor	51		Apai_R2_Hammer_32
+1969	Armor	52		Apai_R2_Hammer_35
+1970	Armor	53		Apai_R2_Hammer_35
+1971	Armor	54		Apai_R2_Hammer_35
+1972	Armor	55		Apai_Idle_92
+1973	Armor	56		Apai_Idle_92
+1974	Armor	57		Apai_Idle_92
+1975	Armor	58		Apai_Idle_00
+1976	Armor	59		Apai_Idle_00
+1977	Armor	60		Apai_Idle_00
+1978	Armor	61		Apai_Idle_00
+1979	Armor	62		Apai_Idle_00
+1980	Armor	63		Apai_Idle_00
+1981	Armor	64		Apai_Idle_04
+1982	Armor	65		Apai_Idle_04
+1983	Armor	66		Apai_Idle_04
+1984	Armor	67		Apai_Idle_04
+1985	Armor	68		Apai_Idle_08
+1986	Armor	69		Apai_Idle_08
+1987	Armor	70		Apai_Idle_08
+1988	Armor	71		Apai_Idle_08
+1989	Brawl	0		Apai_Idle_00
+1990	Brawl	1		Apai_Idle_00
+1991	Brawl	2		Apai_Idle_00
+1992	Brawl	3		Apai_Idle_00
+1993	Brawl	4		Apai_Idle_04
+1994	Brawl	5	WarnWave	Apai_Idle_04
+1995	Brawl	6	WarnWave	Apai_Idle_04
+1996	Brawl	7	WarnWave	Apai_Idle_04
+1997	Brawl	8	WarnWave	Apai_Idle_08
+1998	Brawl	9	WarnWave	Apai_Idle_08
+1999	Brawl	10	WarnWave	Apai_Idle_08
+2000	Brawl	11	WarnWave	Apai_Idle_08
+2001	Brawl	12	WarnWave	Apai_Idle_00
+2002	Brawl	13	WarnWave	Apai_Idle_00
+2003	Brawl	14	WarnWave	Apai_Jab_02
+2004	Brawl	15	WarnWave	Apai_Jab_02
+2005	Brawl	16	WarnWave	Apai_Jab_04
+2006	Brawl	17	Hit,Hit,WarnWave	Apai_Jab_05
+2007	Brawl	18	Hit,Hit,WarnWave	Apai_Jab_05
+2008	Brawl	19	Hit,Hit,WarnWave	Apai_Jab_05
+2009	Brawl	20	Hit,Hit,WarnWave	Apai_Jab_05
+2010	Brawl	21	Hit,Hit,WarnWave	Apai_Jab_05
+2011	Brawl	22	Hit,Hit,WarnWave	Apai_Jab_07
+2012	Brawl	23	Hit,Hit,WarnWave	Apai_Jab_07
+2013	Brawl	24	Hit,Hit,WarnWave	Apai_Jab_09
+2014	Brawl	25	Hit,Hit,WarnWave	Apai_Jab_09
+2015	Brawl	26	Hit,Hit,WarnWave	Apai_Elbow_02
+2016	Brawl	27	Hit,Hit,WarnWave	Apai_Elbow_02
+2017	Brawl	28	Hit,Hit,WarnWave	Apai_Elbow_04
+2018	Brawl	29	WarnWave	Apai_Elbow_04
+2019	Brawl	30	Elbow,Elbow,WarnWave	Apai_Elbow_06
+2020	Brawl	31	Elbow,Elbow,WarnWave	Apai_Elbow_06
+2021	Brawl	32	Elbow,Elbow,WarnWave	Apai_Elbow_06
+2022	Brawl	33	Elbow,Elbow,WarnWave	Apai_Elbow_06
+2023	Brawl	34	Elbow,Elbow,WarnWave	Apai_Elbow_06
+2024	Brawl	35	Elbow,Elbow,WarnWave	Apai_Elbow_06
+2025	Brawl	36	Elbow,Elbow,WarnWave	Apai_Elbow_08
+2026	Brawl	37	Elbow,Elbow,WarnWave	Apai_Elbow_10
+2027	Brawl	38	Elbow,Elbow,WarnWave	Apai_R2_Hammer_00
+2028	Brawl	39	Elbow,Elbow,WarnWave	Apai_R2_Hammer_00
+2029	Brawl	40	Elbow,Elbow,WarnWave	Apai_R2_Hammer_02
+2030	Brawl	41	Elbow,Elbow,WarnWave	Apai_R2_Hammer_02
+2031	Brawl	42	Elbow,Elbow,WarnWave	Apai_R2_Hammer_04
+2032	Brawl	43	WarnWave	Apai_R2_Hammer_04
+2033	Brawl	44	WarnWave	Apai_R2_Hammer_06
+2034	Brawl	45	WarnWave	Apai_R2_Hammer_06
+2035	Brawl	46	WarnWave	Apai_R2_Hammer_06
+2036	Brawl	47	WarnWave	Apai_R2_Hammer_09
+2037	Brawl	48	WarnWave	Apai_R2_Hammer_09
+2038	Brawl	49	WarnWave	Apai_R2_Hammer_11
+2039	Brawl	50	WarnWave	Apai_R2_Hammer_12
+2040	Brawl	51	WarnWave	Apai_R2_Hammer_13
+2041	Brawl	52	Heavy,Heavy,WarnWave	Apai_R2_Hammer_14
+2042	Brawl	53	Heavy,Heavy,WarnWave	Apai_R2_Hammer_14
+2043	Brawl	54	Heavy,Heavy,WarnWave	Apai_R2_Hammer_14
+2044	Brawl	55	Heavy,Heavy,WarnWave	Apai_R2_Hammer_14
+2045	Brawl	56	Heavy,Heavy,WarnWave	Apai_R2_Hammer_14
+2046	Brawl	57	Heavy,Heavy,WarnWave	Apai_R2_Hammer_14
+2047	Brawl	58	Heavy,Heavy,WarnWave	Apai_R2_Hammer_14
+2048	Brawl	59	Heavy,Heavy,WarnWave	Apai_R2_Hammer_14
+2049	Brawl	60	Heavy,Heavy,WarnWave	Apai_R2_Hammer_14
+2050	Brawl	61	Heavy,Heavy,WarnWave	Apai_R2_Hammer_14
+2051	Brawl	62	Heavy,Heavy,WarnWave	Apai_R2_Hammer_14
+2052	Brawl	63	Heavy,Heavy,WarnWave	Apai_R2_Hammer_14
+2053	Brawl	64	Heavy,Heavy,WarnWave	Apai_R2_Hammer_14
+2054	Brawl	65	Heavy,Heavy,WarnWave	Apai_R2_Hammer_17
+2055	Brawl	66	Heavy,Heavy,WarnWave	Apai_R2_Hammer_17
+2056	Brawl	67	Heavy,Heavy,WarnWave	Apai_R2_Hammer_17
+2057	Brawl	68	Heavy,Heavy,WarnWave	Apai_R2_Hammer_20
+2058	Brawl	69	Heavy,Heavy,WarnWave	Apai_R2_Hammer_20
+2059	Brawl	70	Heavy,Heavy,WarnWave	Apai_R2_Hammer_20
+2060	Brawl	71	Heavy,Heavy,WarnWave	Apai_R2_Hammer_20
+2061	Brawl	72	Heavy,Heavy,WarnWave	Apai_R2_Hammer_24
+2062	Brawl	73	Heavy,Heavy,WarnWave	Apai_R2_Hammer_24
+2063	Brawl	74	Heavy,Heavy,WarnWave	Apai_R2_Hammer_24
+2064	Brawl	75	Heavy,Heavy,WarnWave	Apai_R2_Hammer_24
+2065	Brawl	76	Heavy,Heavy,WarnWave	Apai_R2_Hammer_28
+2066	Brawl	77	Heavy,Heavy,WarnWave	Apai_R2_Hammer_28
+2067	Brawl	78	WarnWave	Apai_R2_Hammer_28
+2068	Brawl	79	FireWave	Apai_R2_Hammer_28
+2069	Brawl	80	FireWave	Apai_R2_Hammer_32
+2070	Brawl	81	FireWave	Apai_R2_Hammer_32
+2071	Brawl	82	FireWave	Apai_R2_Hammer_32
+2072	Brawl	83	FireWave	Apai_R2_Hammer_35
+2073	Brawl	84	FireWave	Apai_R2_Hammer_35
+2074	Brawl	85	FireWave	Apai_R2_Hammer_35
+2075	Brawl	86	FireWave	Apai_Idle_92
+2076	Brawl	87	FireWave	Apai_Idle_92
+2077	Brawl	88	FireWave	Apai_Idle_92
+2078	Brawl	89	FireWave	Apai_Idle_00
+2079	Brawl	90	FireWave	Apai_Idle_00
+2080	Brawl	91	FireWave	Apai_Idle_00
+2081	Brawl	92	FireWave	Apai_Idle_00
+2082	Brawl	93	FireWave	Apai_Idle_00
+2083	Brawl	94	FireWave	Apai_Idle_00
+2084	Brawl	95	FireWave	Apai_Idle_04
+2085	Brawl	96	FireWave	Apai_Idle_04
+2086	Brawl	97	FireWave	Apai_Idle_04
+2087	Brawl	98	FireWave	Apai_Idle_04
+2088	Brawl	99	FireWave	Apai_Idle_08
+2089	Brawl	100	FireWave	Apai_Idle_08
+2090	Brawl	101	FireWave,TakeHit	Apai_Hurt_00
+2091	Brawl	102	FireWave,TakeHit	Apai_Hurt_00
+2092	Brawl	103	FireWave,TakeHit	Apai_Hurt_00
+2093	Brawl	104	FireWave,TakeHit	Apai_Hurt_00
+2094	Brawl	105	FireWave,TakeHit	Apai_Hurt_00
+2095	Brawl	106	FireWave,TakeHit	Apai_Hurt_00
+2096	Sample	0		Apai_Idle_00
+2097	Sample	1		Apai_Idle_00
+2098	Sample	2		Apai_Idle_00
+2099	Sample	3		Apai_Idle_00
+2100	Sample	4		Apai_Idle_04
+2101	Sample	5		Apai_Idle_04
+2102	Sample	6		Apai_Idle_04
+2103	Sample	7		Apai_Idle_04
+2104	Sample	8		Apai_Idle_08
+2105	Sample	9		Apai_Idle_08
+2106	Sample	10		Apai_Idle_08
+2107	Sample	11		Apai_Idle_08
+2108	Sample	12		Apai_Idle_00
+2109	Sample	13		Apai_Idle_00
+2110	Sample	14		Apai_Jab_02
+2111	Sample	15		Apai_Jab_02
+2112	Sample	16		Apai_Jab_04
+2113	Sample	17	Hit	Apai_Jab_05
+2114	Sample	18	Hit	Apai_Jab_05
+2115	Sample	19	Hit	Apai_Jab_05
+2116	Sample	20	Hit	Apai_Jab_05
+2117	Sample	21	Hit	Apai_Jab_05
+2118	Sample	22	Hit	Apai_Jab_07
+2119	Sample	23	Hit	Apai_Jab_07
+2120	Sample	24	Hit	Apai_Jab_09
+2121	Sample	25	Hit	Apai_Jab_09
+2122	Sample	26	Hit	Apai_Elbow_02
+2123	Sample	27	Hit	Apai_Elbow_02
+2124	Sample	28	Hit	Apai_Elbow_04
+2125	Sample	29		Apai_Elbow_04
+2126	Sample	30	Elbow	Apai_Elbow_06
+2127	Sample	31	Elbow	Apai_Elbow_06
+2128	Sample	32	Elbow	Apai_Elbow_06
+2129	Sample	33	Elbow	Apai_Elbow_06
+2130	Sample	34	Elbow	Apai_Elbow_06
+2131	Sample	35	Elbow,Swap	Apai_Elbow_06
+2132	Sample	36	Elbow,Swap	Apai_Elbow_06
+2133	Sample	37	Elbow,Swap	Apai_Elbow_10
+2134	Sample	38	Elbow,Swap	Apai_Idle_32
+2135	Sample	39	Elbow,Swap	Apai_R2_Lift_03
+2136	Sample	40	Elbow,Swap	Apai_Lift_04
+2137	Sample	41	Elbow,Hit,Swap	Apai_Lift_06
+2138	Sample	42	Elbow,Hit,Swap	Apai_Lift_06
+2139	Sample	43	Elbow,Hit,Swap	Apai_Lift_06
+2140	Sample	44	Elbow,Hit,Swap	Apai_Lift_06
+2141	Sample	45	Elbow,Hit,Swap	Apai_Lift_07
+2142	Sample	46	EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_09
+2143	Sample	47	EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_09
+2144	Sample	48	EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_09
+2145	Sample	49	EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_09
+2146	Sample	50	EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_09
+2147	Sample	51	EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_09
+2148	Sample	52	EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_09
+2149	Sample	53	EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_09
+2150	Sample	54	EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_09
+2151	Sample	55	EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_12
+2152	Sample	56	EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_12
+2153	Sample	57	EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_12
+2154	Sample	58	EchoHit,Heavy,Hit,Pincer,Pincer	Apai_Lift_15
+2155	Sample	59	EchoHit,Heavy,Pincer,Pincer	Apai_Lift_15
+2156	Sample	60	EchoHit,Heavy,Pincer,Pincer	Apai_Lift_15
+2157	Sample	61	EchoHit,Heavy,Pincer,Pincer	Apai_Lift_07
+2158	Sample	62	EchoHit,Heavy,Pincer,Pincer	Apai_Lift_07
+2159	Sample	63	EchoHit,Heavy,Pincer,Pincer	Apai_Lift_07
+2160	Sample	64	EchoHit,Heavy,Pincer,Pincer	Apai_Lift_06
+2161	Sample	65	EchoHit,Heavy,Pincer,Pincer	Apai_Lift_06
+2162	Sample	66	EchoHit,Heavy,Pincer,Pincer	Apai_Lift_04
+2163	Sample	67	EchoHit,Heavy,Pincer,Pincer	Apai_R2_Lift_03
+2164	Sample	68	Pincer,Pincer	Apai_Sweep_03
+2165	Sample	69	Pincer,Pincer	Apai_Idle_32
+2166	Sample	70	EchoOut,Pincer,Pincer	Apai_Idle_04
+2167	Sample	71	EchoOut	Apai_Idle_04
+2168	Sample	72	EchoOut	Apai_Idle_08
+2169	Sample	73	EchoOut	Apai_Idle_08
+2170	Sample	74	EchoOut	Apai_Idle_08
+2171	Sample	75	EchoOut	Apai_Idle_08
+2172	Sample	76	EchoOut	Apai_Idle_12
+2173	Sample	77	EchoOut	Apai_Idle_12
+2174	Sample	78	EchoOut	Apai_Idle_12
+2175	Sample	79	EchoOut	Apai_Idle_12
+2176	Sample	80	EchoOut	Apai_Idle_12
+2177	Sample	81	EchoOut	Apai_Idle_17
+2178	Sample	82	EchoOut	Apai_Idle_17
+2179	Sample	83	EchoOut	Apai_Idle_17
+2180	Sample	84		Apai_Idle_17
+2181	Sample	85		Apai_Idle_21
+2182	Sample	86		Apai_Idle_21
+2183	Sample	87		Apai_Idle_21
+2184	Sample	88		Apai_Idle_00
+2185	Sample	89		Apai_Idle_00
+2186	Sample	90		Apai_Idle_00
+2187	Sample	91		Apai_Idle_00
+2188	Sample	92		Apai_Idle_28
+2189	Cross	0		Apai_Idle_00
+2190	Cross	1		Apai_Idle_00
+2191	Cross	2		Apai_Idle_00
+2192	Cross	3		Apai_Idle_00
+2193	Cross	4		Apai_Idle_04
+2194	Cross	5		Apai_Idle_04
+2195	Cross	6		Apai_Idle_04
+2196	Cross	7		Apai_Idle_04
+2197	Cross	8		Apai_Idle_08
+2198	Cross	9		Apai_Idle_08
+2199	Cross	10		Apai_Idle_08
+2200	Cross	11		Apai_Idle_08
+2201	Cross	12		Apai_Idle_00
+2202	Cross	13		Apai_Idle_00
+2203	Cross	14		Apai_Jab_02
+2204	Cross	15		Apai_Jab_02
+2205	Cross	16		Apai_Jab_04
+2206	Cross	17	Hit	Apai_Jab_05
+2207	Cross	18	Hit	Apai_Jab_05
+2208	Cross	19	Hit	Apai_Jab_05
+2209	Cross	20	Hit	Apai_Jab_05
+2210	Cross	21	Hit	Apai_Jab_05
+2211	Cross	22	Hit	Apai_Jab_07
+2212	Cross	23	Hit	Apai_Jab_07
+2213	Cross	24	Hit	Apai_Jab_09
+2214	Cross	25	Hit	Apai_Jab_09
+2215	Cross	26	Hit	Apai_Elbow_02
+2216	Cross	27	Hit	Apai_Elbow_02
+2217	Cross	28	Hit	Apai_Elbow_04
+2218	Cross	29		Apai_Elbow_04
+2219	Cross	30	Elbow	Apai_Elbow_06
+2220	Cross	31	Elbow	Apai_Elbow_06
+2221	Cross	32	Elbow	Apai_Elbow_06
+2222	Cross	33	Elbow	Apai_Elbow_06
+2223	Cross	34	Elbow	Apai_Elbow_06
+2224	Cross	35	Elbow,Swap	Apai_Elbow_06
+2225	Cross	36	Elbow,Swap	Apai_Elbow_06
+2226	Cross	37	Elbow,Swap	Apai_Elbow_10
+2227	Cross	38	Elbow,Swap	Apai_Idle_32
+2228	Cross	39	Elbow,Swap	Apai_R2_Lift_03
+2229	Cross	40	Elbow,Swap	Apai_Lift_04
+2230	Cross	41	Elbow,Hit,Swap	Apai_Lift_06
+2231	Cross	42	Elbow,Hit,Swap	Apai_Lift_06
+2232	Cross	43	Elbow,Hit,Swap	Apai_Lift_06
+2233	Cross	44	Elbow,Hit,Swap	Apai_Lift_06
+2234	Cross	45	Elbow,Hit,Swap	Apai_Lift_07
+2235	Cross	46	Dodge,EchoHit,EchoHit,Hit,Pincer	Apai_Lift_09
+2236	Cross	47	Dodge,EchoHit,EchoHit,Hit,Pincer	Apai_Lift_09
+2237	Cross	48	Dodge,EchoHit,EchoHit,Hit,Pincer	Apai_Lift_09
+2238	Cross	49	Dodge,EchoHit,EchoHit,Hit,Pincer	Apai_Lift_09
+2239	Cross	50	Dodge,EchoHit,EchoHit,Hit,Pincer	Apai_Lift_09
+2240	Cross	51	Dodge,EchoHit,EchoHit,Hit,Pincer	Apai_Lift_09
+2241	Cross	52	Dodge,EchoHit,EchoHit,Hit,Pincer	Apai_Lift_09
+2242	Cross	53	Dodge,EchoHit,EchoHit,Hit,Pincer	Apai_Lift_09
+2243	Cross	54	Dodge,EchoHit,EchoHit,Hit,Pincer	Apai_Lift_09
+2244	Cross	55	Dodge,EchoHit,EchoHit,Hit,Pincer	Apai_Lift_12
+2245	Cross	56	Dodge,EchoHit,EchoHit,Hit,Pincer	Apai_Lift_12
+2246	Cross	57	Dodge,EchoHit,EchoHit,Hit,Pincer	Apai_Lift_12
+2247	Cross	58	Dodge,EchoHit,EchoHit,Hit,Pincer	Apai_Lift_15
+2248	Cross	59	Dodge,EchoHit,EchoHit,Pincer	Apai_Lift_15
+2249	Cross	60	Dodge,EchoHit,EchoHit,Pincer	Apai_Lift_15
+2250	Cross	61	Dodge,EchoHit,EchoHit,Pincer	Apai_Lift_07
+2251	Cross	62	Dodge,EchoHit,EchoHit,Pincer	Apai_Lift_07
+2252	Cross	63	Dodge,EchoHit,EchoHit,Pincer	Apai_Lift_07
+2253	Cross	64	Dodge,EchoHit,EchoHit,Pincer	Apai_Lift_06
+2254	Cross	65	EchoHit,EchoHit,Pincer	Apai_Lift_06
+2255	Cross	66	EchoHit,EchoHit,Pincer	Apai_Lift_04
+2256	Cross	67	EchoHit,EchoHit,Pincer	Apai_R2_Lift_03
+2257	Cross	68	Pincer	Apai_Sweep_03
+2258	Cross	69	Pincer	Apai_Idle_32
+2259	Cross	70	EchoOut,Pincer	Apai_Idle_04
+2260	Cross	71	EchoOut	Apai_Idle_04
+2261	Cross	72	EchoOut	Apai_Idle_08
+2262	Cross	73	EchoOut	Apai_Idle_08
+2263	Cross	74	EchoOut	Apai_Idle_08
+2264	Cross	75	EchoOut	Apai_Idle_08
+2265	Cross	76	EchoOut	Apai_Idle_12
+2266	Cross	77	EchoOut	Apai_Idle_12
+2267	Cross	78	EchoOut	Apai_Idle_12
+2268	Cross	79	EchoOut	Apai_Idle_12
+2269	Cross	80	EchoOut	Apai_Idle_12
+2270	Cross	81	EchoOut	Apai_Idle_17
+2271	Cross	82	EchoOut	Apai_Idle_17
+2272	Cross	83	EchoOut	Apai_Idle_17
+2273	Cross	84		Apai_Idle_17
+2274	Cross	85		Apai_Idle_21
+2275	Cross	86		Apai_Idle_21
+2276	Cross	87		Apai_Idle_21
+2277	Cross	88		Apai_Idle_00
+2278	Cross	89		Apai_Idle_00
+2279	Cross	90		Apai_Idle_00
+2280	Cross	91		Apai_Idle_00
+2281	Cross	92		Apai_Idle_28
+2282	Refund	0		Apai_Idle_00
+2283	Refund	1		Apai_Idle_00
+2284	Refund	2		Apai_Idle_00
+2285	Refund	3		Apai_Idle_00
+2286	Refund	4		Apai_Idle_04
+2287	Refund	5		Apai_Idle_04
+2288	Refund	6		Apai_Idle_04
+2289	Refund	7		Apai_Idle_04
+2290	Refund	8		Apai_Idle_08
+2291	Refund	9		Apai_Idle_08
+2292	Refund	10		Apai_Idle_08
+2293	Refund	11		Apai_Idle_08
+2294	Refund	12		Apai_Idle_00
+2295	Refund	13		Apai_Idle_00
+2296	Refund	14		Apai_Jab_02
+2297	Refund	15		Apai_Jab_02
+2298	Refund	16		Apai_Jab_04
+2299	Refund	17	Hit	Apai_Jab_05
+2300	Refund	18	Hit	Apai_Jab_05
+2301	Refund	19	Hit	Apai_Jab_05
+2302	Refund	20	Hit	Apai_Jab_05
+2303	Refund	21	Hit	Apai_Jab_05
+2304	Refund	22	Hit	Apai_Jab_07
+2305	Refund	23	Hit	Apai_Jab_07
+2306	Refund	24	Hit	Apai_Jab_09
+2307	Refund	25	Hit	Apai_Jab_09
+2308	Refund	26	Hit	Apai_Elbow_02
+2309	Refund	27	Hit	Apai_Elbow_02
+2310	Refund	28	Hit	Apai_Elbow_04
+2311	Refund	29		Apai_Elbow_04
+2312	Refund	30	Elbow	Apai_Elbow_06
+2313	Refund	31	Elbow	Apai_Elbow_06
+2314	Refund	32	Elbow	Apai_Elbow_06
+2315	Refund	33	Elbow	Apai_Elbow_06
+2316	Refund	34	Elbow	Apai_Elbow_06
+2317	Refund	35	Elbow,Swap	Apai_Elbow_06
+2318	Refund	36	Elbow,Swap	Apai_Elbow_06
+2319	Refund	37	Elbow,Swap	Apai_Elbow_10
+2320	Refund	38	Elbow,Swap	Apai_Idle_32
+2321	Refund	39	Elbow,Swap	Apai_R2_Lift_03
+2322	Refund	40	Elbow,Swap	Apai_Lift_04
+2323	Refund	41	Elbow,Hit,Swap	Apai_Lift_06
+2324	Refund	42	Elbow,Hit,Swap	Apai_Lift_06
+2325	Refund	43	Elbow,Hit,Swap	Apai_Lift_06
+2326	Refund	44	Elbow,Hit,Swap	Apai_Lift_06
+2327	Refund	45	Elbow,Hit,Swap	Apai_Lift_07
+2328	Refund	46	Dodge,EchoHit,Hit,Pincer	Apai_Lift_09
+2329	Refund	47	Dodge,EchoHit,Hit,Pincer	Apai_Lift_09
+2330	Refund	48	Dodge,EchoHit,Hit,Pincer	Apai_Lift_09
+2331	Refund	49	Dodge,EchoHit,Hit,Pincer	Apai_Lift_09
+2332	Refund	50	Dodge,EchoHit,Hit,Pincer	Apai_Lift_09
+2333	Refund	51	Dodge,EchoHit,Hit,Pincer	Apai_Lift_09
+2334	Refund	52	Dodge,EchoHit,Hit,Pincer	Apai_Lift_09
+2335	Refund	53	Dodge,EchoHit,Hit,Pincer	Apai_Lift_09
+2336	Refund	54	Dodge,EchoHit,Hit,Pincer	Apai_Lift_09
+2337	Refund	55	Dodge,EchoHit,Hit,Pincer	Apai_Lift_12
+2338	Refund	56	Dodge,EchoHit,Hit,Pincer	Apai_Lift_12
+2339	Refund	57	Dodge,EchoHit,Hit,Pincer	Apai_Lift_12
+2340	Refund	58	Dodge,EchoHit,Hit,Pincer	Apai_Lift_15
+2341	Refund	59	Dodge,EchoHit,Pincer	Apai_Lift_15
+2342	Refund	60	Dodge,EchoHit,Pincer	Apai_Lift_15
+2343	Refund	61	Dodge,EchoHit,Pincer	Apai_Lift_07
+2344	Refund	62	Dodge,EchoHit,Pincer	Apai_Lift_07
+2345	Refund	63	Dodge,EchoHit,Pincer	Apai_Lift_07
+2346	Refund	64	Dodge,EchoHit,Pincer	Apai_Lift_06
+2347	Refund	65	EchoHit,Pincer	Apai_Lift_06
+2348	Refund	66	EchoHit,Pincer	Apai_Lift_04
+2349	Refund	67	EchoHit,Pincer	Apai_R2_Lift_03
+2350	Refund	68	Pincer	Apai_Sweep_03
+2351	Refund	69	Pincer	Apai_Idle_32
+2352	Refund	70	EchoOut,Pincer	Apai_Idle_04
+2353	Refund	71	EchoOut	Apai_Idle_04
+2354	Refund	72	EchoOut	Apai_Idle_08
+2355	Refund	73	EchoOut	Apai_Idle_08
+2356	Refund	74	EchoOut	Apai_Idle_08
+2357	Refund	75	EchoOut	Apai_Idle_08
+2358	Refund	76	EchoOut	Apai_Idle_12
+2359	Refund	77	EchoOut	Apai_Idle_12
+2360	Refund	78	EchoOut	Apai_Idle_12
+2361	Refund	79	EchoOut	Apai_Idle_12
+2362	Refund	80	EchoOut	Apai_Idle_12
+2363	Refund	81	EchoOut	Apai_Idle_17
+2364	Refund	82	EchoOut	Apai_Idle_17
+2365	Refund	83	EchoOut	Apai_Idle_17
+2366	Refund	84		Apai_Idle_17
+2367	Refund	85		Apai_Idle_21
+2368	Refund	86		Apai_Idle_21
+2369	Refund	87		Apai_Idle_21
+2370	Refund	88		Apai_Idle_00
+2371	Refund	89		Apai_Idle_00
+2372	Refund	90		Apai_Idle_00
+2373	Refund	91		Apai_Idle_00
+2374	Refund	92		Apai_Idle_28
+2375	SideKick	0		Apai_Idle_00
+2376	SideKick	1		Apai_Idle_00
+2377	SideKick	2		Apai_Idle_00
+2378	SideKick	3		Apai_Idle_00
+2379	SideKick	4		Apai_Idle_04
+2380	SideKick	5		Apai_Idle_04
+2381	SideKick	6		Apai_Idle_04
+2382	SideKick	7		Apai_Idle_04
+2383	SideKick	8		Apai_Idle_08
+2384	SideKick	9		Apai_Idle_08
+2385	SideKick	10		Apai_Idle_08
+2386	SideKick	11		Apai_Idle_08
+2387	SideKick	12		Apai_Idle_00
+2388	SideKick	13		Apai_Idle_00
+2389	SideKick	14		Apai_Idle_00
+2390	SideKick	15		Apai_Sweep_03
+2391	SideKick	16		Apai_Sweep_03
+2392	SideKick	17		Apai_Sweep_03
+2393	SideKick	18		Apai_Sweep_06
+2394	SideKick	19		Apai_Sweep_06
+2395	SideKick	20		Apai_Sweep_08
+2396	SideKick	21	Sweep	Apai_Sweep_09
+2397	SideKick	22	Sweep	Apai_Sweep_09
+2398	SideKick	23	Sweep	Apai_Sweep_09
+2399	SideKick	24	Sweep	Apai_Sweep_09
+2400	SideKick	25	Sweep	Apai_Sweep_09
+2401	SideKick	26	Sweep	Apai_Sweep_09
+2402	SideKick	27	Sweep	Apai_Sweep_09
+2403	SideKick	28	Sweep	Apai_Sweep_12
+2404	SideKick	29	Sweep	Apai_Sweep_12
+2405	SideKick	30	Sweep	Apai_Sweep_12
+2406	SideKick	31	Sweep	Apai_Sweep_15
+2407	SideKick	32	Sweep	Apai_Sweep_15
+2408	SideKick	33	Sweep	Apai_Sweep_06
+2409	SideKick	34	Sweep	Apai_Sweep_06
+2410	SideKick	35	Sweep	Apai_Shoulder_04
+2411	SideKick	36	Sweep	Apai_Shoulder_04
+2412	SideKick	37	Sweep	Apai_Shoulder_06
+2413	SideKick	38	Sweep	Apai_Shoulder_06
+2414	SideKick	39	Hit,Sweep	Apai_Shoulder_08
+2415	SideKick	40	Hit,Sweep	Apai_Shoulder_08
+2416	SideKick	41	Hit,Sweep	Apai_Shoulder_08
+2417	SideKick	42	Hit,Sweep	Apai_Shoulder_08
+2418	SideKick	43	Hit,Sweep	Apai_Shoulder_08
+2419	SideKick	44	Hit	Apai_Shoulder_08
+2420	SideKick	45	Hit	Apai_Shoulder_08
+2421	SideKick	46	Hit	Apai_Shoulder_11
+2422	SideKick	47	Hit	Apai_Shoulder_11
+2423	SideKick	48	Hit	Apai_Shoulder_13
+2424	SideKick	49	Hit	Apai_Shoulder_13
+2425	SideKick	50	Hit	Apai_Shoulder_13
+2426	SideKick	51	Hit	Apai_Shoulder_04
+2427	SideKick	52		Apai_Shoulder_04
+2428	SideKick	53		Apai_Break_05
+2429	SideKick	54		Apai_Break_05
+2430	SideKick	55		Apai_Break_07
+2431	SideKick	56		Apai_Break_07
+2432	SideKick	57		Apai_Break_07
+2433	SideKick	58		Apai_Break_10
+2434	SideKick	59		Apai_Break_11
+2435	SideKick	60	Heavy	Apai_Break_12
+2436	SideKick	61	Heavy	Apai_Break_12
+2437	SideKick	62	Heavy	Apai_Break_12
+2438	SideKick	63	Heavy	Apai_Break_12
+2439	SideKick	64	Heavy	Apai_Break_12
+2440	SideKick	65	Heavy	Apai_Break_12
+2441	SideKick	66	Heavy	Apai_Break_12
+2442	SideKick	67	Heavy	Apai_Break_12
+2443	SideKick	68	Heavy	Apai_Break_12
+2444	SideKick	69	Heavy	Apai_Break_12
+2445	SideKick	70	Heavy	Apai_Break_12
+2446	SideKick	71	Heavy	Apai_Break_16
+2447	SideKick	72	Heavy	Apai_Break_16
+2448	SideKick	73	Heavy	Apai_Break_16
+2449	SideKick	74	Heavy	Apai_Break_19
+2450	SideKick	75	Heavy	Apai_Break_19
+2451	SideKick	76	Heavy	Apai_Break_19
+2452	SideKick	77	Heavy	Apai_Break_22
+2453	SideKick	78	Heavy	Apai_Break_22
+2454	SideKick	79	Heavy	Apai_Break_22
+2455	SideKick	80	Heavy	Apai_Break_07
+2456	SideKick	81	Heavy	Apai_Break_07
+2457	SideKick	82	Heavy	Apai_Break_07
+2458	SideKick	83		Apai_Sweep_06
+2459	SideKick	84		Apai_Sweep_06
+2460	SideKick	85		Apai_Sweep_06
+2461	SideKick	86		Apai_Idle_32
+2462	SideKick	87		Apai_Idle_32
+2463	SideKick	88		Apai_Idle_32
+2464	SideKick	89		Apai_Idle_00
+2465	SideKick	90		Apai_Idle_00
+2466	SideKick	91		Apai_Idle_00
+2467	SideKick	92		Apai_Idle_00
+2468	SideKick	93		Apai_Idle_00
+2469	SideKick	94		Apai_Idle_00
+2470	SideKick	95		Apai_Idle_04
+2471	SideKick	96		Apai_Idle_04
+2472	Interrupt	0	WarnRush	Apai_Idle_00
+2473	Interrupt	1	WarnRush	Apai_Idle_00
+2474	Interrupt	2	WarnRush	Apai_Idle_00
+2475	Interrupt	3	WarnRush	Apai_Idle_00
+2476	Interrupt	4	WarnRush	Apai_Idle_04
+2477	Interrupt	5	WarnRush	Apai_Idle_04
+2478	Interrupt	6	WarnRush	Apai_Idle_04
+2479	Interrupt	7	WarnRush	Apai_Idle_04
+2480	Interrupt	8	WarnRush	Apai_Idle_08
+2481	Interrupt	9	WarnRush	Apai_Idle_08
+2482	Interrupt	10	WarnRush	Apai_Idle_08
+2483	Interrupt	11	WarnRush	Apai_Idle_08
+2484	Interrupt	12	WarnRush	Apai_Idle_00
+2485	Interrupt	13	WarnRush	Apai_Idle_00
+2486	Interrupt	14	WarnRush	Apai_Jab_02
+2487	Interrupt	15	WarnRush	Apai_Jab_02
+2488	Interrupt	16	WarnRush	Apai_Jab_04
+2489	Interrupt	17	Interrupt	Apai_Jab_05
+2490	Interrupt	18	Interrupt	Apai_Jab_05
+2491	Interrupt	19	Interrupt	Apai_Jab_05
+2492	Interrupt	20	Interrupt	Apai_Jab_05
+2493	Interrupt	21	Interrupt	Apai_Jab_05
+2494	Interrupt	22	Interrupt	Apai_Jab_07
+2495	Interrupt	23	Interrupt	Apai_Jab_07
+2496	Interrupt	24	Interrupt	Apai_Jab_09
+2497	Interrupt	25	Interrupt	Apai_Jab_09
+2498	Interrupt	26	Interrupt	Apai_Jab_09
+2499	Interrupt	27	Interrupt	Apai_Jab_12
+2500	Interrupt	28	Interrupt	Apai_Jab_12
+2501	Interrupt	29	Interrupt	Apai_Jab_12
+2502	Interrupt	30	Interrupt	Apai_Idle_92
+2503	Interrupt	31	Interrupt	Apai_Idle_92
+2504	Interrupt	32	Interrupt	Apai_Idle_00
+2505	Interrupt	33	Interrupt	Apai_Idle_00
+2506	Interrupt	34	Interrupt	Apai_Idle_00
+2507	Interrupt	35	Interrupt	Apai_Idle_00
+2508	Interrupt	36	Interrupt	Apai_Idle_00
+2509	Interrupt	37	Interrupt	Apai_Idle_00
+2510	Interrupt	38	Interrupt	Apai_Idle_04
+2511	Interrupt	39		Apai_Idle_04
+2512	Interrupt	40		Apai_Idle_04
+2513	Interrupt	41		Apai_Idle_04
+2514	Interrupt	42		Apai_Idle_08
+2515	Interrupt	43		Apai_Idle_08
+2516	Interrupt	44		Apai_Idle_08
+2517	Interrupt	45		Apai_Idle_08
+2518	Interrupt	46		Apai_Idle_12
+2519	Interrupt	47		Apai_Idle_12
+2520	Interrupt	48		Apai_Idle_12
+2521	Interrupt	49		Apai_Idle_12
+2522	Interrupt	50		Apai_Idle_12
+2523	Interrupt	51		Apai_Idle_17
+2524	Interrupt	52		Apai_Idle_17
+2525	Interrupt	53		Apai_Idle_17
+2526	Interrupt	54		Apai_Idle_17
+2527	Interrupt	55		Apai_Idle_21
+2528	Interrupt	56		Apai_Idle_21
+2529	Interrupt	57		Apai_Idle_21
+2530	Finish	0		Apai_Idle_00
+2531	Finish	1		Apai_Idle_00
+2532	Finish	2		Apai_Idle_00
+2533	Finish	3		Apai_Idle_00
+2534	Finish	4		Apai_Idle_04
+2535	Finish	5		Apai_Idle_04
+2536	Finish	6		Apai_Idle_04
+2537	Finish	7		Apai_Idle_04
+2538	Finish	8		Apai_Idle_08
+2539	Finish	9		Apai_Idle_08
+2540	Finish	10		Apai_Idle_08
+2541	Finish	11		Apai_Idle_08
+2542	Finish	12		Apai_R2_Hammer_00
+2543	Finish	13		Apai_R2_Hammer_00
+2544	Finish	14		Apai_R2_Hammer_02
+2545	Finish	15		Apai_R2_Hammer_02
+2546	Finish	16		Apai_R2_Hammer_04
+2547	Finish	17		Apai_R2_Hammer_04
+2548	Finish	18		Apai_R2_Hammer_06
+2549	Finish	19		Apai_R2_Hammer_06
+2550	Finish	20		Apai_R2_Hammer_06
+2551	Finish	21		Apai_R2_Hammer_09
+2552	Finish	22		Apai_R2_Hammer_09
+2553	Finish	23		Apai_R2_Hammer_11
+2554	Finish	24		Apai_R2_Hammer_12
+2555	Finish	25		Apai_R2_Hammer_13
+2556	Finish	26	KO	Apai_R2_Hammer_14
+2557	Finish	27	KO	Apai_R2_Hammer_14
+2558	Finish	28	KO	Apai_R2_Hammer_14
+2559	Finish	29	KO	Apai_R2_Hammer_14
+2560	Finish	30	KO	Apai_R2_Hammer_14
+2561	Finish	31	KO	Apai_R2_Hammer_14
+2562	Finish	32	KO	Apai_R2_Hammer_14
+2563	Finish	33	KO	Apai_R2_Hammer_14
+2564	Finish	34	KO	Apai_R2_Hammer_14
+2565	Finish	35	KO	Apai_R2_Hammer_14
+2566	Finish	36	KO	Apai_R2_Hammer_14
+2567	Finish	37	KO	Apai_R2_Hammer_14
+2568	Finish	38	KO	Apai_R2_Hammer_14
+2569	Finish	39	KO	Apai_R2_Hammer_17
+2570	Finish	40	KO	Apai_R2_Hammer_17
+2571	Finish	41	KO	Apai_R2_Hammer_17
+2572	Finish	42	KO	Apai_R2_Hammer_20
+2573	Finish	43	KO	Apai_R2_Hammer_20
+2574	Finish	44	KO	Apai_R2_Hammer_20
+2575	Finish	45	KO	Apai_R2_Hammer_20
+2576	Finish	46	KO	Apai_R2_Hammer_24
+2577	Finish	47	KO	Apai_R2_Hammer_24
+2578	Finish	48	KO	Apai_R2_Hammer_24
+2579	Finish	49	KO	Apai_R2_Hammer_24
+2580	Finish	50	KO	Apai_R2_Hammer_28
+2581	Finish	51	KO	Apai_R2_Hammer_28
+2582	Finish	52		Apai_R2_Hammer_28
+2583	Finish	53		Apai_R2_Hammer_28
+2584	Finish	54		Apai_R2_Hammer_32
+2585	Finish	55		Apai_R2_Hammer_32
+2586	Finish	56		Apai_R2_Hammer_32
+2587	Finish	57		Apai_R2_Hammer_35
+2588	Finish	58		Apai_R2_Hammer_35
+2589	Finish	59		Apai_R2_Hammer_35
+2590	Finish	60		Apai_Idle_92
+2591	Finish	61		Apai_Idle_92
+2592	Finish	62		Apai_Idle_92
+2593	Finish	63		Apai_Idle_00
+2594	Finish	64		Apai_Idle_00
+2595	Finish	65		Apai_Idle_00
+2596	Finish	66		Apai_Idle_00
+2597	Finish	67		Apai_Idle_00
+2598	Finish	68		Apai_Idle_00
+2599	Finish	69		Apai_Idle_04
+2600	Finish	70		Apai_Idle_04
+2601	Finish	71		Apai_Idle_04
+2602	Finish	72		Apai_Idle_04
+2603	Finish	73		Apai_Idle_08
+2604	Finish	74		Apai_Idle_08
+2605	Finish	75		Apai_Idle_08
+2606	Finish	76		Apai_Idle_08
+2607	Grounded	0		Apai_Idle_00
+2608	Grounded	1		Apai_Idle_00
+2609	Grounded	2		Apai_Idle_00
+2610	Grounded	3		Apai_Idle_00
+2611	Grounded	4		Apai_Idle_04
+2612	Grounded	5		Apai_Idle_04
+2613	Grounded	6		Apai_Idle_04
+2614	Grounded	7		Apai_Idle_04
+2615	Grounded	8		Apai_Idle_08
+2616	Grounded	9		Apai_Idle_08
+2617	Grounded	10		Apai_Idle_08
+2618	Grounded	11		Apai_Idle_08
+2619	Grounded	12		Apai_Idle_00
+2620	Grounded	13		Apai_Idle_00
+2621	Grounded	14		Apai_Jab_02
+2622	Grounded	15		Apai_Jab_02
+2623	Grounded	16		Apai_Jab_04
+2624	Grounded	17	Hit	Apai_Jab_05
+2625	Grounded	18	Hit	Apai_Jab_05
+2626	Grounded	19	Hit	Apai_Jab_05
+2627	Grounded	20	Hit	Apai_Jab_05
+2628	Grounded	21	Hit	Apai_Jab_05
+2629	Grounded	22	Hit	Apai_Jab_07
+2630	Grounded	23	Hit	Apai_Jab_07
+2631	Grounded	24	Hit	Apai_Jab_09
+2632	Grounded	25	Hit	Apai_Jab_09
+2633	Grounded	26	Hit	Apai_Elbow_02
+2634	Grounded	27	Hit	Apai_Elbow_02
+2635	Grounded	28	Hit	Apai_Elbow_04
+2636	Grounded	29		Apai_Elbow_04
+2637	Grounded	30	Elbow	Apai_Elbow_06
+2638	Grounded	31	Elbow	Apai_Elbow_06
+2639	Grounded	32	Elbow	Apai_Elbow_06
+2640	Grounded	33	Elbow	Apai_Elbow_06
+2641	Grounded	34	Elbow	Apai_Elbow_06
+2642	Grounded	35	Elbow	Apai_Elbow_06
+2643	Grounded	36	Elbow	Apai_Elbow_08
+2644	Grounded	37	Elbow	Apai_Elbow_10
+2645	Grounded	38	Elbow	Apai_Elbow_10
+2646	Grounded	39	Elbow	Apai_Elbow_10
+2647	Grounded	40	Elbow	Apai_Idle_32
+2648	Grounded	41	Elbow	Apai_R2_Lift_03
+2649	Grounded	42	Elbow	Apai_Lift_04
+2650	Grounded	43		Apai_Lift_04
+2651	Grounded	44		Apai_Lift_06
+2652	Grounded	45		Apai_Lift_07
+2653	Grounded	46		Apai_Lift_08
+2654	Grounded	47	Heavy	Apai_Lift_09
+2655	Grounded	48	Heavy	Apai_Lift_09
+2656	Grounded	49	Heavy	Apai_Lift_09
+2657	Grounded	50	Heavy	Apai_Lift_09
+2658	Grounded	51	Heavy	Apai_Lift_09
+2659	Grounded	52	Heavy	Apai_Lift_09
+2660	Grounded	53	Heavy	Apai_Lift_09
+2661	Grounded	54	Heavy	Apai_Lift_09
+2662	Grounded	55	Heavy	Apai_Lift_09
+2663	Grounded	56	Heavy	Apai_Lift_12
+2664	Grounded	57	Heavy	Apai_Lift_12
+2665	Grounded	58	Heavy	Apai_Lift_12
+2666	Grounded	59	Heavy	Apai_Lift_15
+2667	Grounded	60	Heavy	Apai_Lift_15
+2668	Grounded	61	Heavy	Apai_Lift_15
+2669	Grounded	62	Heavy	Apai_Lift_07
+2670	Grounded	63	Heavy	Apai_Lift_07
+2671	Grounded	64	Heavy	Apai_Lift_07
+2672	Grounded	65	Heavy	Apai_Lift_06
+2673	Grounded	66	Heavy	Apai_Lift_06
+2674	Grounded	67	Heavy	Apai_Lift_04
+2675	Grounded	68	Heavy	Apai_R2_Lift_03
+2676	Grounded	69		Apai_Sweep_03
+2677	Grounded	70		Apai_Idle_32
+2678	Grounded	71		Apai_Idle_32
+2679	Grounded	72		Apai_Idle_32
+2680	Grounded	73		Apai_Idle_00
+2681	Grounded	74		Apai_Idle_00
+2682	Grounded	75		Apai_Idle_00
+2683	Grounded	76		Apai_Idle_00
+2684	Grounded	77		Apai_Idle_00
+2685	Grounded	78		Apai_Idle_00
+2686	Grounded	79		Apai_Idle_04
+2687	Grounded	80		Apai_Idle_04
+2688	Grounded	81		Apai_Idle_04
+2689	Grounded	82		Apai_Idle_04
+2690	Grounded	83		Apai_Idle_08
+2691	Left	0		Apai_Idle_00
+2692	Left	1		Apai_Idle_00
+2693	Left	2		Apai_Idle_00
+2694	Left	3		Apai_Idle_00
+2695	Left	4		Apai_Idle_04
+2696	Left	5		Apai_Idle_04
+2697	Left	6		Apai_Idle_04
+2698	Left	7		Apai_Idle_04
+2699	Left	8		Apai_Idle_08
+2700	Left	9		Apai_Idle_08
+2701	Left	10		Apai_Idle_08
+2702	Left	11		Apai_Idle_08
+2703	Left	12		Apai_R2_Hammer_00
+2704	Left	13		Apai_R2_Hammer_00
+2705	Left	14		Apai_R2_Hammer_02
+2706	Left	15		Apai_R2_Hammer_02
+2707	Left	16		Apai_R2_Hammer_04
+2708	Left	17		Apai_R2_Hammer_04
+2709	Left	18		Apai_R2_Hammer_06
+2710	Left	19		Apai_R2_Hammer_06
+2711	Left	20		Apai_R2_Hammer_06
+2712	Left	21		Apai_R2_Hammer_09
+2713	Left	22		Apai_R2_Hammer_09
+2714	Left	23		Apai_R2_Hammer_11
+2715	Left	24		Apai_R2_Hammer_12
+2716	Left	25		Apai_R2_Hammer_13
+2717	Left	26	Heavy	Apai_R2_Hammer_14
+2718	Left	27	Heavy	Apai_R2_Hammer_14
+2719	Left	28	Heavy	Apai_R2_Hammer_14
+2720	Left	29	Heavy	Apai_R2_Hammer_14
+2721	Left	30	Heavy	Apai_R2_Hammer_14
+2722	Left	31	Heavy	Apai_R2_Hammer_14
+2723	Left	32	Heavy	Apai_R2_Hammer_14
+2724	Left	33	Heavy	Apai_R2_Hammer_14
+2725	Left	34	Heavy	Apai_R2_Hammer_14
+2726	Left	35	Heavy	Apai_R2_Hammer_14
+2727	Left	36	Heavy	Apai_R2_Hammer_14
+2728	Left	37	Heavy	Apai_R2_Hammer_14
+2729	Left	38	Heavy	Apai_R2_Hammer_14
+2730	Left	39	Heavy	Apai_R2_Hammer_17
+2731	Left	40	Heavy	Apai_R2_Hammer_17
+2732	Left	41	Heavy	Apai_R2_Hammer_17
+2733	Left	42	Heavy	Apai_R2_Hammer_20
+2734	Left	43	Heavy	Apai_R2_Hammer_20
+2735	Left	44	Heavy	Apai_R2_Hammer_20
+2736	Left	45	Heavy	Apai_R2_Hammer_20
+2737	Left	46	Heavy	Apai_R2_Hammer_24
+2738	Left	47	Heavy	Apai_R2_Hammer_24
+2739	Left	48	Heavy	Apai_R2_Hammer_24
+2740	Left	49	Heavy	Apai_R2_Hammer_24
+2741	Left	50	Heavy	Apai_R2_Hammer_28
+2742	Left	51	Heavy	Apai_R2_Hammer_28
+2743	Left	52		Apai_R2_Hammer_28
+2744	Left	53		Apai_R2_Hammer_28
+2745	Left	54		Apai_R2_Hammer_32
+2746	Left	55		Apai_R2_Hammer_32
+2747	Left	56		Apai_R2_Hammer_32
+2748	Left	57		Apai_R2_Hammer_35
+2749	Left	58		Apai_R2_Hammer_35
+2750	Left	59		Apai_R2_Hammer_35
+2751	Left	60		Apai_Idle_92
+2752	Left	61		Apai_Idle_92
+2753	Left	62		Apai_Idle_92
+2754	Left	63		Apai_Idle_00
+2755	Left	64		Apai_Idle_00
+2756	Left	65		Apai_Idle_00
+2757	Left	66		Apai_Idle_00
+2758	Left	67		Apai_Idle_00
+2759	Left	68		Apai_Idle_00
+2760	Left	69		Apai_Idle_04
+2761	Left	70		Apai_Idle_04
+2762	Left	71		Apai_Idle_04
+2763	Left	72		Apai_Idle_04
+2764	Left	73		Apai_Idle_08
+2765	Left	74		Apai_Idle_08
+2766	Left	75		Apai_Idle_08
+2767	Left	76		Apai_Idle_08
+2768	Left	77		Apai_Idle_12
+2769	Left	78		Apai_Idle_12
+2770	Left	79		Apai_Idle_12
+2771	PitchOnly	0		Apai_Idle_00
+2772	PitchOnly	1		Apai_Idle_00
+2773	PitchOnly	2		Apai_Idle_00
+2774	PitchOnly	3		Apai_Idle_00
+2775	PitchOnly	4		Apai_Idle_04
+2776	PitchOnly	5		Apai_Idle_04
+2777	PitchOnly	6		Apai_Idle_04
+2778	PitchOnly	7		Apai_Idle_04
+2779	PitchOnly	8		Apai_Idle_08
+2780	PitchOnly	9		Apai_Idle_08
+2781	PitchOnly	10		Apai_Idle_08
+2782	PitchOnly	11		Apai_Idle_08
+2783	PitchOnly	12		Apai_Idle_00
+2784	PitchOnly	13		Apai_Idle_00
+2785	PitchOnly	14		Apai_Jab_02
+2786	PitchOnly	15		Apai_Jab_02
+2787	PitchOnly	16		Apai_Jab_04
+2788	PitchOnly	17	Hit	Apai_Jab_05
+2789	PitchOnly	18	Hit	Apai_Jab_05
+2790	PitchOnly	19	Hit	Apai_Jab_05
+2791	PitchOnly	20	Hit	Apai_Jab_05
+2792	PitchOnly	21	Hit	Apai_Jab_05
+2793	PitchOnly	22	Hit	Apai_Jab_07
+2794	PitchOnly	23	Hit	Apai_Jab_07
+2795	PitchOnly	24	Hit	Apai_Jab_09
+2796	PitchOnly	25	Hit	Apai_Jab_09
+2797	PitchOnly	26	Hit	Apai_Elbow_02
+2798	PitchOnly	27	Hit	Apai_Elbow_02
+2799	PitchOnly	28	Hit	Apai_Elbow_04
+2800	PitchOnly	29		Apai_Elbow_04
+2801	PitchOnly	30	Elbow	Apai_Elbow_06
+2802	PitchOnly	31	Elbow	Apai_Elbow_06
+2803	PitchOnly	32	Elbow	Apai_Elbow_06
+2804	PitchOnly	33	Elbow	Apai_Elbow_06
+2805	PitchOnly	34	Elbow	Apai_Elbow_06
+2806	PitchOnly	35	Elbow	Apai_Elbow_06
+2807	PitchOnly	36	Elbow	Apai_Elbow_08
+2808	PitchOnly	37	Elbow	Apai_Elbow_10
+2809	PitchOnly	38	Elbow	Apai_Elbow_10
+2810	PitchOnly	39	Elbow	Apai_Elbow_10
+2811	PitchOnly	40	Elbow	Apai_Idle_32
+2812	PitchOnly	41	Elbow	Apai_R2_Lift_03
+2813	PitchOnly	42	Elbow	Apai_Lift_04
+2814	PitchOnly	43		Apai_Lift_04
+2815	PitchOnly	44		Apai_Lift_06
+2816	PitchOnly	45		Apai_Lift_07
+2817	PitchOnly	46		Apai_Lift_08
+2818	PitchOnly	47	Lift	Apai_Lift_09
+2819	PitchOnly	48	Lift	Apai_Lift_09
+2820	PitchOnly	49	Lift	Apai_Lift_09
+2821	PitchOnly	50	Lift	Apai_Lift_09
+2822	PitchOnly	51	Lift	Apai_Lift_09
+2823	PitchOnly	52	Lift	Apai_Lift_09
+2824	PitchOnly	53	Lift	Apai_Lift_09
+2825	PitchOnly	54	Jump,Lift	Apai_R2_Chase_01
+2826	PitchOnly	55	Jump,Lift	Apai_AirRight_10
+2827	PitchOnly	56	Jump,Lift	Apai_AirLeft_09
+2828	PitchOnly	57	Jump,Lift	Apai_AirLeft_02
+2829	PitchOnly	58	Jump,Lift	Apai_AirLeft_02
+2830	PitchOnly	59	Jump,Lift	Apai_AirLeft_04
+2831	PitchOnly	60	Dodge,Hit,Jump,Lift	Apai_AirLeft_05
+2832	PitchOnly	61	Dodge,Hit,Jump,Lift	Apai_AirLeft_05
+2833	PitchOnly	62	Dodge,Hit,Jump,Lift	Apai_AirLeft_05
+2834	PitchOnly	63	Dodge,Hit,Jump,Lift	Apai_AirLeft_05
+2835	PitchOnly	64	Dodge,Hit,Jump,Lift	Apai_AirLeft_05
+2836	PitchOnly	65	Dodge,Hit,Jump,Lift	Apai_AirLeft_05
+2837	PitchOnly	66	Dodge,Hit,Jump,Lift	Apai_AirLeft_08
+2838	PitchOnly	67	Dodge,Hit,Jump,Lift	Apai_AirLeft_09
+2839	PitchOnly	68	Dodge,Hit,Jump,Lift	Apai_AirLeft_09
+2840	PitchOnly	69	Dodge,Hit,Jump,Lift	Apai_AirRight_02
+2841	PitchOnly	70	Dodge,Hit,Jump,Lift	Apai_AirRight_02
+2842	PitchOnly	71	Dodge,Hit,Jump	Apai_AirRight_04
+2843	PitchOnly	72	Dodge,Jump	Apai_AirRight_04
+2844	PitchOnly	73	Dodge,Hit	Apai_AirRight_06
+2845	PitchOnly	74	Dodge,Hit	Apai_AirRight_06
+2846	PitchOnly	75	Dodge,Hit	Apai_AirRight_06
+2847	PitchOnly	76	Dodge,Hit	Apai_AirRight_06
+2848	PitchOnly	77	Dodge,Hit	Apai_AirRight_06
+2849	PitchOnly	78	Dodge,Hit	Apai_AirRight_06
+2850	PitchOnly	79	Dodge,Hit	Apai_AirRight_06
+2851	PitchOnly	80	Hit	Apai_AirRight_09
+2852	PitchOnly	81	Hit	Apai_AirRight_10
+2853	PitchOnly	82	Hit	Apai_AirRight_10
+2854	PitchOnly	83	Hit	Apai_Bounce_02
+2855	PitchOnly	84	Hit	Apai_Bounce_02
+2856	PitchOnly	85	Hit	Apai_Bounce_04
+2857	PitchOnly	86		Apai_Bounce_04
+2858	PitchOnly	87		Apai_Bounce_06
+2859	PitchOnly	88	Slam	Apai_Bounce_07
+2860	PitchOnly	89	Slam	Apai_Bounce_07
+2861	PitchOnly	90	Slam	Apai_Bounce_07
+2862	PitchOnly	91	Slam	Apai_Bounce_07
+2863	PitchOnly	92	Slam	Apai_Bounce_07
+2864	PitchOnly	93	Slam	Apai_Bounce_07
+2865	PitchOnly	94	Slam	Apai_Bounce_07
+2866	PitchOnly	95	Slam	Apai_Bounce_07
+2867	PitchOnly	96	Slam	Apai_Bounce_07
+2868	PitchOnly	97	Slam	Apai_Bounce_07
+2869	PitchOnly	98	Slam	Apai_Bounce_07
+2870	PitchOnly	99	Slam	Apai_Bounce_11
+2871	PitchOnly	100	Slam	Apai_Bounce_11
+2872	PitchOnly	101	Slam	Apai_Bounce_11
+2873	PitchOnly	102	Bounce,Slam	Apai_Bounce_11
+2874	PitchOnly	103	Bounce,Slam	Apai_Bounce_11
+2875	PitchOnly	104	Bounce,Land,Slam	Apai_Land_00
+2876	PitchOnly	105	Bounce,Land,Slam	Apai_Land_00
+2877	PitchOnly	106	Bounce,Land,Slam	Apai_Sweep_03
+2878	PitchOnly	107	Bounce,Land,Slam	Apai_Sweep_03
+2879	PitchOnly	108	Bounce,Land,Slam	Apai_Idle_32
+2880	PitchOnly	109	Bounce,Land,Slam	Apai_Idle_00
+2881	SpringOnly	0		Apai_Idle_00
+2882	SpringOnly	1		Apai_Idle_00
+2883	SpringOnly	2		Apai_Idle_00
+2884	SpringOnly	3		Apai_Idle_00
+2885	SpringOnly	4		Apai_Idle_04
+2886	SpringOnly	5		Apai_Idle_04
+2887	SpringOnly	6		Apai_Idle_04
+2888	SpringOnly	7		Apai_Idle_04
+2889	SpringOnly	8		Apai_Idle_08
+2890	SpringOnly	9		Apai_Idle_08
+2891	SpringOnly	10		Apai_Idle_08
+2892	SpringOnly	11		Apai_Idle_08
+2893	SpringOnly	12		Apai_Idle_00
+2894	SpringOnly	13		Apai_Idle_00
+2895	SpringOnly	14		Apai_Jab_02
+2896	SpringOnly	15		Apai_Jab_02
+2897	SpringOnly	16		Apai_Jab_04
+2898	SpringOnly	17	Hit	Apai_Jab_05
+2899	SpringOnly	18	Hit	Apai_Jab_05
+2900	SpringOnly	19	Hit	Apai_Jab_05
+2901	SpringOnly	20	Hit	Apai_Jab_05
+2902	SpringOnly	21	Hit	Apai_Jab_05
+2903	SpringOnly	22	Hit	Apai_Jab_07
+2904	SpringOnly	23	Hit	Apai_Jab_07
+2905	SpringOnly	24	Hit	Apai_Jab_09
+2906	SpringOnly	25	Hit	Apai_Jab_09
+2907	SpringOnly	26	Hit	Apai_Elbow_02
+2908	SpringOnly	27	Hit	Apai_Elbow_02
+2909	SpringOnly	28	Hit	Apai_Elbow_04
+2910	SpringOnly	29		Apai_Elbow_04
+2911	SpringOnly	30	Elbow	Apai_Elbow_06
+2912	SpringOnly	31	Elbow	Apai_Elbow_06
+2913	SpringOnly	32	Elbow	Apai_Elbow_06
+2914	SpringOnly	33	Elbow	Apai_Elbow_06
+2915	SpringOnly	34	Elbow	Apai_Elbow_06
+2916	SpringOnly	35	Elbow	Apai_Elbow_06
+2917	SpringOnly	36	Elbow	Apai_Elbow_08
+2918	SpringOnly	37	Elbow	Apai_Elbow_10
+2919	SpringOnly	38	Elbow	Apai_Elbow_10
+2920	SpringOnly	39	Elbow	Apai_Elbow_10
+2921	SpringOnly	40	Elbow	Apai_Idle_32
+2922	SpringOnly	41	Elbow	Apai_R2_Lift_03
+2923	SpringOnly	42	Elbow	Apai_Lift_04
+2924	SpringOnly	43		Apai_Lift_04
+2925	SpringOnly	44		Apai_Lift_06
+2926	SpringOnly	45		Apai_Lift_07
+2927	SpringOnly	46		Apai_Lift_08
+2928	SpringOnly	47	Lift	Apai_Lift_09
+2929	SpringOnly	48	Lift	Apai_Lift_09
+2930	SpringOnly	49	Lift	Apai_Lift_09
+2931	SpringOnly	50	Lift	Apai_Lift_09
+2932	SpringOnly	51	Lift	Apai_Lift_09
+2933	SpringOnly	52	Lift	Apai_Lift_09
+2934	SpringOnly	53	Lift	Apai_Lift_09
+2935	SpringOnly	54	Jump,Lift	Apai_R2_Chase_01
+2936	SpringOnly	55	Jump,Lift	Apai_AirRight_10
+2937	SpringOnly	56	Jump,Lift	Apai_AirLeft_09
+2938	SpringOnly	57	Jump,Lift	Apai_AirLeft_02
+2939	SpringOnly	58	Jump,Lift	Apai_AirLeft_02
+2940	SpringOnly	59	Jump,Lift	Apai_AirLeft_04
+2941	SpringOnly	60	Hit,Jump,Lift	Apai_AirLeft_05
+2942	SpringOnly	61	Hit,Jump,Lift	Apai_AirLeft_05
+2943	SpringOnly	62	Hit,Jump,Lift	Apai_AirLeft_05
+2944	SpringOnly	63	Hit,Jump,Lift	Apai_AirLeft_05
+2945	SpringOnly	64	Hit,Jump,Lift	Apai_AirLeft_05
+2946	SpringOnly	65	Hit,Jump,Lift	Apai_AirLeft_05
+2947	SpringOnly	66	Hit,Jump,Lift	Apai_AirLeft_08
+2948	SpringOnly	67	Hit,Jump,Lift	Apai_AirLeft_09
+2949	SpringOnly	68	Hit,Jump,Lift	Apai_AirLeft_09
+2950	SpringOnly	69	Hit,Jump,Lift	Apai_AirRight_02
+2951	SpringOnly	70	Hit,Jump,Lift	Apai_AirRight_02
+2952	SpringOnly	71	Hit,Jump	Apai_AirRight_04
+2953	SpringOnly	72	Jump	Apai_AirRight_04
+2954	SpringOnly	73	Hit	Apai_AirRight_06
+2955	SpringOnly	74	Hit	Apai_AirRight_06
+2956	SpringOnly	75	Hit	Apai_AirRight_06
+2957	SpringOnly	76	Hit	Apai_AirRight_06
+2958	SpringOnly	77	Hit	Apai_AirRight_06
+2959	SpringOnly	78	Hit	Apai_AirRight_06
+2960	SpringOnly	79	Hit	Apai_AirRight_06
+2961	SpringOnly	80	Hit	Apai_AirRight_09
+2962	SpringOnly	81	Hit	Apai_AirRight_10
+2963	SpringOnly	82	Hit	Apai_AirRight_10
+2964	SpringOnly	83	Hit	Apai_Bounce_02
+2965	SpringOnly	84	Hit	Apai_Bounce_02
+2966	SpringOnly	85	Hit	Apai_Bounce_04
+2967	SpringOnly	86		Apai_Bounce_04
+2968	SpringOnly	87		Apai_Bounce_06
+2969	SpringOnly	88	Slam	Apai_Bounce_07
+2970	SpringOnly	89	Slam	Apai_Bounce_07
+2971	SpringOnly	90	Slam	Apai_Bounce_07
+2972	SpringOnly	91	Slam	Apai_Bounce_07
+2973	SpringOnly	92	Slam	Apai_Bounce_07
+2974	SpringOnly	93	Slam	Apai_Bounce_07
+2975	SpringOnly	94	Slam	Apai_Bounce_07
+2976	SpringOnly	95	Slam	Apai_Bounce_07
+2977	SpringOnly	96	Slam	Apai_Bounce_07
+2978	SpringOnly	97	Slam	Apai_Bounce_07
+2979	SpringOnly	98	Slam	Apai_Bounce_07
+2980	SpringOnly	99	Slam	Apai_Bounce_11
+2981	SpringOnly	100	Slam	Apai_Bounce_11
+2982	SpringOnly	101	Slam	Apai_Bounce_11
+2983	SpringOnly	102	Slam	Apai_Bounce_11
+2984	SpringOnly	103	Slam	Apai_Bounce_11
+2985	SpringOnly	104	Bounce,Land,Slam	Apai_Land_00
+2986	SpringOnly	105	Bounce,Land,Slam	Apai_Land_00
+2987	SpringOnly	106	Bounce,Land,Slam	Apai_Sweep_03
+2988	SpringOnly	107	Bounce,Land,Slam	Apai_Sweep_03
+2989	SpringOnly	108	Bounce,Land,Slam	Apai_Idle_32
+2990	SpringOnly	109	Bounce,Land,Slam	Apai_Idle_00
+2991	SpringOnly	110	Bounce,Land	Apai_Idle_00
+2992	SpringOnly	111	Bounce,Land	Apai_Idle_00
+2993	SpringOnly	112	Bounce,Land	Apai_Idle_00
+2994	SpringOnly	113	Bounce,Land	Apai_Idle_04
+2995	SpringOnly	114	Bounce,Land	Apai_Idle_04
+2996	SpringOnly	115	Bounce,Land	Apai_Idle_04
+2997	SpringOnly	116	Bounce,Land	Apai_Idle_04
+2998	SpringOnly	117	Bounce,Land	Apai_Idle_08
+2999	SpringOnly	118	Bounce,Land	Apai_Idle_08
+3000	SpringOnly	119	Bounce,Land	Apai_Idle_08
+3001	SpringOnly	120		Apai_Idle_08
+3002	SpringOnly	121		Apai_Idle_12
+3003	SpringOnly	122		Apai_Idle_12
+3004	SpringOnly	123		Apai_Idle_12
+3005	SpringOnly	124		Apai_Idle_12
+3006	SpringOnly	125		Apai_Idle_12
+3007	SpringOnly	126		Apai_Idle_17
+3008	SpringOnly	127		Apai_Idle_17
+3009	SpringOnly	128		Apai_Idle_17
+3010	SpringOnly	129		Apai_Idle_17
+3011	SpringOnly	130		Apai_Idle_21
+3012	SpringOnly	131		Apai_Idle_21
+3013	SpringOnly	132		Apai_Idle_21
+3014	SpringOnly	133		Apai_Idle_00
+3015	SpringOnly	134		Apai_Idle_00
+3016	SpringOnly	135		Apai_Idle_00
+3017	SpringOnly	136		Apai_Idle_00
+3018	SpringOnly	137		Apai_Idle_28
+3019	SpringOnly	138		Apai_Idle_28
+3020	SpringOnly	139	Bounce,Dodge	Apai_Idle_28
+3021	SpringOnly	140	Bounce,Dodge	Apai_Idle_28
+3022	SpringOnly	141	Bounce,Dodge	Apai_Idle_32
+3023	SpringOnly	142	Bounce,Dodge	Apai_Idle_32
+3024	SpringOnly	143	Bounce,Dodge	Apai_Idle_32
+3025	SpringOnly	144	Bounce,Dodge	Apai_Idle_32
+3026	SpringOnly	145	Bounce,Dodge	Apai_Idle_12
+3027	SpringOnly	146	Bounce,Dodge	Apai_Idle_12
+3028	SpringOnly	147	Bounce,Dodge	Apai_Idle_12
+3029	SpringOnly	148	Bounce,Dodge	Apai_Idle_12
+3030	SpringOnly	149	Bounce,Dodge	Apai_Idle_12
+3031	SpringOnly	150	Bounce,Dodge	Apai_Idle_41
+3032	SpringOnly	151	Bounce,Dodge	Apai_Idle_41
+3033	SpringOnly	152	Bounce	Apai_Idle_41
+3034	SpringOnly	153	Bounce	Apai_Idle_00
+3035	SpringOnly	154	Bounce	Apai_Idle_00
+3036	SpringOnly	155		Apai_Idle_00
+3037	SpringOnly	156		Apai_Idle_00
+3038	SpringOnly	157		Apai_Idle_48
+3039	SpringOnly	158		Apai_Idle_48
+3040	SpringOnly	159		Apai_Idle_48
+3041	SpringOnly	160		Apai_Idle_48
+3042	SpringOnly	161		Apai_Idle_04
+3043	SpringOnly	162		Apai_Idle_04
+3044	SpringOnly	163		Apai_Idle_04
+3045	SpringOnly	164		Apai_Idle_04
+3046	SpringOnly	165		Apai_Idle_00
+3047	SpringOnly	166		Apai_Idle_00
+3048	SpringOnly	167		Apai_Idle_00
+3049	SpringOnly	168		Apai_Idle_00
+3050	SpringOnly	169		Apai_Idle_60
+3051	SpringOnly	170		Apai_Idle_60
+3052	SpringOnly	171		Apai_Idle_60
+3053	SpringOnly	172		Apai_Idle_60
+3054	SpringOnly	173		Apai_Idle_64
+3055	SpringOnly	174		Apai_Idle_64
+3056	SpringOnly	175		Apai_Idle_64
+3057	SpringOnly	176		Apai_Idle_64
+3058	SpringOnly	177		Apai_Idle_64
+3059	FinalHit	0		Apai_Idle_00
+3060	FinalHit	1		Apai_Idle_00
+3061	FinalHit	2		Apai_Idle_00
+3062	FinalHit	3		Apai_Idle_00
+3063	FinalHit	4		Apai_Idle_04
+3064	FinalHit	5		Apai_Idle_04
+3065	FinalHit	6		Apai_Idle_04
+3066	FinalHit	7		Apai_Idle_04
+3067	FinalHit	8		Apai_Idle_08
+3068	FinalHit	9		Apai_Idle_08
+3069	FinalHit	10		Apai_Idle_08
+3070	FinalHit	11		Apai_Idle_08
+3071	FinalHit	12		Apai_R2_Hammer_00
+3072	FinalHit	13		Apai_R2_Hammer_00
+3073	FinalHit	14		Apai_R2_Hammer_02
+3074	FinalHit	15		Apai_R2_Hammer_02
+3075	FinalHit	16		Apai_R2_Hammer_04
+3076	FinalHit	17		Apai_R2_Hammer_04
+3077	FinalHit	18		Apai_R2_Hammer_06
+3078	FinalHit	19		Apai_R2_Hammer_06
+3079	FinalHit	20		Apai_R2_Hammer_06
+3080	FinalHit	21		Apai_R2_Hammer_09
+3081	FinalHit	22		Apai_R2_Hammer_09
+3082	FinalHit	23		Apai_R2_Hammer_11
+3083	FinalHit	24		Apai_R2_Hammer_12
+3084	FinalHit	25		Apai_R2_Hammer_13
+3085	FinalHit	26	KO	Apai_Idle_00
+3086	FinalHit	27	KO	Apai_Idle_00
+3087	FinalHit	28	KO	Apai_Idle_00
+3088	FinalHit	29	KO	Apai_Idle_00
+3089	FinalHit	30	KO	Apai_Idle_04
+3090	FinalHit	31	KO	Apai_Idle_04
+3091	FinalHit	32	KO	Apai_Idle_04
+3092	FinalHit	33	KO	Apai_Idle_04
+3093	FinalHit	34	KO	Apai_Idle_64
+3094	FinalHit	35	KO	Apai_Idle_64
+3095	FinalHit	36	KO	Apai_Idle_64
+3096	FinalHit	37	KO	Apai_Idle_64
+3097	FinalHit	38	KO	Apai_Idle_64
+3098	FinalHit	39	KO	Apai_Win_13
+3099	FinalHit	40	KO	Apai_Win_13
+3100	FinalHit	41	KO	Apai_Win_13
+3101	FinalHit	42		Apai_Win_13
+3102	FinalHit	43		Apai_Win_17
+3103	FinalHit	44		Apai_Win_17
+3104	FinalHit	45		Apai_Win_17
+3105	FinalHit	46		Apai_Win_17
+3106	FinalHit	47		Apai_Win_21
+3107	FinalHit	48		Apai_Win_21
+3108	FinalHit	49		Apai_Win_21
+3109	FinalHit	50		Apai_Win_21
+3110	FinalHit	51		Apai_Win_21
+3111	FinalHit	52		Apai_Win_26
+3112	FinalHit	53		Apai_Win_26
+3113	FinalHit	54		Apai_Win_26
+3114	FinalHit	55		Apai_Win_26
+3115	FinalHit	56		Apai_Win_26
+3116	FinalHit	57		Apai_Win_26
+3117	FinalHit	58		Apai_Win_21
+3118	FinalHit	59		Apai_Win_21
+3119	FinalHit	60		Apai_Win_21
+3120	FinalHit	61		Apai_Win_21
+3121	FinalHit	62		Apai_Win_21
+3122	FinalHit	63		Apai_Win_21
+3123	FinalHit	64		Apai_Win_21
+3124	FinalHit	65		Apai_Win_39
+3125	FinalHit	66		Apai_Win_39
+3126	FinalHit	67		Apai_Win_39
+3127	FinalHit	68		Apai_Win_39
+3128	FinalHit	69		Apai_Win_21
+3129	FinalHit	70		Apai_Win_21
+3130	FinalHit	71		Apai_Win_21
+3131	FinalHit	72		Apai_Win_21
+3132	FinalHit	73		Apai_Win_21
+3133	FinalHit	74		Apai_Win_21
+3134	FinalHit	75		Apai_Win_21
+3135	FinalHit	76		Apai_Win_21
+3136	FinalHit	77		Apai_Win_21
+3137	FinalHit	78		Apai_Win_52
+3138	FinalHit	79		Apai_Win_52
+3139	FinalHit	80		Apai_Win_52
+3140	FinalHit	81		Apai_Win_52
+3141	FinalHit	82		Apai_Win_52
+3142	FinalHit	83		Apai_Win_52
+3143	FinalHit	84		Apai_Win_52
+3144	FinalHit	85		Apai_Win_52
+3145	FinalHit	86		Apai_Win_21

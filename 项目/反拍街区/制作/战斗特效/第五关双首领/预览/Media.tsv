@@ -1,0 +1,21 @@
+File	Frames	Seconds	Group	FilmFrame	SourceFrame	MeanAbsRGB8
+TwinStages	1824	30.4	Sluice	143	143	2.5607
+TwinStages	1824	30.4	Flood	242	68	3.7091
+TwinStages	1824	30.4	SurgePhase	306	29	2.5362
+TwinStages	1824	30.4	Inward	512	174	3.6483
+TwinStages	1824	30.4	SurgeCarry	622	66	2.3876
+TwinStages	1824	30.4	SurgeOut	722	47	2.3473
+TwinStages	1824	30.4	Spire	898	121	2.7587
+TwinStages	1824	30.4	Mirror	1004	62	2.643
+TwinStages	1824	30.4	PrismPhase	1068	29	2.5063
+TwinStages	1824	30.4	Axis	1235	135	2.4343
+TwinStages	1824	30.4	PrismCounter	1369	91	2.2595
+TwinStages	1824	30.4	Cross	1453	58	2.6787
+TwinStages	1824	30.4	Combo	1551	65	2.4552
+TwinStages	1824	30.4	PrismCarry	1675	69	2.3659
+TwinStages	1824	30.4	PrismOut	1769	47	2.3164
+Footwork	576	19.2	Roll | Jump	71	75	2.5247
+Footwork	576	19.2	Flood | RunIn	171	69	3.4958
+Footwork	576	19.2	Pair | Mirror	261	62	2.5073
+Footwork	576	19.2	Row | PrismCounter	352	58	2.6366
+Footwork	576	19.2	Column | Axis	539	135	2.4013

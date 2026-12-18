@@ -1,0 +1,86 @@
+Status	Observation
+PASS	34 groups, 4594 original frames, player rendered
+PASS	Real start Sluice, Spire
+PASS	22 of 22 native keys via StageView
+PASS	WarnSurgeRoll native order -60
+PASS	FireSurgeRoll native order -60
+PASS	WarnSurgeFlood native order -60
+PASS	FireSurgeFlood native order -60
+PASS	WarnPrismPair native order -60
+PASS	FirePrismPair native order -60
+PASS	WarnPrismRow native order -60
+PASS	FirePrismRow native order -60
+PASS	WarnPrismColumn native order -60
+PASS	FirePrismColumn native order -60
+PASS	SurgeHit native order 764
+PASS	SurgeBreak native order 190
+PASS	SurgePhase native order 190
+PASS	SurgeOut native order 190
+PASS	PrismHit native order 764
+PASS	PrismBreak native order 190
+PASS	PrismPhase native order 190
+PASS	PrismOut native order 190
+PASS	SurgeSpout native order 142
+PASS	PrismBeam native order 142
+PASS	SurgeGap native order 770
+PASS	PrismGap native order 770
+PASS	All 3788 projected ground and vertical rectangles match measured renderer bounds, max 0.00360 px, no early/late frames
+PASS	Outward wave faces and inward safety edges
+PASS	Inward SurgeRoll 54 warn, 33 active
+PASS	Inward SurgeFlood 62 warn, 12 active
+PASS	Mirror PrismPair 55 warn, 9 active
+PASS	Axis PrismRow 52 warn, 9 active
+PASS	Axis PrismColumn 50 warn, 9 active
+PASS	Inward 18 frames gap with no early targeting
+PASS	Axis 18 frames gap with no early targeting
+PASS	Jump unharmed
+PASS	Inward unharmed
+PASS	RunIn unharmed
+PASS	Safe unharmed
+PASS	SurgeInside unharmed
+PASS	SurgeShelter unharmed
+PASS	Axis unharmed
+PASS	Mirror unharmed
+PASS	PrismCounter unharmed
+PASS	Roll once
+PASS	Flood once in air
+PASS	Pair once in air
+PASS	Row once in air
+PASS	Column once in air
+PASS	Retreat once
+PASS	Overlap once
+PASS	Coincident once
+PASS	SurgeOutside once
+PASS	LeftFlood once
+PASS	SurgeEdge once
+PASS	Corner once
+PASS	PrismEdge once
+PASS	Cross once
+PASS	18 hits with both shared core and attacker motif
+PASS	No boss hit on miss
+PASS	SurgeInside fixed foot 2cm from boundary
+PASS	SurgeOutside fixed foot 2cm from boundary
+PASS	Clipped flood at wall, one patch and one column on the surviving side
+PASS	Mirror 2 ground markers and 2 pillars
+PASS	Overlap 2 ground markers and 2 pillars
+PASS	Coincident 1 ground markers and 1 pillars
+PASS	Corner 2 ground markers and 2 pillars
+PASS	Axis moves in depth, relocks X after 18 frames, then moves horizontally; X fixed through active
+PASS	SurgePhase native cue at 20
+PASS	SurgeBreak native cue at 20
+PASS	SurgeBreak no outstanding threat
+PASS	SurgeOut native cue at 20
+PASS	SurgeOut no outstanding threat
+PASS	SurgeOut 61 post-clear frames, 36 frames of signature effect, then release
+PASS	SurgeCarry heavy breaks and reaches wall
+PASS	PrismPhase native cue at 20
+PASS	PrismBreak native cue at 20
+PASS	PrismBreak no outstanding threat
+PASS	PrismOut native cue at 20
+PASS	PrismOut no outstanding threat
+PASS	PrismOut 61 post-clear frames, 36 frames of signature effect, then release
+PASS	PrismCarry heavy breaks and reaches wall
+PASS	Inward recovery punish
+PASS	PrismCounter recovery punish
+PASS	Cross JJK cannot suppress the active hazard
+PASS	Combo O coexistence, true break then wall

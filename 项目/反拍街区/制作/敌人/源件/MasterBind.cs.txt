@@ -1,0 +1,137 @@
+// Offline import and inspection in a disposable 2021.3 project. Only native assets are delivered.
+using System;
+using System.IO;
+using System.Linq;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEditor;
+
+namespace BackbeatArt {
+[Serializable] public class Cell { public string name; public int x,y,w,h,px,py; }
+[Serializable] public class Sheet { public string name; public float ppu; public int width,height; public Cell[] sprites; }
+[Serializable] public class Key { public int tick; public string sprite; }
+[Serializable] public class Track { public bool update; public string name,role; public int length; public bool loop; public Key[] keys; }
+[Serializable] public class Album { public Sheet[] sheets; public Track[] clips; }
+
+public static class Bind {
+    const string Folder = "Assets/Resources/Backbeat/Enemies/";
+    static string[] Roles = {"Skater","Bass","Treble","Drop","Hooker","Cutter","Anchor","Twin","Zero","Surge","Prism","ZeroCrown","Skip","Flag","Helio","Ink","Axle","Baffle","Kite","Lyra","Volt"};
+    static Album Album() => JsonUtility.FromJson<Album>(File.ReadAllText("atlas.json"));
+    static void Need(bool state,string what) { if(!state) throw new InvalidDataException(what); }
+    static void Author(Sheet page) {
+        var filename=Folder+"Art/"+page.name;
+        var imp=(TextureImporter)AssetImporter.GetAtPath(filename);
+        imp.textureType=TextureImporterType.Sprite;
+        imp.spriteImportMode=SpriteImportMode.Multiple;
+        imp.spritePixelsPerUnit=page.ppu;
+        imp.textureCompression=TextureImporterCompression.Uncompressed;
+        imp.npotScale=TextureImporterNPOTScale.None;
+        imp.filterMode=FilterMode.Bilinear;
+        imp.wrapMode=TextureWrapMode.Clamp;
+        imp.mipmapEnabled=false;
+        imp.sRGBTexture=true;
+        imp.alphaIsTransparency=true;
+        imp.maxTextureSize=2048;
+        imp.isReadable=false;
+        var settings=new TextureImporterSettings();
+        imp.ReadTextureSettings(settings);
+        settings.spriteMeshType=SpriteMeshType.FullRect;
+        settings.spriteGenerateFallbackPhysicsShape=false;
+        imp.SetTextureSettings(settings);
+        imp.spritesheet=page.sprites.Select(i=>new SpriteMetaData{
+            name=i.name,rect=new Rect(i.x,i.y,i.w,i.h),alignment=(int)SpriteAlignment.Custom,
+            pivot=new Vector2((float)i.px/i.w,(float)i.py/i.h)
+        }).ToArray();
+        imp.SaveAndReimport();
+    }
+    static Dictionary<string,Sprite> Gather(Album data) {
+        var art=new Dictionary<string,Sprite>();
+        foreach(var s in data.sheets) {
+            string path=Folder+"Art/"+s.name;
+            var tex=AssetDatabase.LoadAssetAtPath<Texture2D>(path);
+            Need(tex!=null&&tex.width==s.width&&tex.height==s.height,"page "+path);
+            foreach(var sp in AssetDatabase.LoadAllAssetsAtPath(path).OfType<Sprite>())art.Add(sp.name,sp);
+            foreach(var cell in s.sprites){
+                var sp=art[cell.name];
+                Need(AssetDatabase.TryGetGUIDAndLocalFileIdentifier(sp,out string guid,out long id)&&id!=0,"null id "+cell.name);
+                Need(Vector2.Distance(sp.pivot,new Vector2(cell.px,cell.py))<.05f,"pivot "+cell.name);
+                Need(Math.Abs(sp.pixelsPerUnit-s.ppu)<.001f&&sp.rect==new Rect(cell.x,cell.y,cell.w,cell.h),"rect "+cell.name);
+            }
+        }
+        return art;
+    }
+    static readonly EditorCurveBinding Binding=EditorCurveBinding.PPtrCurve("",typeof(SpriteRenderer),"m_Sprite");
+    public static void Make() {
+        var data=Album();
+        foreach(var page in data.sheets.Where(p=>p.name.StartsWith("Master_")))Author(page);
+        var art=Gather(data);
+        foreach(var item in data.clips.Where(c=>c.update)) {
+            var dest=Folder+"Motion/"+item.name+".anim";
+            var clip=AssetDatabase.LoadAssetAtPath<AnimationClip>(dest);
+            bool fresh=!clip;
+            if(fresh)clip=new AnimationClip();
+            clip.name=item.name;
+            clip.frameRate=60;
+            var keys=item.keys.Select(q=>new ObjectReferenceKeyframe{time=q.tick/60f,value=art[q.sprite]}).ToList();
+            if(item.keys.Last().tick<item.length-1)
+                keys.Add(new ObjectReferenceKeyframe{time=(item.length-1)/60f,value=keys.Last().value});
+            AnimationUtility.SetObjectReferenceCurve(clip,Binding,keys.ToArray());
+            var set=AnimationUtility.GetAnimationClipSettings(clip);
+            set.loopTime=item.loop;set.startTime=0;set.stopTime=item.length/60f;
+            AnimationUtility.SetAnimationClipSettings(clip,set);
+            if(fresh)AssetDatabase.CreateAsset(clip,dest);
+            else EditorUtility.SetDirty(clip);
+        }
+        foreach(var role in Roles.Skip(15)) {
+            var target=new GameObject(role);
+            var render=target.AddComponent<SpriteRenderer>();
+            var animator=target.AddComponent<Animator>();
+            animator.applyRootMotion=false;
+            animator.cullingMode=AnimatorCullingMode.AlwaysAnimate;
+            render.sprite=art[data.clips.First(c=>c.name==role+"_Idle").keys[0].sprite];
+            render.spriteSortPoint=SpriteSortPoint.Pivot;
+            var destination=Folder+role+".prefab";
+            PrefabUtility.SaveAsPrefabAsset(target,destination);
+            UnityEngine.Object.DestroyImmediate(target);
+        }
+        AssetDatabase.SaveAssets();
+        Verify();
+    }
+    public static void Verify() {
+        var data=Album();
+        var art=Gather(data);
+        var notes=new List<string> {"Unity "+Application.unityVersion, art.Count+" unique sprites, "+data.sheets.Length+" pages"};
+        int n=0;
+        foreach(var role in Roles) {
+            var asset=Resources.Load<GameObject>("Backbeat/Enemies/"+role);
+            Need(asset!=null,"prefab "+role);
+            var actor=UnityEngine.Object.Instantiate(asset);
+            var body=actor.GetComponent<SpriteRenderer>();
+            Need(body!=null&&body.sprite==art[data.clips.First(c=>c.name==role+"_Idle").keys[0].sprite]&&body.sharedMaterial,"first "+role);
+            notes.Add(role+" idle rect "+body.sprite.bounds.size.ToString("F3")+" / "+body.sprite.pixelsPerUnit+" PPU");
+            foreach(var item in data.clips.Where(c=>c.role==role)) {
+                var clip=Resources.Load<AnimationClip>("Backbeat/Enemies/Motion/"+item.name);
+                Need(clip!=null,"missing "+item.name);
+                Need(Math.Abs(clip.length-item.length/60f)<.0002f,"length "+item.name+" "+clip.length);
+                Need(clip.isLooping==item.loop,"loop "+item.name);
+                Need(AnimationUtility.GetObjectReferenceCurveBindings(clip).Length==1,"binding "+item.name);
+                var expected=item.keys[0].sprite;
+                for(int i=0;i<item.length;i++) {
+                    foreach(var k in item.keys)if(k.tick<=i)expected=k.sprite;
+                    body.flipX=(i%2)==0;
+                    clip.SampleAnimation(actor,Mathf.Min((1f/60f)*i,clip.length-.0001f));
+                    Need(body.sprite==art[expected],item.name+" at "+i+" expected "+expected+" got "+body.sprite?.name);
+                    Need(body.flipX==((i%2)==0)&&actor.transform.localPosition==Vector3.zero,"pose reset "+item.name);
+                    n++;
+                }
+                notes.Add(item.name+" "+item.length+" ticks / "+item.keys.Length+" keys / "+(item.loop?"loop":"hold"));
+            }
+            UnityEngine.Object.DestroyImmediate(actor);
+        }
+        notes.Add("PASS "+Roles.Length+" prefabs, "+data.clips.Length+" clips, "+n+" tick samples, checked sprite, flip and origin.");
+        File.WriteAllLines("inspection.txt",notes.ToArray());
+        Debug.Log(notes.Last());
+    }
+}
+}
+

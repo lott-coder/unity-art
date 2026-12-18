@@ -1,0 +1,62 @@
+// Editor-only verification harness. Unmodified production BattleRound and CastView, no menu.
+using UnityEngine;
+using Backbeat.Battle;
+using Backbeat.Adventure;
+using System;
+using System.IO;
+using System.Collections.Generic;
+using System.Linq;
+public static class LiveFight
+{
+    static readonly string box=Path.GetFullPath("../Bake");
+    static string[] seq={"J0,K13","J0,K18,S32,J38,J50,K61","U0","U0","U0","L0,U4","L0,U4","O0","O0","J0,I8","J0,K18,U35","L0,J4,K23","U0","U0","U0","U0","L0,K4,S19","S0,U14","U0","U0","U0","J0,K17","J0,K29","J0,K30","U0","J0,J12,K25","K0,J13,K26","S0,K14","S0,K7","J0,K31","L0,J4,K16"};
+    static int[] holds={0,0,5,36,48,0,0,0,0,0,0,0,13,31,32,44,0,0,33,45,46,0,0,0,36,0,0,0,0,0,0};
+    static int[] ap={5,7,12,24};
+    static Dictionary<char,Button> inputs=new Dictionary<char,Button>{{'J',Button.Punch},{'K',Button.Kick},{'L',Button.Slide},{'I',Button.Echo},{'S',Button.Jump},{'O',Button.Ultimate},{'U',Button.Heavy}};
+    public static void Run(){
+        var cam=new GameObject("Lens").AddComponent<Camera>();
+        cam.orthographic=true;cam.orthographicSize=5;cam.transform.position=new Vector3(-2.1f,0,-10);
+        cam.clearFlags=CameraClearFlags.SolidColor;
+        var rt=new RenderTexture(1280,720,24,RenderTextureFormat.ARGB32);cam.targetTexture=rt;
+        var shot=new Texture2D(1280,720,TextureFormat.RGB24,false);
+        var street=UnityEngine.Object.Instantiate(Resources.Load<GameObject>("Backbeat/Stages/Street"));
+        street.transform.position=new Vector3(-2.1f,0,0);
+        var log=new List<string>{"take\tartist\tinput\thold\tframe\tkey\tmove\tage\tcharge\tface\tz\thit\tcombo\tfoeHp\tcues\tsprite\tcross\tx\ty\tenemy\tex\tey\teface\tcx\tcy\tcface"};
+        for(int i=0;i<seq.Length;i++){
+            var artist=ap.Contains(i)?Artist.Apai:Artist.Mio;
+            var mix=artist==Artist.Apai ? Vinyl.Breakwater|Vinyl.Overload : Vinyl.SlideBase|Vinyl.Retune;
+            var r=new BattleRound(null,100,mix,artist,new FinalMeter{Value=1000});
+            var keys=seq[i].Split(',').ToDictionary(s=>int.Parse(s.Substring(1)),s=>inputs[s[0]]);
+            var h=r.Hero;var foe=r.Enemies[0];
+            var root=new GameObject("rehearsal");
+            var view=new CastView(h,root.transform);
+            var sr=root.GetComponentInChildren<SpriteRenderer>();
+            var ant=new CastView(foe,root.transform);
+            var es=root.GetComponentsInChildren<SpriteRenderer>().Last();
+            CastView partner=null;SpriteRenderer echo=null;
+            var cues=new List<string>();
+            r.Sounded+=v=>cues.Add(v.Kind+"."+v.Move);
+            for(int t=0;t<84;t++){
+                cues.Clear();keys.TryGetValue(t,out var key);
+                r.SetHeavyHeld(t<holds[i]);r.Tick(Vector2.zero,key);
+                view.Draw(r,0);ant.Draw(r,0);
+                if(r.CrossStrike!=null){
+                    if(partner==null){
+                        partner=new CastView(r.CrossStrike,root.transform);
+                        echo=root.GetComponentsInChildren<SpriteRenderer>().Last();
+                    }
+                    partner.Draw(r,0);
+                }else if(echo)echo.enabled=false;
+                var xy=sr.transform.position;var ep=es.transform.position;
+                var cp=echo?echo.transform.position:Vector3.zero;
+                log.Add(string.Join("\t",i,artist,seq[i],holds[i],t,key,h.Move,h.Age,r.ChargeFrames,h.Face,h.Z,h.Hit,r.Combo,foe.Hp,string.Join(",",cues),sr.sprite.name,echo&&echo.enabled?echo.sprite.name:"",xy.x,xy.y,es.sprite.name,ep.x,ep.y,es.flipX?-1:1,cp.x,cp.y,echo&&echo.flipX?-1:1));
+                if((i==1 || i==7 || i==8 || i==10 || i==27 || i==5 || i==6 || i==9) || (h.Move!=Move.None && h.Age==Step.For(h.Move).Strike && !r.Charging && (cues.Count>0 || h.Hit)) || t==32 && r.Charging){
+                    cam.Render();RenderTexture.active=rt;shot.ReadPixels(new Rect(0,0,1280,720),0,0);shot.Apply();
+                    File.WriteAllBytes(Path.Combine(box,"hit-"+i+"-"+t+".png"),shot.EncodeToPNG());RenderTexture.active=null;
+                }
+            }
+            UnityEngine.Object.DestroyImmediate(root);
+        }
+        File.WriteAllLines(Path.Combine(box,"Live.tsv"),log);Debug.Log("LIVE_ROUND "+(log.Count-1));
+    }
+}

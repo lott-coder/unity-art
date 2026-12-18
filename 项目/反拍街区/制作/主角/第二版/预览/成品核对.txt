@@ -1,0 +1,6 @@
+SHA256 checked 81 prior IDs and sources kept 65 changed ['Assets/Resources/Backbeat/Hero/Motion/AirLeft.anim', 'Assets/Resources/Backbeat/Hero/Motion/Chase.anim', 'Assets/Resources/Backbeat/Hero/Motion/Elbow.anim', 'Assets/Resources/Backbeat/Hero/Motion/Jump.anim', 'Assets/Resources/Backbeat/Hero/Motion/Lift.anim', 'Assets/Resources/Backbeat/Hero/Motion/Slide.anim']
+New files 10
+Rollback verified 6
+Layered SVG 342
+Strike and length verified 16
+Current program references differing from the capture

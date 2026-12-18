@@ -1,0 +1,10 @@
+frame	test	length	title
+0	AnchorWall	115	锚王   /   阿拍破浪肩
+115	TwinMioWall	115	双频   /   弥音滑垒扬棒
+230	SkipWall	115	飞轮手   /   击飞
+345	FlagWall	115	旗手   /   击飞
+460	HelioGuard	136	日轮   /   未破势，合蚀继续
+596	HelioBreak	115	日轮   /   首次预告中破势
+711	HelioCancel	238	日轮   /   追拍预告中破势
+949	HelioWall	115	日轮   /   破势后撞墙
+1064	HelioKO	61	日轮   /   最后一击

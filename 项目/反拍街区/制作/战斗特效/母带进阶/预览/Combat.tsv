@@ -1,0 +1,13 @@
+Frame	From	Take	Start	EndExclusive	Speed
+0	trace	InkJet	0	69	1.0
+69	trace	AxleSlide	0	73	1.0
+142	trace	BafflePulse	0	70	1.0
+212	trace	KiteDrop	0	69	1.0
+281	trace	LyraString	0	117	1.0
+398	trace	LyraWell	0	87	1.0
+485	trace	LyraBreach	0	77	1.0
+562	trace	VoltDive	0	77	1.0
+639	trace	VoltRod	0	81	1.0
+720	trace	VoltWings	0	89	1.0
+809	trace	LyraWellFollow	0	179	1.0
+988	trace	VoltWingsFollow	0	181	1.0

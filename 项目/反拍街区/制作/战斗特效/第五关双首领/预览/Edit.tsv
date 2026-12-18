@@ -1,0 +1,21 @@
+File	FirstFrame	StartSeconds	Group	SourceStart	SourceEndInclusive	FPS
+TwinStages	0	0.0	Sluice	0	173	60
+TwinStages	174	2.9	Flood	0	102	60
+TwinStages	277	4.617	SurgePhase	0	60	60
+TwinStages	338	5.633	Inward	0	217	60
+TwinStages	556	9.267	SurgeCarry	0	118	60
+TwinStages	675	11.25	SurgeOut	0	101	60
+TwinStages	777	12.95	Spire	0	164	60
+TwinStages	942	15.7	Mirror	0	96	60
+TwinStages	1039	17.317	PrismPhase	0	60	60
+TwinStages	1100	18.333	Axis	0	177	60
+TwinStages	1278	21.3	PrismCounter	0	116	60
+TwinStages	1395	23.25	Cross	0	90	60
+TwinStages	1486	24.767	Combo	0	119	60
+TwinStages	1606	26.767	PrismCarry	0	115	60
+TwinStages	1722	28.7	PrismOut	0	101	60
+Footwork	0	0.0	Roll | Jump	4	109	30
+Footwork	106	3.533	Flood | RunIn	4	100	30
+Footwork	203	6.767	Pair | Mirror	4	98	30
+Footwork	298	9.933	Row | PrismCounter	4	113	30
+Footwork	408	13.6	Column | Axis	4	171	30

@@ -1,0 +1,40 @@
+{
+ "SkipWheel": [
+  46,
+  60,
+  64
+ ],
+ "FlagPress": [
+  48,
+  10,
+  58
+ ],
+ "HelioRoll": [
+  50,
+  44,
+  48
+ ],
+ "HelioEclipse": [
+  68,
+  10,
+  58
+ ],
+ "HelioFlare": [
+  46,
+  10,
+  65
+ ],
+ "ReturnTiming": [
+  24,
+  12,
+  24
+ ],
+ "Gap": 18,
+ "Loaded": [
+  "SkipWheel",
+  "FlagPress",
+  "HelioRoll",
+  "HelioEclipse",
+  "HelioFlare"
+ ]
+}

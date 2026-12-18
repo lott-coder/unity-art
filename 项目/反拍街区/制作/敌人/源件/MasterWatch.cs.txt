@@ -1,0 +1,87 @@
+// Disposable Unity review only. Never ship as a runtime asset.
+using UnityEngine;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using System;
+using System.IO;
+using System.Linq;
+using System.Collections.Generic;
+using Obj=UnityEngine.Object;
+namespace BackbeatArt {
+public static class MasterWatch {
+    public static void Record() {
+        Bind.Verify();
+        Plates();
+
+
+    }
+    static void Plates(){
+        string dir="Boards";
+        Directory.CreateDirectory(dir);
+        var scene=EditorSceneManager.NewPreviewScene();
+        var camera=new GameObject("Lens");
+        UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(camera,scene);
+        var lens=camera.AddComponent<Camera>();lens.scene=scene;
+        lens.orthographic=true;lens.orthographicSize=5;lens.aspect=16f/9f;
+        lens.clearFlags=CameraClearFlags.SolidColor;lens.backgroundColor=new Color32(29,20,43,255);
+        lens.transform.position=new Vector3(0,0,-10);
+        var rt=RenderTexture.GetTemporary(1280,720,24);
+        var before=RenderTexture.active;lens.targetTexture=rt;
+        var tex=new Texture2D(1280,720,TextureFormat.RGB24,false);
+        var rows=new List<string>{"test\trole\tkey\ttick\tsprite\tx\ty\tflip"};
+        var set=new List<GameObject>();
+        void Put(string id,string k,string a,int tick,float x,float y=-1.8f,bool flip=false){
+            var go=Obj.Instantiate(Resources.Load<GameObject>("Backbeat/Enemies/"+k));
+            UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(go,scene);
+            var body=go.GetComponent<SpriteRenderer>();
+            body.flipX=flip;go.transform.position=new Vector3(x,y,0);body.sortingOrder=400;
+            var clip=Resources.Load<AnimationClip>("Backbeat/Enemies/Motion/"+k+"_"+a);
+            if(!clip)throw new Exception(k+" "+a);
+            clip.SampleAnimation(go,Mathf.Min(tick*(1f/60f),clip.length-.0001f));
+            var bounds=body.sprite.textureRect;
+            if(!body.sprite||body.flipX!=flip)throw new Exception("bad sprite");
+            rows.Add($"{id}\t{k}\t{a}\t{tick}\t{body.sprite.name}\t{x}\t{y}\t{flip}");
+            set.Add(go);
+        }
+        void Snap(string id){
+            lens.Render(); RenderTexture.active=rt;tex.ReadPixels(new Rect(0,0,1280,720),0,0);tex.Apply();
+            File.WriteAllBytes(dir+"/"+id+".png",tex.EncodeToPNG());
+            foreach(var go in set)Obj.DestroyImmediate(go);set.Clear();
+        }
+        try{
+            void Trio(string id,string k,string a,int tickA,string b,int tickB,string c,int tickC){
+                Put(id,k,a,tickA,-5.45f);Put(id,k,b,tickB,-.25f);Put(id,k,c,tickC,5.45f,-1.8f,true);Snap(id);
+            }
+            var cast=new[]{"Ink","Axle","Baffle","Kite","Lyra","Volt"};
+            void Team(string name){
+                for(int i=0;i<6;i++)Put(name,cast[i],"Idle",0,-6.87f+i*2.72f,-1.25f,i>=4);
+                Snap(name);
+            }
+            Team("Night");
+            lens.backgroundColor=new Color32(173,217,229,255);
+            Team("Day");
+            foreach(string name in new[]{"InkJet","AxleSlide","BafflePulse","KiteDrop","LyraString","LyraWell","LyraBreach","VoltDive","VoltRod","VoltWings"}){
+                var role=cast.First(k=>name.StartsWith(k));
+                Trio(name,role,name+"Windup",name=="VoltWings"?28:name=="KiteDrop"?19:30,name+"Active",0,name+"Recovery",14);
+            }
+            Trio("LyraBeat","Lyra","Feint",8,"SecondLyraBreachWindup",39,"SecondLyraBreachActive",8);
+            Trio("VoltBeat","Volt","Feint",8,"SecondVoltDiveWindup",34,"SecondVoltDiveActive",5);
+            foreach(string k in cast){
+                Trio(k+"Hurt",k,"HurtJab",0,"HurtKick",1,"HurtHeavy",6);
+                Trio(k+"Fall",k,"Launch",5,"Smash",5,"Down",0);
+                Trio(k+"Wall",k,"Flung",3,"Collision",2,"Collision",5);
+                Trio(k+"Loss",k,"Idle",0,"Out",10,"Out",25);
+                if(k=="Lyra"||k=="Volt"){
+                    Trio(k+"Break",k,k=="Lyra"?"LyraWellWindupArmor":"VoltWingsWindupArmor",27,"Break",1,"Broken",11);
+                    Trio(k+"Follow",k,"Frenzy",0,k=="Lyra"?"SecondLyraBreachActiveArmor":"SecondVoltDiveActiveArmor",6,"Out",25);
+                }
+            }
+            File.WriteAllLines(dir+"/poses.tsv",rows);
+            Debug.Log("PASS "+(rows.Count-1)+" native poses.");
+        }finally{
+            RenderTexture.active=before;lens.targetTexture=null;
+            RenderTexture.ReleaseTemporary(rt);Obj.DestroyImmediate(tex);EditorSceneManager.ClosePreviewScene(scene);
+        }
+    }
+}
+}

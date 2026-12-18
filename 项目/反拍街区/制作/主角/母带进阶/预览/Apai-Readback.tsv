@@ -1,0 +1,13 @@
+name	ticks	loop	keys	samples	failed
+AFracture	32	False	15	64	0
+ABorer	24	False	12	48	0
+AQuake	40	False	15	80	0
+AMeteor	34	False	13	68	0
+ACrush	58	False	25	116	0
+ACrushAir	58	False	25	116	0
+ACrushLeft	58	False	20	116	0
+ACrushRight	58	False	20	116	0
+AMatrix	76	False	34	152	0
+AMatrixAir	76	False	35	152	0
+AMatrixLeft	76	False	23	152	0
+AMatrixRight	76	False	22	152	0

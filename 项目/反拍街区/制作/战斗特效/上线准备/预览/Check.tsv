@@ -1,0 +1,281 @@
+Condition	Result	Observed
+native Unity	PASS	6689
+native Rush	PASS	68
+native Hammer	PASS	79
+native Wave	PASS	135
+native Track	PASS	87
+native Quake	PASS	76
+native Hook	PASS	85
+native Cut	PASS	84
+native AnchorHook	PASS	89
+native AnchorSlam	PASS	80
+native TwinWave	PASS	124
+native TwinCut	PASS	80
+native ZeroRing	PASS	88
+native ZeroCut	PASS	83
+native ZeroRush	PASS	87
+native SurgeRoll	PASS	131
+native SurgeFlood	PASS	95
+native PrismPair	PASS	85
+native PrismRow	PASS	82
+native PrismColumn	PASS	80
+native ZeroMute	PASS	191
+native ZeroCrash	PASS	79
+native SkipWheel	PASS	127
+native FlagPress	PASS	79
+native HelioRoll	PASS	115
+native HelioEclipse	PASS	99
+native HelioFlare	PASS	77
+native Encore	PASS	187
+native Return	PASS	175
+native Double	PASS	175
+native Hold	PASS	127
+native Edge14	PASS	109
+native Edge30	PASS	109
+native Early13	PASS	109
+native Late31	PASS	109
+native Next12	PASS	109
+native Next29	PASS	109
+native JabSlide	PASS	109
+native FullNote	PASS	109
+native NoStrike	PASS	109
+native ApaiStand	PASS	109
+native ApaiAir	PASS	109
+native ApaiMiss	PASS	109
+native MioStand	PASS	109
+native MioAir	PASS	109
+native MioMiss	PASS	109
+native RinStand	PASS	109
+native RinAir	PASS	109
+native RinMiss	PASS	109
+native BatPlain	PASS	109
+native Tempo	PASS	109
+native Spin	PASS	109
+native Drive	PASS	109
+native Charge	PASS	109
+native Swing	PASS	109
+native Blade	PASS	135
+native Round	PASS	109
+native Sweep	PASS	109
+native Sheath	PASS	135
+native Pincer	PASS	109
+native Alt	PASS	109
+native Cloud	PASS	109
+native Line	PASS	109
+Fire Rush Rush	PASS	30
+Fire Hammer Hammer	PASS	48
+Fire Wave Wave	PASS	56
+Fire Track Track	PASS	56
+Fire Quake Quake	PASS	45
+Fire Hook Hook	PASS	51
+Fire Cut Cut	PASS	54
+Fire AnchorHook AnchorHook	PASS	53
+Fire AnchorSlam AnchorSlam	PASS	48
+Fire TwinWave TwinWave	PASS	48
+Fire TwinCut TwinCut	PASS	49
+Fire ZeroRing ZeroRing	PASS	54
+Fire ZeroCut ZeroCut	PASS	51
+Fire ZeroRush ZeroRush	PASS	46
+Fire SurgeRoll SurgeRoll	PASS	53
+Fire SurgeFlood SurgeFlood	PASS	61
+Fire PrismPair PrismPair	PASS	54
+Fire PrismRow PrismRow	PASS	51
+Fire PrismColumn PrismColumn	PASS	49
+Fire ZeroMute ZeroMute	PASS	71
+Fire ZeroMute ZeroCrash	PASS	147
+Fire ZeroCrash ZeroCrash	PASS	47
+Fire SkipWheel SkipWheel	PASS	45
+Fire FlagPress FlagPress	PASS	47
+Fire HelioRoll HelioRoll	PASS	49
+Fire HelioEclipse HelioEclipse	PASS	67
+Fire HelioFlare HelioFlare	PASS	45
+Fire Encore HelioEclipse	PASS	67
+Fire Encore HelioFlare	PASS	141
+Fire Return ZeroRush	PASS	46
+Fire Return ZeroRush	PASS	148
+Fire Double Track	PASS	56
+Fire Double Track	PASS	107
+Fire Hold SkipWheel	PASS	45
+Record Edge14 ChainScore	PASS	44
+Record Edge30 ChainScore	PASS	75
+Record JabSlide ChainScore	PASS	47
+Fire NoStrike Rush	PASS	100
+Record Tempo ChainScore	PASS	60
+Record Spin ChainScore	PASS	59
+Record Drive KickDrum	PASS	19
+Fire Drive Rush	PASS	90
+Record Charge Outfield	PASS	61
+Record Swing Outfield	PASS	75
+Record Blade QuickClip	PASS	31
+Record Blade Tracer	PASS	31
+Record Blade Scar	PASS	90
+Record Round RoundDance	PASS	17
+Fire Round Rush	PASS	100
+Record Sweep StreetSweep	PASS	17
+Fire Sweep Rush	PASS	99
+Record Sheath Sheath	PASS	88
+Record Pincer Backbeat	PASS	37
+Record Line ChainScore	PASS	61
+All records	PASS	['Backbeat', 'ChainScore', 'KickDrum', 'Outfield', 'QuickClip', 'RoundDance', 'Scar', 'Sheath', 'StreetSweep', 'Tracer']
+Edge14 windows	PASS	([14], [13])
+Edge14 double	PASS	['BatBeat', 'BatDrop']
+Edge30 windows	PASS	([14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28])
+All open frames	PASS	(17, 16)
+Edge30 double	PASS	['BatBeat', 'BatDrop']
+JabSlide windows	PASS	([14], [13])
+JabSlide double	PASS	['BatBeat', 'BatSpin']
+Early13 windows	PASS	([], [13])
+Early13 sweep	PASS	['BatDrop']
+Late31 windows	PASS	([14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], [13])
+Late31 sweep	PASS	['BatDrop']
+Next12 windows	PASS	([14], [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28])
+Next12 no second	PASS	['BatBeat']
+Next29 windows	PASS	([14], [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28])
+Next29 no second	PASS	['BatBeat']
+NoStrike windows	PASS	([14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], [])
+FullNote windows	PASS	([14], [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28])
+ApaiStand contacts	PASS	[8, 15, 22, 29, 46]
+ApaiAir contacts	PASS	[8, 15, 22, 29, 46]
+ApaiMiss contacts	PASS	[]
+ApaiMiss empty	PASS	empty
+MioStand contacts	PASS	[10, 58]
+MioAir contacts	PASS	[10, 58]
+MioMiss contacts	PASS	[]
+MioMiss empty	PASS	empty
+RinStand contacts	PASS	[6, 12, 18, 35]
+RinAir contacts	PASS	[6, 12, 18, 35]
+RinMiss contacts	PASS	[]
+RinMiss empty	PASS	empty
+Charge automatic	PASS	8
+Drive automatic	PASS	6
+RinAir age out	PASS	[1.0, 0.67, 0.33, 0]
+ApaiAir age out	PASS	[1.0, 0.67, 0.33, 0]
+Drum at ground	PASS	y=-1.80
+SkipWheel SkipWheel	PASS	48
+SkipWheel SkipTurn	PASS	12
+SkipWheel WarnSkipReturn	PASS	12
+SkipWheel FireSkipWheel	PASS	48
+SkipWheel no false live	PASS	69..80
+Hold SkipWheel	PASS	48
+Hold SkipTurn	PASS	12
+Hold WarnSkipReturn	PASS	12
+Hold FireSkipWheel	PASS	48
+Hold no false live	PASS	69..80
+hold release	PASS	['-0.4820311', '-0.06365728', '0.3481196', '0.7500002', '1.138687', '1.51088']
+Encore	PASS	['67', '141']
+hero Unity	PASS	2671
+hero DriveFinalHit	PASS	78
+hero DriveFinalAir	PASS	78
+hero DriveFinalMiss	PASS	78
+hero DriveFinalArmor	PASS	78
+hero BatFinalHit	PASS	94
+hero BatFinalAir	PASS	94
+hero BatFinalMiss	PASS	94
+hero BatFinalArmor	PASS	94
+hero RinFinalHit	PASS	72
+hero RinFinalAir	PASS	72
+hero RinFinalMiss	PASS	72
+hero RinFinalArmor	PASS	72
+hero Notes	PASS	90
+hero Late	PASS	90
+hero Free	PASS	40
+hero Backbeat	PASS	38
+hero QuickClip	PASS	40
+hero Sheath	PASS	74
+hero BladeJ	PASS	38
+hero BladeJJ	PASS	38
+hero BladeLift	PASS	38
+hero BladeU	PASS	38
+hero BladeDash	PASS	38
+hero BladeAirJ	PASS	38
+hero BladeAirJJ	PASS	38
+hero BladeAirU	PASS	38
+hero BladeLU	PASS	38
+hero GunJ	PASS	38
+hero GunJJ	PASS	38
+hero GunLift	PASS	38
+hero GunU	PASS	38
+hero GunDash	PASS	38
+hero GunAirJ	PASS	38
+hero GunAirJJ	PASS	38
+hero GunAirU	PASS	38
+hero GunLU	PASS	38
+hero RinK	PASS	38
+hero RinKJ	PASS	38
+hero RinBreak	PASS	38
+hero RinScoop	PASS	38
+hero RinSlam	PASS	38
+hero RinBounce	PASS	38
+hero DriveAlt	PASS	38
+hero RinAlt	PASS	38
+hero ToBlade	PASS	42
+hero ToGun	PASS	38
+hero BatDrop	PASS	38
+hero BatSpin	PASS	38
+hero BatAlt	PASS	38
+hero HammerLive	PASS	38
+hero BatChargeLive	PASS	38
+hero BatChargeBeat	PASS	65
+day Unity	PASS	1282
+day SkipWheel	PASS	124
+day NightSkipWheel	PASS	124
+day FlagPress	PASS	76
+day NightFlagPress	PASS	76
+day HelioRoll	PASS	112
+day NightHelioRoll	PASS	112
+day HelioEclipse	PASS	96
+day NightHelioEclipse	PASS	96
+day HelioFlare	PASS	74
+day NightHelioFlare	PASS	74
+day Encore	PASS	94
+day HelioEvents	PASS	114
+day Mix	PASS	72
+day Impacts	PASS	38
+street Unity	PASS	2530
+street Rush	PASS	54
+street OldRush	PASS	54
+street Hammer	PASS	47
+street OldHammer	PASS	47
+street Wave	PASS	95
+street OldWave	PASS	95
+street Track	PASS	47
+street OldTrack	PASS	47
+street Quake	PASS	47
+street OldQuake	PASS	47
+street Hook	PASS	50
+street OldHook	PASS	50
+street Cut	PASS	46
+street OldCut	PASS	46
+street AnchorHook	PASS	52
+street OldAnchorHook	PASS	52
+street AnchorSlam	PASS	48
+street OldAnchorSlam	PASS	48
+street TwinWave	PASS	92
+street OldTwinWave	PASS	92
+street TwinCut	PASS	47
+street OldTwinCut	PASS	47
+street ZeroRing	PASS	50
+street OldZeroRing	PASS	50
+street ZeroCut	PASS	48
+street OldZeroCut	PASS	48
+street ZeroRush	PASS	57
+street OldZeroRush	PASS	57
+street SurgeRoll	PASS	94
+street OldSurgeRoll	PASS	94
+street SurgeFlood	PASS	50
+street OldSurgeFlood	PASS	50
+street PrismPair	PASS	47
+street OldPrismPair	PASS	47
+street PrismRow	PASS	47
+street OldPrismRow	PASS	47
+street PrismColumn	PASS	47
+street OldPrismColumn	PASS	47
+street ZeroMute	PASS	48
+street OldZeroMute	PASS	48
+street ZeroCrash	PASS	48
+street OldZeroCrash	PASS	48
+street ZeroReturn	PASS	57
+street OldZeroReturn	PASS	57
+street Second	PASS	47
+street OldSecond	PASS	47
+All visible	PASS	[]

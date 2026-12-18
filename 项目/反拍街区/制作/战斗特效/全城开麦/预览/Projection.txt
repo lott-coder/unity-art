@@ -1,0 +1,9 @@
+using UnityEngine;
+namespace Backbeat.Battle{public static class BackbeatStage{
+        public static Vector3 Foot(Vector2 pos) => new Vector3(pos.x, -1.8f + .56f * pos.y, 0);
+        public static Vector3 Body(Actor actor) => Foot(actor.Pos) + Vector3.up * actor.Z;
+        public static int Sort(Actor actor) => Mathf.RoundToInt(400 - actor.Pos.y * 78) +
+            (actor is Fighter ? 2 : actor is Echo ? 1 : 0);
+
+}}
+

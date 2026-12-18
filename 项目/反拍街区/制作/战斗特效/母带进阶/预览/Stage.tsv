@@ -1,0 +1,13 @@
+Frame	From	Take	Start	EndExclusive	Speed
+0	coast	InkJet	0	74	1.0
+74	coast	AxleSlide	0	78	1.0
+152	coast	BafflePulse	0	75	1.0
+227	coast	KiteDrop	0	74	1.0
+301	coast	LyraString	0	122	1.0
+423	coast	LyraWell	0	92	1.0
+515	coast	LyraBreach	0	82	1.0
+597	coast	VoltDive	0	82	1.0
+679	coast	VoltRod	0	86	1.0
+765	coast	VoltWings	0	94	1.0
+859	coast	LyraStates	0	119	1.0
+978	coast	VoltStates	0	119	1.0

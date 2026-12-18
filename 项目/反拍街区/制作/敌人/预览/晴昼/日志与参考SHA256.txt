@@ -1,0 +1,3 @@
+045314CDBB7A37969CA6A353247AA4F1AC440A34E7CF5FBB719E2C7C8238929F  D:/DevelopTools/Unity资深美术/.vector-index/backbeat-enemy-01a27ce3/Sun/Native.log
+61446B46791894A1B75A75573F1B3A4D16FFED3722B87CEE638D833B17FDA00F  D:/DevelopTools/Unity资深美术/.vector-index/backbeat-enemy-01a27ce3/punch_1_right.tres
+0ADB204A2D3A65C60C1FE63DB479FAB3E3DA67B6026FFC04E08C4DEBC2C68188  D:/DevelopTools/Unity资深美术/.vector-index/backbeat-enemy-01a27ce3/quiver_action_attack.gd

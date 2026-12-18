@@ -1,0 +1,5 @@
+frame	test	title	firstTick	length	repeat
+0	ApaiBody	阿拍    /    破浪肩撞人	4	68	3
+204	ApaiWall	阿拍    /    破浪肩撞墙	4	68	3
+408	MioBody	弥音    /    滑垒扬棒撞人	4	68	3
+612	MioWall	弥音    /    滑垒扬棒撞墙	4	68	3

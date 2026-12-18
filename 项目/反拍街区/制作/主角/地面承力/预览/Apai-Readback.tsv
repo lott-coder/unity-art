@@ -1,0 +1,5 @@
+name	ticks	loop	keys	samples	failed
+UltimateEchoGround	60	False	15	120	0
+UltimateGround	60	False	29	120	0
+UltimateRise	60	False	30	120	0
+UltimateLand	60	False	30	120	0

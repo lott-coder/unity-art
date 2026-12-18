@@ -1,0 +1,88 @@
+// Offline review call from the editor only. Compiles next to unmodified battle sources in a throwaway project.
+#if UNITY_EDITOR
+using System;
+using System.Linq;
+using System.Collections.Generic;
+using System.IO;
+using UnityEngine;
+using Backbeat.Adventure;
+using static Backbeat.Battle.Button;
+namespace Backbeat.Battle {
+ public static class ImpactReplay {
+    public static void Record() {
+        var scene=UnityEditor.SceneManagement.EditorSceneManager.NewPreviewScene();
+        var rig=new GameObject("ReviewCamera");
+        UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(rig,scene);
+        var lens=rig.AddComponent<Camera>();lens.scene=scene;
+        lens.clearFlags=CameraClearFlags.SolidColor;lens.backgroundColor=new Color32(28,23,43,255);
+        lens.orthographic=true;lens.orthographicSize=5f;lens.aspect=16f/9f;
+        lens.transform.position=new Vector3(0,0,-10);
+        var center=new GameObject("ReviewStage");
+        UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(center,scene);
+        var backdrop=UnityEngine.Object.Instantiate(Resources.Load<GameObject>("Backbeat/Stages/Street"),center.transform);
+        var round=new BattleRound(Encounter.Draw(Stage.Street,new System.Random(71)),140,Vinyl.None);
+        var victim=round.Enemies[0];
+        var hero=new CastView(round.Hero,center.transform);
+        var view=round.Enemies.Select(e=>new CastView(e,center.transform)).ToList();
+        var sr=center.transform.GetChild(2).GetComponentInChildren<SpriteRenderer>();
+        var player=center.transform.GetChild(1).GetComponentInChildren<SpriteRenderer>();
+        int w=1280,h=720,number=0,hits=0;
+        var rt=RenderTexture.GetTemporary(w,h,24);
+        var old=RenderTexture.active;
+        var frame=new Texture2D(w,h,TextureFormat.RGB24,false);
+        lens.targetTexture=rt;
+        Directory.CreateDirectory("Roll");
+        string last="";
+        var events=new List<string>();
+        var log=new List<string>{"frame\ttick\tinput\tfreeze\tcombo\thero\tvictim\treaction\tage\tx\tz\tcapture"};
+        round.Sounded+=beat=>{
+          if(beat.Actor==victim&&(beat.Kind==Cue.Hit||beat.Kind==Cue.Interrupt||beat.Kind==Cue.Break||beat.Kind==Cue.KO)){
+            ++hits;events.Add($"{number} {beat.Move}");
+          }
+          if(beat.Actor==round.Hero&&beat.Kind==Cue.Jump)
+              hero.Accent(round.Hero.Target!=null&&round.Hero.Target.Air?"Chase":"Jump",round.Frame,11);
+        };
+        string raster="";
+        void Advance(Button button=None) {
+            round.Tick(Vector2.zero,button);
+            hero.Draw(round,0);
+            foreach(var e in view)e.Draw(round,0);
+            if(!sr.sprite||!player.sprite)throw new Exception("empty sprite");
+            string signature=string.Join("|",center.GetComponentsInChildren<SpriteRenderer>().Select(a=>a.sprite?.name+" "+a.transform.position.ToString("F3")+a.flipX+a.color));
+            if(last!=signature){
+                lens.Render();RenderTexture.active=rt;
+                frame.ReadPixels(new Rect(0,0,w,h),0,0);frame.Apply();
+                raster="Roll/i"+number.ToString("D3")+".jpg";
+                File.WriteAllBytes(raster,frame.EncodeToJPG(96));
+                last=signature;
+            }
+            log.Add($"{number}\t{round.Frame}\t{button}\t{round.Freeze}\t{round.Combo}\t{player.sprite.name}\t{sr.sprite.name}\t{victim.Reaction}\t{victim.ReactionAge}\t{victim.Pos.x:F3}\t{victim.Z:F3}\t{raster}");
+            ++number;
+        }
+        void Seq(int expected,params Button[] keys) {
+            foreach(var k in keys)Advance(k);
+            for(int i=0;i<110&&hits<expected;i++)Advance();
+            if(hits!=expected)throw new Exception("Contact count "+hits+"/"+expected);
+        }
+        try {
+            if(File.Exists("hammer.run")){
+                Seq(3,Punch,Punch,Kick);Seq(4,Jump,Heavy);
+                for(int i=0;i<39;i++)Advance();
+            } else {
+                Seq(3,Punch,Punch,Heavy);Seq(4,Slide,Punch);
+                Seq(7,Punch,Punch,Kick);Seq(10,Jump,Punch,Punch,Kick);Seq(11,Slide,Kick);
+                for(int i=0;i<20;i++)Advance();
+            }
+        }
+        finally {
+            File.WriteAllLines("clip.tsv",log);File.WriteAllLines("contacts.txt",events);
+            Debug.Log("Contact list "+string.Join(" | ",events));
+            RenderTexture.active=old;lens.targetTexture=null;RenderTexture.ReleaseTemporary(rt);
+            UnityEngine.Object.DestroyImmediate(frame);
+            UnityEditor.SceneManagement.EditorSceneManager.ClosePreviewScene(scene);
+        }
+        Debug.Log("PASS "+number+" samples "+hits+" contacts");
+    }
+ }
+}
+#endif

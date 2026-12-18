@@ -1,0 +1,46 @@
+3AEEE8597DBDB6ADDA801BE8BB7C672400928E1DCB7CE56FC08886A9F1FC52AD  D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\Crown\Assemble.log
+2026  PASS 12 prefabs, 484 clips, 15146 tick samples, checked sprite, flip and origin.
+2208  Exiting batchmode successfully now!
+940DD99EF5F7C9593095576CA98E5C2E70EE3F3CE8BAEEE5E46956977E8B4EB9  D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\Crown\FinalCourt.log
+252  PASS 12 prefabs, 484 clips, 15146 tick samples, checked sprite, flip and origin.
+262  Review ZeroCourt ZeroCourt 0.5
+272  Review ZeroRift ZeroRift 1.3
+282  Review ZeroCourtLive ZeroCourtLive 1.533333
+292  PASS take Open Silence Playing 140 520
+302  PASS take SilenceRush Silence Playing 140 260
+312  PASS take Shift Crown Playing 140 700
+322  PASS take Close Crown Playing 140 700
+332  PASS take Hit Crown Playing 90 700
+342  PASS take Cut Crown Playing 140 700
+352  PASS take Rush Crown Playing 140 700
+362  PASS take Guard Crown Playing 140 659
+372  PASS take Break Crown Playing 140 692
+382  PASS take MioBreak Crown Playing 140 661
+392  PASS take Wall Crown Playing 140 648
+402  PASS take MioWall Crown Playing 140 653
+412  PASS take Out Crown Cleared 140 0
+422  PASS 13 sequences 2611 samples, native ZERO.
+600  Exiting batchmode successfully now!
+61446B46791894A1B75A75573F1B3A4D16FFED3722B87CEE638D833B17FDA00F  D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\punch_1_right.tres
+0ADB204A2D3A65C60C1FE63DB479FAB3E3DA67B6026FFC04E08C4DEBC2C68188  D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\quiver_action_attack.gd
+49631D9F604FBAB26694BE119FAB7B1F63265EAF8906943D4DB3E7D1FC72EE2B  D:\やりたい放題\2D肉鸽\Assets\Backbeat\Battle\Tests\ZeroFinaleTests.cs
+222045293F6941F3840F16B99B52731DCA467A0B2EC68A7FC0A3D482A0DE013E  D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\Crown\FreshCourt.log
+1707  PASS 12 prefabs, 484 clips, 15146 tick samples, checked sprite, flip and origin.
+1717  Review ZeroCourt ZeroCourt 0.5
+1727  Review ZeroRift ZeroRift 1.3
+1737  Review ZeroCourtLive ZeroCourtLive 1.533333
+1747  PASS take Open Silence Playing 140 520
+1757  PASS take SilenceRush Silence Playing 140 260
+1767  PASS take Shift Crown Playing 140 700
+1777  PASS take Close Crown Playing 140 700
+1787  PASS take Hit Crown Playing 90 700
+1797  PASS take Cut Crown Playing 140 700
+1807  PASS take Rush Crown Playing 140 700
+1817  PASS take Guard Crown Playing 140 659
+1827  PASS take Break Crown Playing 140 692
+1837  PASS take MioBreak Crown Playing 140 661
+1847  PASS take Wall Crown Playing 140 648
+1857  PASS take MioWall Crown Playing 140 653
+1867  PASS take Out Crown Cleared 140 0
+1877  PASS 13 sequences 2611 samples, native ZERO.
+2060  Exiting batchmode successfully now!

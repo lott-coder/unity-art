@@ -1,0 +1,35 @@
+{
+ "ZeroRing": [
+  55,
+  12,
+  62
+ ],
+ "ZeroCut": [
+  52,
+  10,
+  58
+ ],
+ "ZeroRush": [
+  47,
+  19,
+  66
+ ],
+ "ZeroMute": [
+  72,
+  10,
+  55
+ ],
+ "ZeroCrash": [
+  48,
+  10,
+  72
+ ],
+ "ZeroGuard": 135,
+ "ReverseDelay": 34,
+ "ZeroCrownHp": 700,
+ "ZeroCrownGuard": 155,
+ "ZeroShift": 78,
+ "MuteLane": 1.1,
+ "MuteHalf": 0.94,
+ "ZeroFollow": 18
+}

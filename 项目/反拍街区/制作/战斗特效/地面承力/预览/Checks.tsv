@@ -1,0 +1,256 @@
+Status	Test
+PASS	28 x 99 frames
+PASS	122 normalized samples in Unity
+PASS	ApaiPrism ticks 0..59 on the unmodified action clock
+PASS	ApaiPrism no residual panel
+PASS	ApaiPrism correct event count and ages
+PASS	ApaiPrism single panel, original ages, UV, height, direction and order
+PASS	ApaiPrism 8 mount Armored
+PASS	ApaiPrism 24 mount Armored
+PASS	ApaiPrism echo age and pose
+PASS	ApaiPrism 24 pose and panel agree
+PASS	ApaiPrism 44 mount Break
+PASS	ApaiPrism 44 pose and panel agree
+PASS	MioPrism ticks 0..59 on the unmodified action clock
+PASS	MioPrism no residual panel
+PASS	MioPrism correct event count and ages
+PASS	MioPrism single panel, original ages, UV, height, direction and order
+PASS	MioPrism 8 mount Armored
+PASS	MioPrism 24 mount Armored
+PASS	MioPrism 24 pose and panel agree
+PASS	MioPrism 44 mount Break
+PASS	MioPrism 44 pose and panel agree
+PASS	ApaiMiddle ticks 0..59 on the unmodified action clock
+PASS	ApaiMiddle no residual panel
+PASS	ApaiMiddle correct event count and ages
+PASS	ApaiMiddle single panel, original ages, UV, height, direction and order
+PASS	ApaiMiddle break while grounded
+PASS	ApaiMiddle 8 mount Armored
+PASS	ApaiMiddle 24 mount Break
+PASS	ApaiMiddle echo age and pose
+PASS	ApaiMiddle 24 pose and panel agree
+PASS	ApaiMiddle 44 mount DriveO3
+PASS	ApaiMiddle 44 pose and panel agree
+PASS	MioMiddle ticks 0..59 on the unmodified action clock
+PASS	MioMiddle no residual panel
+PASS	MioMiddle correct event count and ages
+PASS	MioMiddle single panel, original ages, UV, height, direction and order
+PASS	MioMiddle break while grounded
+PASS	MioMiddle 8 mount Armored
+PASS	MioMiddle 24 mount Break
+PASS	MioMiddle 24 pose and panel agree
+PASS	MioMiddle 44 mount BatO3
+PASS	MioMiddle 44 pose and panel agree
+PASS	ApaiEarly ticks 0..59 on the unmodified action clock
+PASS	ApaiEarly no residual panel
+PASS	ApaiEarly correct event count and ages
+PASS	ApaiEarly single panel, original ages, UV, height, direction and order
+PASS	ApaiEarly real launch
+PASS	ApaiEarly 8 mount Break
+PASS	ApaiEarly 24 mount DriveO2
+PASS	ApaiEarly echo age and pose
+PASS	ApaiEarly 24 pose and panel agree
+PASS	ApaiEarly 44 mount DriveO3
+PASS	ApaiEarly 44 pose and panel agree
+PASS	MioEarly ticks 0..59 on the unmodified action clock
+PASS	MioEarly no residual panel
+PASS	MioEarly correct event count and ages
+PASS	MioEarly single panel, original ages, UV, height, direction and order
+PASS	MioEarly real launch
+PASS	MioEarly 8 mount Break
+PASS	MioEarly 24 mount BatO2
+PASS	MioEarly 24 pose and panel agree
+PASS	MioEarly 44 mount BatO3
+PASS	MioEarly 44 pose and panel agree
+PASS	ApaiSurge ticks 0..59 on the unmodified action clock
+PASS	ApaiSurge no residual panel
+PASS	ApaiSurge correct event count and ages
+PASS	ApaiSurge single panel, original ages, UV, height, direction and order
+PASS	ApaiSurge 8 mount Armored
+PASS	ApaiSurge 24 mount Armored
+PASS	ApaiSurge echo age and pose
+PASS	ApaiSurge 24 pose and panel agree
+PASS	ApaiSurge 44 mount Break
+PASS	ApaiSurge 44 pose and panel agree
+PASS	MioSurge ticks 0..59 on the unmodified action clock
+PASS	MioSurge no residual panel
+PASS	MioSurge correct event count and ages
+PASS	MioSurge single panel, original ages, UV, height, direction and order
+PASS	MioSurge 8 mount Armored
+PASS	MioSurge 24 mount Armored
+PASS	MioSurge 24 pose and panel agree
+PASS	MioSurge 44 mount Armored
+PASS	MioSurge 44 pose and panel agree
+PASS	ApaiLeft ticks 0..59 on the unmodified action clock
+PASS	ApaiLeft no residual panel
+PASS	ApaiLeft correct event count and ages
+PASS	ApaiLeft single panel, original ages, UV, height, direction and order
+PASS	ApaiLeft 8 mount Armored
+PASS	ApaiLeft 24 mount Armored
+PASS	ApaiLeft echo age and pose
+PASS	ApaiLeft 24 pose and panel agree
+PASS	ApaiLeft 44 mount Break
+PASS	ApaiLeft 44 pose and panel agree
+PASS	MioLeft ticks 0..59 on the unmodified action clock
+PASS	MioLeft no residual panel
+PASS	MioLeft correct event count and ages
+PASS	MioLeft single panel, original ages, UV, height, direction and order
+PASS	MioLeft 8 mount Armored
+PASS	MioLeft 24 mount Armored
+PASS	MioLeft 24 pose and panel agree
+PASS	MioLeft 44 mount Break
+PASS	MioLeft 44 pose and panel agree
+PASS	ApaiHold ticks 0..59 on the unmodified action clock
+PASS	ApaiHold no residual panel
+PASS	ApaiHold correct event count and ages
+PASS	ApaiHold single panel, original ages, UV, height, direction and order
+PASS	ApaiHold three armor contacts
+PASS	ApaiHold 8 mount Armored
+PASS	ApaiHold 24 mount Armored
+PASS	ApaiHold echo age and pose
+PASS	ApaiHold 24 pose and panel agree
+PASS	ApaiHold 44 mount Armored
+PASS	ApaiHold 44 pose and panel agree
+PASS	MioHold ticks 0..59 on the unmodified action clock
+PASS	MioHold no residual panel
+PASS	MioHold correct event count and ages
+PASS	MioHold single panel, original ages, UV, height, direction and order
+PASS	MioHold three armor contacts
+PASS	MioHold 8 mount Armored
+PASS	MioHold 24 mount Armored
+PASS	MioHold 24 pose and panel agree
+PASS	MioHold 44 mount Armored
+PASS	MioHold 44 pose and panel agree
+PASS	ApaiSilence ticks 0..59 on the unmodified action clock
+PASS	ApaiSilence no residual panel
+PASS	ApaiSilence correct event count and ages
+PASS	ApaiSilence single panel, original ages, UV, height, direction and order
+PASS	ApaiSilence 8 mount Armored
+PASS	ApaiSilence 24 mount Armored
+PASS	ApaiSilence echo age and pose
+PASS	ApaiSilence 24 pose and panel agree
+PASS	ApaiSilence 44 mount Break
+PASS	ApaiSilence 44 pose and panel agree
+PASS	MioSilence ticks 0..59 on the unmodified action clock
+PASS	MioSilence no residual panel
+PASS	MioSilence correct event count and ages
+PASS	MioSilence single panel, original ages, UV, height, direction and order
+PASS	MioSilence 8 mount Armored
+PASS	MioSilence 24 mount Armored
+PASS	MioSilence 24 pose and panel agree
+PASS	MioSilence 44 mount Armored
+PASS	MioSilence 44 pose and panel agree
+PASS	ApaiCrown ticks 0..59 on the unmodified action clock
+PASS	ApaiCrown no residual panel
+PASS	ApaiCrown correct event count and ages
+PASS	ApaiCrown single panel, original ages, UV, height, direction and order
+PASS	ApaiCrown 8 mount Armored
+PASS	ApaiCrown 24 mount Armored
+PASS	ApaiCrown echo age and pose
+PASS	ApaiCrown 24 pose and panel agree
+PASS	ApaiCrown 44 mount Armored
+PASS	ApaiCrown 44 pose and panel agree
+PASS	MioCrown ticks 0..59 on the unmodified action clock
+PASS	MioCrown no residual panel
+PASS	MioCrown correct event count and ages
+PASS	MioCrown single panel, original ages, UV, height, direction and order
+PASS	MioCrown 8 mount Armored
+PASS	MioCrown 24 mount Armored
+PASS	MioCrown 24 pose and panel agree
+PASS	MioCrown 44 mount Armored
+PASS	MioCrown 44 pose and panel agree
+PASS	ApaiMiss ticks 0..59 on the unmodified action clock
+PASS	ApaiMiss no residual panel
+PASS	ApaiMiss correct event count and ages
+PASS	ApaiMiss single panel, original ages, UV, height, direction and order
+PASS	ApaiMiss no active impact
+PASS	MioMiss ticks 0..59 on the unmodified action clock
+PASS	MioMiss no residual panel
+PASS	MioMiss correct event count and ages
+PASS	MioMiss single panel, original ages, UV, height, direction and order
+PASS	MioMiss no active impact
+PASS	ApaiRise ticks 0..59 on the unmodified action clock
+PASS	ApaiRise no residual panel
+PASS	ApaiRise correct event count and ages
+PASS	ApaiRise single panel, original ages, UV, height, direction and order
+PASS	ApaiRise new branch at 38, same pose source at 24
+PASS	MioRise ticks 0..59 on the unmodified action clock
+PASS	MioRise no residual panel
+PASS	MioRise correct event count and ages
+PASS	MioRise single panel, original ages, UV, height, direction and order
+PASS	MioRise new branch at 38, same pose source at 24
+PASS	ApaiLand ticks 0..59 on the unmodified action clock
+PASS	ApaiLand no residual panel
+PASS	ApaiLand correct event count and ages
+PASS	ApaiLand single panel, original ages, UV, height, direction and order
+PASS	ApaiLand new branch at 38, same pose source at 24
+PASS	MioLand ticks 0..59 on the unmodified action clock
+PASS	MioLand no residual panel
+PASS	MioLand correct event count and ages
+PASS	MioLand single panel, original ages, UV, height, direction and order
+PASS	MioLand new branch at 38, same pose source at 24
+PASS	ApaiReturn ticks 0..59 on the unmodified action clock
+PASS	ApaiReturn no residual panel
+PASS	ApaiReturn correct event count and ages
+PASS	ApaiReturn single panel, original ages, UV, height, direction and order
+PASS	ApaiReturn real launch
+PASS	ApaiReturn 8 mount Break
+PASS	ApaiReturn 24 mount DriveO2
+PASS	ApaiReturn echo age and pose
+PASS	ApaiReturn 24 pose and panel agree
+PASS	ApaiReturn 44 mount DriveO3
+PASS	ApaiReturn 44 pose and panel agree
+PASS	MioReturn ticks 0..59 on the unmodified action clock
+PASS	MioReturn no residual panel
+PASS	MioReturn correct event count and ages
+PASS	MioReturn single panel, original ages, UV, height, direction and order
+PASS	MioReturn real launch
+PASS	MioReturn 8 mount Break
+PASS	MioReturn 24 mount BatO2
+PASS	MioReturn 24 pose and panel agree
+PASS	MioReturn 44 mount BatO3
+PASS	MioReturn 44 pose and panel agree
+PASS	ApaiLock ticks 0..59 on the unmodified action clock
+PASS	ApaiLock no residual panel
+PASS	ApaiLock correct event count and ages
+PASS	ApaiLock single panel, original ages, UV, height, direction and order
+PASS	ApaiLock simulated prior launch lock
+PASS	ApaiLock 8 mount Break
+PASS	ApaiLock 24 mount DriveO2
+PASS	ApaiLock echo age and pose
+PASS	ApaiLock 24 pose and panel agree
+PASS	ApaiLock 44 mount DriveO3
+PASS	ApaiLock 44 pose and panel agree
+PASS	MioLock ticks 0..59 on the unmodified action clock
+PASS	MioLock no residual panel
+PASS	MioLock correct event count and ages
+PASS	MioLock single panel, original ages, UV, height, direction and order
+PASS	MioLock simulated prior launch lock
+PASS	MioLock 8 mount Break
+PASS	MioLock 24 mount BatO2
+PASS	MioLock 24 pose and panel agree
+PASS	MioLock 44 mount BatO3
+PASS	MioLock 44 pose and panel agree
+PASS	ApaiLockLeft ticks 0..59 on the unmodified action clock
+PASS	ApaiLockLeft no residual panel
+PASS	ApaiLockLeft correct event count and ages
+PASS	ApaiLockLeft single panel, original ages, UV, height, direction and order
+PASS	ApaiLockLeft simulated prior launch lock
+PASS	ApaiLockLeft 8 mount Break
+PASS	ApaiLockLeft 24 mount DriveO2
+PASS	ApaiLockLeft echo age and pose
+PASS	ApaiLockLeft 24 pose and panel agree
+PASS	ApaiLockLeft 44 mount DriveO3
+PASS	ApaiLockLeft 44 pose and panel agree
+PASS	MioLockLeft ticks 0..59 on the unmodified action clock
+PASS	MioLockLeft no residual panel
+PASS	MioLockLeft correct event count and ages
+PASS	MioLockLeft single panel, original ages, UV, height, direction and order
+PASS	MioLockLeft simulated prior launch lock
+PASS	MioLockLeft 8 mount Break
+PASS	MioLockLeft 24 mount BatO2
+PASS	MioLockLeft 24 pose and panel agree
+PASS	MioLockLeft 44 mount BatO3
+PASS	MioLockLeft 44 pose and panel agree
+PASS	opening + air match original Unity renders
+PASS	ground 24 leaves the upper and warning bands readable

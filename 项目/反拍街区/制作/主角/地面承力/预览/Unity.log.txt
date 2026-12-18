@@ -1,0 +1,10 @@
+%TEMP%/apai_6cad71a1/Armor24/cold2.log SHA256 494EFC486292DE48A2DEB9445C5950301D511BAF24AF1E265BD1B8EF525200AB
+2430 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_7.png 1424x2048 RGBA32
+2441 APAI_SHEET Assets/Backbeat/Art/Mio/Mio_7.png 1448x1392 RGBA32
+2452 LIVE_CHECKED Mio sprites=571 samples=360 errors=0
+2462 LIVE_CHECKED Apai sprites=571 samples=480 errors=0
+2472 SEAMS Apai passed
+2481 SEAMS Mio passed
+2665 Exiting without the bug reporter. Application will terminate with return code 0
+%TEMP%/apai_6cad71a1/Armor24/run5.log SHA256 CDCB23B9FD021D4AD8A140A3FD633C05A977DF00AD0192D2A6F3951CA86C42AA
+345 GROUND_TAKES 16 Native False

@@ -1,0 +1,11 @@
+frame	test	length	title
+0	SkipCast	170	飞轮手   /   留在原排
+170	SkipReturn	170	飞轮手   /   躲开去程又走回原排
+340	SkipSidestep	170	飞轮手   /   换排
+510	FlagCast	116	旗手   /   留在纵列
+626	FlagSidestep	116	旗手   /   横移
+742	HelioOpen	213	日轮   /   自然起手
+955	HelioRoll	142	逐日   /   换排
+1097	HelioEclipse	136	合蚀   /   向场心靠近
+1233	HelioFlare	121	日珥   /   原地跳
+1354	HelioDouble	217	分环追拍   /   先移动，再起跳

@@ -1,0 +1,68 @@
+Status	Observation
+PASS	7082 frames / 62 takes, intact raw frames, actor visible
+PASS	85 / 85 keys
+PASS	13 venues
+PASS	DriveO strikes at [8, 24, 44]
+PASS	DriveO corresponding actor + echo
+PASS	DriveO solo panel ends on 60
+PASS	DriveLeft strikes at [8, 24, 44]
+PASS	DriveLeft corresponding actor + echo
+PASS	DriveLeft solo panel ends on 60
+PASS	MioO strikes at [8, 24, 44]
+PASS	MioO corresponding actor + echo
+PASS	MioO solo panel ends on 60
+PASS	MioLeft strikes at [8, 24, 44]
+PASS	MioLeft corresponding actor + echo
+PASS	MioLeft solo panel ends on 60
+PASS	MissJ no impact or collision
+PASS	MissO no impact or collision
+PASS	MissBatO no impact or collision
+PASS	MissU no impact or collision
+PASS	K15 BatSweep
+PASS	K16 BatBeat
+PASS	K28 BatBeat
+PASS	K29 BatSweep
+PASS	Charge31 BatSwing
+PASS	Charge32 BatPerfect
+PASS	Charge44 BatPerfect
+PASS	Charge45 BatCharge
+PASS	Wall one collision FlyWall
+PASS	Edge one collision FlyWall
+PASS	Body one collision FlyBody
+PASS	Beat_off same duration and backdrop, no procs
+PASS	Wall_off same duration and backdrop, no procs
+PASS	Body_off same duration and backdrop, no procs
+PASS	Return_off same duration and backdrop, no procs
+PASS	Slide_off same duration and backdrop, no procs
+PASS	Power_off same duration and backdrop, no procs
+PASS	Rush_off same duration and backdrop, no procs
+PASS	Sweep_off same duration and backdrop, no procs
+PASS	MioO_off same duration and backdrop, no procs
+PASS	Follow_off same duration and backdrop, no procs
+PASS	ProcOverload 1 events with effect on the same frame
+PASS	ProcBreakwater 1 events with effect on the same frame
+PASS	ProcSlideBase 1 events with effect on the same frame
+PASS	ProcRetune 1 events with effect on the same frame
+PASS	ProcSustain 1 events with effect on the same frame
+PASS	ProcLowCut 1 events with effect on the same frame
+PASS	ProcReturnTicket 1 events with effect on the same frame
+PASS	ProcSoundboard 1 events with effect on the same frame
+PASS	ProcAmplifier 3 events with effect on the same frame
+PASS	ProcAfterglow 2 events with effect on the same frame
+PASS	ProcEncoreShow 1 events with effect on the same frame
+PASS	ProcBarricade 4 events with effect on the same frame
+PASS	Cut take damage False
+PASS	JumpCut take damage True
+PASS	JumpWave take damage False
+PASS	Ring take damage False
+PASS	Hook take damage True
+PASS	LowEscape take damage False
+PASS	SkipHook take damage True
+PASS	Anchor active order ['AnchorHook', 'AnchorSlam']
+PASS	Dock active order ['AnchorSlam', 'AnchorHook']
+PASS	Twin active order ['TwinCut', 'TwinWave']
+PASS	Theater active order ['TwinWave', 'TwinCut']
+PASS	Reverse active order ['ZeroRush', 'ZeroReturn']
+PASS	Mix both contact cores visible with intact warning
+PASS	K28 no simultaneous close and sweet
+PASS	Hook no jump on recovery 70   X [0.201, 0.66]

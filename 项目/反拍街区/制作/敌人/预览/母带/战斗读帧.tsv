@@ -1,0 +1,61 @@
+test	frames	minimumMargin	frame	firstHP	lastHP	playerStart	playerEnd	keyChanges	cues	result
+InkCast	112	478.077	18	104	104	140	125	0 InkJetWindup / 38 InkJetActive / 56 InkJetRecovery	0 Warn / 38 Fire TakeHit / 56 ReleaseEnd	Playing
+InkEvade	112	478.077	18	104	104	140	140	0 InkJetWindup / 38 InkJetActive / 56 InkJetRecovery	0 Warn / 38 Fire / 56 ReleaseEnd	Playing
+InkWall	114	14.684	25	104	52	140	140	0 Idle / 12 Flung / 26 Collision / 66 Down / 94 Walk / 95 Idle	12 Hit / 26 Collision	Playing
+InkMioWall	114	14.684	23	104	57	140	140	0 Idle / 11 Flung / 24 Collision / 64 Down / 92 Walk / 93 Idle	11 Hit / 24 Collision	Playing
+InkKO	61	435.365	45	4	0	140	140	0 InkJetWindup / 17 Out	0 Warn / 17 ReleaseCancel KO	Playing
+InkCatch	140	460.133	91	104	70	140	140	0 Idle / 6 HurtJab / 20 HurtElbow / 36 Launch / 66 Fall / 91 Down / 119 Idle	6 Hit / 20 Hit / 36 Hit	Playing
+AxleCast	114	287.8	6	96	96	140	121	0 AxleSlideWindup / 34 AxleSlideActive / 62 AxleSlideRecovery	0 Warn / 34 Fire / 55 TakeHit / 62 ReleaseEnd	Playing
+AxleEvade	112	287.8	6	96	96	140	140	0 AxleSlideWindup / 34 AxleSlideActive / 60 AxleSlideRecovery	0 Warn / 34 Fire / 60 ReleaseEnd	Playing
+AxleWall	114	6.2	25	96	44	140	140	0 Idle / 12 Flung / 26 Collision / 66 Down / 94 Walk / 95 Idle	12 Hit / 26 Collision	Playing
+AxleMioWall	114	6.2	23	96	49	140	140	0 Idle / 11 Flung / 24 Collision / 64 Down / 92 Walk / 93 Idle	11 Hit / 24 Collision	Playing
+AxleKO	61	434.72	45	4	0	140	140	0 AxleSlideWindup / 17 Out	0 Warn / 17 ReleaseCancel KO	Playing
+AxleCatch	140	458.488	95	96	62	140	140	0 Idle / 6 HurtJab / 20 HurtElbow / 36 Launch / 66 Fall / 91 Down / 119 Idle	6 Hit / 20 Hit / 36 Hit	Playing
+BaffleCast	119	535.097	57	331	331	140	107	0 BafflePulseWindup / 45 BafflePulseActive / 57 BafflePulseRecovery	0 Warn / 45 Fire TakeHit / 57 ReleaseEnd	Playing
+BaffleEvade	119	535.097	57	331	331	140	140	0 BafflePulseWindup / 45 BafflePulseActive / 57 BafflePulseRecovery	0 Warn / 45 Fire / 57 ReleaseEnd	Playing
+BaffleWall	114	16.619	25	331	279	140	140	0 Idle / 12 Flung / 26 Collision / 66 Down / 94 Walk / 95 Idle	12 Hit / 26 Collision	Playing
+BaffleMioWall	114	16.619	23	331	284	140	140	0 Idle / 11 Flung / 24 Collision / 64 Down / 92 Walk / 93 Idle	11 Hit / 24 Collision	Playing
+BaffleKO	61	431.494	45	4	0	140	140	0 BafflePulseWindup / 17 Out	0 Warn / 17 ReleaseCancel KO	Playing
+BaffleCatch	140	456.262	93	331	297	140	140	0 Idle / 6 HurtJab / 20 HurtElbow / 36 Launch / 66 Fall / 91 Down / 119 Idle	6 Hit / 20 Hit / 36 Hit	Playing
+KiteCast	113	279.859	18	236	236	140	110	0 KiteDropWindup / 46 KiteDropActive / 56 KiteDropRecovery	0 Warn / 46 Fire TakeHit / 56 ReleaseEnd	Playing
+KiteEvade	113	279.859	18	236	236	140	140	0 KiteDropWindup / 46 KiteDropActive / 56 KiteDropRecovery	0 Warn / 46 Fire / 56 ReleaseEnd	Playing
+KiteWall	114	17.729	25	236	184	140	140	0 Idle / 12 Flung / 26 Collision / 66 Down / 94 Walk / 95 Idle	12 Hit / 26 Collision	Playing
+KiteMioWall	114	17.729	23	236	189	140	140	0 Idle / 11 Flung / 24 Collision / 64 Down / 92 Walk / 93 Idle	11 Hit / 24 Collision	Playing
+KiteKO	61	432.661	45	4	0	140	140	0 KiteDropWindup / 17 Out	0 Warn / 17 ReleaseCancel KO	Playing
+KiteCatch	140	457.429	93	236	202	140	140	0 Idle / 6 HurtJab / 20 HurtElbow / 36 Launch / 66 Fall / 91 Down / 119 Idle	6 Hit / 20 Hit / 36 Hit	Playing
+LyraOpen	212	269.552	12	1566	1566	140	112	0 Idle / 73 LyraStringWindup / 121 LyraStringActive / 177 LyraStringRecovery	1 BossIntro / 73 Warn / 121 Fire / 141 TakeHit / 177 ReleaseEnd	Playing
+LyraOne	139	266.93	34	1566	1566	140	140	0 LyraStringWindup / 48 LyraStringActive / 104 LyraStringRecovery	0 Warn / 1 BossIntro / 48 Fire / 104 ReleaseEnd	Playing
+LyraTwo	124	261.061	20	1566	1566	140	140	0 LyraWellWindup / 62 LyraWellActive / 74 LyraWellRecovery	0 Warn / 1 BossIntro / 62 Fire / 74 ReleaseEnd	Playing
+LyraThree	126	269.865	0	1566	1566	140	140	0 LyraBreachWindup / 52 LyraBreachActive / 64 LyraBreachRecovery	0 Warn / 1 BossIntro / 52 Fire / 64 ReleaseEnd	Playing
+LyraDouble	220	261.061	20	783	783	140	140	0 LyraWellWindup / 62 LyraWellActive / 74 Feint / 94 SecondLyraBreachWindup / 146 SecondLyraBreachActive / 158 LyraBreachRecovery	0 Warn / 1 BossIntro / 62 Fire / 74 ReleaseEnd Double / 94 Warn / 146 Fire / 158 ReleaseEnd	Playing
+LyraGuard	124	203.461	20	1566	1525	140	140	0 LyraWellWindup / 12 LyraWellWindupArmor / 17 LyraWellWindup / 62 LyraWellActive / 74 LyraWellRecovery	0 Warn / 1 BossIntro / 12 Armored / 62 Fire / 74 ReleaseEnd	Playing
+LyraBreak	114	457.605	25	1566	1558	140	140	0 LyraWellWindup / 17 Break / 48 HurtJab / 75 Broken	0 Warn / 1 BossIntro / 17 ReleaseCancel Break	Playing
+LyraCancel	260	457.605	116	783	775	140	140	0 LyraWellWindup / 62 LyraWellActive / 74 Feint / 94 SecondLyraBreachWindup / 108 Break / 139 HurtJab / 166 Broken	0 Warn / 1 BossIntro / 62 Fire / 74 ReleaseEnd Double / 94 Warn / 108 ReleaseCancel Break	Playing
+LyraWall	114	38.42	23	1566	1514	140	140	0 Idle / 12 Flung / 24 Collision / 63 Down / 91 Broken	1 BossIntro / 12 Break / 24 Collision	Playing
+LyraMioWall	114	38.42	22	1566	1519	140	140	0 Idle / 11 Flung / 23 Collision / 62 Down / 90 Broken	1 BossIntro / 11 Break / 23 Collision	Playing
+LyraKO	61	446.649	37	4	0	140	140	0 LyraWellWindup / 17 Out	0 Warn / 1 BossIntro / 17 ReleaseCancel KO	Cleared
+LyraCatch	140	431.003	90	1566	1532	140	140	0 Idle / 6 Break / 20 HurtElbow / 36 Launch / 66 Fall / 91 Down / 119 Broken	1 BossIntro / 6 Break / 20 Hit / 36 Hit	Playing
+VoltOpen	182	6.71	165	1465	1465	140	112	0 Idle / 73 VoltDiveWindup / 115 VoltDiveActive / 139 VoltDiveRecovery	1 BossIntro / 73 Warn / 115 Fire / 124 TakeHit / 139 ReleaseEnd	Playing
+VoltOne	107	6.71	90	1465	1465	140	140	0 VoltDiveWindup / 42 VoltDiveActive / 64 VoltDiveRecovery	0 Warn / 1 BossIntro / 42 Fire / 64 ReleaseEnd	Playing
+VoltTwo	124	266.026	22	1465	1465	140	140	0 VoltRodWindup / 56 VoltRodActive / 68 VoltRodRecovery	0 Warn / 1 BossIntro / 56 Fire / 68 ReleaseEnd	Playing
+VoltThree	138	246.671	28	1465	1465	140	140	0 VoltWingsWindup / 64 VoltWingsActive / 76 VoltWingsRecovery	0 Warn / 1 BossIntro / 64 Fire / 76 ReleaseEnd	Playing
+VoltDouble	203	6.71	186	732	732	140	140	0 VoltWingsWindup / 64 VoltWingsActive / 76 Feint / 96 SecondVoltDiveWindup / 138 SecondVoltDiveActive / 160 VoltDiveRecovery	0 Warn / 1 BossIntro / 64 Fire / 76 ReleaseEnd Double / 96 Warn / 138 Fire / 160 ReleaseEnd	Playing
+VoltGuard	138	189.071	28	1465	1424	140	140	0 VoltWingsWindup / 12 VoltWingsWindupArmor / 17 VoltWingsWindup / 64 VoltWingsActive / 76 VoltWingsRecovery	0 Warn / 1 BossIntro / 12 Armored / 64 Fire / 76 ReleaseEnd	Playing
+VoltBreak	114	471.81	29	1465	1457	140	140	0 VoltWingsWindup / 17 Break / 48 HurtJab / 75 Broken	0 Warn / 1 BossIntro / 17 ReleaseCancel Break	Playing
+VoltCancel	260	461.231	28	732	724	140	140	0 VoltWingsWindup / 64 VoltWingsActive / 76 Feint / 96 SecondVoltDiveWindup / 110 Break / 141 HurtJab / 168 Broken	0 Warn / 1 BossIntro / 64 Fire / 76 ReleaseEnd Double / 96 Warn / 110 ReleaseCancel Break	Playing
+VoltWall	114	38.514	23	1465	1413	140	140	0 Idle / 12 Flung / 24 Collision / 63 Down / 91 Broken	1 BossIntro / 12 Break / 24 Collision	Playing
+VoltMioWall	114	38.514	22	1465	1418	140	140	0 Idle / 11 Flung / 23 Collision / 62 Down / 90 Broken	1 BossIntro / 11 Break / 23 Collision	Playing
+VoltKO	61	417.427	37	4	0	140	140	0 VoltWingsWindup / 17 Out	0 Warn / 1 BossIntro / 17 ReleaseCancel KO	Cleared
+VoltCatch	140	438.883	95	1465	1431	140	140	0 Idle / 6 Break / 20 HurtElbow / 36 Launch / 66 Fall / 91 Down / 119 Broken	1 BossIntro / 6 Break / 20 Hit / 36 Hit	Playing
+InkBack	114	3.59	26	104	52	140	140	0 InkJetWindup / 12 Flung / 26 Collision / 66 Down / 94 Walk / 95 Idle	0 Warn / 12 ReleaseCancel Interrupt / 26 Collision	Playing
+AxleBack	114	6.2	25	96	44	140	140	0 AxleSlideWindup / 12 Flung / 26 Collision / 66 Down / 94 Walk / 95 Idle	0 Warn / 12 ReleaseCancel Interrupt / 26 Collision	Playing
+BaffleBack	114	7.461	26	331	279	140	140	0 BafflePulseWindup / 12 Flung / 26 Collision / 66 Down / 94 Walk / 95 Idle	0 Warn / 12 ReleaseCancel Interrupt / 26 Collision	Playing
+KiteBack	114	18.612	25	236	184	140	140	0 KiteDropWindup / 12 Flung / 26 Collision / 66 Down / 94 Walk / 95 Idle	0 Warn / 12 ReleaseCancel Interrupt / 26 Collision	Playing
+LyraBack	114	3.543	24	1566	1514	140	140	0 LyraStringWindup / 12 Flung / 24 Collision / 63 Down / 91 Broken	0 Warn / 1 BossIntro / 12 ReleaseCancel Break / 24 Collision	Playing
+LyraLive	114	475.621	20	1566	1558	140	140	0 LyraWellWindup / 62 LyraWellActive / 64 LyraWellActiveArmor / 68 LyraWellActive / 74 LyraWellRecovery	0 Warn / 1 BossIntro / 62 Fire / 64 Armored / 74 ReleaseEnd	Playing
+LyraEarly	114	470.73	23	1566	1528	140	140	0 LyraWellWindup / 20 LyraWellWindupArmor / 25 LyraWellWindup / 62 LyraWellActive / 74 LyraWellRecovery	0 Warn / 1 BossIntro / 20 Armored / 62 Fire / 74 ReleaseEnd	Playing
+LyraLate	204	475.621	20	783	775	140	140	0 LyraWellWindup / 62 LyraWellActive / 74 Feint / 94 SecondLyraBreachWindup / 107 SecondLyraBreachWindupArmor / 111 SecondLyraBreachWindup / 146 SecondLyraBreachActive / 158 LyraBreachRecovery	0 Warn / 1 BossIntro / 62 Fire / 74 ReleaseEnd Double / 94 Warn / 107 Armored / 146 Fire / 158 ReleaseEnd	Playing
+VoltBack	114	25.097	24	1465	1413	140	140	0 VoltDiveWindup / 12 Flung / 24 Collision / 63 Down / 91 Broken	0 Warn / 1 BossIntro / 12 ReleaseCancel Break / 24 Collision	Playing
+VoltLive	114	461.231	28	1465	1457	140	140	0 VoltWingsWindup / 64 VoltWingsActive / 66 VoltWingsActiveArmor / 70 VoltWingsActive / 76 VoltWingsRecovery	0 Warn / 1 BossIntro / 64 Fire / 66 Armored / 76 ReleaseEnd	Playing
+VoltEarly	114	461.231	28	1465	1427	140	140	0 VoltWingsWindup / 20 VoltWingsWindupArmor / 25 VoltWingsWindup / 64 VoltWingsActive / 76 VoltWingsRecovery	0 Warn / 1 BossIntro / 20 Armored / 64 Fire / 76 ReleaseEnd	Playing
+VoltLate	204	6.71	186	732	724	140	140	0 VoltWingsWindup / 64 VoltWingsActive / 76 Feint / 96 SecondVoltDiveWindup / 109 SecondVoltDiveWindupArmor / 113 SecondVoltDiveWindup / 138 SecondVoltDiveActive / 160 VoltDiveRecovery / 203 Frenzy	0 Warn / 1 BossIntro / 64 Fire / 76 ReleaseEnd Double / 96 Warn / 109 Armored / 138 Fire / 160 ReleaseEnd	Playing

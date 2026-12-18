@@ -1,0 +1,111 @@
+// Standalone Editor review, compiled next to unmodified Battle and Adventure sources.
+#if UNITY_EDITOR
+using System;
+using System.IO;
+using System.Linq;
+using System.Reflection;
+using System.Collections.Generic;
+using UnityEngine;
+using Backbeat.Adventure;
+namespace Backbeat.Battle {
+ public sealed partial class BattleRound {
+    public static void CityTake(){
+        var scene=UnityEditor.SceneManagement.EditorSceneManager.NewPreviewScene();
+        var camera=new GameObject("Camera");
+        UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(camera,scene);
+        var lens=camera.AddComponent<Camera>();lens.scene=scene;
+        lens.orthographic=true;lens.orthographicSize=5;lens.aspect=16f/9f;
+        lens.clearFlags=CameraClearFlags.SolidColor;lens.backgroundColor=new Color32(29,20,43,255);
+        lens.transform.position=new Vector3(0,0,-10);
+        var rt=RenderTexture.GetTemporary(1280,720,24);
+        var before=RenderTexture.active;lens.targetTexture=rt;
+        var tex=new Texture2D(1280,720,TextureFormat.RGB24,false);
+        var root=new GameObject("Stage");
+        UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(root,scene);
+        var field=typeof(CastView).GetField("last",BindingFlags.NonPublic|BindingFlags.Instance);
+        var rows=new List<string>{"test\ttick\tactor\tphase\tthreat\tage\tsecond\thp\tpoise\tbroken\tface\tx\tz\tflung\trebound\tused\tstruck\tkey\tsprite\thero\tevent"};
+        var missing=new HashSet<string>();
+        string folder=Path.GetFullPath("../FinalTake");
+        Directory.CreateDirectory(folder);
+        var frames=new List<string>{"test\ttick\tstage\thero\tshot"};
+        var tour=Backbeat.Config.GameConfig.Current.Tour;
+        try{
+            foreach(string name in new[]{"Hooker","Cutter","Anchor","Anchor2","Twin","Twin2","ZeroRing","ZeroCut","ZeroRush","ApaiBody","ApaiWall","MioBody","MioWall","AnchorTank","TwinTank","ZeroTank","AnchorBroken","TwinBroken","ZeroBroken","DropKO","AnchorKO","TwinKO","ZeroKO"}){
+                bool slide=name.StartsWith("Mio")||name.StartsWith("Apai")||name.EndsWith("Tank");
+                bool ko=name.EndsWith("KO"),broken=name.EndsWith("Broken"),mio=name.StartsWith("Mio");
+                Stage stage=name=="Hooker"?Stage.Harbor:name=="Cutter"?Stage.Overpass:name=="Anchor2"?Stage.Dock:
+                      name.StartsWith("Anchor")?Stage.Rink:name=="Twin2"?Stage.Theater:name.StartsWith("Twin")?Stage.Mirror:
+                      name.StartsWith("Zero")?Stage.Summit:name=="DropKO"?Stage.Radio:Stage.Plaza;
+                var ctor=typeof(Encounter).GetConstructors(BindingFlags.Instance|BindingFlags.NonPublic).Single();
+                var encounter=(Encounter)ctor.Invoke(new object[]{stage,null,Array.Empty<SpawnPoint>(),tour.Stops[(int)stage],tour});
+                var battle=new BattleRound(encounter,RecordStats.BaseHp,mio?Vinyl.SlideBase:Vinyl.Breakwater,mio?Artist.Mio:Artist.Apai,new FinalMeter());
+                battle.enemies.Clear();battle.Wave=3;
+                var hero=battle.Hero;
+                hero.Invulnerable=1000; hero.Pos=new Vector2(-2.35f,0);
+                if(name.EndsWith("Wall"))hero.Pos+=Vector2.right*3.2f;
+                Role role=name.StartsWith("Anchor")?Role.Anchor:name.StartsWith("Twin")?Role.Twin:name.StartsWith("Zero")?Role.Zero:
+                          name.StartsWith("Drop")?Role.Drop:name=="Hooker"?Role.Hooker:name=="Cutter"?Role.Cutter:Role.Skater;
+                var e=battle.Spawn(role,500,name.EndsWith("Wall")?4.85f:slide?1.65f:ko||broken?-.93f:.25f,0,slide||ko||broken?500:0);
+                if(name.EndsWith("Body"))battle.Spawn(mio?Role.Cutter:Role.Hooker,200,4.65f,0,500);
+                if(name=="ZeroCut")e.Sequence=1;
+                if(name=="ZeroRush")e.Sequence=2;
+                if(e.Boss)e.Hp=ko?4:200;
+                if(broken)e.Poise=3;
+                var views=battle.enemies.Select(x=>new CastView(x,root.transform)).ToList();
+                var heroView = slide ? new CastView(hero,root.transform):null;
+                var bg=UnityEngine.Object.Instantiate(Resources.Load<GameObject>("Backbeat/Streets/"+stage));
+                UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(bg,scene);
+                bg.transform.position=Vector3.left*64;
+                foreach(var layerName in new[]{"Sky","Streetwall","Ambient","Rim"}){
+                    var layer=bg.transform.Find(layerName);
+                    layer.localPosition+=Vector3.right*64*(layerName=="Sky"?.60f:layerName=="Rim"?-.10f:.10f);
+                }
+                string cue="",last="",shot="",heroKey="";
+                var actors=root.GetComponentsInChildren<SpriteRenderer>();
+                
+                battle.Sounded+=beat=>{if(beat.Actor is Enemy m)cue+=m.Role+":"+beat.Kind+" ";};
+                int end=0;
+                for(int t=0;t<(ko||slide||broken?97:247);t++){
+                    cue="";
+                    if(battle.Result==Result.Playing)battle.Tick(Vector2.zero,slide?(t==0?Button.Slide:t==1?Button.Heavy:Button.None):
+                        (ko||broken)&&t==0?Button.Punch:Button.None);
+                    else end++;
+                    for(int j=0;j<views.Count;++j){
+                        views[j].Draw(battle,end);
+                        var actor=battle.enemies[j];var sr=root.transform.GetChild(j).GetComponentInChildren<SpriteRenderer>();
+                        string key=(string)field.GetValue(views[j]);
+                        var clip=Resources.Load<AnimationClip>("Backbeat/Enemies/Motion/"+actor.Role+"_"+key);
+                        if(!clip)missing.Add(actor.Role+"_"+key);
+                        rows.Add($"{name}\t{t}\t{actor.Role}\t{actor.Phase}\t{actor.Threat}\t{actor.Age}\t{actor.Second}\t{actor.Hp}\t{actor.Poise}\t{actor.Broken}\t{actor.Face}\t{actor.Pos.x:F3}\t{actor.Z:F3}\t{actor.Flung}\t{actor.Rebounding}\t{actor.CollisionUsed}\t{actor.CrashedInto}\t{key}\t{sr.sprite.name}\t{hero.Move}\t{cue.Trim()}");
+                    }
+                    if(heroView!=null){
+                        heroView.Draw(battle,end);
+                        heroKey=(string)field.GetValue(heroView);
+                        if(!Resources.Load<AnimationClip>("Backbeat/Hero/"+(mio?"MioMotion/":"Motion/")+heroKey))
+                            missing.Add("hero "+heroKey);
+                    }
+                    string stamp=String.Join("|",actors.Select(sr=>sr.sprite.name+sr.transform.position.ToString("F4")+sr.flipX+sr.color.ToString()));
+                    if(stamp!=last){
+                        lens.Render();RenderTexture.active=rt;
+                        tex.ReadPixels(new Rect(0,0,1280,720),0,0);tex.Apply();
+                        shot=name+"_"+t+".jpg";
+                        File.WriteAllBytes(Path.Combine(folder,shot),tex.EncodeToJPG(98));
+                        last=stamp;
+                    }
+                    frames.Add($"{name}\t{t}\t{stage}\t{heroKey}\t{shot}");
+                }
+                UnityEngine.Object.DestroyImmediate(bg);
+                foreach(Transform tr in root.transform.Cast<Transform>().ToArray())UnityEngine.Object.DestroyImmediate(tr.gameObject);
+            }
+            Debug.Log("PASS review captured "+(rows.Count-1)+" rows. Missing keys "+string.Join(",",missing));
+        }finally{
+            File.WriteAllLines(Path.Combine(folder,"drive.tsv"),rows);
+            File.WriteAllLines(Path.Combine(folder,"takes.tsv"),frames);
+            RenderTexture.active=before;lens.targetTexture=null;
+            RenderTexture.ReleaseTemporary(rt);UnityEngine.Object.DestroyImmediate(tex);
+            UnityEditor.SceneManagement.EditorSceneManager.ClosePreviewScene(scene);
+        }
+    }
+ }
+}
+#endif

@@ -1,0 +1,21 @@
+File	Frames	Seconds	Group	FilmFrame	SourceFrame	MeanAbsRGB8
+ZeroCourt	2225	37.0833	Approach	48	58	2.0974
+ZeroCourt	2225	37.0833	Ring	185	61	2.4223
+ZeroCourt	2225	37.0833	Cut	288	58	2.3206
+ZeroCourt	2225	37.0833	Rush	494	161	2.2204
+ZeroCourt	2225	37.0833	Shift	575	48	2.6304
+ZeroCourt	2225	37.0833	Rear	890	167	3.5165
+ZeroCourt	2225	37.0833	HighJump	1062	166	3.5462
+ZeroCourt	2225	37.0833	MissJump	1131	242	3.1285
+ZeroCourt	2225	37.0833	CrownCut	1221	146	2.3941
+ZeroCourt	2225	37.0833	CrownRush	1429	243	2.1428
+ZeroCourt	2225	37.0833	Combo	1555	166	3.4127
+ZeroCourt	2225	37.0833	Break	1619	139	2.194
+ZeroCourt	2225	37.0833	CrashBreak	1710	214	2.1862
+ZeroCourt	2225	37.0833	Encore	2170	403	2.8718
+TwoBeats	554	18.4667	Stand | Front	74	166	3.2882
+TwoBeats	554	18.4667	HighJump | Rear	174	167	3.4105
+TwoBeats	554	18.4667	MissJump | Front	266	243	2.9394
+TwoBeats	554	18.4667	EarlyJump | Shift	361	243	2.941
+TwoBeats	554	18.4667	Combo | Break	445	166	2.7181
+TwoBeats	554	18.4667	EdgeR | Rear	528	166	3.3328

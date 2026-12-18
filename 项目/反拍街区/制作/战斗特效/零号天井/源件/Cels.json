@@ -1,0 +1,306 @@
+{
+ "items": [
+  {
+   "key": "WarnZeroMute",
+   "w": 875,
+   "h": 70,
+   "px": 0.5,
+   "py": 0.5,
+   "cols": 1,
+   "steps": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "controlled": true,
+   "order": -58,
+   "ppu": 54
+  },
+  {
+   "key": "FireZeroMute",
+   "w": 875,
+   "h": 70,
+   "px": 0.5,
+   "py": 0.5,
+   "cols": 1,
+   "steps": [
+    2,
+    1,
+    2,
+    2,
+    1,
+    2
+   ],
+   "controlled": true,
+   "order": -58,
+   "ppu": 54
+  },
+  {
+   "key": "WarnZeroCrash",
+   "w": 875,
+   "h": 185,
+   "px": 0.5,
+   "py": 0.5,
+   "cols": 1,
+   "steps": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "controlled": true,
+   "order": -58,
+   "ppu": 54
+  },
+  {
+   "key": "FireZeroCrash",
+   "w": 875,
+   "h": 185,
+   "px": 0.5,
+   "py": 0.5,
+   "cols": 1,
+   "steps": [
+    2,
+    1,
+    2,
+    2,
+    1,
+    2
+   ],
+   "controlled": true,
+   "order": -58,
+   "ppu": 54
+  },
+  {
+   "key": "ZeroSafe",
+   "w": 940,
+   "h": 61,
+   "px": 0.5,
+   "py": 0.5,
+   "cols": 1,
+   "steps": [
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9
+   ],
+   "controlled": true,
+   "order": -56,
+   "ppu": 58
+  },
+  {
+   "key": "ZeroCurtain",
+   "w": 729,
+   "h": 178,
+   "px": 0.5,
+   "py": 0,
+   "cols": 1,
+   "steps": [
+    2,
+    1,
+    2,
+    2,
+    1,
+    2
+   ],
+   "controlled": true,
+   "order": 134,
+   "ppu": 45
+  },
+  {
+   "key": "ZeroShift",
+   "w": 310,
+   "h": 316,
+   "px": 0.5,
+   "py": 0.16772151898734178,
+   "cols": 5,
+   "steps": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+   ],
+   "controlled": false,
+   "order": 140,
+   "ppu": 46
+  },
+  {
+   "key": "ZeroCrown",
+   "w": 314,
+   "h": 248,
+   "px": 0.5,
+   "py": 0.14516129032258063,
+   "cols": 2,
+   "steps": [
+    2,
+    3,
+    3,
+    2,
+    2,
+    3,
+    3,
+    2
+   ],
+   "controlled": false,
+   "order": 140,
+   "ppu": 50
+  },
+  {
+   "key": "ZeroCrashGap",
+   "w": 382,
+   "h": 99,
+   "px": 0.5,
+   "py": 0.06060606060606055,
+   "cols": 1,
+   "steps": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "controlled": true,
+   "order": 140,
+   "ppu": 72
+  },
+  {
+   "key": "ZeroMuteHit",
+   "w": 200,
+   "h": 157,
+   "px": 0.5,
+   "py": 0.5668789808917197,
+   "cols": 2,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "controlled": false,
+   "order": 764,
+   "ppu": 84
+  },
+  {
+   "key": "ZeroCrashHit",
+   "w": 246,
+   "h": 128,
+   "px": 0.5,
+   "py": 0.6015625,
+   "cols": 2,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "controlled": false,
+   "order": 764,
+   "ppu": 84
+  },
+  {
+   "key": "ZeroEvade",
+   "w": 196,
+   "h": 134,
+   "px": 0.5,
+   "py": 0.4776119402985075,
+   "cols": 2,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "controlled": false,
+   "order": 744,
+   "ppu": 84
+  },
+  {
+   "key": "ZeroBreak",
+   "w": 286,
+   "h": 194,
+   "px": 0.5,
+   "py": 0.21134020618556704,
+   "cols": 3,
+   "steps": [
+    2,
+    3,
+    2,
+    3,
+    2,
+    3,
+    2,
+    3,
+    2
+   ],
+   "controlled": false,
+   "order": 170,
+   "ppu": 58
+  },
+  {
+   "key": "ZeroOut",
+   "w": 334,
+   "h": 216,
+   "px": 0.5,
+   "py": 0.18981481481481477,
+   "cols": 3,
+   "steps": [
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3
+   ],
+   "controlled": false,
+   "order": 170,
+   "ppu": 56
+  }
+ ]
+}

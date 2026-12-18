@@ -1,0 +1,64 @@
+#if UNITY_EDITOR
+// Isolated play mode. Explicit sampling from the shipped action table, no gameplay logic.
+using UnityEngine;
+using UnityEditor;
+using System;
+using System.Linq;
+using System.IO;
+using System.Collections.Generic;
+using Newtonsoft.Json.Linq;
+public class MasterSample:MonoBehaviour {
+    static string root=>Path.GetFullPath(Path.Combine(Application.dataPath,".."));
+    static string data=>Path.Combine(root,"..","Bake");
+    static bool Owned=>File.Exists(root+"/Owner.txt")&&File.ReadAllText(root+"/Owner.txt").Trim()=="01a27ce3-6cad-71a1-b685-d794eed1b7ba/MasterTree";
+    public static void PlayTest(){if(!Owned)throw new Exception("ownership");EditorApplication.isPlaying=true;}
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
+    static void Test(){if(Owned&&Application.isBatchMode)new GameObject("MasterSampler").AddComponent<MasterSample>();}
+    static string prefix="Backbeat/Hero/";
+    static AnimationClip Load(string w,string key){
+        var id=prefix+(w=="Apai"?"":w)+"Motion/"+key;
+        var clip=Resources.Load<AnimationClip>(id);if(!clip)throw new Exception(id);return clip;}
+    static SpriteRenderer Spawn(string who)=>Instantiate(Resources.Load<GameObject>(prefix+who)).GetComponent<SpriteRenderer>();
+    static Sprite Cel(SpriteRenderer sr,AnimationClip clip,int tick){
+        clip.SampleAnimation(sr.gameObject,Mathf.Min(tick*(1f/60f),clip.length-.0001f));return sr.sprite;}
+    List<string> log=new List<string>{"artist\tclip\taction\tface\tfirst\tcontact\tstop\tnext\texpected\totherTicks"};
+    Dictionary<string,JToken> table;
+    string[][] rows;
+    SpriteRenderer actor,other;
+    AnimationClip wait;
+    int ix,step,clock,kept;
+    void Start(){try{
+        Time.captureFramerate=60;
+        table=JArray.Parse(Resources.Load<TextAsset>("Backbeat/Config/tbaction").text).ToDictionary(j=>(string)j["id"]);
+        rows=File.ReadAllLines(Path.Combine(data,"contacts.tsv")).Skip(1).Select(r=>r.Split('\t')).ToArray();
+        other=Spawn("Mio");wait=Load("Mio","Idle");other.transform.position=new Vector3(4,-1.8f,0);
+    }catch(Exception e){Fail(e);}}
+    void Update(){try{
+        var row=rows[ix/2];var move=table[row[2]];
+        int strike=(int)move["strike"],stop=(int)move["stop"];
+        if(strike!=int.Parse(row[3])||stop!=int.Parse(row[6])||int.Parse(row[4])!=(int)move["link"]||int.Parse(row[5])!=(int)move["length"])throw new Exception(row[2]+" table");
+        if(step==0){
+            actor=Spawn(row[0]);actor.flipX=ix%2==1;actor.transform.position=new Vector3(-2,-1.8f,0);
+        }
+        var clip=Load(row[0],row[1]);
+        int t=strike+(step==0?-1:step>stop+1?1:0);
+        Sprite got=Cel(actor,clip,t);
+        if(!got||actor.flipX!=(ix%2==1)||actor.transform.position!=new Vector3(-2,-1.8f,0))throw new Exception(row[1]+" root");
+        if(!Cel(other,wait,clock%96))throw new Exception("other clock");
+        if(t==strike){
+            if(got.name!=row[7])throw new Exception(row[1]+" wrong frame "+got.name);
+            if(step>1)kept++;
+        }
+        if(step==stop+2){
+            log.Add(string.Join("\t",row[0],row[1],row[2],actor.flipX?"L":"R",strike-1,strike,stop,strike+1,row[7],step+1));
+            Destroy(actor.gameObject);ix++;step=0;
+            if(ix==rows.Length*2){
+                File.WriteAllLines(Path.Combine(data,"PlaySample.tsv"),log);
+                Debug.Log("MASTER_SAMPLE cases="+ix+" held="+kept+" frames="+(clock+1)+" errors=0");enabled=false;EditorApplication.Exit(0);
+            }
+        }else step++;
+        clock++;
+    }catch(Exception e){Fail(e);}}
+    void Fail(Exception e){Debug.LogException(e);enabled=false;EditorApplication.Exit(3);}
+}
+#endif

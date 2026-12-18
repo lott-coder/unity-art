@@ -1,0 +1,27 @@
+05CA6066BC8F40C877DE2D9606A77D9C50843ACC077130D6F9A200C66E8CA41E  D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\Gates\Make.log
+1703  PASS 11 prefabs, 426 clips, 13156 tick samples, checked sprite, flip and origin.
+1885  Exiting batchmode successfully now!
+E487A9EDD29B08326CC46291E56C18D1F07149C8B127B70D03024D088727F065  D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\Gates\Verify.log
+235  PASS 11 prefabs, 426 clips, 13156 tick samples, checked sprite, flip and origin.
+394  Exiting batchmode successfully now!
+A213D2CF3ED00592C4436F8BA017D967D6F79814A2C759AE7283CEC50758DE1F  D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\Gates\NativeGates.log
+283  PASS 11 prefabs, 426 clips, 13156 tick samples, checked sprite, flip and origin.
+293  Review stage prefab Sluice
+304  Review stage prefab Spire
+315  PASS 39 native poses.
+325  Review stage prefab Sluice
+336  Review stage prefab Spire
+347  PASS 20 gate sequences, 2959 samples, all keys present, native sprites, no stand-ins.
+527  Exiting batchmode successfully now!
+61446B46791894A1B75A75573F1B3A4D16FFED3722B87CEE638D833B17FDA00F  D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\punch_1_right.tres
+0ADB204A2D3A65C60C1FE63DB479FAB3E3DA67B6026FFC04E08C4DEBC2C68188  D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\quiver_action_attack.gd
+96F8FF890B39AD361DC91F22ABCEFAA83F1FBE8170CABB058737745858EF0B9F  D:\やりたい放題\2D肉鸽\Assets\Backbeat\Battle\Tests\GateBossTests.cs
+561191B566E281CE246C39F0C749C0B8EB3053687BFBF5A33E400B2CC5D35117  D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\Gates\Wake.log
+1603  PASS 11 prefabs, 426 clips, 13156 tick samples, checked sprite, flip and origin.
+1613  Review stage prefab Sluice
+1624  Review stage prefab Spire
+1635  PASS 39 native poses.
+1645  Review stage prefab Sluice
+1656  Review stage prefab Spire
+1667  PASS 20 gate sequences, 2959 samples, all keys present, native sprites, no stand-ins.
+1850  Exiting batchmode successfully now!

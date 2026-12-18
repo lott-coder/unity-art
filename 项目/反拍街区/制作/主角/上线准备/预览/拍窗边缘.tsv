@@ -1,0 +1,17 @@
+﻿test	f	pressAt	priorSprite	afterPress	cues
+MioFirst	27	14	Mio_Coast_BatJabLive_20	BatBeat	BeatNextPrep.BatBeat,Swing.BatBeat,BeatSweet.BatBeat,
+MioFirst	44	13	Mio_Coast_BatSweepLive_18	BatDrop	Swing.BatDrop,BeatSweet.BatDrop,
+MioLast	43	30	Mio_Coast_BatJabLive_36	BatBeat	BeatNextPrep.BatBeat,Swing.BatBeat,BeatSweet.BatBeat,
+MioLast	75	28	Mio_Coast_BatSweepLive_32	BatDrop	Swing.BatDrop,BeatSweet.BatDrop,
+MioSlideFirst	32	14	Mio_Coast_BatJabLive_20	BatBeat	BeatNextPrep.BatBeat,Swing.BatBeat,BeatSweet.BatBeat,
+MioSlideFirst	49	13	Mio_Coast_BatSweepLive_18	BatDrop	Swing.BatDrop,BeatSweet.BatDrop,
+MioDash	48	30	Mio_Coast_BatJabLive_36	BatBeat	BeatNextPrep.BatBeat,Swing.BatBeat,BeatSweet.BatBeat,
+MioDash	72	20	Mio_Coast_BatSweepLive_25	BatDrop	Swing.BatDrop,BeatSweet.BatDrop,
+MioEarly	26	13	Mio_Coast_BatJabLive_17	BatSweep	BeatOpen.BatJab,BeatNextPrep.BatSweep,Swing.BatSweep,BeatEarly.None,
+MioEarly	42	13	Mio_Coast_BatSweepLive_18	BatDrop	Swing.BatDrop,BeatSweet.BatDrop,
+MioAfter	44	31	Mio_Coast_BatJabLive_34	BatSweep	BeatNextPrep.BatSweep,Swing.BatSweep,
+MioAfter	60	13	Mio_Coast_BatSweepLive_18	BatDrop	Swing.BatDrop,BeatSweet.BatDrop,
+MioJustBefore	27	14	Mio_Coast_BatJabLive_20	BatBeat	BeatNextPrep.BatBeat,Swing.BatBeat,BeatSweet.BatBeat,
+MioJustBefore	43	12	Mio_Coast_BatBeatLive_13	BatBeat	BeatNextOpen.BatBeat,
+MioJustAfter	27	14	Mio_Coast_BatJabLive_20	BatBeat	BeatNextPrep.BatBeat,Swing.BatBeat,BeatSweet.BatBeat,
+MioJustAfter	60	29	Mio_Coast_BatSweepLive_25	BatBeat	

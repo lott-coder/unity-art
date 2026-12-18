@@ -1,0 +1,17 @@
+name	ticks	loop	keys	samples	failed
+BatJabLive	38	False	19	76	0
+BatDashLive	38	False	19	76	0
+BatSweepLive	34	False	16	68	0
+BatBeatLive	34	False	17	68	0
+BatDrop	32	False	13	64	0
+BatSpin	29	False	14	58	0
+BatAlt	34	False	14	68	0
+BatChargeLive	35	False	14	70	0
+BatChargeBeat	35	False	14	70	0
+BatFinal	80	False	30	160	0
+BatFinalAir	80	False	30	160	0
+BatFinalBeat	80	False	30	160	0
+BatFinalBeatAir	80	False	30	160	0
+BatDropHigh	32	False	14	64	0
+BatSpinHigh	29	False	15	58	0
+BatAltHigh	34	False	15	68	0

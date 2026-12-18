@@ -1,0 +1,15 @@
+frame	test	length	repeat	caption
+0	SurgeArmor	117	1	轻拳受力   /   仍按原时机出手
+117	SurgeGuard	117	1	破浪肩   /   未破势，仍在原位
+234	SurgeBreak	117	1	轻拳破势   /   取消第一拍
+351	SurgeFollowBreak	217	1	追拍中破势   /   取消第二拍
+568	SurgeWall	117	1	阿拍   /   破浪肩碰壁反弹
+685	SurgeMioWall	117	1	弥音   /   滑垒扬棒碰壁反弹
+802	SurgeKO	117	1	未破势击倒   /   完整落败
+919	PrismArmor	117	1	轻拳受力   /   仍按原时机出手
+1036	PrismGuard	117	1	破浪肩   /   未破势，仍在原位
+1153	PrismBreak	117	1	轻拳破势   /   取消第一拍
+1270	PrismFollowBreak	217	1	追拍中破势   /   取消第二拍
+1487	PrismWall	117	1	阿拍   /   破浪肩碰壁反弹
+1604	PrismMioWall	117	1	弥音   /   滑垒扬棒碰壁反弹
+1721	PrismKO	117	1	未破势击倒   /   完整落败

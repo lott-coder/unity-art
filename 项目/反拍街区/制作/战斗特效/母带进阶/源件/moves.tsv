@@ -1,0 +1,25 @@
+AFracture	32	9
+ABorer	24	6
+AQuake	40	13
+AMeteor	34	9
+MReel	30	7
+MSteal	38	6
+MArc	37	10
+MArcFull	35	7
+MArcFullPerfect	35	7
+MComet	34	9
+RBuoy	30	7
+RChaseBlade	25	6
+RSiegeBlade	38	12
+RBridgeBlade	34	9
+RBladeFull	38	8
+RChaseGun	25	6
+RSiegeGun	38	12
+RBridgeGun	34	9
+RGunFull	38	8
+ACrushFinal	58	12	22	38
+AMatrixFinal	76	10	19	28	37	55
+MTripleFinal	66	10	24	44
+MStarsFinal	80	10	42	58
+RFlashFinal	57	7	15	24	39
+RGridFinal	73	7	14	21	31	51

@@ -1,0 +1,27 @@
+DriveCharge	7	17	35	Apai_Live_DriveCharge_07	
+DriveRush	8	15	31	Apai_Live_DriveRush_08	
+DriveO1	8	15	60	Apai_Live_HighUltimate_08	
+DriveO2	24	32	60	Apai_Live_HighUltimate_24	
+DriveO3	44	50	60	Apai_Live_HighUltimate_44	
+BatJab	5	11	25	Mio_Live_BatJab_05	1.36	1.01
+BatBack	5	10	23	Mio_Live_BatBack_05	1.45	1.27
+BatLift	7	13	29	Mio_Live_BatLift_07	1.54	1.48
+BatBeat	6	12	28	Mio_Live_BatBeat_06	1.84	1.70
+BatLow	6	12	25	Mio_Live_BatLift_04	1.86	0.32
+BatPress	6	11	25	Mio_Live_BatPress_06	1.04	0.73
+BatBreak	9	16	33	Mio_Live_BatBreak_09	1.97	0.81
+BatSweep	7	13	27	Mio_Live_BatSweep_07	1.77	0.74
+BatSwing	10	19	37	Mio_Live_BatSwing_10	1.98	1.04
+BatCharge	7	17	35	Mio_Live_HighBatCharge_07	1.68	2.07
+BatDash	5	11	25	Mio_Live_BatDash_05	1.60	0.84
+BatScoop	6	13	29	Mio_Live_BatScoop_06	1.96	0.68
+BatSlide	7	15	30	Mio_Live_BatSlide_07	1.26	1.05
+BatReturn	7	13	28	Mio_Live_BatReturn_07	1.90	1.13
+BatAirJ	5	10	20	Mio_Live_BatAirJ_05	1.66	0.69
+BatAirJJ	5	10	20	Mio_Live_BatAirJJ_05	1.64	1.28
+BatSlam	6	12	26	Mio_Live_BatSlam_06	1.52	-0.25
+BatBounce	7	13	28	Mio_Live_BatBounce_07	1.07	-0.29
+BatDive	9	15	36	Mio_Live_BatDive_09	0.78	-0.79
+BatO1	8	15	60	Mio_Live_HighUltimate_08	2.03	1.30
+BatO2	24	32	60	Mio_Live_HighUltimate_24	2.09	3.00
+BatO3	44	50	60	Mio_Live_HighUltimate_44	1.82	3.16

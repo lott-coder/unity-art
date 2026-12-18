@@ -1,0 +1,11 @@
+Frame	From	Take	Start	EndExclusive	Speed
+0	native	ApaiAir	2	84	1.0
+82	native	ApaiStand	2	84	1.0
+164	native	BatPlain	2	91	1.0
+253	native	MioAir	2	91	1.0
+342	native	MioStand	2	91	1.0
+431	native	RinAir	2	84	1.0
+513	native	RinStand	2	84	1.0
+595	native	ApaiMiss	2	84	1.0
+677	native	MioMiss	2	91	1.0
+766	native	RinMiss	2	84	1.0

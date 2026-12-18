@@ -1,0 +1,132 @@
+// Clip rehearsal. Independent project only. No combat rule code.
+using UnityEngine;
+using UnityEditor;
+using System;
+using System.IO;
+using System.Collections.Generic;
+using Object=UnityEngine.Object;
+public static class MasterFilm{
+    static string path=Path.GetFullPath("../Bake/Room");
+    static readonly Dictionary<string,AnimationClip> clips=new Dictionary<string,AnimationClip>();
+    static readonly List<Actor> actors=new List<Actor>();
+    static readonly List<string> rows=new List<string>();
+    static int frame,part;
+    class Actor {
+        public SpriteRenderer body,foot;
+        public string who;
+        public Actor(string hero,bool face=false,bool ghost=false,int order=310){
+            who=hero;body=Object.Instantiate(Resources.Load<GameObject>("Backbeat/Hero/"+hero)).GetComponent<SpriteRenderer>();
+            body.flipX=face;body.sortingOrder=order;
+            if(ghost)body.sharedMaterial=Resources.Load<Material>("Backbeat/VFX/Echo");
+            foot=Object.Instantiate(Resources.Load<GameObject>("Backbeat/VFX/Shadow")).GetComponent<SpriteRenderer>();
+            foot.sortingOrder=-31;
+            foot.transform.localScale=new Vector3(1.38f/foot.sprite.bounds.size.x,.33f/foot.sprite.bounds.size.y,1);
+            actors.Add(this);
+        }
+        public void Show(string key,int t,float x,float z=0){
+            var id="Backbeat/Hero/"+(who=="Apai"?"Motion/":who+"Motion/")+key;
+            if(!clips.ContainsKey(id))clips[id]=Resources.Load<AnimationClip>(id);
+            var clip=clips[id];if(!clip)throw new Exception(id);
+            int n=Mathf.RoundToInt(clip.length*60);
+            int tick=clip.isLooping?(t%n):Mathf.Clamp(t,0,n-1);
+            clip.SampleAnimation(body.gameObject,tick*(1f/60f));
+            body.enabled=true;foot.enabled=true;
+            body.transform.position=new Vector3(x,-1.8f+z,0);
+            foot.transform.position=new Vector3(x,-1.8f,0);
+            rows.Add(string.Join("\t",part,frame,who,key,tick,x,z,body.sprite.name));
+        }
+        public void Chain(float x,int s,string route,float height=0){
+            foreach(var item in route.Split(',')){
+                var a=item.Split('/');int n=int.Parse(a[1]);
+                if(s<n){Show(a[0],s,x,height);return;}s-=n;
+            }
+            throw new Exception(route);
+        }
+    }
+    public static void Take(){
+        Check();
+        Directory.CreateDirectory(path);
+        rows.Add("part\tframe\tartist\tclip\ttick\tx\tz\tsprite");
+        var camera=new GameObject("ReferenceCamera").AddComponent<Camera>();
+        camera.orthographic=true;camera.orthographicSize=5;camera.transform.position=new Vector3(0,0,-10);
+        camera.enabled=false;camera.clearFlags=CameraClearFlags.SolidColor;
+        var rt=new RenderTexture(1280,720,24,RenderTextureFormat.ARGB32);
+        var tex=new Texture2D(1280,720,TextureFormat.RGB24,false);
+        camera.targetTexture=rt;
+        var bg=Object.Instantiate(Resources.Load<GameObject>("Backbeat/Stages/Street"));
+        var other=Object.Instantiate(Resources.Load<GameObject>("Backbeat/Streets/Sunpier"));
+        var a=new Actor("Apai");var a2=new Actor("Apai");
+        var l=new Actor("Apai",false,true,302);var r=new Actor("Apai",true,true,303);
+        var m=new Actor("Mio");var n=new Actor("Mio");
+        var b=new Actor("Rin");var d=new Actor("Rin");
+        var m3=new Actor("Mio");var b3=new Actor("Rin");
+        int[] lengths={70,92,84,81,92,84,86,90,73,76,76,91,68,85,75,94,91,78,91,78,91};
+        for(part=0;part<lengths.Length;part++){
+            other.SetActive(part>=9);bg.SetActive(!other.activeSelf);
+            for(frame=0;frame<lengths[part];frame++){
+                foreach(var actor in actors){actor.body.enabled=actor.foot.enabled=false;}
+                int f=frame;
+                float z=f<10?0:Mathf.Max(0,1.94f*Mathf.Sin((f-10)*.07306f));
+                float dash=Mathf.SmoothStep(0,1.67f,Mathf.Clamp01((f-4)/18f));
+                switch(part){
+                case 0:
+                    a.Show("Idle",f,-4.5f);m.Show("Idle",f,-.25f);b.Show("Idle",f,4.2f);break;
+                case 1:
+                    a.Chain(-4.5f+dash,f,"Idle/5,Slide/5,ABorer/10,Jab/11,Elbow/12,AQuake/40,Idle/10");
+                    a2.Chain(3.15f,f,"Idle/8,Sweep/12,Shoulder/11,AFracture/32,Idle/32");break;
+                case 2:
+                    m.Chain(-5f+dash,f,"Idle/4,Slide/5,MSteal/17,BatBeatLive/16,MReelHigh/30,Idle/20");
+                    n.Chain(3.2f,f,"Idle/4,BatJabLive/11,BatSweepLive/27,MReel/30,Idle/20");break;
+                case 3:
+                    b.Chain(-5.5f+dash,f,"Idle/4,Slide/5,RChaseBlade/11,BladeJ/10,BladeJJ/10,RSiegeBlade/38,Idle/12");
+                    d.Chain(1.3f+dash,f,"GunIdle/4,GunSlide/5,RChaseGun/11,GunJ/10,GunJJ/10,RBuoy/30,GunIdle/12");break;
+                case 4:
+                    b.Chain(-3.75f,f,"Idle/10,RSiegeBladeHigh/38,Idle/45");
+                    d.Chain(3.1f,f,"GunIdle/10,RSiegeGun/38,GunIdle/45");break;
+                case 5:
+                    a.Chain(-5f,f,"Idle/10,Jump/9,AMeteor/34,Land/10,Idle/24",z);
+                    m.Chain(-.4f,f,"Idle/10,Jump/9,MComet/34,Land/10,Idle/24",z);
+                    b.Chain(4.05f,f,"Idle/10,Jump/9,RBridgeBlade/34,Land/10,Idle/24",z);break;
+                case 6:
+                    m.Chain(-5.1f,f,"Idle/17,MArc/37,Idle/35");
+                    n.Chain(-.36f,f,"Charge/35,MArcFull/35,Idle/20");
+                    m3.Chain(4.1f,f,"Charge/35,MArcFullBeat/35,Idle/20");break;
+                case 7:
+                    b.Chain(-5.25f,f,"RBladeCharge/32,RBladeFull/38,Idle/22");
+                    b3.Chain(-.7f,f,"RBladeCharge/32,RBladeFullHigh/38,Idle/22");
+                    d.Chain(3.8f,f,"RGunCharge/32,RGunFull/38,GunIdle/22");break;
+                case 8:
+                    b.Chain(-5f,f,"RBladeCharge/16,RSiegeBlade/38,Idle/25");
+                    d.Chain(-.4f,f,"RGunCharge/16,RSiegeGun/38,GunIdle/25");
+                    b3.Chain(4.15f,f,"GunIdle/10,GunJump/9,RBridgeGun/34,GunLand/10,GunIdle/14",z);break;
+                case 9:
+                    a.Chain(0,f,"ACrush/58,Idle/32");
+                    if(f<=43){float gap=5.7f-3.08f*Mathf.Clamp01(f/12f)+.48f*Mathf.Sin((f-12)*.31f);l.Show("ACrushLeft",f,-gap);r.Show("ACrushRight",f,gap);}
+                    break;
+                case 10:
+                    a.Chain(-3.6f,f,"ACrush/58,Idle/22");a2.Chain(3.05f,f,"ACrushAir/58,Idle/22");break;
+                case 11:
+                    a.Chain(0,f,"AMatrix/76,Idle/20");
+                    if(f<42){float gap=5.9f-3.7f*Mathf.Clamp01(f/10f);l.Show("AMatrixLeft",f,-gap-(f>=19&&f<28?1.8f:0));r.Show("AMatrixRight",f,gap+(f<18||f>=27&&f<35?1.8f:0));}
+                    break;
+                case 12:
+                    a.Chain(-3.6f,f+15,"AMatrix/76,Idle/16");a2.Chain(3.05f,f+15,"AMatrixAir/76,Idle/16");break;
+                case 13:case 14:case 15:case 16:{
+                    string k=part<=14?"MTriple":"MStars",air=(part==14||part==16)?"Air":"";
+                    int edge=part<=14?38:39;
+                    m.Chain(-3.6f,f,k+air+(part<=14?"/66,Idle/24":"/80,Idle/18"));
+                    n.Chain(3.05f,f,k+(f>=edge?"Beat":"")+air+(part<=14?"/66,Idle/24":"/80,Idle/18"));break;}
+                case 17:case 18:case 19:case 20:{
+                    string k=part%2==1?"RFlash":"RGrid",span=part%2==1?"/57,":"/73,",target=part>18?"Air":"";
+                    b.Chain(-3.8f,f,k+target+span+"Idle/32");d.Chain(3.1f,f,k+"Gun"+target+span+"GunIdle/32");
+                    break;}
+                }
+                camera.Render();RenderTexture.active=rt;tex.ReadPixels(new Rect(0,0,1280,720),0,0);tex.Apply();RenderTexture.active=null;
+                File.WriteAllBytes(path+"/"+part.ToString("D2")+"_"+frame.ToString("D3")+".jpg",tex.EncodeToJPG(95));
+            }
+        }
+        File.WriteAllLines(Path.Combine(path,"Room.tsv"),rows);
+        Debug.Log("MASTER_ROOM "+rows.Count+" entries from "+clips.Count+" clips");
+    }
+    static void Check(){if(File.ReadAllText("Owner.txt").Trim()!="01a27ce3-6cad-71a1-b685-d794eed1b7ba/MasterTree")throw new Exception("ownership");}
+}

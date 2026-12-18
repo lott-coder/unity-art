@@ -1,0 +1,23 @@
+Key	Cels	Ticks	Order	Draws	Takes	SpanPerTake
+WarnSurgeRoll	8	54	-60	399	9	Sluice 68-121; Roll 6-59; Jump 6-59; Inward 6-59; SurgePhase 6-59; SurgeBreak 6-19; SurgeOut 6-19; SurgeCarry 6-52; Retreat 6-59
+FireSurgeRoll	8	56	-60	308	6	Sluice 122-159; Roll 60-92; Jump 60-92; Inward 60-92; SurgePhase 60-92; Retreat 60-95
+WarnSurgeFlood	8	62	-60	1018	10	Inward 111-172; Flood 6-67; Safe 6-67; SurgePhase 111-123; RunIn 6-67; LeftFlood 6-67; SurgeOutside 6-67; SurgeInside 6-67; SurgeEdge 6-67; SurgeShelter 6-67
+FireSurgeFlood	6	12	-60	192	9	Inward 173-184; Flood 68-79; Safe 68-79; RunIn 68-79; LeftFlood 68-79; SurgeOutside 68-79; SurgeInside 68-79; SurgeEdge 68-79; SurgeShelter 68-79
+WarnPrismPair	8	55	-60	893	12	Spire 66-120; Mirror 6-60; Pair 6-60; Overlap 6-60; Coincident 6-60; Axis 211-217; Column 211-217; Corner 6-60; PrismPhase 6-60; PrismBreak 6-19; PrismOut 6-19; PrismCarry 6-52
+FirePrismPair	6	9	-60	117	7	Spire 121-129; Mirror 61-69; Pair 61-69; Overlap 61-69; Coincident 61-69; Corner 61-69; PrismPhase 61-69
+WarnPrismRow	8	52	-60	373	8	Spire 185-193; Row 6-57; Axis 6-57; Column 6-57; Cross 6-57; Combo 6-57; PrismEdge 6-57; PrismCounter 6-57
+FirePrismRow	6	9	-60	61	7	Row 58-66; Axis 58-66; Column 58-66; Cross 58-66; Combo 58-64; PrismEdge 58-66; PrismCounter 58-66
+WarnPrismColumn	8	50	-60	100	2	Axis 85-134; Column 85-134
+FirePrismColumn	6	9	-60	18	2	Axis 135-143; Column 135-143
+SurgeHit	7	14	764	112	8	Sluice 143-156; Roll 75-88; Flood 68-81; SurgePhase 63-76; Retreat 73-86; LeftFlood 68-81; SurgeOutside 68-81; SurgeEdge 68-81
+SurgeBreak	10	22	190	44	2	SurgeBreak 20-41; SurgeCarry 53-74
+SurgePhase	10	30	190	30	1	SurgePhase 20-49
+SurgeOut	11	36	190	36	1	SurgeOut 20-55
+PrismHit	7	14	764	140	10	Spire 121-134; Pair 61-74; Overlap 61-74; Coincident 61-74; Row 58-71; Column 135-148; Corner 61-74; PrismPhase 61-74; Cross 58-71; PrismEdge 58-71
+PrismBreak	10	22	190	66	3	PrismBreak 20-41; PrismCarry 53-74; Combo 65-86
+PrismPhase	10	30	190	30	1	PrismPhase 20-49
+PrismOut	11	36	190	36	1	PrismOut 20-55
+SurgeSpout	6	12	142	192	9	Inward 173-184; Flood 68-79; Safe 68-79; RunIn 68-79; LeftFlood 68-79; SurgeOutside 68-79; SurgeInside 68-79; SurgeEdge 68-79; SurgeShelter 68-79
+PrismBeam	6	9	142	117	7	Spire 121-129; Mirror 61-69; Pair 61-69; Overlap 61-69; Coincident 61-69; Corner 61-69; PrismPhase 61-69
+SurgeGap	6	18	770	36	2	Inward 93-110; SurgePhase 93-110
+PrismGap	6	18	770	36	2	Axis 67-84; Column 67-84

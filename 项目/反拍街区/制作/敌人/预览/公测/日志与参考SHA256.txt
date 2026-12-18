@@ -1,0 +1,13 @@
+0836D9C43D846BF381919537CF1C094C2E6F844449E3D354AA56578FAEAA243D  D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\City\CleanFinal.log
+1574  PASS 9 prefabs, 335 clips, 10181 tick samples, checked sprite, flip and origin.
+1584  PASS review captured 3775 rows. Missing keys
+1768  Exiting batchmode successfully now!
+68E676FC1DEEE46E117E38ACEEBF4935DD9C47F0021B2EC3F2FBB4162AB7E837  D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\City\FinalPlates.log
+310  PASS 9 prefabs, 335 clips, 10181 tick samples, checked sprite, flip and origin.
+320  PASS real camera 157 poses.
+498  Exiting batchmode successfully now!
+427AA2189531146A13C0818D351094F00A4A21CD55AFFBBFD107260D20404AE5  D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\City\TakeCheck.log
+1599  NullReferenceException: Object reference not set to an instance of an object
+35EEA7056EEC21EEA7F1E6BB6A107DF94E0F2F24EEBBD0AC30C5A73EC8BCA016  D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\City\quiver_action_bounce.gd
+C2E8E0B7F0600297D1BE992302E7C42210F224796C6FF2907E4741F7CC495B0C  D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\quiver_action_launch.gd
+DDAEAE5E9E04B34AE2DD4EC26906FB794D5E9C7E78B072931B102A61BC68D827  D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\knockout_bounce_right.tres

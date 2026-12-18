@@ -1,0 +1,51 @@
+原始文件 C:\Users\Administrator\AppData\Local\Temp\apai_6cad71a1\binding.log   SHA256 9B074040E708F2892CB3E07BC12021DA6D3314CA5C88FBE5E296856A287A9E49
+241 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_0.png 2048x2048 RGBA32
+257 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_1.png 2048x2048 RGBA32
+273 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_2.png 2048x728 RGBA32
+335 APAI_CHECKED sprites=173 samples=1614 errors=0
+517 Exiting without the bug reporter. Application will terminate with return code 0
+原始文件 C:\Users\Administrator\AppData\Local\Temp\apai_6cad71a1\exit1.log   SHA256 1C92ABE158424AACB7DA9DC4F3CAEA87A69B98F4EBCA9E74B6AF25C8F2EEA19E
+784 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_0.png 2048x2048 RGBA32
+794 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_1.png 2048x2048 RGBA32
+909 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_2.png 2048x1240 RGBA32
+935 APAI_CHECKED sprites=185 samples=1614 errors=0
+1122 Exiting without the bug reporter. Application will terminate with return code 0
+原始文件 C:\Users\Administrator\AppData\Local\Temp\apai_6cad71a1\exit2.log   SHA256 CFB970F5BC29A3BB0664DEFA04C680941F38A3A31BF5D9A86BA7023BD939E056
+236 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_0.png 2048x2048 RGBA32
+248 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_1.png 2048x2048 RGBA32
+260 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_2.png 2048x1240 RGBA32
+272 APAI_CHECKED sprites=185 samples=1614 errors=0
+483 APAI_PAIR Apai_Break_12 Backbeat/Spot Ink Echo
+493 APAI_PAIR Skater_Hurt_00 Sprites/Default
+503 APAI_PAIR Apai_Jab_05 Sprites/Default
+681 Exiting without the bug reporter. Application will terminate with return code 0
+原始文件 C:\Users\Administrator\AppData\Local\Temp\apai_6cad71a1\import.log   SHA256 98DE8F7553D9B7C781378C8C51A74A2CEC46D39C9C3AD190C24FBB595329C118
+489 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_0.png 2048x2048 RGBA32
+505 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_1.png 2048x2048 RGBA32
+521 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_2.png 2048x728 RGBA32
+1973 APAI_CHECKED sprites=173 samples=1614 errors=1530
+1991 Exiting without the bug reporter. Application will terminate with return code 1
+原始文件 C:\Users\Administrator\AppData\Local\Temp\apai_6cad71a1\reload.log   SHA256 6BC325DF9AC83799DDC4A0CBF6099D5272824B5A7CA45095DA17D738D752D42D
+235 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_0.png 2048x2048 RGBA32
+245 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_1.png 2048x2048 RGBA32
+255 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_2.png 2048x728 RGBA32
+265 APAI_PROBE legacy=False got Apai_Idle_00 (UnityEngine.Sprite)
+274 APAI_PROBE legacy=True got Apai_Idle_00 (UnityEngine.Sprite)
+283 APAI_PROBE animator got Apai_Jab_05 (UnityEngine.Sprite)
+1408 APAI_CHECKED sprites=173 samples=1614 errors=1530
+1424 Exiting without the bug reporter. Application will terminate with return code 1
+原始文件 C:\Users\Administrator\AppData\Local\Temp\apai_6cad71a1\identity.log  SHA256 A210E31A10671D03CCFADC90F9DDDBFBB505B89948C30A015682D0E14A4CD0D3
+784 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_0.png 2048x2048 RGBA32
+794 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_1.png 2048x2048 RGBA32
+810 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_2.png 2048x1240 RGBA32
+836 APAI_CHECKED sprites=185 samples=1614 errors=0
+1023 Exiting without the bug reporter. Application will terminate with return code 0
+原始文件 C:\Users\Administrator\AppData\Local\Temp\apai_6cad71a1\cleancache.log  SHA256 53EE42EBD47D69FEEF2D9D38FA63B7304AD191280BC7ACB7E73733A59BA22BC3
+777 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_0.png 2048x2048 RGBA32
+789 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_1.png 2048x2048 RGBA32
+801 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_2.png 2048x1240 RGBA32
+813 APAI_CHECKED sprites=185 samples=1614 errors=0
+1024 APAI_PAIR Apai_Break_12 Backbeat/Spot Ink Echo
+1034 APAI_PAIR Skater_Hurt_00 Sprites/Default
+1044 APAI_PAIR Apai_Jab_05 Sprites/Default
+1228 Exiting without the bug reporter. Application will terminate with return code 0

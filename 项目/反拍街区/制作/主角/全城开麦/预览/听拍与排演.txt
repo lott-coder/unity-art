@@ -1,0 +1,4 @@
+key holds bat tip peak 72.05 pony root 11.84 heel 0.0
+spine bake bat tip peak 33.24 pony root 5.36 heel 0.0
+(1280, 720) 60.0
+739 decoded

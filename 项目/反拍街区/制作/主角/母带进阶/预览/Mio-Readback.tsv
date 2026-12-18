@@ -1,0 +1,16 @@
+name	ticks	loop	keys	samples	failed
+MReel	30	False	13	60	0
+MReelHigh	30	False	14	60	0
+MSteal	38	False	20	76	0
+MArc	37	False	15	74	0
+MArcFull	35	False	14	70	0
+MArcFullBeat	35	False	14	70	0
+MComet	34	False	12	68	0
+MTriple	66	False	29	132	0
+MTripleAir	66	False	29	132	0
+MTripleBeat	66	False	29	132	0
+MTripleBeatAir	66	False	29	132	0
+MStars	80	False	30	160	0
+MStarsAir	80	False	30	160	0
+MStarsBeat	80	False	30	160	0
+MStarsBeatAir	80	False	30	160	0

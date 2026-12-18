@@ -1,0 +1,65 @@
+// Independent verification copy only. Uses the project's unchanged BattleRound and StageView.
+using System;
+using System.IO;
+using System.Linq;
+using System.Collections.Generic;
+using Backbeat.Battle;
+using Backbeat.Adventure;
+using UnityEngine;
+public static class ApaiTake {
+ static string basket=Path.GetFullPath("../Bake");
+ static Dictionary<int,Button> Route(string script){
+  var keys=new Dictionary<char,Button>{{'J',Button.Punch},{'K',Button.Kick},{'U',Button.Heavy},{'L',Button.Slide},{'S',Button.Jump}};
+  return script.Split(',').ToDictionary(s=>int.Parse(s.Substring(1)),s=>keys[s[0]]);
+ }
+ static string[] takes={"J10,J17,U27,L51,J55,J65,J77,K90","J10,J17,K29,S45,J54,J65,K78,L107,K108,S119,U133","U10","S10,U26","L10","J10,U15","U10","S10,K29","S10,U52","L10,K14,S21"};
+ static int[] length={143,179,73,78,45,81,80,76,90,74};
+ public static void Trace(){Run(false);}
+ public static void Pickup(){ApaiStudio.Retime();Capture();}
+ public static void Capture(){ApaiStudio.Verify();Run(true);ApaiStudio.Pair();}
+ static void Run(bool picture){
+  var log=new List<string>{"take\tframe\tpress\tlogic\tfreeze\tmove\tage\tslide\tX\tZ\tface\ttargetX\ttargetZ\ttargetHp\tcombo\tcues\tsprite"};
+  Camera cam=null;
+  RenderTexture rt=null;
+  Texture2D shot=null;
+  if(picture){
+   cam=new GameObject("Camera").AddComponent<Camera>();
+   cam.orthographic=true;cam.orthographicSize=5;cam.transform.position=new Vector3(0,0,-10);
+   cam.backgroundColor=new Color32(13,11,28,255);cam.clearFlags=CameraClearFlags.SolidColor;
+   rt=new RenderTexture(1280,720,24,RenderTextureFormat.ARGB32);cam.targetTexture=rt;
+   shot=new Texture2D(1280,720,TextureFormat.RGB24,false);
+  }
+  for(int i=0;i<takes.Length;i++){
+   var keys=Route(takes[i]);
+   var r=new BattleRound(Encounter.Draw(Stage.Street,new System.Random(38)),140,Vinyl.None);
+   var h=r.Hero;var e=r.Enemies[0];
+   if(i==2) h.Pos=new Vector2(-6.4f,0);
+   var changes=new List<string>();
+   var v=picture?new StageView():null;
+   if(picture)v.Render(r,0);
+   r.Sounded+=beat=>{changes.Add(beat.Kind+"."+beat.Move);if(picture)v.Play(beat,r);};
+   var hero=picture?GameObject.Find("Dancer").GetComponentInChildren<SpriteRenderer>():null;
+   string path=Path.Combine(basket,"take"+i);
+   if(picture)Directory.CreateDirectory(path);
+   for(int t=0;t<length[i];t++){
+    changes.Clear();
+    keys.TryGetValue(t,out Button key);
+    r.Tick(Vector2.zero,key);
+    if(picture){
+     v.Render(r,0);
+     cam.Render();RenderTexture.active=rt;
+     shot.ReadPixels(new Rect(0,0,1280,720),0,0);shot.Apply();
+     File.WriteAllBytes(Path.Combine(path,t.ToString("D3")+".jpg"),shot.EncodeToJPG(97));
+     RenderTexture.active=null;
+    }
+    var c=string.Join(",",changes);
+    string pose=picture?hero.sprite.name:"";
+    if(changes.Count>0)Debug.Log("APAI_PLAY "+i+" tick="+t+" "+c+" "+pose+" hp="+e.Hp+" hits="+r.Combo);
+    log.Add(string.Join("\t",i,t,key,r.Frame,r.Freeze,h.Move,h.Age,h.SlideTicks,h.Pos.x,h.Z,h.Face,e.Pos.x,e.Z,e.Hp,r.Combo,c,pose));
+   }
+   if(picture)UnityEngine.Object.DestroyImmediate(GameObject.Find("BACKBEAT"));
+  }
+  File.WriteAllLines(Path.Combine(basket,picture?"Take.tsv":"Trace.tsv"),log);
+  if(picture){cam.targetTexture=null;rt.Release();UnityEngine.Object.DestroyImmediate(shot);}
+ }
+}

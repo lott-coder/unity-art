@@ -1,0 +1,116 @@
+// Clip rehearsal. Independent project only. No combat rule code.
+using UnityEngine;
+using UnityEditor;
+using System;
+using System.IO;
+using System.Collections.Generic;
+using Object=UnityEngine.Object;
+public static class CoastFilm{
+    static string path=Path.GetFullPath("../Bake/Room");
+    static readonly Dictionary<string,AnimationClip> clips=new Dictionary<string,AnimationClip>();
+    static readonly List<Actor> actors=new List<Actor>();
+    static readonly List<string> rows=new List<string>();
+    static int frame,part;
+    class Actor {
+        public SpriteRenderer body,foot;
+        public string who;
+        public Actor(string hero,bool face=false,bool ghost=false,int order=310){
+            who=hero;body=Object.Instantiate(Resources.Load<GameObject>("Backbeat/Hero/"+hero)).GetComponent<SpriteRenderer>();
+            body.flipX=face;body.sortingOrder=order;
+            if(ghost)body.sharedMaterial=Resources.Load<Material>("Backbeat/VFX/Echo");
+            foot=Object.Instantiate(Resources.Load<GameObject>("Backbeat/VFX/Shadow")).GetComponent<SpriteRenderer>();
+            foot.sortingOrder=-31;
+            foot.transform.localScale=new Vector3(1.38f/foot.sprite.bounds.size.x,.33f/foot.sprite.bounds.size.y,1);
+            actors.Add(this);
+        }
+        public void Show(string key,int t,float x,float z=0){
+            var id="Backbeat/Hero/"+(who=="Apai"?"Motion/":who+"Motion/")+key;
+            if(!clips.ContainsKey(id))clips[id]=Resources.Load<AnimationClip>(id);
+            var clip=clips[id];if(!clip)throw new Exception(id);
+            int n=Mathf.RoundToInt(clip.length*60);
+            int tick=clip.isLooping?(t%n):Mathf.Clamp(t,0,n-1);
+            clip.SampleAnimation(body.gameObject,tick*(1f/60f));
+            body.enabled=true;foot.enabled=true;
+            body.transform.position=new Vector3(x,-1.8f+z,0);
+            foot.transform.position=new Vector3(x,-1.8f,0);
+            rows.Add(string.Join("\t",part,frame,who,key,tick,x,z,body.sprite.name));
+        }
+        public void Chain(float x,int s,string route,float height=0){
+            foreach(var item in route.Split(',')){
+                var a=item.Split('/');int n=int.Parse(a[1]);
+                if(s<n){Show(a[0],s,x,height);return;}s-=n;
+            }
+            throw new Exception(route);
+        }
+    }
+    public static void SyncPulse(){
+        CoastStudio.Pulse();
+        Take();
+        CoastStudio.Recheck();
+    }
+    public static void Take(){
+        Check();
+        Directory.CreateDirectory(path);
+        rows.Add("part\tframe\tartist\tclip\ttick\tx\tz\tsprite");
+        var camera=new GameObject("ReferenceCamera").AddComponent<Camera>();
+        camera.orthographic=true;camera.orthographicSize=5;camera.transform.position=new Vector3(0,0,-10);
+        camera.enabled=false;camera.clearFlags=CameraClearFlags.SolidColor;
+        var rt=new RenderTexture(1280,720,24,RenderTextureFormat.ARGB32);
+        var tex=new Texture2D(1280,720,TextureFormat.RGB24,false);
+        camera.targetTexture=rt;
+        var bg=Object.Instantiate(Resources.Load<GameObject>("Backbeat/Stages/Street"));
+        var other=Object.Instantiate(Resources.Load<GameObject>("Backbeat/Streets/Spire"));
+        var a=new Actor("Apai");var a2=new Actor("Apai");
+        var l=new Actor("Apai",false,true,302);var r=new Actor("Apai",true,true,303);
+        var m=new Actor("Mio");var n=new Actor("Mio");
+        var b=new Actor("Rin");var d=new Actor("Rin");
+        int[] lengths={96,114,97,110,95,80,95,78,96,78,82};
+        for(part=0;part<lengths.Length;part++){
+            other.SetActive(part>=7&&part<=9);bg.SetActive(!other.activeSelf);
+            for(frame=0;frame<lengths[part];frame++){
+                foreach(var actor in actors){actor.body.enabled=actor.foot.enabled=false;}
+                int f=frame;
+                switch(part){
+                case 0:a.Show("Select",f,-4.3f);m.Show("Select",f,0);b.Show("Select",f,4.25f);break;
+                case 1:
+                    b.Chain(-3.6f,f,"Idle/17,FreeToGun/13,GunIdle/24,FreeToBlade/13,Run/32,Idle/30");
+                    d.Chain(3.4f,f,"GunIdle/17,FreeToBlade/13,Idle/24,FreeToGun/13,GunRun/32,GunIdle/30");break;
+                case 2:
+                    b.Chain(-3.65f,f,"BladeJ/10,BladeJJ/10,ToGun/9,GunJ/10,GunJJ/10,ToBlade/11,BladeU/38");
+                    d.Chain(3.15f,f,"BladeJ/10,BladeJJ/10,BladeLift/13,Chase/7,AirToGun/9,GunAirJ/9,GunAirJJ/10,AirToBlade/11,BladeAirU/33",f<33?0:Mathf.Max(0,2.2f*Mathf.Sin((f-33)*.049f)));break;
+                case 3:
+                    b.Chain(-3.5f,f,"Slide/4,BladeDash/24,Slide/4,BladeLU/31,RinK/11,RinKJ/11,RinBreak/34");
+                    d.Chain(3.25f,f,"GunSlide/4,GunDash/24,GunSlide/4,GunLU/31,GunRinK/11,GunRinKJ/11,GunRinBreak/34");break;
+                case 4:
+                    m.Chain(-3.6f,f,"BatJabLive/14,BatBeatLive/28,BatDrop/32,Idle/22");
+                    n.Chain(3.3f,f,"BatDashLive/13,BatSweepLive/24,BatSpin/29,Idle/30");break;
+                case 5:
+                    a.Chain(-4.3f,f,"Jab/10,Duck/13,DriveAlt/31,Idle/30");
+                    m.Chain(-.3f,f,"BatJabLive/18,BatBeatLive/15,BatAlt/34,Idle/20");
+                    b.Chain(4.1f,f,"BladeJ/10,BladeJJ/10,RinAlt/31,Idle/32");break;
+                case 6:
+                    a.Chain(-4.7f,f,"HammerLive/43,DriveChargeLive/35,Idle/24");
+                    m.Chain(-.75f,f,"BatSwing/37,Idle/6,BatChargeLive/35,Idle/24");
+                    n.Chain(3.55f,f,"BatSwing/37,Idle/6,BatChargeBeat/35,Idle/24");break;
+                case 7:
+                    a.Chain(0,f,"DriveFinal/62,Idle/18");
+                    if(f<51){float off=4.4f-2.54f*Mathf.Clamp01((f-4)/34f);l.Show("DriveLeft",f,-off);r.Show("DriveRight",f,off);}
+                    break;
+                case 8:
+                    m.Chain(-3.65f,f,"BatFinal/80,Idle/20");
+                    n.Chain(3.25f,f,"BatFinalBeat/80,Idle/20");break;
+                case 9:
+                    b.Chain(-3.9f,f,"RinFinal/54,Idle/25");
+                    d.Chain(3f,f,"RinFinalGunAir/54,GunIdle/25");break;
+                case 10:
+                    a.Show("Win",f,-4.2f);m.Show("Win",f,0);b.Show("Win",f,4.2f);break;
+                }
+                camera.Render();RenderTexture.active=rt;tex.ReadPixels(new Rect(0,0,1280,720),0,0);tex.Apply();RenderTexture.active=null;
+                File.WriteAllBytes(path+"/"+part.ToString("D2")+"_"+frame.ToString("D3")+".jpg",tex.EncodeToJPG(95));
+            }
+        }
+        File.WriteAllLines(Path.Combine(path,"Room.tsv"),rows);
+        Debug.Log("COAST_ROOM "+rows.Count+" entries from "+clips.Count+" clips");
+    }
+    static void Check(){if(File.ReadAllText("Owner.txt").Trim()!="01a27ce3-6cad-71a1-b685-d794eed1b7ba/LiveRin")throw new Exception("ownership");}
+}

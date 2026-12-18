@@ -1,0 +1,47 @@
+"""Rin. Distinct draw and sheath timing plus simultaneous adaptation for either weapon."""
+from score import *
+heel=((-41,-55),(-98,-22,11),(74,-63),(65,-15,0))
+straddle=((-28,-48),(-102,-35,24),(94,-55),(82,-15,0))
+folded=((-40,-119),(-95,-114,53),(36,-84),(-13,-47,21))
+spring=mod(v.both,hip=(-15,-65),a=22,h=8,legs=v.crouch,w=(56,-58),arc=16,off=(116,-84),far=17,ef=(76,-124),el=(18,-102),flow=35)
+low=mod(spring,hip=(7,-61),w=(95,-46),arc=5,off=(131,-73),far=9,el=(53,-93),ef=(91,-112),legs=heel)
+pop=mod(v.upblast,hip=(20,-112),a=7,h=-16,w=(109,-133),off=(85,-182),arc=-23,far=-34,el=(56,-114),ef=(33,-164),legs=straddle,gd=1.29,flow=-9)
+jack=mod(pop,hip=(4,-130),a=-13,w=(95,-178),off=(46,-219),arc=-43,far=-55,h=-29,el=(37,-150),ef=(-4,-168),flow=17,legs=((-31,-71),(-79,-34,26),(49,-78),(45,-15,0)))
+put(Rin,'RBuoy',30,7,{0:v.kickback,1:v.both,3:spring,5:low,6:mod(low,off=(126,-110),far=-4,flow=54),7:pop,9:jack,12:v.upblast,15:v.peel,18:v.rebound,21:v.both,25:v.sight,28:v.gunidle})
+# Passing dash. Expression changes at the pivot and the shoulders cross over the leading knee.
+slidelegs=v.dash['legs']
+pivot=mod(v.behind,hip=(-1,-56),a=29,legs=slidelegs,arc=-158,w=(-87,-67),el=(-47,-99),off=(51,-54),h=9,flow=51)
+trail=mod(v.spin,legs=slidelegs,hip=(8,-61),w=(-39,-69),h=-5,arc=-149,el=(-69,-117),flow=19)
+draw=mod(v.dash,hip=(29,-73),a=39,h=-5,w=(112,-110),arc=-23,el=(68,-73),flow=-15,sw=1.65,depth=1.19)
+clear=mod(draw,a=23,w=(71,-179),arc=-51,hip=(23,-94),el=(30,-127),h=-18,flow=-21,legs=heel)
+gunpivot=mod(pivot,mode='gun',w=(-65,-67),arc=-158,off=(75,-86),far=-19)
+guntrail=mod(trail,mode='gun',w=(48,-145),arc=-24,off=(93,-51),far=-7,ef=(74,-95),el=(3,-96))
+crossfire=mod(v.slidegun,hip=(22,-64),a=36,h=-6,w=(123,-121),arc=15,off=(140,-66),far=-21,el=(66,-90),ef=(91,-98),front=True,twist=-.83,back=True,flow=-11,gd=1.22)
+scatter=mod(crossfire,w=(108,-105),arc=28,off=(109,-71),far=-35,el=(45,-110),flow=-13)
+put(Rin,'RChaseBlade',25,6,{0:old(Rin,'Slide',4),2:pivot,4:trail,5:mod(v.dash,arc=6,depth=.67),6:draw,8:clear,11:v.high,13:v.recoil,16:v.gather,20:v.coil,23:v.idle})
+put(Rin,'RChaseGun',25,6,{0:old(Rin,'GunSlide',4),2:gunpivot,4:guntrail,5:v.slidegun,6:crossfire,8:scatter,11:v.sweepgun,13:v.cross,16:v.both,20:v.sight,23:v.gunidle})
+# Siege cleaves from behind the shoulder. Off hand travels under the other wrist.
+highguard=mod(v.pull,hip=(-18,-105),a=-13,h=-2,w=(-53,-219),arc=-143,el=(-102,-162),off=(-21,-187),ef=(14,-139),flow=-36)
+stamp=mod(highguard,hip=(-5,-115),w=(2,-243),arc=-108,off=(19,-210),el=(-63,-172),ef=(53,-158),legs=((-43,-63),(-81,-18,6),(50,-137),(69,-67,17)),flow=-23)
+cleave=mod(stamp,hip=(17,-105),a=19,w=(86,-212),arc=-67,off=(69,-183),el=(28,-179),ef=(84,-123),legs=straddle,flow=16)
+down=mod(v.slice,hip=(40,-72),a=50,h=7,w=(141,-99),arc=21,off=(111,-109),el=(99,-84),ef=(77,-109),depth=1.16,sw=1.71,flow=68,legs=straddle)
+bury=mod(down,hip=(43,-59),a=68,w=(114,-65),arc=24,off=(83,-79),el=(92,-124),ef=(45,-66),depth=.83,flow=99)
+crush=mod(v.cross,hip=(-25,-81),a=-11,h=0,arc=-60,far=-69,w=(9,-129),off=(-17,-166),ef=(34,-119),el=(-67,-97),flow=-16)
+align=mod(v.both,hip=(6,-97),w=(83,-109),arc=1,off=(91,-144),far=-2,el=(14,-98),ef=(46,-158),legs=heel,flow=18)
+thunder=mod(v.salvo,hip=(42,-74),a=53,h=-3,w=(171,-85),off=(163,-118),el=(108,-78),ef=(121,-130),gd=1.29,legs=straddle,flow=53,arc=-3,far=-4,front=True)
+knock=mod(thunder,hip=(22,-76),w=(130,-111),off=(123,-149),arc=-17,far=-21,el=(75,-97),ef=(74,-149),flow=92)
+axe={0:v.idle,2:v.wind,5:highguard,7:stamp,9:cleave,11:mod(cleave,w=(107,-167),arc=-31,off=(77,-155)),12:down,15:bury,18:v.bury,22:v.through,26:v.throughback,30:v.coil,35:v.idle}
+put(Rin,'RSiegeBlade',38,12,axe)
+put(Rin,'RSiegeBladeHigh',38,12,{**axe,11:mod(cleave,w=(66,-225),arc=-84),12:mod(cleave,hip=(24,-121),a=6,h=-15,w=(108,-209),arc=-39,off=(79,-181),el=(48,-153),depth=1.18,sw=1.58),15:mod(down,hip=(38,-102),a=29,w=(133,-157),arc=-13,off=(106,-151)),17:down})
+put(Rin,'RSiegeGun',38,12,{0:v.gunidle,2:v.cross,5:crush,8:mod(crush,w=(25,-153),arc=-41,far=-53),10:align,11:mod(align,w=(113,-108),off=(116,-145)),12:thunder,15:knock,18:v.shock,21:v.cross,24:v.both,28:v.aim,33:v.sight,36:v.gunidle})
+# Bridge. Take the blade past vertical, pistols fire on two opposing diagonals.
+roll=mod(v.airwind,legs=folded,hip=(-4,-117),w=(-59,-214),arc=-113,off=(60,-181),el=(-100,-169),flow=-27,h=18)
+wheel=mod(roll,w=(56,-239),arc=-68,el=(-12,-201),a=12,off=(96,-145),ef=(87,-192),flow=25)
+over=mod(v.airdive,w=(97,-27),arc=60,off=(49,-46),el=(64,-101),ef=(99,-77),sw=1.72,depth=1.09,legs=folded,a=70,h=49,flow=127)
+tumble=mod(over,w=(59,5),arc=92,off=(49,-31),el=(22,-61),ef=(109,-33),a=89,h=63,depth=.81,flow=149)
+xspin=mod(v.airgun,hip=(-4,-108),legs=folded,a=-11,h=11,w=(-76,-168),arc=-126,off=(92,-162),far=-19,el=(-59,-102),ef=(48,-113),flow=-9)
+drop=mod(v.airdbl,hip=(8,-100),a=62,h=39,w=(41,-31),arc=44,off=(144,-67),far=111,el=(18,-97),ef=(108,-132),legs=folded,gd=1.26,flow=112,front=True)
+retract=mod(drop,w=(16,-66),off=(153,-89),arc=31,far=127,el=(-7,-124),ef=(92,-141),flow=135)
+put(Rin,'RBridgeBlade',34,9,{0:v.air,2:roll,5:wheel,7:mod(wheel,w=(113,-179),arc=-39),8:mod(v.airjab,arc=15),9:over,12:tumble,16:mod(tumble,arc=112,flow=160),19:v.airend,23:v.airdrag,27:v.air,32:old(Rin,'Fall',6)})
+put(Rin,'RBridgeGun',34,9,{0:v.airgun,2:xspin,4:mod(xspin,arc=-194,far=21,a=8),6:mod(v.cross,legs=folded,a=23),8:v.airaim,9:drop,12:retract,15:mod(retract,h=16,flow=119),19:v.airrecoil,22:v.toss,26:v.airgun,31:old(Rin,'GunFall',6)})
+

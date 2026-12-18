@@ -1,0 +1,140 @@
+#if UNITY_EDITOR
+// Standalone physical verification copy. Record native camera first, then optional isolated high follow-up for comparison.
+using System;
+using System.IO;
+using System.Linq;
+using UnityEngine;
+using UnityEditor;
+using Backbeat.Battle;
+using Backbeat.Adventure;
+public sealed class CoastPlay:MonoBehaviour{
+    static string work=>Path.GetFullPath(Path.Combine(Application.dataPath,".."));
+    static string dest=>Path.Combine(work,"..","Bake","Play");
+    static bool Owned=>File.Exists(work+"/Owner.txt")&&File.ReadAllText(work+"/Owner.txt").Trim()=="01a27ce3-6cad-71a1-b685-d794eed1b7ba/LiveRin";
+    public static void PlayTest(){if(!Owned)throw new Exception("owner");EditorApplication.isPlaying=true;}
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
+    static void Go(){if(Owned&&Application.isBatchMode)new GameObject("Live Camera").AddComponent<CoastPlay>();}
+    Camera lens;RenderTexture target;Texture2D photo;StreamWriter log;
+    StageView view;BattleRound round;Enemy foe;
+    string[] takes={"RinChain","RinLeap","RinFree","MioDrop","MioSpin","MioAlt","ApaiAlt","RinAlt","ApaiHeavy","MioCharge","MioLate",
+        "ApaiShow","ApaiBoss","MioShow","MioBoss","MioMiss","RinShow","RinGunBoss","RinFreeAir","MioDash","RinLeft","ApaiLeft","MioAirSpin","RinPop","MioGroundAlt","MioFirst","MioLast","MioEarly","MioAfter","MioJustBefore","MioJustAfter","MioListen","MioSlideFirst"};
+    int ix=-1,f,seq;string take;string cues="";
+    void Start(){
+        try{
+            Time.captureFramerate=60;lens=gameObject.AddComponent<Camera>();lens.enabled=false;lens.orthographic=true;lens.orthographicSize=5;
+            transform.position=new Vector3(0,0,-10);lens.clearFlags=CameraClearFlags.SolidColor;
+            target=RenderTexture.GetTemporary(1280,720,24,RenderTextureFormat.ARGB32);lens.targetTexture=target;
+            photo=new Texture2D(1280,720,TextureFormat.RGB24,false);
+            Directory.CreateDirectory(dest);
+            log=new StreamWriter(dest+"/Shots.tsv"){AutoFlush=true};
+            log.WriteLine("take\tf\tinput\tmove\tage\tweapon\tempty\tbeat\tsecond\tlock\theld\thit\thx\thz\trole\tex\tez\thp\tpoise\tevents\tbody\techo\tsuper\tenergy");
+            Next();
+        }catch(Exception ex){Fail(ex);}
+    }
+    void Next(){
+        view?.Dispose();view=null;
+        if(++ix==takes.Length){
+            log.Close();RenderTexture.ReleaseTemporary(target);
+            Debug.Log("COAST_PLAY "+ix);enabled=false;EditorApplication.Exit(0);return;
+        }
+        take=takes[ix];seq=f=0;
+        bool boss=take.EndsWith("Boss");
+        Artist who=take.StartsWith("Mio")?Artist.Mio:take.StartsWith("Apai")?Artist.Apai:Artist.Rin;
+        Encounter enc=null;
+        if(boss){
+            var tour=Backbeat.Config.GameConfig.Tour;
+            enc=Encounter.DrawTour(tour.Stops[(int)Stage.Spire],new System.Random(434),17,tour);
+            enc.Progress.Open();
+        }
+        round=new BattleRound(enc,RecordStats.BaseHp,Vinyl.None,who,new FinalMeter{Value=100},take.EndsWith("Alt"));
+        var h=round.Hero;foe=round.Enemies[0];
+        foreach(var e in round.Enemies){e.Wait=270;e.Pos=new Vector2(8,2.9f);}
+        if(!boss)foe.Hp=245;
+        h.Pos=new Vector2(-.9f,0);foe.Pos=new Vector2(.58f,0);foe.Face=-1;h.Face=1;
+        if(boss){h.Pos=new Vector2(.65f,0);foe.Pos=new Vector2(2.32f,0);foe.Sequence=1;}
+        if(take.EndsWith("Left")){h.Pos=-h.Pos;foe.Pos=-foe.Pos;foe.Face=1;h.Face=-1;}
+        if(take.Contains("Gun"))h.Weapon=Weapon.Gun;
+        view=new StageView();
+        round.Sounded+=ev=>{cues+=ev.Kind+"."+ev.Move+",";view.Play(ev,round);};
+        Directory.CreateDirectory(Path.Combine(dest,take));
+    }
+    Button InputAt(){
+        var h=round.Hero;
+        Button no=Button.None,j=Button.Punch,k=Button.Kick,u=Button.Heavy,o=Button.Ultimate,i=Button.Echo;
+        if(f<10)return no;
+        if(take=="ApaiHeavy")return f==10?u:no;
+        if(take=="MioCharge"||take=="MioLate"){
+            round.SetHeavyHeld(f<(take=="MioLate"?60:46));return f==10?u:no;
+        }
+        if(take=="RinFree"||take=="RinFreeAir"){
+            if(f==10&&take=="RinFreeAir")return Button.Jump;
+            return f==14||f==31?i:no;
+        }
+        if(take=="RinPop"){
+            if(f==10||f==21)return j;
+            if(f==33)return k;
+            if(h.Move==Move.BladeLift&&h.Hit&&h.Age>=12&&seq++==0)return o;
+            return no;
+        }
+        if(ix>=25){
+            bool slide=take=="MioSlideFirst";
+            if(slide&&f==10)return Button.Slide;
+            if(f==(slide?15:10))return j;
+            int first=take=="MioEarly"?13:take=="MioAfter"?31:take=="MioLast"?30:14;
+            int second=take=="MioJustBefore"?12:take=="MioJustAfter"?29:take=="MioLast"?28:13;
+            if(seq==0&&round.BeatAge==first){seq++;return k;}
+            if(seq==1&&round.SecondBeat&&round.BeatAge==second&&take!="MioListen"){seq++;return k;}
+            return no;
+        }
+        if(take=="MioGroundAlt"||take=="MioAirSpin"||take=="MioDrop"||take=="MioSpin"||take=="MioAlt"||take=="MioDash"){
+            if(take=="MioDash"&&f==10)return Button.Slide;
+            if(f==(take=="MioDash"?15:10))return j;
+            if(seq==0&&round.BeatAge==(take=="MioSpin"||take=="MioGroundAlt"?12:take=="MioDash"?30:22)){seq++;return k;}
+            if(seq==1&&round.SecondBeat&&round.BeatAge==(take=="MioDrop"?28:20)){seq++;return take=="MioSpin"||take=="MioAirSpin"?j:k;}
+            return no;
+        }
+        if(take=="RinChain"||take=="RinAlt"||take=="ApaiAlt"||take=="RinLeap"){
+            if(f==10)return j;
+            string commands=take=="RinChain"?"JIJJIU":take=="ApaiAlt"?"KK":take=="RinAlt"?"JK":"JK^JIJU";
+            if(seq>=commands.Length)return no;
+            char ch=commands[seq];
+            bool go=ch=='^'?h.Launched:h.Move==Move.None?h.Air&&h.Age>=2:h.Hit&&h.Age>=(ch=='I'?Step.For(h.Move).Strike:Step.For(h.Move).Link-2);
+            if(!go||h.Held(round.Frame+1))return no;
+            ++seq;return ch=='^'?Button.Jump:ch=='I'?i:ch=='J'?j:ch=='K'?k:u;
+        }
+        if(f==10)return o;
+        return take.StartsWith("Mio")&&take!="MioMiss"&&round.NinthWindow&&h.Age==49?o:no;
+    }
+    void Update(){
+        try{
+            cues="";var key=InputAt();round.Tick(Vector2.zero,key);
+            transform.position=new Vector3(round.Road==null?0:round.CameraX,0,-10);
+            view.Render(round,0);
+            var h=round.Hero;
+            var actors=GameObject.FindObjectsOfType<SpriteRenderer>().Where(x=>x.enabled&&x.sprite).ToArray();
+            var hero=actors.FirstOrDefault(x=>x.name==h.Artist+"(Clone)"&&x.sharedMaterial.name!="Echo");
+            string echo=string.Join(",",actors.Where(x=>x.name=="Apai(Clone)"&&x.sharedMaterial.name=="Echo").Select(x=>x.sprite.name));
+            log.WriteLine(string.Join("\t",take,f,key,h.Move,h.Age,h.Weapon,round.EmptySwap,round.BeatAge,round.SecondBeat,round.NinthLocked,h.Held(round.Frame),h.Hit,h.Pos.x,h.Z,foe.Role,foe.Pos.x,foe.Z,foe.Hp,foe.Poise,cues,hero?hero.sprite.name:"-",echo,round.UltimateActive?round.UltimatePose:"-",round.Energy));
+            if(f>=6){
+                lens.Render();RenderTexture.active=target;
+                photo.ReadPixels(new Rect(0,0,1280,720),0,0);photo.Apply();RenderTexture.active=null;
+                File.WriteAllBytes(Path.Combine(dest,take,f.ToString("D3")+".jpg"),photo.EncodeToJPG(95));
+                bool branch=(h.Move==Move.BladeU&&take=="RinChain")||(h.Move==Move.BatDrop)||
+                    (h.Move==Move.BatSpin&&take=="MioAirSpin")||(h.Move==Move.BatAlt&&take=="MioAlt");
+                if(branch&&hero&&File.Exists(work+"/CompareHigh")){
+                    Sprite cached=hero.sprite;
+                    string path="Backbeat/Hero/"+(h.Artist==Artist.Mio?"MioMotion/":"RinMotion/")+h.Move+"High";
+                    var clip=Resources.Load<AnimationClip>(path);
+                    clip.SampleAnimation(hero.gameObject,h.Age*(1f/60f));
+                    lens.Render();RenderTexture.active=target;
+                    photo.ReadPixels(new Rect(0,0,1280,720),0,0);photo.Apply();RenderTexture.active=null;
+                    File.WriteAllBytes(Path.Combine(dest,take,"Hi"+f.ToString("D3")+".jpg"),photo.EncodeToJPG(95));
+                    hero.sprite=cached;
+                }
+            }
+            if(++f>=111)Next();
+        }catch(Exception ex){Fail(ex);}
+    }
+    void Fail(Exception ex){Debug.LogException(ex);log?.Close();enabled=false;EditorApplication.Exit(3);}
+}
+#endif

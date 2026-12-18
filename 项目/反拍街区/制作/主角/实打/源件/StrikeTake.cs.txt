@@ -1,0 +1,97 @@
+#if UNITY_EDITOR
+using UnityEngine;
+using UnityEditor;
+using System.IO;
+using System;
+using System.Linq;
+using System.Collections.Generic;
+using Backbeat.Battle;
+using Backbeat.Adventure;
+public sealed class StrikeTake:MonoBehaviour {
+ static string root=>Path.GetFullPath(Path.Combine(Application.dataPath,".."));
+ static bool mine=>File.Exists(root+"/Owner.txt")&&File.ReadAllText(root+"/Owner.txt").Trim()=="01a27ce3-6cad-71a1-b685-d794eed1b7ba/Impact";
+ static string dest=>Path.Combine(root,"..","Bake",File.ReadAllText(root+"/Roll").Trim());
+ public static void PlayTest(){if(!mine)throw new Exception("Owner");EditorApplication.isPlaying=true;}
+ [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
+ static void Open(){if(mine&&Application.isBatchMode)new GameObject("Strike Test").AddComponent<StrikeTake>();}
+ string[] takes={"AJJU","AHammer","AFull","AMiss","MJJ","MBeatDrop","MBeatSpin","MSwing","MFull","MLate","MArcFull","MArc","MMiss","RJJ","RU","RFull","RGunFull","RGunJJ","RSwap","RMiss","AHurt","MHurt","RHurt","RGunHurt","AAirHurt","MAirHurt","RAirHurt","RGunAirHurt","ABreak","AGuard","AQuake","MBeatAlt","RGrid","AMatrix","MStars","MTriple","RFlashGun","ACrush","MBatFinal","ADriveFinal","RRinFinal","MBeatReel","RSiege","RGunSiege","AJump","MJump","RJump","RGunJump","MBack","AAway","MFullLeft","RFullLeft","MBoss","RBoss","RBladeLate","RShot","MHeavyBreak","RFullBoss","MFullBoss","AHurtRear","MHurtRear","RGunHurtRear"};
+ int ix=-1,f,step;string take,cues;StreamWriter log;Camera lens;RenderTexture rt;Texture2D tex;
+ BattleRound r;Enemy e;StageView view;Fighter h=>r.Hero;
+ void Start(){try{
+  if(Path.GetFileName(dest)=="Late")takes=new[]{"AJumpLate","MJumpLate","RJumpLate","RGunJumpLate","RJumpHigh"};
+  Time.captureFramerate=60;lens=gameObject.AddComponent<Camera>();lens.enabled=false;lens.orthographic=true;lens.orthographicSize=5;
+  transform.position=new Vector3(0,0,-10);rt=RenderTexture.GetTemporary(1280,720,24,RenderTextureFormat.ARGB32);
+  lens.clearFlags=CameraClearFlags.SolidColor;lens.targetTexture=rt;tex=new Texture2D(840,450,TextureFormat.RGB24,false);
+  Directory.CreateDirectory(dest);log=new StreamWriter(dest+"/Shots.tsv"){AutoFlush=true};
+  log.WriteLine("take\tf\tkey\tmove\tage\tphase\thold\thit\thx\thz\tface\tweapon\tbeat\tlock\tcharge\tex\tez\teAge\teHold\teHp\tePhase\tbody\tenemy\tcues\tflip\tlate");
+  Next();}catch(Exception ex){Fail(ex);}}
+ void Next(){
+  view?.Dispose();view=null;if(++ix==takes.Length){log.Close();RenderTexture.ReleaseTemporary(rt);Debug.Log("IMPACT_PLAY "+ix);enabled=false;EditorApplication.Exit(0);return;}
+  f=step=0;take=takes[ix];var who=take[0]=='M'?Artist.Mio:take[0]=='R'?Artist.Rin:Artist.Apai;
+  var slot=take.StartsWith("MArc")?"MArc":take=="MBeatReel"?"MReel":take.Contains("Siege")?"RSiege":take=="RFlashGun"?"RFlash":new[]{"RGrid","ACrush","AMatrix","MTriple","MStars","AQuake"}.Contains(take)?take:"";
+  var moves=slot.Length==0?new string[0]:new[]{slot};
+  var setup=new StudioRunSnapshot(who,1,alternate:take=="MBeatAlt",talents:moves.ToDictionary(k=>k,k=>1),equipped:moves);
+  var vinyl=!take.Contains("Full")?Vinyl.None:who==Artist.Rin?Vinyl.KeenEdge:who==Artist.Apai?Vinyl.Overload:Vinyl.None;
+  r=BattleRound.CreatePractice(setup,new DiscLevels(vinyl),true);
+  var foes=(List<Enemy>)r.Enemies;
+  if(take=="ABreak"||take=="AGuard"||take=="MHeavyBreak"||take.Contains("Hurt"))foes[0]=new Enemy(0,Role.Bass,9999,0,0,int.MaxValue);
+  if(take.EndsWith("Boss"))foes[0]=new Enemy(0,Role.Prism,9999,0,0,int.MaxValue,take.Contains("Full")?1:110);
+  e=foes[0];int side=take.EndsWith("Left")||take.EndsWith("Rear")?-1:1;
+  h.Pos=new Vector2(-.9f*side,0);h.Face=side;e.Pos=h.Pos+new Vector2(side*(take.Contains("Miss")?5.3f:take=="AAway"?1.74f:take.Contains("Hurt")?1.68f:1.35f),0);e.Face=-side;
+  if(take.EndsWith("Rear"))h.Face=1;
+  if(take.Contains("Gun")||take=="RShot")h.Weapon=Weapon.Gun;
+  if(take=="ABreak"||take=="AGuard"||take=="MHeavyBreak"){e.Phase=Phase.Guard;e.Duration=100;e.Age=0;}
+  view=new StageView();r.Sounded+=x=>{cues+=x.Kind+"."+x.Move+",";view.Play(x,r);};
+  Directory.CreateDirectory(dest+"/"+take);
+ }
+ Button Keys(){
+  Button j=Button.Punch,k=Button.Kick,u=Button.Heavy,i=Button.Echo,o=Button.Ultimate,no=Button.None;
+  if(f<7)return no;
+  if(take.Contains("Hurt")){
+   if(f==17){e.Origin=e.Pos.x;e.Line=0;e.Threat=Threat.Hammer;e.Duration=9;e.Phase=Phase.Active;e.Age=0;e.Touch=false;}
+   return f==14&&take.Contains("Air")?Button.Jump:no;
+  }
+  if(take=="RBladeLate")return f==7?Button.Jump:f==25?u:no;
+  // Stress cases for the existing downstrike retiming. Alter fixture positions only.
+  if(take.EndsWith("JumpLate")){
+    if(f==25)e.Pos=new Vector2(5,0);
+    if(f==29)e.Pos=h.Pos+new Vector2(1.12f,0);
+  }
+  if(take=="RJumpHigh"&&f==26)h.Z=4.19f;
+  if(take.Contains("Jump"))return f==7?Button.Jump:f==17?u:no;
+  if(take.Contains("Full")||take=="MLate"){
+   r.SetHeavyHeld(f<(take=="MLate"?56:42));return f==7?u:no;
+  }
+  if(take.Contains("Beat")){
+   if(f==7)return j;
+   if(step==0&&r.BeatAge==15){step++;return k;}
+   if(step==1&&r.SecondBeat&&r.BeatAge==14){step++;return take=="MBeatSpin"||take=="MBeatReel"?j:k;}
+   return no;
+  }
+  if(take.Contains("JJ")||take=="RSwap"||take=="MBack"||take=="ABreak"||take=="MHeavyBreak"){
+   if(f==7)return take=="ABreak"||take=="MHeavyBreak"?k:j;
+   string route=take=="AJJU"?"JU":take=="RSwap"?"JIJJIU":take=="ABreak"||take=="MHeavyBreak"?"JK":take=="MBack"?"K":"J";
+   if(step>=route.Length || h.Move==Move.None || (!h.Hit&&!h.CanChain) ||h.Held(r.Frame+1))return no;
+   char next=route[step];if(h.Age<(next=='I'?Step.For(h.Move).Strike:Step.For(h.Move).Link-2))return no;
+   ++step;return next=='I'?i:next=='K'?k:next=='J'?j:u;
+  }
+  if(take=="AGuard"||take=="AAway")return f==7?j:no;
+  if(take.EndsWith("Final")||take=="AMatrix"||take=="ACrush"||take=="RGrid"||take=="MStars"||take=="MTriple"||take=="RFlashGun"){
+   if(f==7)return o;
+   if(take[0]=='M'&&r.NinthWindow&&step++==0)return o;return no;
+  }
+  return f==7?u:no;
+ }
+ void Update(){try{
+  cues="";var key=Keys();r.Tick(Vector2.zero,key);view.Render(r,0);
+  var artists=GameObject.FindObjectsOfType<SpriteRenderer>().Where(x=>x.enabled&&x.sprite).ToArray();
+  var hero=artists.FirstOrDefault(x=>x.name==h.Artist+"(Clone)"&&x.sharedMaterial.name!="Echo");
+  var victim=artists.FirstOrDefault(x=>x.name==e.Role+"(Clone)");
+  log.WriteLine(string.Join("\t",take,f,key,h.Move,h.Age,h.Phase,h.Held(r.Frame),h.Hit,h.Pos.x,h.Z,h.Face,h.Weapon,r.BeatAge,r.NinthLocked,r.ChargeFrames,e.Pos.x,e.Z,e.ReactionAge,e.Held(r.Frame),e.Hp,e.Phase,hero?hero.sprite.name:"-",victim?victim.sprite.name:"-",cues,hero&&hero.flipX,h.LateImpact));
+  if(f>=4){lens.Render();RenderTexture.active=rt;tex.ReadPixels(new Rect(220,100,840,450),0,0);tex.Apply();RenderTexture.active=null;
+   File.WriteAllBytes(dest+"/"+take+"/"+f.ToString("D3")+".jpg",tex.EncodeToJPG(92));}
+  if(++f>=(take.Contains("Hurt")?46:take.Contains("Full")||take=="MLate"?90:take=="RSwap"?116:ix>=32&&ix<=40?108:take.Contains("Beat")||take=="ABreak"||take=="AJJU"?82:56))Next();
+ }catch(Exception ex){Fail(ex);}}
+ void Fail(Exception ex){Debug.LogException(ex);log?.Close();enabled=false;EditorApplication.Exit(3);}
+}
+#endif

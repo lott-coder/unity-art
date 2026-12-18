@@ -1,0 +1,113 @@
+[import.log] DE8ACA72D916BC200163B8086352922FFEAC728A141E12F35491FEBC72A185C6
+L3187 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_0.png 2008x1776 RGBA32
+L3209 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_1.png 2024x1984 RGBA32
+L3231 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_2.png 2032x1888 RGBA32
+L3253 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_3.png 2016x1824 RGBA32
+L3275 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_4.png 2032x2008 RGBA32
+L3297 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_5.png 2024x1864 RGBA32
+L3319 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_6.png 2008x1312 RGBA32
+L3341 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_8.png 1312x1936 RGBA32
+L3363 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_9.png 1328x1096 RGBA32
+L3385 APAI_SHEET Assets/Backbeat/Art/Mio/Mio_8.png 1576x1856 RGBA32
+L3407 APAI_SHEET Assets/Backbeat/Art/Mio/Mio_9.png 1528x1400 RGBA32
+L4024 APAI_BAKED 935
+L4034 LIVE_CHECKED Rin sprites=935 samples=4510 errors=0
+L4045 LIVE_CHECKED Mio sprites=935 samples=1258 errors=0
+L4056 LIVE_CHECKED Apai sprites=935 samples=962 errors=0
+L4244 Exiting batchmode successfully now!
+L4245 Exiting without the bug reporter. Application will terminate with return code 0
+[cold.log] 0F3E5FAC084EE0E74DF5E72BA412AFD490FE76BDD6DD2071B9B4BE7598752968
+L3281 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_0.png 2008x1776 RGBA32
+L3292 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_1.png 2024x1984 RGBA32
+L3303 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_2.png 2032x1888 RGBA32
+L3314 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_3.png 2016x1824 RGBA32
+L3325 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_4.png 2032x2008 RGBA32
+L3336 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_5.png 2024x1864 RGBA32
+L3347 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_6.png 2008x1312 RGBA32
+L3358 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_8.png 1312x1936 RGBA32
+L3369 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_9.png 1328x1096 RGBA32
+L3380 APAI_SHEET Assets/Backbeat/Art/Mio/Mio_8.png 1576x1856 RGBA32
+L3391 APAI_SHEET Assets/Backbeat/Art/Mio/Mio_9.png 1528x1400 RGBA32
+L3402 LIVE_CHECKED Rin sprites=935 samples=4510 errors=0
+L3412 LIVE_CHECKED Mio sprites=935 samples=1258 errors=0
+L3422 LIVE_CHECKED Apai sprites=935 samples=962 errors=0
+L3432 SEAMS Apai passed
+L3441 SEAMS Mio passed
+L3450 SEAMS Rin passed
+L3633 Exiting batchmode successfully now!
+L3634 Exiting without the bug reporter. Application will terminate with return code 0
+[high.log] 7D4BD322118E58FF990DDAEA32A5D9102A7991FA197A5603373DC4100D68C6FF
+L407 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_0.png 2008x1776 RGBA32
+L418 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_1.png 2024x1984 RGBA32
+L429 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_2.png 2032x1888 RGBA32
+L440 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_3.png 2016x1824 RGBA32
+L451 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_4.png 2032x2008 RGBA32
+L462 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_5.png 2024x1864 RGBA32
+L473 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_6.png 2008x1312 RGBA32
+L484 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_8.png 1312x1936 RGBA32
+L495 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_9.png 1328x1096 RGBA32
+L506 APAI_SHEET Assets/Backbeat/Art/Mio/Mio_8.png 1576x1856 RGBA32
+L517 APAI_SHEET Assets/Backbeat/Art/Mio/Mio_9.png 1528x1400 RGBA32
+L540 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_7.png 1056x768 RGBA32
+L563 APAI_SHEET Assets/Backbeat/Art/Mio/Mio_10.png 1336x1992 RGBA32
+L599 APAI_BAKED 963
+L610 LIVE_CHECKED Rin sprites=963 samples=4586 errors=0
+L622 LIVE_CHECKED Mio sprites=963 samples=1448 errors=0
+L634 LIVE_CHECKED Apai sprites=963 samples=962 errors=0
+L819 Exiting batchmode successfully now!
+L820 Exiting without the bug reporter. Application will terminate with return code 0
+[recheck.log] E46B6FF0AB85228D259102585740D07259F903B7D9F6FBDCC64CB51D01093001
+L3424 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_0.png 2008x1776 RGBA32
+L3435 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_1.png 2024x1984 RGBA32
+L3446 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_2.png 2032x1888 RGBA32
+L3457 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_3.png 2016x1824 RGBA32
+L3468 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_4.png 2032x2008 RGBA32
+L3479 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_5.png 2024x1864 RGBA32
+L3490 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_6.png 2008x1312 RGBA32
+L3501 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_8.png 1312x1936 RGBA32
+L3512 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_9.png 1328x1096 RGBA32
+L3523 APAI_SHEET Assets/Backbeat/Art/Mio/Mio_8.png 1576x1856 RGBA32
+L3534 APAI_SHEET Assets/Backbeat/Art/Mio/Mio_9.png 1528x1400 RGBA32
+L3545 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_7.png 1056x768 RGBA32
+L3556 APAI_SHEET Assets/Backbeat/Art/Mio/Mio_10.png 1336x1992 RGBA32
+L3567 LIVE_CHECKED Rin sprites=963 samples=4586 errors=0
+L3577 LIVE_CHECKED Mio sprites=963 samples=1448 errors=0
+L3587 LIVE_CHECKED Apai sprites=963 samples=962 errors=0
+L3597 SEAMS Apai passed
+L3606 SEAMS Mio passed
+L3615 SEAMS Rin passed
+L3798 Exiting batchmode successfully now!
+L3799 Exiting without the bug reporter. Application will terminate with return code 0
+[pulse.log] DA3EC81DB8183DE409E9B5F0DAE82AEDD50F57041339877A9FBB3ECEC9FC5477
+L400 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_0.png 2008x1776 RGBA32
+L412 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_1.png 2024x1984 RGBA32
+L424 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_2.png 2032x1888 RGBA32
+L436 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_3.png 2016x1824 RGBA32
+L448 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_4.png 2032x2008 RGBA32
+L460 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_5.png 2024x1864 RGBA32
+L472 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_6.png 2008x1312 RGBA32
+L484 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_8.png 1312x1936 RGBA32
+L496 APAI_SHEET Assets/Backbeat/Art/Apai/Apai_9.png 1328x1096 RGBA32
+L508 APAI_SHEET Assets/Backbeat/Art/Mio/Mio_8.png 1576x1856 RGBA32
+L520 APAI_SHEET Assets/Backbeat/Art/Mio/Mio_9.png 1528x1400 RGBA32
+L532 APAI_SHEET Assets/Backbeat/Art/Rin/Rin_7.png 1056x768 RGBA32
+L544 APAI_SHEET Assets/Backbeat/Art/Mio/Mio_10.png 1336x1992 RGBA32
+L566 APAI_BAKED 963
+L577 LIVE_CHECKED Rin sprites=963 samples=4586 errors=0
+L589 LIVE_CHECKED Mio sprites=963 samples=1448 errors=0
+L601 LIVE_CHECKED Apai sprites=963 samples=962 errors=0
+L613 COAST_ROOM 2420 entries from 63 clips
+L623 LIVE_CHECKED Rin sprites=963 samples=4586 errors=0
+L634 LIVE_CHECKED Mio sprites=963 samples=1448 errors=0
+L645 LIVE_CHECKED Apai sprites=963 samples=962 errors=0
+L656 SEAMS Apai passed
+L666 SEAMS Mio passed
+L676 SEAMS Rin passed
+L855 Exiting batchmode successfully now!
+L856 Exiting without the bug reporter. Application will terminate with return code 0
+[fight3.log] 140FAB0722DD15182335D0670961732844452894FE5B16892AA63DD6E224A5BE
+L350 COAST_PLAY 25
+[fight4.log] 25BFDA72BF744D406763FB8D271637783543A67151FE96466C524A0A8E53A63F
+L351 COAST_PLAY 25
+[fight5.log] D63AF313F5AA6715796C34F2D3CE9385E3DF928B023FAF96BDE709CD501EBAA5
+L369 COAST_PLAY 33

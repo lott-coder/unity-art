@@ -1,0 +1,25 @@
+2021.3.53f1 / Intel(R) UHD Graphics 730 / Gamma
+WarnSurgeRoll	8 cels	54 ticks	368x628 RGBA32
+FireSurgeRoll	8 cels	56 ticks	460x560 RGBA32
+WarnSurgeFlood	8 cels	62 ticks	730x884 RGBA32
+FireSurgeFlood	6 cels	12 ticks	730x663 RGBA32
+WarnPrismPair	8 cels	55 ticks	538x448 RGBA32
+FirePrismPair	6 cels	9 ticks	538x336 RGBA32
+WarnPrismRow	8 cels	52 ticks	962x480 RGBA32
+FirePrismRow	6 cels	9 ticks	962x360 RGBA32
+WarnPrismColumn	8 cels	50 ticks	908x572 RGBA32
+FirePrismColumn	6 cels	9 ticks	681x572 RGBA32
+SurgeHit	7 cels	14 ticks	396x676 RGBA32
+SurgeBreak	10 cels	22 ticks	480x840 RGBA32
+SurgePhase	10 cels	30 ticks	588x1285 RGBA32
+SurgeOut	11 cels	36 ticks	894x1064 RGBA32
+PrismHit	7 cels	14 ticks	627x624 RGBA32
+PrismBreak	10 cels	22 ticks	518x1030 RGBA32
+PrismPhase	10 cels	30 ticks	612x1315 RGBA32
+PrismOut	11 cels	36 ticks	894x1008 RGBA32
+SurgeSpout	6 cels	12 ticks	664x903 RGBA32
+PrismBeam	6 cels	9 ticks	534x960 RGBA32
+SurgeGap	6 cels	18 ticks	344x357 RGBA32
+PrismGap	6 cels	18 ticks	344x357 RGBA32
+PASS 651 clock samples, prefab roots, Resources keys, clip links, end, reuse and flip.
+progress samples 439  mismatches 0

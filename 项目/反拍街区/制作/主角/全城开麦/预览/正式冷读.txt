@@ -1,0 +1,24 @@
+LIVE_ROUND 2268
+APAI_SHEET Assets/Backbeat/Art/Apai/Apai_0.png 2048x2048 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Apai/Apai_1.png 2048x2048 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Apai/Apai_2.png 2048x1240 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Apai/Apai_3.png 1568x1488 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Apai/Apai_4.png 1480x1648 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Mio/Mio_0.png 1992x1936 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Mio/Mio_1.png 1912x1888 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Mio/Mio_2.png 1992x2032 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Mio/Mio_3.png 1968x2024 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Mio/Mio_4.png 1912x576 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Apai/Apai_5.png 1256x2000 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Apai/Apai_6.png 1144x1248 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Mio/Mio_5.png 1552x1784 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Mio/Mio_6.png 1568x296 RGBA32
+LIVE_CHECKED Mio sprites=550 samples=2844 errors=0
+LIVE_CHECKED Apai sprites=550 samples=1046 errors=0
+APAI_PAIR Skater_RX_HurtJab_00 Sprites/Default
+APAI_PAIR Mio_Live_HighBatCharge_07 Sprites/Default
+APAI_PAIR Skater_RX_HurtJab_00 Sprites/Default
+APAI_PAIR Apai_Live_DriveRush_08 Sprites/Default
+APAI_PAIR Skater_Hurt_00 Sprites/Default
+APAI_PAIR Mio_Live_BatBeat_06 Sprites/Default
+Exiting without the bug reporter. Application will terminate with return code 0

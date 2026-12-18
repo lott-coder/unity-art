@@ -1,0 +1,23 @@
+A868FA03CDA153627EA95E1FD51B40CE18C551025AD97B63754FD00102DCDDE3  Before.log
+2442 PASS weight review 1994 samples D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\Weight\Before
+2624 Exiting batchmode successfully now!
+2625 Exiting without the bug reporter. Application will terminate with return code 0
+C556752BEC62A311E641D7D85F163B6D342454428735BAEE0DDBD3B30062CAB9  Skater.log
+1050 PASS 21 prefabs, 866 clips, 27501 tick samples, checked sprite, flip and origin.
+1230 Exiting batchmode successfully now!
+1231 Exiting without the bug reporter. Application will terminate with return code 0
+A9FF242B1770FFEEB259B97C39E130BEE8E48DC1200ABCB2A9E77B42927C45C0  Verified.log
+234 PASS 21 prefabs, 866 clips, 27501 tick samples, checked sprite, flip and origin.
+244 PASS weight review 1994 samples D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\Weight\After
+406 Exiting batchmode successfully now!
+407 Exiting without the bug reporter. Application will terminate with return code 0
+66549AD84AEAD5D92CC261733C9DEE074702298C3F036511ADDF09D5B3CADC35  Live.log
+259 PASS 21 prefabs, 866 clips, 27501 tick samples, checked sprite, flip and origin.
+269 PASS weight review 1994 samples D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\Weight\Live
+447 Exiting batchmode successfully now!
+448 Exiting without the bug reporter. Application will terminate with return code 0
+DA1DE86973C79CA9442FA2069C0160E7B71308671398687D530B58CBB7918909  Duet.log
+2514 PASS 21 prefabs, 866 clips, 27501 tick samples, checked sprite, flip and origin.
+2524 PASS weight review 1994 samples D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\Weight\Duet
+2707 Exiting batchmode successfully now!
+2708 Exiting without the bug reporter. Application will terminate with return code 0

@@ -1,0 +1,71 @@
+// Review harness only. Preset a starting situation and let Tick/Draw resolve every hit.
+#if UNITY_EDITOR
+using UnityEngine;
+using System.Collections.Generic;
+using System.IO;
+using Backbeat.Adventure;
+namespace Backbeat.Battle {
+ public static class ImpactProbe {
+    public static void Record(){
+        var rows=new List<string>{"scenario\tframe\toutro\tevent\tphase\tage\tflash\thp\tpoise\tbroken\tpose\tplayer"};
+        var room=UnityEditor.SceneManagement.EditorSceneManager.NewPreviewScene();
+        var host=new GameObject("Probe");
+        UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(host,room);
+        var camera=host.AddComponent<Camera>(); camera.scene=room;
+        camera.orthographic=true;camera.orthographicSize=5f;camera.aspect=16f/9f;
+        camera.clearFlags=CameraClearFlags.SolidColor;camera.backgroundColor=new Color32(29,21,47,255);
+        camera.transform.position=new Vector3(0,0,-10);
+        var rt=RenderTexture.GetTemporary(1280,720,24);
+        var before=RenderTexture.active; camera.targetTexture=rt;
+        var tex=new Texture2D(480,320,TextureFormat.RGB24,false);
+        Directory.CreateDirectory("Probes");
+        try{
+          foreach(var test in new[]{"Guard","Heavy","Turn","Feint","Second","Broken","Finish"}){
+            bool boss=test!="Guard"&&test!="Heavy"&&test!="Turn";
+            var stage=boss?Stage.Radio:test=="Turn"?Stage.Platform:Stage.Roof;
+            var round=new BattleRound(Encounter.Draw(stage,new System.Random(71)),140,Vinyl.None);
+            var v=round.Enemies[0];
+            v.Pos=new Vector2(-1.85f,0);v.Face=-1;
+            round.Hero.Invulnerable=85;
+            if(boss)v.Hp=test=="Finish"?4:114;
+            if(test=="Guard"){v.Phase=Phase.Guard;v.Duration=52;v.Age=5;}
+            if(test=="Heavy"){v.Threat=Threat.Hammer;v.Phase=Phase.Windup;v.Duration=49;v.Age=28;}
+            if(test=="Feint"){v.Threat=Threat.Track;v.Phase=Phase.Feint;v.Duration=16;v.Age=1;}
+            if(test=="Second"){v.Threat=Threat.Quake;v.Phase=Phase.Windup;v.Duration=26;v.Age=6;v.Second=true;}
+            if(test=="Broken"||test=="Finish"){v.Threat=Threat.Track;v.Phase=Phase.Windup;v.Duration=57;v.Age=11;if(test=="Broken")v.Poise=4;}
+            if(v.Telegraph||v.Phase==Phase.Feint)v.Origin=v.Pos.x;
+            var player=new CastView(round.Hero,host.transform);
+            var cast=new CastView(v,host.transform);
+            var foe=host.transform.GetChild(1).GetComponentInChildren<SpriteRenderer>();
+            var hero=host.transform.GetChild(0).GetComponentInChildren<SpriteRenderer>();
+            string cue="";
+            round.Sounded+=b=>{if(b.Actor==v)cue+=b.Kind.ToString()+":"+b.Move+" ";};
+            int end=0;
+            for(int n=0;n<104;n++){
+              cue="";
+              if(round.Result==Result.Playing){
+                 Button key=n==0?(test=="Guard"||test=="Turn"?Button.Kick:Button.Punch):
+                      test=="Guard"&&n==1?Button.Punch:test=="Guard"&&n==2?Button.Kick:Button.None;
+                 round.Tick(Vector2.zero,key);
+              }else ++end;
+              player.Draw(round,end);cast.Draw(round,end);
+              rows.Add($"{test}\t{n}\t{end}\t{cue.TrimEnd()}\t{v.Phase}\t{v.Age}\t{v.Flash}\t{v.Hp}\t{v.Poise}\t{v.Broken}\t{foe.sprite.name}\t{hero.sprite.name}");
+              if(cue.Length>0||n==0||n==11||n==20||n==38||n==55||n==70||n==94){
+                 camera.Render();RenderTexture.active=rt;
+                 tex.ReadPixels(new Rect(230,180,480,320),0,0);tex.Apply();
+                 File.WriteAllBytes("Probes/"+test+n+".png",tex.EncodeToPNG());
+              }
+            }
+            Object.DestroyImmediate(host.transform.GetChild(1).gameObject);
+            Object.DestroyImmediate(host.transform.GetChild(0).gameObject);
+          }
+          Debug.Log("PASS probes "+(rows.Count-1));
+        }finally{
+            File.WriteAllLines("probes.tsv",rows);RenderTexture.active=before;
+            camera.targetTexture=null;RenderTexture.ReleaseTemporary(rt);
+            Object.DestroyImmediate(tex);UnityEditor.SceneManagement.EditorSceneManager.ClosePreviewScene(room);
+        }
+    }
+ }
+}
+#endif

@@ -1,0 +1,13 @@
+Frame	On	Off	Event	In	Out
+0	Power	Power_off	53	20	95
+152	Rush	Rush_off	22	0	75
+304	Slide	Slide_off	21	0	75
+456	Beat	Beat_off	38	5	80
+608	Beat	Beat_off	47	14	89
+760	Return	Return_off	27	0	75
+912	Return	Return_off	27	0	75
+1064	Wall	Wall_off	65	32	107
+1216	Sweep	Sweep_off	16	0	75
+1368	MioO	MioO_off	78	26	101
+1520	Follow	Follow_off	65	26	101
+1672	Body	Body_off	66	33	108

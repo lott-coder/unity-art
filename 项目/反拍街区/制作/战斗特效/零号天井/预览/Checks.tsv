@@ -1,0 +1,86 @@
+Status	Observation
+PASS	29 groups, 7654 frames, player rendered
+PASS	14 of 14 effects used
+PASS	WarnZeroMute rendered with native order -58
+PASS	FireZeroMute rendered with native order -58
+PASS	WarnZeroCrash rendered with native order -58
+PASS	FireZeroCrash rendered with native order -58
+PASS	ZeroSafe rendered with native order -56
+PASS	ZeroCurtain rendered with native order 134
+PASS	ZeroShift rendered with native order 140
+PASS	ZeroCrown rendered with native order 140
+PASS	ZeroCrashGap rendered with native order 140
+PASS	ZeroMuteHit rendered with native order 764
+PASS	ZeroCrashHit rendered with native order 764
+PASS	ZeroEvade rendered with native order 744
+PASS	ZeroBreak rendered with native order 170
+PASS	ZeroOut rendered with native order 170
+PASS	6214 projected rectangles match renderer bounds, max error 0.00000 px, no early/late draws
+PASS	Entry engages at court with 520 HP and 135 poise
+PASS	Summit through 55, ZeroCourt at 56, intro event at 57
+PASS	Camera at X64 in all court frames
+PASS	Only three dedicated stage prefabs after entry
+PASS	Cast renders shift and crown
+PASS	Shift transition 78 action frames, no damage, phase or victory leak
+PASS	Mirror transition 78 action frames, no damage, phase or victory leak
+PASS	Stand transition 78 action frames, no damage, phase or victory leak
+PASS	HighJump transition 78 action frames, no damage, phase or victory leak
+PASS	MissJump transition 78 action frames, no damage, phase or victory leak
+PASS	EarlyJump transition 78 action frames, no damage, phase or victory leak
+PASS	EdgeL transition 78 action frames, no damage, phase or victory leak
+PASS	EdgeR transition 78 action frames, no damage, phase or victory leak
+PASS	Inside transition 78 action frames, no damage, phase or victory leak
+PASS	Outside transition 78 action frames, no damage, phase or victory leak
+PASS	Exact transition 78 action frames, no damage, phase or victory leak
+PASS	Break transition 78 action frames, no damage, phase or victory leak
+PASS	CrashBreak transition 78 action frames, no damage, phase or victory leak
+PASS	Win transition 78 action frames, no damage, phase or victory leak
+PASS	Combo transition 78 action frames, no damage, phase or victory leak
+PASS	CrownCut transition 78 action frames, no damage, phase or victory leak
+PASS	CrownRush transition 78 action frames, no damage, phase or victory leak
+PASS	Pause transition 78 action frames, no damage, phase or victory leak
+PASS	Punish transition 78 action frames, no damage, phase or victory leak
+PASS	FinalMio transition 78 action frames, no damage, phase or victory leak
+PASS	Encore transition 78 action frames, no damage, phase or victory leak
+PASS	Rear transition 78 action frames, no damage, phase or victory leak
+PASS	Front transition 78 action frames, no damage, phase or victory leak
+PASS	LeftShift transition 78 action frames, no damage, phase or victory leak
+PASS	Stopped pose, cel and world clock for 18 frames, resume next tick
+PASS	Shift both avoided, two evade events and no hits
+PASS	Mirror both avoided, two evade events and no hits
+PASS	Front both avoided, two evade events and no hits
+PASS	Rear both avoided, two evade events and no hits
+PASS	EdgeL both avoided, two evade events and no hits
+PASS	EdgeR both avoided, two evade events and no hits
+PASS	LeftShift both avoided, two evade events and no hits
+PASS	Encore both avoided, two evade events and no hits
+PASS	Punish both avoided, two evade events and no hits
+PASS	Inside hit frames []
+PASS	Exact hit frames []
+PASS	Outside hit frames [166]
+PASS	Stand hit frames [166, 242]
+PASS	HighJump hit frames [166, 242]
+PASS	MissJump hit frames [242]
+PASS	EarlyJump hit frames [242]
+PASS	WarnZeroMute 72 visible frames in Shift
+PASS	FireZeroMute 10 visible frames in Shift
+PASS	ZeroCrashGap 18 visible frames in Shift
+PASS	WarnZeroCrash 48 visible frames in Shift
+PASS	FireZeroCrash 10 visible frames in Shift
+PASS	Shift fixed lane, opposite sign
+PASS	Rear fixed lane, opposite sign
+PASS	Mute hits despite jumping, crash misses high jump and hits early landing
+PASS	ZeroMute 3 contacts with both layers
+PASS	ZeroCrash 5 contacts with both layers
+PASS	Break cancel warning on true break
+PASS	CrashBreak cancel warning on true break
+PASS	Win crown defeat, release at outro 43
+PASS	FinalMio crown defeat, release at outro 43
+PASS	Encore crown defeat, release at outro 43
+PASS	Rush second warning for rush
+PASS	CrownRush second warning for rush
+PASS	Cut pillar
+PASS	CrownCut pillar
+PASS	Old ring remains
+PASS	Mio ultimate in warning and active with safe band visible
+PASS	Recovery allows retaliation

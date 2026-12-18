@@ -1,0 +1,17 @@
+2021.3.53f1 / Intel(R) UHD Graphics 730 / Gamma
+WarnZeroMute	9 cels	72 ticks	881x684 RGBA32
+FireZeroMute	6 cels	10 ticks	881x456 RGBA32
+WarnZeroCrash	8 cels	48 ticks	881x1528 RGBA32
+FireZeroCrash	6 cels	10 ticks	881x1146 RGBA32
+ZeroSafe	8 cels	72 ticks	946x536 RGBA32
+ZeroCurtain	6 cels	10 ticks	735x1104 RGBA32
+ZeroShift	21 cels	78 ticks	1580x1610 RGBA32
+ZeroCrown	8 cels	20 ticks	640x1016 RGBA32
+ZeroCrashGap	6 cels	18 ticks	388x630 RGBA32
+ZeroMuteHit	7 cels	14 ticks	412x652 RGBA32
+ZeroCrashHit	7 cels	14 ticks	504x536 RGBA32
+ZeroEvade	7 cels	14 ticks	404x560 RGBA32
+ZeroBreak	9 cels	22 ticks	876x600 RGBA32
+ZeroOut	12 cels	40 ticks	1020x888 RGBA32
+PASS 456 clock samples, prefab roots, Resources keys, clip links, end, reuse and flip.
+progress samples 247  mismatches 0

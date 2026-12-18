@@ -1,0 +1,21 @@
+Movie	N	Seconds	Take	FilmFrame	Local	MAE
+Ground	1260	21.0	ApaiPrism	36	45	2.921
+Ground	1260	21.0	MioPrism	126	45	2.7598
+Ground	1260	21.0	ApaiMiddle	216	45	2.664
+Ground	1260	21.0	MioMiddle	306	45	2.3335
+Ground	1260	21.0	ApaiEarly	399	48	2.4717
+Ground	1260	21.0	MioEarly	489	48	2.3901
+Ground	1260	21.0	ApaiLeft	576	45	2.8358
+Ground	1260	21.0	MioLeft	666	45	2.6924
+Ground	1260	21.0	ApaiCrown	776	65	3.0551
+Ground	1260	21.0	MioCrown	866	65	3.0637
+Ground	1260	21.0	ApaiSilence	936	45	2.6119
+Ground	1260	21.0	MioSilence	1026	45	2.4932
+Ground	1260	21.0	ApaiMiss	1115	44	2.5332
+Ground	1260	21.0	MioMiss	1205	44	2.4279
+Partners	540	18.0	ApaiPrism | MioPrism	36	45	3.0283
+Partners	540	18.0	ApaiMiddle | MioMiddle	126	45	2.7804
+Partners	540	18.0	ApaiEarly | MioEarly	219	48	2.6905
+Partners	540	18.0	ApaiLeft | MioLeft	306	45	3.0663
+Partners	540	18.0	ApaiCrown | MioCrown	416	65	2.9688
+Partners	540	18.0	ApaiSilence | MioSilence	486	45	2.8949

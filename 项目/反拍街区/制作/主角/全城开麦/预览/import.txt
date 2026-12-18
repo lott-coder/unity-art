@@ -1,0 +1,14 @@
+APAI_SHEET Assets/Backbeat/Art/Apai/Apai_0.png 2048x2048 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Apai/Apai_1.png 2048x2048 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Apai/Apai_2.png 2048x1240 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Apai/Apai_3.png 1568x1488 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Apai/Apai_4.png 1480x1648 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Mio/Mio_0.png 1992x1936 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Mio/Mio_1.png 1912x1888 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Mio/Mio_2.png 1992x2032 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Mio/Mio_3.png 1968x2024 RGBA32
+APAI_SHEET Assets/Backbeat/Art/Mio/Mio_4.png 1912x576 RGBA32
+APAI_BAKED 492
+LIVE_CHECKED Mio sprites=492 samples=2844 errors=0
+LIVE_CHECKED Apai sprites=492 samples=1046 errors=0
+Exiting without the bug reporter. Application will terminate with return code 0

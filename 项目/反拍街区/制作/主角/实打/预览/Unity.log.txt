@@ -1,0 +1,68 @@
+%TEMP%/apai_6cad71a1/Impact/base.log
+SHA256 213244afa4dd07b26b135b751236b9ed4355e0b9754bc7d9371b2cd0b67ed22d
+342  IMPACT_PLAY 62
+
+%TEMP%/apai_6cad71a1/Impact/refit.log
+SHA256 3db0e72535bc3847098519d289e98e8c80085ec489eb5a7b896e8e58ff0363e7
+263  PRESS_SHEET Assets/Backbeat/Art/Apai/Apai_12.png 1440x1840 RGBA32
+285  PRESS_SHEET Assets/Backbeat/Art/Apai/Apai_13.png 1448x1344 RGBA32
+307  PRESS_SHEET Assets/Backbeat/Art/Mio/Mio_14.png 1704x1880 RGBA32
+329  PRESS_SHEET Assets/Backbeat/Art/Mio/Mio_15.png 1704x1920 RGBA32
+351  PRESS_SHEET Assets/Backbeat/Art/Mio/Mio_16.png 1672x1472 RGBA32
+391  PRESS_SHEET Assets/Backbeat/Art/Rin/Rin_12.png 1896x1968 RGBA32
+413  PRESS_SHEET Assets/Backbeat/Art/Rin/Rin_13.png 2032x1992 RGBA32
+498  PRESS_SHEET Assets/Backbeat/Art/Rin/Rin_14.png 2032x1952 RGBA32
+1040  IMPACT_CHECKED Rin sprites=1536 samples=4330 errors=0
+1051  IMPACT_CHECKED Mio sprites=1536 samples=3956 errors=0
+1062  IMPACT_CHECKED Apai sprites=1536 samples=2134 errors=0
+1246  Exiting without the bug reporter. Application will terminate with return code 0
+
+%TEMP%/apai_6cad71a1/Impact/finished.log
+SHA256 18296b85826184b6516ee78ab848536276ceb076d58524ee964b41727d63295f
+324  IMPACT_PLAY 62
+
+%TEMP%/apai_6cad71a1/Impact/timing.log
+SHA256 8e309d9feaed9c1482a6dc41531236e4d05be990f0943cf82006019b783c6984
+323  IMPACT_PLAY 5
+
+%TEMP%/apai_6cad71a1/Impact/finalcold.log
+SHA256 810ac08cd49d3de4e12f9a33114364a138a11345cc2a24f144e0423d87c4feae
+4232  PRESS_SHEET Assets/Backbeat/Art/Apai/Apai_12.png 1440x1840 RGBA32
+4243  PRESS_SHEET Assets/Backbeat/Art/Apai/Apai_13.png 1448x1344 RGBA32
+4254  PRESS_SHEET Assets/Backbeat/Art/Mio/Mio_14.png 1704x1880 RGBA32
+4265  PRESS_SHEET Assets/Backbeat/Art/Mio/Mio_15.png 1704x1920 RGBA32
+4276  PRESS_SHEET Assets/Backbeat/Art/Mio/Mio_16.png 1672x1472 RGBA32
+4287  PRESS_SHEET Assets/Backbeat/Art/Rin/Rin_12.png 1896x1968 RGBA32
+4298  PRESS_SHEET Assets/Backbeat/Art/Rin/Rin_13.png 2032x1992 RGBA32
+4309  PRESS_SHEET Assets/Backbeat/Art/Rin/Rin_14.png 2032x1952 RGBA32
+4694  IMPACT_CHECKED Rin sprites=1536 samples=4330 errors=0
+4704  IMPACT_CHECKED Mio sprites=1536 samples=3956 errors=0
+4714  IMPACT_CHECKED Apai sprites=1536 samples=2134 errors=0
+4724  SEAMS Apai passed
+4733  SEAMS Mio passed
+4742  SEAMS Rin passed
+4926  Exiting without the bug reporter. Application will terminate with return code 0
+
+%TEMP%/apai_6cad71a1/Impact/syncold.log
+SHA256 b93dbd243ea67838525b433c90c8013654c7bc522b43724b0bdd927b479e35cd
+1151  IMPACT_PLAY 62  (process exit 0)
+
+%TEMP%/apai_6cad71a1/Impact/syncnew.log
+SHA256 4f12c75017b40f548f303de8c2a40476ae82a7b7decb63e2da251e3595445114
+472  IMPACT_PLAY 62  (process exit 0)
+
+%TEMP%/apai_6cad71a1/Impact/synclate.log
+SHA256 c8034bf8b75fd528afc3d076d49f6d13a778ce8c7e36cfbf792adb4e0a8677e2
+324  IMPACT_PLAY 5  (process exit 0)
+
+%TEMP%/apai_6cad71a1/Impact/pairOld.log
+SHA256 5aaa86903da1028e729ca4abee23b1fe6931eb5bf1a3581abcf5f2b6d2e78cc3
+482  IMPACT_PLAY 62  (process exit 0)
+
+%TEMP%/apai_6cad71a1/Impact/pairNew.log
+SHA256 70a73d6de07cd2095bfedd9fd50211e5ce0c7d9aa32b22a4007401103a465dbe
+472  IMPACT_PLAY 62  (process exit 0)
+
+%TEMP%/apai_6cad71a1/Impact/pairLate.log
+SHA256 34a859f0b619505f05271082cd5e43b394c5d772af64bb771fd4eea436a51963
+324  IMPACT_PLAY 5  (process exit 0)

@@ -1,0 +1,65 @@
+2026-12-24  Unity 2021.3.53f1  工作台相对位置与源日志原行号
+
+.vector-index\backbeat-enemy-01a27ce3\Master\Author.log
+B8F95B7538082FA4EED063871867A32767F33FA6C3DE1237BF71216C4623CD53
+2361  PASS 21 prefabs, 803 clips, 25068 tick samples, checked sprite, flip and origin.
+2371  Batchmode quit successfully invoked - shutting down!
+
+.vector-index\backbeat-enemy-01a27ce3\Master\Review.log
+3C128F05761D4E9D55236994366636B45415774EC504F95B37D8B646A7E8F74C
+224  PASS 21 prefabs, 803 clips, 25068 tick samples, checked sprite, flip and origin.
+234  PASS 132 native poses.
+244  Batchmode quit successfully invoked - shutting down!
+
+.vector-index\backbeat-enemy-01a27ce3\Master\Edge.log
+197322ED03C0F433A78D862A55B38340E34B8C0F435935D0BDE18224429B85D7
+371  InvalidDataException: null id Axle_Master_AxleSlideRecovery_31
+
+.vector-index\backbeat-enemy-01a27ce3\Master\Fresh.log
+30133F427E7AE0F9B57E3BB6B193E8FC113B747C394A600B7BFF00881D7B272E
+2361  PASS 21 prefabs, 803 clips, 25068 tick samples, checked sprite, flip and origin.
+2371  Batchmode quit successfully invoked - shutting down!
+
+.vector-index\backbeat-enemy-01a27ce3\Master\Inspect.log
+EF18A018DDD54F03D020AED129CACC5C99538A1607D820BF22F668CBFBBDB532
+224  PASS 21 prefabs, 803 clips, 25068 tick samples, checked sprite, flip and origin.
+234  PASS 132 native poses.
+244  Batchmode quit successfully invoked - shutting down!
+
+.vector-index\backbeat-enemy-01a27ce3\Master\Drive.log
+59439BB6FED43166ED67C79D7497A58484DAE65DF3E72C2AE52AA71B85DA6489
+2453  Native venue Alley 0
+2462  Native venue Platform 0
+2471  Native venue Market 0
+2480  Native venue Ridge 0
+2489  Native venue TideHall 0
+2498  Native venue StormDeck 0
+2507  PASS master review 6073 samples
+2516  Batchmode quit successfully invoked - shutting down!
+
+.vector-index\backbeat-enemy-01a27ce3\Master\Extras.log
+2372A50FE09E642A83BCBF6ECA44F093F32AE31CB45A33198E9F1E6F7A1979B5
+244  Native venue Alley 0
+253  Native venue Platform 0
+262  Native venue Market 0
+271  Native venue Ridge 0
+280  Native venue TideHall 0
+289  Native venue StormDeck 0
+298  PASS master review 4178 samples
+307  Batchmode quit successfully invoked - shutting down!
+
+.vector-index\backbeat-enemy-01a27ce3\punch_1_right.tres
+61446B46791894A1B75A75573F1B3A4D16FFED3722B87CEE638D833B17FDA00F
+4–22
+
+.vector-index\backbeat-enemy-01a27ce3\quiver_action_attack.gd
+0ADB204A2D3A65C60C1FE63DB479FAB3E3DA67B6026FFC04E08C4DEBC2C68188
+89、152、196
+
+交接时程序快照差异，录制原版见回放输入摘要
+2D7C385FDECC8582082D6544BB7218BEFB84E5A9686AFB547A51057CA6A531F1  Backbeat/Adventure/ArtistTalents.cs
+15274FBCA4FBA23213B1711A9FBA1354FFD03A4B03035D158A54A774E9339632  Backbeat/Adventure/TourCheckpoint.cs
+3E44C6872B34EBA099B1B62C1529C5A64059E278EA898DADDF714BF738EC5911  Backbeat/Battle/Actors.cs
+C446744D9BBCBFFE1FC14B781A1487A5F31691A0DE5A368F42596D881593A5A6  Backbeat/Battle/CastView.cs
+5C149D320DA21113FC7406752F71A2F0940A24F9CBC092D6EBFE84FA4D17AB97  Backbeat/Battle/FighterControl.cs
+2798020E603AD7C92221F3886F7D222FD77367F423FB5097A6EA603812121595  Backbeat/Battle/HitResolver.cs

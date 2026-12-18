@@ -1,0 +1,120 @@
+from acts import *
+# Blade leads with the tip. The second cut returns palm up and opens the hips for the lift.
+gather=mod(coil,w=(-75,-141),arc=-133,off=(73,-134),h=12,flow=-13)
+pull=pose(-6,-102,14,5,stride,(-31,-181),-114,(69,-154),-8,1,el=(-67,-130))
+edge=pose(2,-97,20,0,stride,(53,-181),-74,(52,-110),-10,17,el=(-8,-165),ef=(73,-120),depth=.7)
+jab=pose(17,-99,30,4,stride,(113,-128),-11,(-12,-109),-10,21,el=(55,-123),ef=(54,-113),back=True,twist=-.85,front=True,sw=1.18,depth=.86)
+wrap=mod(jab,w=(98,-88),arc=22,hip=(18,-87),a=39,flow=35,depth=.8)
+reverse=mod(wrap,w=(49,-88),arc=9,el=(21,-58),hip=(7,-87),a=23,depth=.56)
+second=pose(21,-91,33,0,lunge,(102,-105),-25,(9,-132),0,23,el=(54,-86),ef=(65,-119),front=True,sw=1.24)
+high=mod(second,hip=(12,-110),w=(72,-183),arc=-64,el=(19,-135),flow=20,a=14)
+recoil=mod(high,hip=(-3,-98),w=(-23,-158),arc=-119,el=(-47,-115),a=3,flow=-11)
+dipblade=mod(low,w=(71,-60),arc=14,depth=.79,off=(-34,-68),el=(37,-49),ef=(-12,-113),twist=-1,back=True)
+fromhip=mod(dipblade,a=34,w=(84,-82),arc=4,off=(-52,-91),flow=13)
+sky=pose(18,-110,19,-18,lunge,(122,-108),-39,(-45,-142),0,10,el=(74,-101),ef=(12,-127),sw=1.3,front=True)
+tipup=mod(sky,w=(85,-219),arc=-79,el=(48,-160),legs=((-31,-63),(-75,-36,24),(72,-77),(62,-15,0)),hip=(20,-126),a=15,h=-28,flow=-12)
+wind=mod(gather,hip=(-25,-85),a=-23,w=(-99,-134),arc=-143,off=(21,-143),el=(-112,-91),flow=-3)
+through=mod(slice,w=(126,-90),arc=14,a=56,hip=(30,-73),off=(-29,-83),el=(80,-82),flow=41,depth=1)
+bury=mod(through,w=(88,-70),arc=22,depth=.74,hip=(22,-65),flow=48)
+dash=mod(slice,hip=(21,-57),a=53,legs=glide['legs'],w=(127,-67),arc=-15,el=(68,-60),off=(-38,-84),ef=(-5,-110),flow=23)
+behind=pose(1,-72,31,13,crouch,(-77,-91),-179,(76,-93),flow=20,el=(-32,-130),ef=(73,-122),back=True,turn=True,twist=-1)
+spin=mod(behind,a=7,w=(-2,-108),off=(72,-112),arc=-188,depth=.55,el=(-58,-91),flow=46,twist=-.23)
+loopcut=mod(slice,w=(103,-114),arc=1,hip=(18,-85),a=37,h=1,depth=1.13,sw=1.48,flow=-3)
+throughback=mod(spin,hip=(-4,-97),w=(-74,-146),arc=-201,el=(-67,-91),h=-5,turn=False)
+attack('BladeJ',5,24,{0:idle,2:gather,4:edge,5:jab,7:wrap,10:reverse,13:spin,16:behind,19:coil,22:idle})
+attack('BladeJJ',5,23,{0:reverse,2:dipblade,4:fromhip,5:second,7:high,9:recoil,13:pull,17:gather,20:idle})
+attack('BladeLift',7,30,{0:recoil,2:behind,4:spin,5:dipblade,6:fromhip,7:sky,9:tipup,12:high,16:recoil,20:gather,23:coil,28:idle})
+attack('BladeU',12,38,{0:coil,2:wind,6:mod(wind,arc=-129,flow=-27,h=-4),8:pull,10:edge,11:mod(jab,arc=-46),12:slice,15:through,18:bury,22:dipblade,25:spin,29:behind,33:coil,36:idle})
+attack('BladeDash',6,25,{0:glide,2:behind,4:spin,5:dipblade,6:dash,9:through,11:reverse,13:spin,17:low,21:coil,24:idle})
+attack('BladeLU',8,31,{0:glide,2:low,4:behind,6:throughback,7:spin,8:loopcut,11:wrap,13:spin,15:behind,17:throughback,20:gather,25:coil,29:idle})
+cutback=mod(second,w=(119,-122),arc=-6,h=-8,flow=-14,el=(86,-90),back=True,twist=-.79,sw=1.45,depth=1.08)
+attack('RinAlt',8,32,{0:recoil,2:behind,4:glide,5:dash,6:spin,7:throughback,8:cutback,11:high,14:recoil,17:behind,21:low,25:coil,30:idle})
+# Gun recoil travels from wrist to elbow to rear heel. Muzzles remain parallel at the heavy salvo.
+sight=guns(coil,34,-9,w=(-38,-109),off=(79,-145),ef=(57,-119),el=(-67,-121))
+aim=guns(idle,28,1,off=(118,-135),ef=(71,-140),w=(-12,-100),el=(-57,-115),a=16,flow=9)
+crack=mod(aim,off=(135,-128),ef=(81,-133),hip=(12,-101),a=24,legs=stride,flow=21)
+rebound=mod(crack,off=(106,-154),far=-24,ef=(79,-119),hip=(-7,-100),a=12,flow=28)
+cross=guns(coil,-40,9,w=(43,-141),off=(60,-100),el=(-26,-114),ef=(65,-126),front=True)
+nearshot=mod(fire,off=(41,-146),far=-62,ef=(58,-101),w=(132,-123),arc=1,el=(67,-125),front=True,twist=-.55)
+kickback=mod(nearshot,hip=(-4,-103),w=(101,-154),arc=-24,el=(53,-118),a=2,flow=29)
+raisegun=mod(fire,w=(115,-109),arc=-32,off=(120,-164),far=-32,ef=(89,-144),el=(60,-101),h=-21)
+upblast=mod(raisegun,hip=(-16,-114),a=-12,w=(72,-168),arc=-57,off=(90,-201),far=-57,ef=(44,-160),el=(19,-126),h=-27)
+both=mod(fire,hip=(-8,-91),w=(64,-101),off=(77,-152),a=12,arc=-13,far=-15,el=(0,-82),ef=(66,-106))
+salvo=mod(fire,hip=(24,-87),a=31,w=(146,-97),off=(139,-145),legs=lunge,el=(82,-102),ef=(95,-137),gd=1.24,flow=27)
+shock=mod(salvo,hip=(-6,-107),a=5,w=(84,-142),arc=-28,off=(78,-194),far=-28,el=(30,-123),ef=(52,-152),flow=45)
+slidegun=guns(glide,-5,-5,w=(126,-56),off=(128,-93),el=(62,-62),ef=(99,-84),gd=1.05)
+sweepgun=mod(slidegun,w=(99,-58),off=(-87,-111),far=-167,el=(45,-59),ef=(-13,-139),turn=True,back=True,twist=-1,a=14)
+attack('GunJ',5,24,{0:gunidle,2:sight,4:aim,5:crack,7:rebound,10:aim,13:sight,19:gunidle})
+attack('GunJJ',5,23,{0:rebound,2:cross,4:both,5:nearshot,7:kickback,10:cross,14:sight,19:gunidle})
+attack('GunLift',7,30,{0:kickback,2:cross,4:guns(low,3),6:both,7:raisegun,10:upblast,14:shock,17:cross,21:sight,27:gunidle})
+attack('GunU',12,38,{0:gunidle,2:sight,5:cross,8:mod(cross,w=(46,-162),off=(34,-183),arc=-85,far=-91),10:both,11:fire,12:salvo,15:shock,19:mod(shock,a=-5,h=-15),23:both,27:cross,32:sight,36:gunidle})
+attack('GunDash',6,25,{0:guns(glide),2:guns(low),4:both,5:mod(slidegun,w=(71,-50)),6:slidegun,9:mod(slidegun,arc=-24,far=-19,w=(104,-66),off=(113,-119)),12:both,15:sight,21:gunidle})
+attack('GunLU',8,31,{0:guns(glide),2:guns(low),4:sweepgun,6:mod(sweepgun,off=(9,-131),far=-95),8:mod(slidegun,w=(149,-53),off=(112,-115),far=-12,arc=-4,flow=41,gd=1.21),10:mod(slidegun,arc=-14,far=-14),12:sweepgun,14:slidegun,16:both,19:fire,22:rebound,25:sight,29:gunidle})
+# Aerial swing and gun patterns share knee spacing, not blade paths.
+airwind=mod(air,arc=-118,w=(-59,-193),el=(-74,-146),flow=-9)
+airjab=mod(jab,legs=leap,arc=6,hip=(17,-87),a=40)
+airdrag=mod(wrap,legs=air['legs'],arc=31,flow=47)
+airsecond=mod(second,legs=air['legs'],arc=-32,hip=(15,-101),h=-8)
+airhigh=mod(high,legs=leap,arc=-73,hip=(3,-111),flow=32)
+airup=mod(airwind,legs=leap,h=-11,w=(10,-221),arc=-76,off=(61,-201),ef=(72,-156))
+airdive=mod(through,legs=((-33,-95),(-91,-117,57),(58,-69),(31,-35,36)),w=(108,-47),arc=35,hip=(14,-80),a=66,h=27,sw=1.47)
+airend=mod(airdive,w=(84,-25),arc=64,a=73,el=(118,-69))
+airgun=mod(air,mode='gun',arc=28)
+airshot=mod(crack,legs=leap,far=5)
+airburst=mod(nearshot,legs=air['legs'],arc=20,h=7)
+toss=mod(shock,legs=leap,a=-9,flow=10)
+airaim=mod(both,legs=leap,arc=18,far=18)
+airdbl=mod(salvo,legs=air['legs'],w=(62,-42),arc=50,off=(123,-84),far=50,el=(37,-91),ef=(105,-126),h=27,a=52)
+airrecoil=mod(airdbl,w=(43,-82),off=(98,-134),hip=(-9,-126),h=14,a=28,arc=36,far=36,legs=leap)
+attack('BladeAirJ',5,20,{0:air,2:airwind,4:mod(edge,legs=leap),5:airjab,7:airdrag,10:mod(reverse,legs=leap),14:air,18:fall})
+attack('BladeAirJJ',5,20,{0:airdrag,3:mod(dipblade,legs=leap),5:airsecond,7:airhigh,11:airwind,15:air,18:fall})
+attack('BladeAirU',9,36,{0:air,2:airwind,5:airup,7:airhigh,8:airjab,9:airdive,12:airend,16:airdrag,20:air,25:fall,32:fall})
+attack('GunAirJ',5,20,{0:airgun,2:mod(sight,legs=leap),4:airaim,5:airshot,7:mod(rebound,legs=leap),10:airaim,15:airgun})
+attack('GunAirJJ',5,20,{0:airaim,2:mod(cross,legs=leap),4:airaim,5:airburst,7:mod(kickback,legs=leap),11:toss,15:airgun})
+attack('GunAirU',9,36,{0:airgun,3:toss,6:airaim,8:airburst,9:airdbl,12:airrecoil,16:toss,20:airaim,25:airgun,31:guns(fall)})
+
+# Legs stay independent of equipped weapon. The forearm clears the knee at all six stops.
+chamber=pose(-20,-89,-8,-5,((-38,-49),(-56,-15,0),(63,-104),(43,-49,6)),(-93,-121),-168,(53,-127),-12,16,el=(-82,-163),sheath=160)
+kick=mod(chamber,hip=(-5,-81),a=-26,legs=((-28,-54),(-49,-15,0),(72,-71),(147,-50,-38)),off=(28,-116),lift=1.15,flow=13)
+knee=mod(chamber,hip=(18,-104),a=22,h=3,legs=((-31,-68),(-59,-22,12),(108,-134),(62,-71,32)),w=(-16,-106),arc=-147,off=(108,-167),ef=(69,-156),el=(-16,-135),flow=17)
+turnkick=mod(chamber,hip=(-11,-104),a=-9,back=True,turn=True,twist=-.8,w=(-59,-103),arc=-181,off=(40,-149),legs=((-29,-67),(-43,-15,0),(69,-115),(33,-83,28)),flow=29)
+heel=pose(-9,-101,-35,-4,((89,-129),(176,-139,-65),(-9,-59),(-36,-15,0)),(-117,-146),-167,(21,-158),-21,32,el=(-110,-187),ef=(-16,-171),kick=1.38,highkick=True,sheath=178)
+scoop=pose(-6,-62,-39,-6,((73,-83),(151,-108,-54),(-44,-49),(-51,-15,0)),(-96,-53),-178,(37,-149),-17,44,el=(-101,-97),ef=(-9,-104),highkick=True,kick=1.27,sheath=188)
+follow=mod(scoop,hip=(-11,-79),legs=((53,-128),(115,-196,-77),(-42,-49),(-49,-15,0)),flow=32)
+airknee=mod(chamber,legs=leap,w=(-96,-132),arc=-164)
+stomp=mod(airknee,legs=((-48,-82),(-96,-98,69),(58,-57),(117,5,-4)),a=-25,h=13,lift=1.3,flow=34)
+axe=mod(airknee,legs=((69,-151),(131,-193,-72),(-48,-82),(-96,-98,68)),a=-28,kick=1.25,highkick=True)
+down=mod(axe,hip=(-5,-91),legs=((75,-58),(120,27,15),(-44,-73),(-86,-84,35)),h=21,a=22,kick=1.4,flow=48)
+for pre in ('','Gun'):
+ for k,h,n,seq in [
+ ('RinK',6,25,{0:idle,2:coil,4:chamber,6:kick,10:chamber,13:coil,18:dip,22:idle}),
+ ('RinKJ',6,25,{0:chamber,2:coil,4:low,6:knee,9:chamber,11:turnkick,14:coil,21:idle}),
+ ('RinBreak',9,33,{0:turnkick,2:behind,4:turnkick,7:chamber,9:heel,12:mod(heel,legs=((83,-103),(164,-99,-45),(-9,-59),(-36,-15,0))),15:chamber,19:turnkick,22:low,26:coil,31:idle}),
+ ('RinScoop',6,29,{0:glide,3:low,5:kick,6:scoop,9:follow,12:chamber,15:low,20:coil,26:idle}),
+ ('RinSlam',6,26,{0:air,2:airknee,4:axe,6:stomp,10:airknee,14:air,20:fall}),
+ ('RinBounce',7,28,{0:air,3:axe,5:airknee,7:down,11:stomp,15:airknee,19:air,24:fall})]:
+  frames=alternate(seq,bool(pre))
+  if pre:
+   for t,q in seq.items():
+    if q is idle:frames[t]=gunidle
+    elif q is coil:frames[t]=sight
+    elif q in (heel,kick,chamber,turnkick,axe,scoop,follow):frames[t]=guns(q,-128,-41)
+  attack(pre+k,h,n,frames,k)
+# I. Sheathe, unclip with the off hand, then snap out at two heights.
+sheath=mod(coil,w=(-51,-111),arc=-199,depth=.47,off=(28,-97),el=(-77,-149),ef=(77,-127),h=11)
+lock=mod(coil,mode='closed',w=(-44,-97),arc=-117,off=(25,-82),el=(-81,-141),ef=(68,-139),h=15,flow=25)
+one=mod(lock,mode='one',off=(47,-132),far=-19,ef=(56,-85),h=6)
+peel=mod(both,hip=(-16,-107),a=-10,w=(67,-101),off=(65,-150),flow=-12,h=-7)
+retreat=mod(fire,hip=(-19,-106),a=-9,h=-14,w=(92,-126),arc=-15,off=(86,-167),far=-15,el=(29,-119),ef=(39,-171),legs=((-68,-55),(-78,-15,0),(47,-78),(68,-35,-11)),gd=1.17,flow=-5)
+arcshot=mod(retreat,w=(70,-144),arc=-21,off=(84,-199),far=-21,legs=leap,hip=(-24,-102),ef=(38,-154),el=(7,-129),flow=2)
+drawcut=mod(sky,h=-17,legs=lunge,arc=-28,sw=1.51,depth=1.1,w=(114,-112),flow=34)
+lifted=mod(drawcut,legs=leap,arc=-34,hip=(25,-92))
+def suspend(q):return mod(q,legs=leap,flow=24,sheath=185)
+for prefix in ['','Air']:
+ def use(q):return suspend(q) if prefix else q
+ a0=air if prefix else idle;b0=airgun if prefix else gunidle
+ attack(prefix+'ToGun',4,22,{0:use(recoil),1:use(sheath),2:use(one),3:use(peel),4:arcshot if prefix else retreat,7:toss if prefix else shock,10:use(both),13:use(sight),19:b0},'ToGun')
+ attack(prefix+'ToBlade',6,24,{0:use(kickback),1:use(cross),2:use(one),3:use(sheath),4:use(behind),5:use(dipblade),6:lifted if prefix else drawcut,9:airhigh if prefix else high,12:use(recoil),16:use(gather),21:a0},'ToBlade')
+ r(prefix+'FreeToGun',13,{0:a0,2:use(sheath),4:use(lock),6:use(one),8:use(cross),10:b0})
+ r(prefix+'FreeToBlade',13,{0:b0,2:use(cross),4:use(one),6:use(lock),8:use(sheath),10:use(gather),12:a0})
+

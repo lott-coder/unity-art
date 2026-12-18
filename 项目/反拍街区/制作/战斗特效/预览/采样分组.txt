@@ -1,0 +1,8 @@
+TEST 0 legacy=True first=Hit_00 (UnityEngine.Sprite) red=RGBA(0.700, 1.000, 1.000, 1.000) color=RGBA(0.000, 0.700, 0.000, 0.000) mat=RGBA(1.000, 1.000, 1.000, 1.000)
+TEST 1 legacy=False first=Hit_00 (UnityEngine.Sprite) red=RGBA(0.700, 1.000, 1.000, 1.000) color=RGBA(0.000, 0.700, 0.000, 0.000) mat=RGBA(1.000, 1.000, 1.000, 1.000)
+TEST 2 legacy=True first=Hit_00 (UnityEngine.Sprite) red=RGBA(0.700, 1.000, 1.000, 1.000) color=RGBA(0.000, 0.700, 0.000, 0.000) mat=RGBA(1.000, 1.000, 1.000, 1.000)
+TEST 3 legacy=False first=Hit_01 (UnityEngine.Sprite) red=RGBA(0.700, 1.000, 1.000, 1.000) color=RGBA(0.000, 0.700, 0.000, 0.000) mat=RGBA(1.000, 1.000, 1.000, 1.000)
+TEST 4 legacy=True first=Hit_00 (UnityEngine.Sprite) red=RGBA(0.700, 1.000, 1.000, 1.000) color=RGBA(0.000, 0.700, 0.000, 0.000) mat=RGBA(1.000, 1.000, 1.000, 1.000)
+TEST 5 legacy=False first=Hit_00 (UnityEngine.Sprite) red=RGBA(0.700, 1.000, 1.000, 1.000) color=RGBA(0.000, 0.700, 0.000, 0.000) mat=RGBA(1.000, 1.000, 1.000, 1.000)
+TEST 6 legacy=True first=Hit_00 (UnityEngine.Sprite) red=RGBA(0.700, 1.000, 1.000, 1.000) color=RGBA(0.000, 0.700, 0.000, 0.000) mat=RGBA(1.000, 1.000, 1.000, 1.000)
+TEST 7 legacy=False first=Hit_01 (UnityEngine.Sprite) red=RGBA(0.700, 1.000, 1.000, 1.000) color=RGBA(0.000, 0.700, 0.000, 0.000) mat=RGBA(1.000, 1.000, 1.000, 1.000)

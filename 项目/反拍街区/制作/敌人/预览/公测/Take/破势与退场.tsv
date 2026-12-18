@@ -1,0 +1,11 @@
+frame	test	title	firstTick	length	repeat
+0	DropKO	总控  DROP    /    未破势落败	0	97	1
+97	AnchorTank	锚王  ANCHOR    /    未破势承受破浪肩	0	55	1
+152	AnchorBroken	锚王  ANCHOR    /    破势	0	97	1
+249	AnchorKO	锚王  ANCHOR    /    未破势落败	0	97	1
+346	TwinTank	双频  TWIN    /    未破势承受破浪肩	0	55	1
+401	TwinBroken	双频  TWIN    /    破势	0	97	1
+498	TwinKO	双频  TWIN    /    未破势落败	0	97	1
+595	ZeroTank	静默  ZERO    /    未破势承受破浪肩	0	55	1
+650	ZeroBroken	静默  ZERO    /    破势	0	97	1
+747	ZeroKO	静默  ZERO    /    未破势落败	0	97	1

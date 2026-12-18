@@ -1,0 +1,24 @@
+File D:/DevelopTools/Unity资深美术/.vector-index/backbeat-enemy-01a27ce3/DebugClip.log SHA256 9A047195C635EAC37DE881C64EDB07945A43DF527A193B0939FB992C040EEDA4
+231 probe 1 curves=13
+240 probe 0 0 
+249 probe 0 0.2 
+258 probe 0 0.3 
+267 probe 0 0.85 
+276 probe 1 0 Skater_Idle_00
+285 probe 1 0.2 Skater_Idle_09
+294 probe 1 0.3 Skater_Idle_18
+303 probe 1 0.85 Skater_Idle_48
+312 probe 2 0 
+321 probe 2 0.2 
+330 probe 2 0.3 
+339 probe 2 0.85 
+348 probe 3 0 
+357 probe 3 0.2 
+366 probe 3 0.3 
+375 probe 3 0.85 
+384 probe 4 0 
+393 probe 4 0.2 
+402 probe 4 0.3 
+411 probe 4 0.85 
+File D:/DevelopTools/Unity资深美术/.vector-index/backbeat-enemy-01a27ce3/Verify.log SHA256 7A6D3A7C6C80AD82DD42D0F84036EE55CF3505DCB6D8BCACF2CA08E14A6BDCA1
+218 PASS 4 prefabs, 70 clips, 2333 tick samples, checked sprite, flip and origin.

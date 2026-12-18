@@ -1,0 +1,35 @@
+﻿组	帧	结果	敌动作	精灵	主角动作	主角追加	敌方追加	旁人原时钟	主角保持结束旁人时钟
+Jab	6	Hit	HurtJab	Skater_Weight_HurtJab_00	Jab	2	2	6	8
+JJK	6	Hit	HurtJab	Skater_Weight_HurtJab_00	Jab	2	2	6	8
+JJK	18	Hit	HurtElbow	Skater_Weight_HurtElbow_00	Elbow	3	3	18	21
+JJK	34	Hit	Launch	Skater_Weight_Launch_00	Lift	4	4	34	38
+JJK	71	TakeHit	Fall	Skater_Fall_19	Hurt	3	0	14	17
+Kick	10	Hit	HurtKick	Skater_Weight_HurtKick_00	Sweep	3	3		
+Hammer	15	Hit	HurtHeavy	Skater_Weight_HurtHeavy_00	HammerLive	7	7	15	22
+Charge	41	Hit	Flung	Skater_Weight_Flung_00	DriveChargeLive	9	9		
+Bat	11	Hit	HurtBat	Skater_Weight_HurtBat_00	BatSwing	7	7		
+BatFull	41	Hit	Flung	Skater_Weight_Flung_00	BatChargeBeat	10	10		
+Blade	6	Hit	HurtBlade	Skater_Weight_HurtBlade_00	BladeJ	2	2		
+BladeFull	42	Hit	Flung	Skater_Weight_Flung_00	RBladeFull	9	9		
+HeavyKO	15	KO	OutHeavy	Skater_Weight_HurtHeavy_00	HammerLive	7	7		
+Rush	39	TakeHit	RushActive	Skater_Weight_RushActive_07	Hurt	3	3		
+Block	6	Block	Block	Bass_Weight_Block_00	Jab	2	2		
+Break	10	Block	Block	Bass_Weight_Block_00	Sweep	2	2		
+Break	26	Block	Block	Bass_Weight_Block_00	Shoulder	2	2		
+Break	45	Break	Break	Bass_Weight_Break_00	Break	8	8		
+Smash	49	Fire TakeHit	HammerActive	Bass_Weight_HammerActive_00	Hurt	3	0		
+Armor	34	Armored	HammerWindupArmor	Bass_Weight_HammerWindupArmor_33	Jab	2	2		
+Armor	49	Fire TakeHit	HammerActive	Bass_Weight_HammerActive_00	Hurt	3	0		
+Back	6	Hit	HurtJab	Bass_Weight_HurtJab_00	Jab	2	2		
+Elite	12	Hit	Flung	Anchor_Weight_Flung_00	DriveRush	5	5		
+Poise	6	ReleaseCancel Break	Break	Lyra_Weight_Break_00	Jab	8	8		
+Open	6	Armored	LyraWellWindupArmor	Lyra_Weight_Armored_00	Jab	2	2		
+Open	62	Fire TakeHit	LyraWellActive	Lyra_Weight_LyraWellActive_00	Hurt	3	0		
+Killer	15	ReleaseCancel KO	OutHeavy	Lyra_Weight_HurtHeavy_00	HammerLive	4	4		
+Dive	45	TakeHit	VoltDiveActive	Volt_Weight_VoltDiveActive_02	Hurt	3	3		
+Slide	41	TakeHit	AxleSlideActive	Axle_Weight_AxleSlideActive_07	Hurt	3	3		
+LiftAir	6	Hit	HurtJab	Skater_Weight_HurtJab_00	Jab	2	2		
+LiftAir	18	Hit	HurtElbow	Skater_Weight_HurtElbow_00	Elbow	3	3		
+LiftAir	34	Hit	Launch	Skater_Weight_Launch_00	Lift	4	4		
+LiftAir	45	Hit	AirHit	Skater_Weight_AirHit_00	AirLeft	2	2		
+LiftAir	60	Hit	Smash	Skater_Weight_Smash_00	AirHammer	6	6		

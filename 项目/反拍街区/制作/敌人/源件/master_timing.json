@@ -1,0 +1,65 @@
+{
+ "InkJet": [
+  38,
+  18,
+  56
+ ],
+ "AxleSlide": [
+  34,
+  26,
+  52
+ ],
+ "BafflePulse": [
+  45,
+  12,
+  62
+ ],
+ "KiteDrop": [
+  46,
+  10,
+  57
+ ],
+ "LyraString": [
+  48,
+  56,
+  35
+ ],
+ "LyraWell": [
+  62,
+  12,
+  50
+ ],
+ "LyraBreach": [
+  52,
+  12,
+  62
+ ],
+ "VoltDive": [
+  42,
+  22,
+  43
+ ],
+ "VoltRod": [
+  56,
+  12,
+  56
+ ],
+ "VoltWings": [
+  64,
+  12,
+  62
+ ],
+ "Gap": 20,
+ "Loaded": [
+  "InkJet",
+  "AxleSlide",
+  "BafflePulse",
+  "KiteDrop",
+  "LyraString",
+  "LyraWell",
+  "LyraBreach",
+  "VoltDive",
+  "VoltRod",
+  "VoltWings"
+ ]
+}

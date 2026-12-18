@@ -1,0 +1,11 @@
+frame	test	length	repeat	caption
+0	SurgeOpen	220	1	破堤鼓   /   迎着低浪起跳
+220	SurgeAlternate	142	1	回灌   /   向鼓手靠近
+362	SurgeDouble	252	1	半血追拍   /   跳进内圈
+614	SurgeWall	117	1	阿拍   /   破势后撞墙
+731	SurgeKO	117	1	怒潮   /   终止尚未发出的威胁
+848	PrismOpen	184	1	双曝   /   离开两处落点
+1032	PrismAlternate	119	1	横裁   /   沿街面换排
+1151	PrismDouble	204	1	半血追拍   /   先换排，再横移
+1355	PrismMioWall	117	1	弥音   /   破势后撞墙
+1472	PrismKO	117	1	折光   /   终止尚未发出的威胁

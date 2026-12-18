@@ -1,0 +1,11 @@
+5 Jab
+18 Elbow
+40 Hammer
+65 RushPunch
+78 Jab
+91 Elbow
+108 Lift
+121 AirLeft
+134 AirRight
+149 Bounce
+176 Scoop

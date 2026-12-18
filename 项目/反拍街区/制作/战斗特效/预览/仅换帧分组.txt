@@ -1,0 +1,8 @@
+TEST 0 legacy=True first=Hit_00 (UnityEngine.Sprite)
+TEST 1 legacy=False first=Hit_00 (UnityEngine.Sprite)
+TEST 2 legacy=True first=Hit_00 (UnityEngine.Sprite)
+TEST 3 legacy=False first=Hit_01 (UnityEngine.Sprite)
+TEST 4 legacy=True first=Hit_00 (UnityEngine.Sprite)
+TEST 5 legacy=False first=Hit_00 (UnityEngine.Sprite)
+TEST 6 legacy=True first=Hit_00 (UnityEngine.Sprite)
+TEST 7 legacy=False first=Hit_01 (UnityEngine.Sprite)

@@ -1,0 +1,35 @@
+2026-12-24  Unity 2021.3.53f1  校验原始日志与只读参考
+工作台相对位置、SHA256、原行号
+
+.vector-index\backbeat-enemy-01a27ce3\AnchorWall\Before.log
+FD979521564FBC810BA2AB78F79DA7ABB51D53196033FEA704FB98680AC32AA6
+2073  PASS 15 prefabs, 603 clips, 19046 tick samples, checked sprite, flip and origin.
+2083  Native venue Rink 64
+2093  Native venue Dock 64
+2103  PASS anchor replay 1008 samples
+2113  Batchmode quit successfully invoked - shutting down!
+
+.vector-index\backbeat-enemy-01a27ce3\AnchorWall\Author.log
+3C5764F6618A9243E994B04D99612A07F8BE804D929E58ACF9DFDC8BF0CA6D1C
+254  PASS 15 prefabs, 603 clips, 19046 tick samples, checked sprite, flip and origin.
+264  Batchmode quit successfully invoked - shutting down!
+
+.vector-index\backbeat-enemy-01a27ce3\AnchorWall\After.log
+54D00938B7DFC9CCB2894833E9E25F52D2A9D6C746A8E9657A8B9A70CEE707DB
+233  PASS 15 prefabs, 603 clips, 19046 tick samples, checked sprite, flip and origin.
+243  Native venue Rink 64
+253  Native venue Dock 64
+263  PASS anchor replay 1008 samples
+273  Batchmode quit successfully invoked - shutting down!
+
+.vector-index\backbeat-enemy-01a27ce3\punch_1_right.tres
+61446B46791894A1B75A75573F1B3A4D16FFED3722B87CEE638D833B17FDA00F
+4–22
+
+.vector-index\backbeat-enemy-01a27ce3\quiver_action_attack.gd
+0ADB204A2D3A65C60C1FE63DB479FAB3E3DA67B6026FFC04E08C4DEBC2C68188
+89、152、196
+
+交接时复核的正式工程源码，录制时版本见复验输入SHA256.txt
+1E6AC86019766A54C19C0D437A1F00EBBEF1616872E55C0D6F463F0FEAF551C7  Assets\Backbeat\Battle\CastView.cs
+8FFD3E1FD254C72D25233FEAAF1938A66F9340D85C86CA8502F16DEA8F16756A  Assets\Backbeat\Battle\CollisionCombat.cs

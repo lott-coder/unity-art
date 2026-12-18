@@ -1,0 +1,14 @@
+frame	test	title	firstTick	length	repeat
+0	Hooker	拖钩手    /    锁线甩钩	0	122	1
+122	Cutter	切光手    /    锁定脚位	0	114	1
+236	Anchor	锚王  ANCHOR    /    先钩后砸	0	220	1
+456	Anchor2	锚王  ANCHOR    /    先砸后钩	0	215	1
+671	Twin	双频  TWIN    /    先切后波	0	216	1
+887	Twin2	双频  TWIN    /    先波后切	0	222	1
+1109	ApaiBody	阿拍    /    破浪肩撞人	0	86	1
+1195	ApaiWall	阿拍    /    破浪肩撞墙	0	86	1
+1281	MioBody	弥音    /    滑垒扬棒撞人	0	86	1
+1367	MioWall	弥音    /    滑垒扬棒撞墙	0	86	1
+1453	ZeroRing	静默  ZERO    /    低环	0	130	1
+1583	ZeroCut	静默  ZERO    /    静音柱	0	121	1
+1704	ZeroRush	静默  ZERO    /    掉拍回冲	0	233	1

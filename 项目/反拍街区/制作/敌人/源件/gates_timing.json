@@ -1,0 +1,28 @@
+{
+ "SurgeRoll": [
+  54,
+  56,
+  60
+ ],
+ "SurgeFlood": [
+  62,
+  12,
+  68
+ ],
+ "PrismPair": [
+  55,
+  9,
+  54
+ ],
+ "PrismRow": [
+  52,
+  9,
+  58
+ ],
+ "PrismColumn": [
+  50,
+  9,
+  66
+ ],
+ "GateFollow": 18
+}

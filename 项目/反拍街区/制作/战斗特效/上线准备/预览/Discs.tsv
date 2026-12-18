@@ -1,0 +1,12 @@
+Frame	From	Take	Start	EndExclusive	Speed
+0	native	Pincer	0	61	1.0
+61	native	Drive	0	55	1.0
+116	native	Tempo	0	82	1.0
+198	native	Charge	0	88	1.0
+286	native	Round	0	48	1.0
+334	native	Sweep	0	52	1.0
+386	native	Blade	0	125	1.0
+511	native	Sheath	0	114	1.0
+625	native	Alt	0	60	1.0
+685	native	Cloud	0	61	1.0
+746	native	Line	0	97	1.0

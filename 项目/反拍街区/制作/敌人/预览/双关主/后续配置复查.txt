@@ -1,0 +1,18 @@
+2026-12-24 15:00:54 后第五关角色复查  Unity 2021.3.53f1
+取样发生在后续静默新招配置导出、运行代码尚未同步的窗口。相对终验输入仅下列五项不同。
+
+5DDA5091F50EA84E33775E068993A7B513768AF6D4B1D75AD51540CC87EE269F  Resources/Backbeat/Config/tbrival.json
+6CFF19E1EF3EB4D336E2E5E8982B261B97064FA2403240412DD82E21CA46AE30  Resources/Backbeat/Config/tbvenue.json
+70545CABAF68EF8A7580931DA512E8E8DF0319FF53D01096EFDEEB5A639592A6  Resources/Backbeat/Config/tbtour.json
+9D8E843C32B1968D43084A4C95986CA7BF4B2CF024842719684B1961D961068D  Resources/Backbeat/Config/tbmix.json
+E5475815AA381B093BACA054BCC0A1E765D8DD90E55BB7BB0602B4E93393D87D  Resources/Backbeat/Config/tbhazard.json
+
+5F4827FFE70946AE4C5E56A20ACE85392CB96309923734A5B37EACC0D184E2DA  D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\Gates\ConfigReview.log
+1600  PASS 11 prefabs, 426 clips, 13156 tick samples, checked sprite, flip and origin.
+1632  PASS 39 native poses.
+1642  InvalidDataException: TbHazard[ZeroMute].id 未定义。
+1655  Exiting without the bug reporter. Application will terminate with return code 1
+
+原生 inspection.txt、13 张定格与 poses.tsv 均与上次同版重录逐字节相同。开始战斗录制时加载配置失败，无新版战斗帧。
+检查入口为 Assets/Backbeat/Config/TourCatalog.cs 187–188 行、GameConfigBatch.cs 43 行、Assets/Backbeat/Battle/Actors.cs 15–16 行。
+tbhazard.json 末尾新增 ZeroMute、ZeroCrash，复查时 Threat 枚举无这两项。首次抛出 ZeroMute，尚未进入双方战斗。

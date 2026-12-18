@@ -1,0 +1,142 @@
+// Review only. Kept outside the game. Uses the original battle and view assemblies in an isolated copy.
+#if UNITY_EDITOR
+using System;
+using System.IO;
+using System.Linq;
+using System.Reflection;
+using System.Collections.Generic;
+using UnityEngine;
+using Backbeat.Adventure;
+using Backbeat.Config;
+using Obj=UnityEngine.Object;
+namespace Backbeat.Battle {
+ public sealed partial class BattleRound {
+    static BattleRound SunBout(Stage stage,bool mio){
+        var tour=GameConfig.Current.Tour;
+        int point=stage==Stage.Sunpier?24:stage==Stage.Ridge?27:stage==Stage.Corona?36:14;
+        var fight=Encounter.DrawTour(tour.Stops[(int)stage],new System.Random(71),point,tour);
+        fight.Progress.Open();
+        var r=new BattleRound(fight,RecordStats.BaseHp,mio?Vinyl.SlideBase:Vinyl.Breakwater,mio?Artist.Mio:Artist.Apai,new FinalMeter());
+        if(stage==Stage.Rink||stage==Stage.Mirror){
+            for(int n=0;n<2;n++){
+                for(int j=0;!r.Road.Engaged&&j<520;j++)r.Tick(Vector2.right);
+                if(!r.Road.Engaged)throw new Exception("Travel "+n);
+                foreach(var other in r.Enemies)other.Hp=0;
+                for(int j=0;!r.Walking&&j<65;j++)r.Tick(Vector2.zero);
+            }
+        }
+        for(int j=0;!r.Road.Engaged&&j<520;j++)r.Tick(Vector2.right);
+        if(!r.Road.Engaged)throw new Exception("Travel failed "+stage);
+        return r;
+    }
+    public static void SunTake(){
+        var scene=UnityEditor.SceneManagement.EditorSceneManager.NewPreviewScene();
+        var camera=new GameObject("Lens");
+        UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(camera,scene);
+        var lens=camera.AddComponent<Camera>();lens.scene=scene;lens.orthographic=true;lens.orthographicSize=5;lens.aspect=16f/9f;
+        lens.clearFlags=CameraClearFlags.SolidColor;lens.backgroundColor=new Color32(13,11,28,255);
+        var rt=RenderTexture.GetTemporary(1280,720,24);
+        var before=RenderTexture.active;lens.targetTexture=rt;
+        var tex=new Texture2D(1280,720,TextureFormat.RGB24,false);
+        var root=new GameObject("Actors");
+        UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(root,scene);
+        var field=typeof(CastView).GetField("last",BindingFlags.NonPublic|BindingFlags.Instance);
+        var image=typeof(CastView).GetField("body",BindingFlags.NonPublic|BindingFlags.Instance);
+        string folder=Path.GetFullPath("../Native");
+        Directory.CreateDirectory(folder);
+        var rows=new List<string>{"test\ttick\tstage\trole\tphase\tage\tthreat\tsecond\tkey\tsprite\tface\tx\tz\thp\tpoise\tbroken\tline\tmarkX\tactor\theroKey\therox\theroy\theroz\therohp\tinput\tevent\tresult\tshot\tfever\tboss\treactionAge"};
+        bool extraOnly=false;
+        try{
+            foreach(Stage stage in new[]{Stage.Rink,Stage.Mirror,Stage.Sunpier,Stage.Ridge,Stage.Corona}){
+                if(extraOnly&&stage!=Stage.Sunpier&&stage!=Stage.Corona)continue;
+                bool boss=stage==Stage.Corona,elite=stage==Stage.Rink||stage==Stage.Mirror;
+                Role role=stage==Stage.Sunpier?Role.Skip:stage==Stage.Ridge?Role.Flag:stage==Stage.Rink?Role.Anchor:stage==Stage.Mirror?Role.Twin:Role.Helio;
+                var prefab=Resources.Load<GameObject>("Backbeat/Streets/"+stage);
+                if(!prefab)throw new Exception("Missing native street "+stage);
+                var bg=Obj.Instantiate(prefab);
+                UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(bg,scene);
+                float camX=elite?64:0;
+                void Layer(string child,float rate){
+                    var tr=bg.transform.Find(child);
+                    if(tr)tr.localPosition+=Vector3.right*(camX*rate);
+                }
+                Layer("Sky",.6f);Layer("Streetwall",.1f);Layer("Ambient",.1f);Layer("Rim",-.1f);
+                Debug.Log("Native venue "+prefab.name+" "+camX);
+                foreach(string test in extraOnly?(boss?new[]{"Open"}:new[]{"Near"}):boss?new[]{"Open","Roll","Eclipse","Flare","Double","Guard","Break","Cancel","Wall","MioWall","KO"}:
+                    elite?new[]{"Wall","MioWall","KO"}:stage==Stage.Sunpier?new[]{"Cast","Near","Close","Return","Sidestep","Wall","KO"}:new[]{"Cast","Sidestep","Wall","KO"}){
+                    bool mio=test=="MioWall",wall=test.EndsWith("Wall"),slide=wall||test=="Guard";
+                    bool demo=test=="Near"||test=="Close"||test=="Return"||test=="Open";
+                    bool force=test=="Close"||test=="Return"||test=="Near"||test=="Cast"||test=="Sidestep"||boss&&!wall&&test!="Open";
+                    bool evade=test=="Sidestep"||test=="Roll"||test=="Eclipse"||test=="Flare"||test=="Double";
+                    string name=role+test;
+                    var round=SunBout(stage,mio);var hero=round.Hero;var e=round.enemies.First(a=>a.Role==role);
+                    float center=round.Center;if(center!=camX)throw new Exception("Camera origin");lens.transform.position=new Vector3(center,0,-10);
+                    if(e.Boss!=boss || !boss&&e.Poise!=0)throw new Exception("role check "+role+" "+e.Boss+" "+e.Poise);
+                    foreach(var other in round.enemies.Where(a=>a!=e))other.Wait=900;
+                    hero.Pos=new Vector2(center+(slide?.65f:evade||test=="Return"||test=="Cast"?-2.85f:-.6f),0);hero.Face=1;
+                    e.Pos=new Vector2(center+(slide?4.65f:evade||test=="Return"||test=="Cast"?3.85f:.87f),0);e.Face=-1;e.Wait=600;
+                    if(test=="Close"){hero.Pos=new Vector2(3.65f,0);e.Pos=new Vector2(3.85f,0);}
+                    if(test=="Near"){hero.Pos=new Vector2(1.3f,0);e.Pos=new Vector2(3.85f,0);}
+                    if(test=="Open"){hero.Pos=new Vector2(-3.6f,0);e.Pos=new Vector2(3.85f,0);e.Wait=70;}
+                    if(test=="Double"||test=="Cancel")e.Hp=e.MaxHp/2;
+                    if(test=="Break"||test=="Cancel"||boss&&wall)e.Poise=3;
+                    if(test=="KO")e.Hp=4;
+                    if(!evade&&test!="Cast"&&!demo)hero.Invulnerable=600;
+                    var bv=new CastView(e,root.transform);var hv=new CastView(hero,root.transform);
+                    var extras=round.enemies.Where(a=>a!=e).Select(a=>new CastView(a,root.transform)).ToArray();
+                    var srs=root.GetComponentsInChildren<SpriteRenderer>();
+                    string cue="",last="",shot="";
+                    round.Sounded+=beat=>{if(beat.Actor is Enemy||beat.Kind==Cue.TakeHit)cue+=beat.Kind+" ";};
+                    if(force)round.Warn(e,role==Role.Skip?Threat.SkipWheel:role==Role.Flag?Threat.FlagPress:test=="Roll"?Threat.HelioRoll:test=="Flare"?Threat.HelioFlare:Threat.HelioEclipse);
+                    int end=0,post=0;bool interrupt=false;
+                    int count=demo||evade||test=="Cast"||test=="Cancel"?238:test=="Guard"?139:test=="KO"?61:115;
+                    for(int t=0;t<count;t++){
+                        Vector2 axis=Vector2.zero;Button input=Button.None;
+                        if(t>0){
+                            cue="";
+                            if(slide){if(t==1)input=Button.Slide;if(t==2)input=Button.Heavy;}
+                            else if(test=="Cancel"){
+                                if(e.Second&&e.Phase==Phase.Windup&&e.Age>=8&&!interrupt){input=Button.Punch;interrupt=true;}
+                            }
+                            else if(test=="Break"||test=="KO"){if(t==12)input=Button.Punch;}
+                            else if(test=="Return"){
+                                if(t>=9&&t<23)axis=Vector2.up;
+                                if(t>=67&&t<81)axis=Vector2.down;
+                            }
+                            else if(evade){
+                                if(t>=9&&t<31&&(role==Role.Skip||test=="Roll"))axis=Vector2.up;
+                                else if(t>=11&&t<38&&(role==Role.Flag||test=="Eclipse"||test=="Double"))axis=Vector2.right;
+                                if(test=="Flare"&&t==34||test=="Double"&&t==132)input=Button.Jump;
+                            }
+                            if(round.Result==Result.Playing)round.Tick(axis,input);else end++;
+                        }
+                        bv.Draw(round,end);hv.Draw(round,end);foreach(var extra in extras)extra.Draw(round,end);
+                        var sr=(SpriteRenderer)image.GetValue(bv);
+                        string key=(string)field.GetValue(bv),heroKey=(string)field.GetValue(hv);
+                        if(!Resources.Load<AnimationClip>("Backbeat/Enemies/Motion/"+role+"_"+key)||!sr.sprite||!sr.sprite.name.StartsWith(role+"_"))
+                            throw new Exception("bad key "+name+" "+t+" "+key+" "+sr.sprite?.name);
+                        string stamp=String.Join("|",srs.Select(s=>s.sprite.name+s.transform.position.ToString("F4")+s.flipX+s.color.ToString()));
+                        if(stamp!=last){
+                            lens.Render();RenderTexture.active=rt;
+                            tex.ReadPixels(new Rect(0,0,1280,720),0,0);tex.Apply();
+                            shot=name+"_"+t+".jpg";
+                            File.WriteAllBytes(Path.Combine(folder,shot),tex.EncodeToJPG(96));last=stamp;
+                        }
+                        rows.Add($"{name}\t{t}\t{stage}\t{e.Role}\t{e.Phase}\t{e.Age}\t{e.Threat}\t{e.Second}\t{key}\t{sr.sprite.name}\t{e.Face}\t{e.Pos.x:F3}\t{e.Z:F3}\t{e.Hp}\t{e.Poise}\t{e.Broken}\t{e.Line:F3}\t{e.MarkX:F3}\t{hero.Artist}\t{heroKey}\t{hero.Pos.x:F3}\t{hero.Pos.y:F3}\t{hero.Z:F3}\t{hero.Hp}\t{input}\t{cue.Trim()}\t{round.Result}\t{shot}\t{e.Frenzy}\t{e.Boss}\t{e.ReactionAge}");
+                        if((demo||evade||test=="Cast"||test=="Guard")&&e.Phase==Phase.Recovery&&++post>=e.Duration)break;
+                    }
+                    foreach(Transform tr in root.transform.Cast<Transform>().ToArray())Obj.DestroyImmediate(tr.gameObject);
+                }
+                Obj.DestroyImmediate(bg);
+            }
+            Debug.Log("PASS coast review "+(rows.Count-1)+" samples");
+        }finally{
+            File.WriteAllLines(Path.Combine(folder,extraOnly?"extra.tsv":"drive.tsv"),rows);
+            RenderTexture.active=before;lens.targetTexture=null;
+            RenderTexture.ReleaseTemporary(rt);Obj.DestroyImmediate(tex);
+            UnityEditor.SceneManagement.EditorSceneManager.ClosePreviewScene(scene);
+        }
+    }
+ }
+}
+#endif

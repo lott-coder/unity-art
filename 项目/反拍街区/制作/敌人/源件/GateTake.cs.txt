@@ -1,0 +1,136 @@
+// Workbench only. Compile with the untouched Backbeat sources in a disposable Editor project.
+#if UNITY_EDITOR
+using System;
+using System.IO;
+using System.Linq;
+using System.Reflection;
+using System.Collections.Generic;
+using UnityEngine;
+using Backbeat.Adventure;
+namespace Backbeat.Battle {
+ public sealed partial class BattleRound {
+    public static GameObject GateStage(string id,UnityEngine.SceneManagement.Scene scene){
+        var prefab=Resources.Load<GameObject>("Backbeat/Streets/"+id);
+        GameObject env;
+        if(prefab){
+            env=UnityEngine.Object.Instantiate(prefab);
+            Debug.Log("Review stage prefab "+id);
+        }else{
+            // The environment artist's matching 16:9 production-camera readback, review background only.
+            env=new GameObject("Static camera plate "+id);
+            var img=new Texture2D(2,2,TextureFormat.RGB24,false);
+            if(!img.LoadImage(File.ReadAllBytes(id+".png"))||img.width*9!=img.height*16)throw new Exception("plate "+id);
+            var sr=env.AddComponent<SpriteRenderer>();sr.sortingOrder=-100;
+            sr.sprite=Sprite.Create(img,new Rect(0,0,img.width,img.height),new Vector2(.5f,.5f),img.height/10f);
+            Debug.Log("Review camera plate "+id);
+        }
+        UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(env,scene);
+        return env;
+    }
+    public static void GateTake(){
+        var scene=UnityEditor.SceneManagement.EditorSceneManager.NewPreviewScene();
+        var camera=new GameObject("Camera");
+        UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(camera,scene);
+        var lens=camera.AddComponent<Camera>();lens.scene=scene;
+        lens.orthographic=true;lens.orthographicSize=5;lens.aspect=16f/9f;
+        lens.clearFlags=CameraClearFlags.SolidColor;lens.backgroundColor=new Color32(29,20,43,255);
+        lens.transform.position=new Vector3(0,0,-10);
+        var rt=RenderTexture.GetTemporary(1280,720,24);
+        var before=RenderTexture.active;lens.targetTexture=rt;
+        var tex=new Texture2D(1280,720,TextureFormat.RGB24,false);
+        var root=new GameObject("Stage");
+        UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(root,scene);
+        var field=typeof(CastView).GetField("last",BindingFlags.NonPublic|BindingFlags.Instance);
+        string folder=Path.GetFullPath("../Clips");
+        Directory.CreateDirectory(folder);
+        var rows=new List<string>{"test\ttick\tstage\trole\tphase\tage\tthreat\tsecond\tkey\tsprite\tface\tx\tz\thp\tpoise\tbroken\tline\tmarkX\tactor\theroKey\therox\theroy\theroz\therohp\tinput\tevent\tresult\tshot"};
+        var tour=Backbeat.Config.GameConfig.Current.Tour;
+        try{
+            foreach (Stage stage in new[]{Stage.Sluice,Stage.Spire}){
+                bool surge=stage==Stage.Sluice;
+                var bg=GateStage(stage.ToString(),scene);
+                foreach(string test in new[]{"Open","Alternate","Double","Armor","Break","Wall","MioWall","KO","FollowBreak","Guard"}){
+                    bool mio=test=="MioWall"||!surge&&(test=="Open"||test=="Double");
+                    bool roll=test=="Open"||test=="Alternate"||test=="Double";
+                    bool wall=test.EndsWith("Wall"),slide=wall||test=="Guard";
+                    bool follow=test=="FollowBreak"||test=="Double";
+                    var encounter=Encounter.DrawTour(tour.Stops[(int)stage],new System.Random(71),17,tour);
+                    encounter.Progress.Open();
+                    var battle=new BattleRound(encounter,RecordStats.BaseHp,mio?Vinyl.SlideBase:Vinyl.Breakwater,mio?Artist.Mio:Artist.Apai,new FinalMeter());
+                    if(!battle.Road.Engaged||battle.enemies.Count!=1||battle.Encounter.Segments.Count!=1)throw new Exception("Opening");
+                    var hero=battle.Hero;var e=battle.enemies[0];
+                    if(e.Role!=(surge?Role.Surge:Role.Prism))throw new Exception("wrong encounter");
+                    string name=e.Role+test;
+                    if(test!="Open")e.Wait=0;
+                    if(test=="Alternate"||!surge&&follow)e.Sequence=1;
+                    if(follow)e.Hp=e.MaxHp/2;
+                    if(!roll){
+                        hero.Pos=new Vector2(slide?.65f:-.6f,0);
+                        e.Pos=new Vector2(slide?4.65f:.87f,0);
+                        if(test=="Break"||test=="FollowBreak"||wall)e.Poise=3;
+                        if(test=="KO")e.Hp=4;
+                        hero.Invulnerable=600;
+                    }
+                    var bv=new CastView(e,root.transform);var hv=new CastView(hero,root.transform);
+                    var srs=root.GetComponentsInChildren<SpriteRenderer>();
+                    string cue="",last="",shot="";
+                    battle.Sounded+=beat=>{if(beat.Actor is Enemy||beat.Kind==Cue.TakeHit)cue+=beat.Kind+" ";};
+                    int end=0,post=0;
+                    bool fired=false;
+                    int count=test=="Open"?266:test=="Double"?277:test=="Alternate"?146:test=="FollowBreak"?217:117;
+                    for(int t=0;t<count;t++){
+                        cue="";
+                        Vector2 axis=Vector2.zero;
+                        Button input=Button.None;
+                        if(roll){
+                            if(surge&&test!="Alternate"){
+                                int n=t-(test=="Open"?68:0);
+                                if(n>=26&&n<94)axis=Vector2.right;
+                                if(n==43)input=Button.Jump;
+                            }else if(surge){
+                                if(t>=2&&t<61)axis=Vector2.right;
+                            }else{
+                                int n=t-(test=="Open"?66:0);
+                                if(n>=18&&n<40)axis=Vector2.up;
+                                if(test=="Double"&&(n>=66&&n<77||n>=91&&n<115))axis=Vector2.right;
+                            }
+                        }else if(slide){
+                            if(t==0)input=Button.Slide;
+                            if(t==1)input=Button.Heavy;
+                        }else if(test=="FollowBreak"){
+                            if(e.Second&&e.Phase==Phase.Windup&&e.Age>=8&&!fired){input=Button.Punch;fired=true;}
+                        }else if(t==12)input=Button.Punch;
+                        if(battle.Result==Result.Playing)battle.Tick(axis,input);else end++;
+                        bv.Draw(battle,end);hv.Draw(battle,end);
+                        string key=(string)field.GetValue(bv),heroKey=(string)field.GetValue(hv);
+                        var sr=root.transform.GetChild(0).GetComponentInChildren<SpriteRenderer>();
+                        if(!Resources.Load<AnimationClip>("Backbeat/Enemies/Motion/"+e.Role+"_"+key)||!sr.sprite||!sr.sprite.name.StartsWith(e.Role+"_Gate_"))
+                            throw new Exception("bad key "+name+" "+t+" "+key);
+                        if(!Resources.Load<AnimationClip>("Backbeat/Hero/"+(mio?"MioMotion/":"Motion/")+heroKey))
+                            throw new Exception("hero key "+heroKey);
+                        string stamp=String.Join("|",srs.Select(s=>s.sprite.name+s.transform.position.ToString("F4")+s.flipX+s.color.ToString()));
+                        if(stamp!=last){
+                            lens.Render();RenderTexture.active=rt;
+                            tex.ReadPixels(new Rect(0,0,1280,720),0,0);tex.Apply();
+                            shot=name+"_"+t+".jpg";
+                            File.WriteAllBytes(Path.Combine(folder,shot),tex.EncodeToJPG(98));last=stamp;
+                        }
+                        rows.Add($"{name}\t{t}\t{stage}\t{e.Role}\t{e.Phase}\t{e.Age}\t{e.Threat}\t{e.Second}\t{key}\t{sr.sprite.name}\t{e.Face}\t{e.Pos.x:F3}\t{e.Z:F3}\t{e.Hp}\t{e.Poise}\t{e.Broken}\t{e.Line:F3}\t{e.MarkX:F3}\t{hero.Artist}\t{heroKey}\t{hero.Pos.x:F3}\t{hero.Pos.y:F3}\t{hero.Z:F3}\t{hero.Hp}\t{input}\t{cue.Trim()}\t{battle.Result}\t{shot}");
+                        if(roll&&e.Phase==Phase.Recovery&&++post>=e.Duration)break;
+                    }
+                    foreach(Transform tr in root.transform.Cast<Transform>().ToArray())UnityEngine.Object.DestroyImmediate(tr.gameObject);
+                }
+                UnityEngine.Object.DestroyImmediate(bg);
+            }
+            Debug.Log("PASS 20 gate sequences, "+(rows.Count-1)+" samples, all keys present, native sprites, no stand-ins.");
+        }finally{
+            File.WriteAllLines(Path.Combine(folder,"drive.tsv"),rows);
+            RenderTexture.active=before;lens.targetTexture=null;
+            RenderTexture.ReleaseTemporary(rt);UnityEngine.Object.DestroyImmediate(tex);
+            UnityEditor.SceneManagement.EditorSceneManager.ClosePreviewScene(scene);
+        }
+    }
+ }
+}
+#endif
+

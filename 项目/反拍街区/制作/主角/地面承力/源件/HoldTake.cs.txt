@@ -1,0 +1,147 @@
+#if UNITY_EDITOR
+// Independent physical art test only. Never copy this file into the main project.
+using System;
+using System.IO;
+using System.Linq;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEditor;
+using Backbeat.Battle;
+using Backbeat.Adventure;
+
+public sealed class HoldTake : MonoBehaviour {
+    static string home=>Path.GetFullPath(Path.Combine(Application.dataPath,".."));
+    static string dest=>Path.Combine(home,"..","Bake");
+    static bool Owned=>File.Exists(home+"/Owner.txt") && File.ReadAllText(home+"/Owner.txt").Trim()=="01a27ce3-6cad-71a1-b685-d794eed1b7ba/Armor24";
+    public static void PlayTest(){if(!Owned)throw new Exception();EditorApplication.isPlaying=true;}
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
+    static void Once(){if(Owned&&Application.isBatchMode)new GameObject("Shooting").AddComponent<HoldTake>();}
+    Camera lens; RenderTexture target; Texture2D photo,matte; StreamWriter log,coverage;
+    StageView view; BattleRound round; Enemy foe;
+    string[] takes={"ApaiPrism","MioPrism","ApaiSurge","MioSurge","ApaiEarly","MioEarly","ApaiMiddle","MioMiddle","ApaiLeft","MioLeft","ApaiHold","MioHold","ApaiSilence","MioSilence","ApaiCrown","MioCrown"};
+    int ix=-1,f;string take;bool mio,low1,low2;string branch;
+    string cues="";bool native,finale,crown;
+    void Start(){
+        try{
+            native=File.Exists(home+"/Native");
+            Time.captureFramerate=60;
+            lens=gameObject.AddComponent<Camera>();lens.enabled=false;lens.orthographic=true;lens.orthographicSize=5;
+            transform.position=new Vector3(0,0,-10);lens.clearFlags=CameraClearFlags.SolidColor;
+            target=RenderTexture.GetTemporary(1280,720,24,RenderTextureFormat.ARGB32);lens.targetTexture=target;
+            photo=new Texture2D(1280,720,TextureFormat.RGB24,false);
+            matte=new Texture2D(1280,720,TextureFormat.RGBA32,false);
+            coverage=new StreamWriter(dest+"/Overlap.tsv");
+            coverage.WriteLine("take\tf\tage\tstate\thero\techo\tfoe\theroPixels\techoPixels\tfoePixels\tmainOverlap\techoOverlap");
+            log=new StreamWriter(dest+"/Shots.tsv");
+            log.WriteLine("take\tf\tmove\tage\thx\thy\tface\trole\tex\tey\tz\tvz\thp\tpoise\tbroken\tevents\toriginal\tshown\techoAge\techo\tfoe\tclip");
+            Next();
+        }catch(Exception ex){Fail(ex);}
+    }
+    void Next(){
+        view?.Dispose();view=null;
+        if(++ix==takes.Length){
+            coverage.Close();log.Close();RenderTexture.ReleaseTemporary(target);
+            Debug.Log("GROUND_TAKES "+ix+" Native "+native);
+            enabled=false;EditorApplication.Exit(0);return;
+        }
+        take=takes[ix];mio=take.StartsWith("Mio");low1=low2=false;branch="";f=0;
+        crown=take.EndsWith("Crown");finale=crown||take.EndsWith("Silence");
+        var stage=finale?Stage.Summit:take.Contains("Surge")?Stage.Sluice:Stage.Spire;
+        var tour=Backbeat.Config.GameConfig.Tour;
+        var enc=Encounter.DrawTour(tour.Stops[(int)stage],new System.Random(434),finale?21:17,tour);
+        var road=enc.Progress;road.Open();
+        if(finale)for(int n=0;n<2;n++)if(!road.TryEngage(road.Current.TriggerX)||!road.TryClear(road.Current,0))throw new Exception("opening");
+        round=new BattleRound(enc,RecordStats.BaseHp,Vinyl.None,mio?Artist.Mio:Artist.Apai,new FinalMeter{Value=100});
+        var h=round.Hero;
+        if(finale){
+            h.Pos=new Vector2(60.4f,0);
+            round.Tick(Vector2.zero,Button.None);round.Tick(Vector2.zero,Button.None);
+            foe=round.Enemies.Single();
+            if(foe.Role!=Role.Zero||foe.Form!=ZeroForm.Silence)throw new Exception("zero entry");
+            if(crown){
+                foe.Pos=new Vector2(65.2f,0);h.Pos=new Vector2(63.85f,0);
+                foe.Wait=110;foe.Hp=2;foe.Face=-1;h.Face=1;
+                for(int n=2;n<145&&round.FinalForm!=ZeroForm.Crown;n++)round.Tick(Vector2.zero,n==10?Button.Punch:Button.None);
+                foe=round.Enemies.Single();
+                if(foe.Form!=ZeroForm.Crown)throw new Exception("crown entry");
+            }
+        } else foe=round.Enemies[0];
+        foe.Wait=6;foe.Pos=new Vector2(2.32f,0);h.Pos=new Vector2(.65f,0);foe.Sequence=1;
+        if(finale){foe.Pos=new Vector2(65.2f,0);h.Pos=new Vector2(63.53f,0);foe.Face=-1;h.Face=1;foe.Wait=20;foe.Sequence=0;}
+        if(take.EndsWith("Early"))foe.Poise=1;
+        if(take.EndsWith("Middle"))foe.Poise=32;
+        if(take.EndsWith("Hold"))foe.Poise=240;
+        if(take.EndsWith("Left")){foe.Pos=-foe.Pos;h.Pos=-h.Pos;foe.Face=1;h.Face=-1;}
+        view=new StageView();
+        round.Sounded+=ev=>{cues+=ev.Kind+"."+ev.Move+",";view.Play(ev,round);};
+        Directory.CreateDirectory(Path.Combine(dest,take));
+    }
+    void Sample(SpriteRenderer sr,string key,int age){
+        if(native||key=="")return;
+        string path="Backbeat/Hero/"+(mio?"MioMotion/":"Motion/")+key;
+        var clip=Resources.Load<AnimationClip>(path);
+        if(!clip)throw new Exception(path);
+        clip.SampleAnimation(sr.gameObject,age*(1f/60f));
+    }
+    Color32[] Matte(SpriteRenderer body){
+        if(!body)return null;
+        int oldLayer=body.gameObject.layer,oldMask=lens.cullingMask;
+        Color bg=lens.backgroundColor;
+        try{
+            body.gameObject.layer=30;lens.cullingMask=1<<30;
+            lens.backgroundColor=Color.clear;
+            lens.Render();RenderTexture.active=target;
+            matte.ReadPixels(new Rect(0,0,1280,720),0,0);matte.Apply();
+            return matte.GetPixels32();
+        } finally {
+            RenderTexture.active=null;lens.backgroundColor=bg;
+            body.gameObject.layer=oldLayer;lens.cullingMask=oldMask;
+        }
+    }
+    void ReadOverlaps(string state,int age,SpriteRenderer body,SpriteRenderer echo,SpriteRenderer foeView){
+        var a=Matte(body);var b=Matte(echo);var e=Matte(foeView);
+        int hand=0,fist=0,received=0,u=0,v=0;
+        for(int j=0;j<e.Length;j++){
+            if(a[j].a>=128)hand++;
+            if(b!=null&&b[j].a>=128)fist++;
+            if(e[j].a<128)continue;
+            received++;
+            if(a[j].a>=128)u++;
+            if(b!=null&&b[j].a>=128)v++;
+        }
+        coverage.WriteLine(string.Join("\t",take,f,age,state,body.sprite.name,echo?echo.sprite.name:"-",foeView.sprite.name,hand,fist,received,u,v));
+    }
+    void Snap(string name){
+        lens.Render();RenderTexture.active=target;
+        photo.ReadPixels(new Rect(0,0,1280,720),0,0);photo.Apply();RenderTexture.active=null;
+        File.WriteAllBytes(Path.Combine(dest,take,name+".jpg"),photo.EncodeToJPG(97));
+    }
+    void Update(){
+        try{
+            cues="";
+            round.Tick(Vector2.zero,f==20?Button.Ultimate:Button.None);
+            if(finale)transform.position=new Vector3(round.CameraX,0,-10);else transform.position=new Vector3(0,0,-10);
+            view.Render(round,0);
+            var h=round.Hero;
+            var actors=GameObject.FindObjectsOfType<SpriteRenderer>().Where(x=>x.enabled&&x.sprite).ToArray();
+            var sr=actors.First(x=>x.name==h.Artist+"(Clone)"&&x.sharedMaterial.name!="Echo");
+            var ec=actors.FirstOrDefault(x=>x.name=="Apai(Clone)"&&x.sharedMaterial.name=="Echo");
+            var ant=actors.First(x=>x.name==(crown?"ZeroCrown":foe.Role.ToString())+"(Clone)");
+            var before=sr.sprite.name;
+            bool contact=round.UltimateActive && (h.Age==8||h.Age==24||h.Age==44) && cues!="";
+            if(!native && (contact|| (ix<2 && f>=14)))Snap("old"+f);
+            if(contact&&!native)ReadOverlaps("original",h.Age,sr,ec,ant);
+            if(round.UltimateActive && h.Age==8)low1=low2=foe.Z<.03f&&foe.Vz<.01f;
+            if(round.UltimateActive && h.Age==24)low2=foe.Z<.18f&&foe.Vz<.01f;
+            branch=!round.UltimateActive?"":low1?(low2?"UltimateGround":"UltimateRise"):(low2?"UltimateLand":"");
+            Sample(sr,branch,h.Age);
+            if(ec&&low1)Sample(ec,"UltimateEchoGround",round.UltimateEchoAge);
+            if(contact)ReadOverlaps(native?"native":"sample",h.Age,sr,ec,ant);
+            log.WriteLine(string.Join("\t",take,f,h.Move,h.Age,h.Pos.x,h.Pos.y,h.Face,foe.Role,foe.Pos.x,foe.Pos.y,foe.Z,foe.Vz,foe.Hp,foe.Poise,foe.Broken,cues,before,sr.sprite.name,ec?round.UltimateEchoAge:-1,ec?ec.sprite.name:"-",ant.sprite.name,branch));
+            if(f>=14 && (ix<8||finale||cues!=""))Snap(f.ToString("D3"));
+            if(++f>=99)Next();
+        }catch(Exception ex){Fail(ex);}
+    }
+    void Fail(Exception ex){Debug.LogException(ex);log?.Close();enabled=false;EditorApplication.Exit(3);}
+}
+#endif

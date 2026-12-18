@@ -1,0 +1,3 @@
+C0269F8BC289FEEB1711268D293D3EB4EF5E54578AFB062FD24A1A0CCEAEFE8C  D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\quiver_action_hurt.gd
+FEB087E67CD145581378299D1751C890873A2B8E1C099A85C2A0A0F2C0FF77C4  D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\hurt_mid_right.tres
+7602E349E267F0BF79035E0B141CEB26EE1FC5C916AF0878B6ADF40C881A8EE7  D:\DevelopTools\Unity资深美术\.vector-index\backbeat-enemy-01a27ce3\hurt_hight_right.tres

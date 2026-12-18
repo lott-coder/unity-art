@@ -1,0 +1,6 @@
+public static class WeightInspect {
+    public static void Run() {
+        BackbeatArt.Bind.Verify();
+        Backbeat.Battle.BattleRound.WeightTake();
+    }
+}

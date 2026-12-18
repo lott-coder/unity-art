@@ -1,0 +1,31 @@
+Idle	96	1	0=Apai_Idle_00	4=Apai_Idle_04	8=Apai_Idle_08	12=Apai_Idle_12	17=Apai_Idle_17	21=Apai_Idle_21	24=Apai_Idle_00	28=Apai_Idle_28	32=Apai_Idle_32	36=Apai_Idle_12	41=Apai_Idle_41	44=Apai_Idle_00	48=Apai_Idle_48	52=Apai_Idle_04	56=Apai_Idle_00	60=Apai_Idle_60	64=Apai_Idle_64	69=Apai_Idle_69	73=Apai_Idle_73	77=Apai_Idle_77	82=Apai_Idle_64	87=Apai_Idle_87	92=Apai_Idle_92
+Jab	19	0	0=Apai_Idle_00	2=Apai_Jab_02	4=Apai_Jab_04	5=Apai_Jab_05	7=Apai_Jab_07	9=Apai_Jab_09	12=Apai_Jab_12	15=Apai_Idle_92	17=Apai_Idle_00
+Elbow	21	0	0=Apai_Jab_09	2=Apai_Elbow_02	4=Apai_Elbow_04	6=Apai_Elbow_06	8=Apai_Elbow_08	10=Apai_Elbow_10	13=Apai_Elbow_13	16=Apai_Idle_92	19=Apai_Idle_00
+Sweep	26	0	0=Apai_Idle_00	3=Apai_Sweep_03	6=Apai_Sweep_06	8=Apai_Sweep_08	9=Apai_Sweep_09	12=Apai_Sweep_12	15=Apai_Sweep_15	18=Apai_Sweep_06	21=Apai_Sweep_03	24=Apai_Idle_32	25=Apai_Idle_00
+Duck	24	0	0=Apai_Jab_09	2=Apai_Idle_32	4=Apai_Sweep_03	6=Apai_Duck_06	7=Apai_Duck_07	10=Apai_Duck_10	12=Apai_Duck_12	15=Apai_Sweep_03	19=Apai_Idle_32	22=Apai_Idle_00
+Shoulder	24	0	0=Apai_Sweep_15	2=Apai_Sweep_06	4=Apai_Shoulder_04	6=Apai_Shoulder_06	8=Apai_Shoulder_08	11=Apai_Shoulder_11	13=Apai_Shoulder_13	16=Apai_Shoulder_16	20=Apai_Idle_32	23=Apai_Idle_00
+Break	36	0	0=Apai_Shoulder_13	3=Apai_Shoulder_04	5=Apai_Break_05	7=Apai_Break_07	10=Apai_Break_10	11=Apai_Break_11	12=Apai_Break_12	16=Apai_Break_16	19=Apai_Break_19	22=Apai_Break_22	25=Apai_Break_07	28=Apai_Sweep_06	31=Apai_Idle_32	34=Apai_Idle_00
+Lift	31	0	0=Apai_Elbow_10	2=Apai_Idle_32	4=Apai_Lift_04	6=Apai_Lift_06	7=Apai_Lift_07	8=Apai_Lift_08	9=Apai_Lift_09	12=Apai_Lift_12	15=Apai_Lift_15	18=Apai_Lift_07	21=Apai_Lift_06	23=Apai_Lift_04	26=Apai_Idle_32	29=Apai_Idle_00
+Windmill	40	0	0=Apai_Duck_12	2=Apai_Windmill_02	4=Apai_Windmill_04	6=Apai_Windmill_06	8=Apai_Windmill_08	10=Apai_Windmill_10	11=Apai_Windmill_11	13=Apai_Windmill_13	15=Apai_Windmill_15	17=Apai_Windmill_17	19=Apai_Windmill_19	21=Apai_Windmill_21	23=Apai_Windmill_23	25=Apai_Windmill_25	27=Apai_Windmill_27	28=Apai_Exit_28	29=Apai_Exit_29	30=Apai_Exit_30	31=Apai_Exit_31	32=Apai_Exit_32	33=Apai_Exit_33	34=Apai_Exit_34	35=Apai_Exit_35	36=Apai_Exit_36	37=Apai_Exit_37	38=Apai_Exit_38	39=Apai_Exit_39
+Jump	16	0	0=Apai_Idle_32	2=Apai_Jump_02	5=Apai_Jump_05	8=Apai_Jump_08	12=Apai_Jump_12	15=Apai_Jump_15
+Chase	11	0	0=Apai_Lift_12	2=Apai_Lift_07	4=Apai_Chase_04	6=Apai_Jump_02	9=Apai_Jump_08
+Apex	14	0	0=Apai_Jump_15	4=Apai_Apex_04	9=Apai_Apex_09
+Fall	16	0	0=Apai_Fall_00	5=Apai_Fall_05	10=Apai_Fall_10
+Land	5	0	0=Apai_Land_00	2=Apai_Sweep_03	4=Apai_Idle_32
+AirLeft	18	0	0=Apai_Jump_08	2=Apai_AirLeft_02	4=Apai_AirLeft_04	5=Apai_AirLeft_05	8=Apai_AirLeft_08	9=Apai_AirLeft_09	12=Apai_Apex_04	16=Apai_Fall_00
+AirRight	20	0	0=Apai_AirLeft_09	2=Apai_AirRight_02	4=Apai_AirRight_04	6=Apai_AirRight_06	9=Apai_AirRight_09	10=Apai_AirRight_10	13=Apai_AirRight_13	16=Apai_Apex_04	19=Apai_Fall_00
+Slam	26	0	0=Apai_Apex_04	2=Apai_Slam_02	4=Apai_Slam_04	6=Apai_Slam_06	10=Apai_Slam_10	15=Apai_Slam_15	21=Apai_Slam_21
+Bounce	28	0	0=Apai_AirRight_10	2=Apai_Bounce_02	4=Apai_Bounce_04	6=Apai_Bounce_06	7=Apai_Bounce_07	11=Apai_Bounce_11	16=Apai_Bounce_16	23=Apai_Bounce_23
+Run	32	1	0=Apai_Run_00	3=Apai_Run_03	6=Apai_Run_06	9=Apai_Run_09	12=Apai_Run_12	16=Apai_Run_16	19=Apai_Run_19	22=Apai_Run_22	25=Apai_Run_25	28=Apai_Run_28
+In	24	1	0=Apai_In_00	3=Apai_In_03	6=Apai_In_06	9=Apai_In_09	12=Apai_In_12	15=Apai_In_15	18=Apai_In_18	21=Apai_In_21
+Out	24	1	0=Apai_Out_00	3=Apai_Out_03	6=Apai_Out_06	9=Apai_Out_09	12=Apai_Out_12	15=Apai_Out_15	18=Apai_Out_18	21=Apai_Out_21
+Slide	15	0	0=Apai_Idle_32	1=Apai_Duck_12	3=Apai_Slide_03	6=Apai_Slide_06	9=Apai_Slide_09	11=Apai_Land_00	13=Apai_Idle_32	14=Apai_Idle_00
+AirSlide	15	0	0=Apai_Jump_08	1=Apai_AirSlide_01	3=Apai_AirSlide_03	7=Apai_AirSlide_07	10=Apai_AirSlide_10	12=Apai_Jump_08	14=Apai_Apex_04
+Swap	7	0	0=Apai_Swap_00	1=Apai_Swap_01	2=Apai_Swap_02	4=Apai_Idle_32	6=Apai_Idle_00
+AirSwap	7	0	0=Apai_AirSwap_00	1=Apai_AirSwap_01	3=Apai_AirSwap_03	5=Apai_Jump_08	6=Apai_Apex_04
+Hurt	21	0	0=Apai_Hurt_00	2=Apai_Hurt_02	5=Apai_Hurt_05	8=Apai_Hurt_00	11=Apai_Hurt_11	14=Apai_Hurt_14	17=Apai_Idle_32	20=Apai_Idle_00
+AirHurt	21	0	0=Apai_AirHurt_00	3=Apai_AirHurt_03	8=Apai_AirHurt_08	12=Apai_AirHurt_12	17=Apai_Fall_00
+Down	26	0	0=Apai_Hurt_02	3=Apai_AirHurt_03	6=Apai_Down_06	9=Apai_Down_09	12=Apai_Down_12	18=Apai_Down_18
+Rise	19	0	0=Apai_Down_12	3=Apai_Down_06	6=Apai_Rise_06	9=Apai_Sweep_06	12=Apai_Sweep_03	15=Apai_Idle_32	18=Apai_Idle_00
+Lose	53	0	0=Apai_Hurt_02	4=Apai_AirHurt_03	7=Apai_Down_06	10=Apai_Down_09	14=Apai_Down_12	20=Apai_Rise_06	26=Apai_Lose_26	32=Apai_Rise_06	36=Apai_Down_06	40=Apai_Down_12	48=Apai_Lose_48
+Win	72	0	0=Apai_Idle_00	4=Apai_Idle_04	8=Apai_Idle_64	13=Apai_Win_13	17=Apai_Win_17	21=Apai_Win_21	26=Apai_Win_26	32=Apai_Win_21	39=Apai_Win_39	43=Apai_Win_21	52=Apai_Win_52	60=Apai_Win_21	68=Apai_Win_68

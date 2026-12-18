@@ -1,0 +1,487 @@
+native.log   32C66A2FFDDA6E8402C956F083436BB2E106226AF5BDE51A845B975BD613428B
+80  Initialize engine version: 2021.3.53f1 (5c710799360e)
+1089  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_0.png 2048x2048 RGBA32
+1099  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_1.png 2048x2048 RGBA32
+1109  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_2.png 2048x1240 RGBA32
+1131  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_3.png 1568x1488 RGBA32
+1174  APAI_BAKED 225
+1183  APAI_CHECKED sprites=225 samples=1880 errors=0
+1371  Exiting without the bug reporter. Application will terminate with return code 0
+recover.log   1020E3780A1471F474948AC1535CB87782C0C0F9D26B970BD994FE02BDB7B310
+78  Initialize engine version: 2021.3.53f1 (5c710799360e)
+243  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_0.png 2048x2048 RGBA32
+253  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_1.png 2048x2048 RGBA32
+263  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_2.png 2048x1240 RGBA32
+273  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_3.png 1568x1488 RGBA32
+283  KeyNotFoundException: The given key 'Apai_R2_Chase_06' was not present in the dictionary.
+291  Exiting without the bug reporter. Application will terminate with return code 1
+timing.log   06AB664CC28E763E74F3BE049581261A70A552D778A3B2D53C5F1C6C0714399D
+78  Initialize engine version: 2021.3.53f1 (5c710799360e)
+229  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_0.png 2048x2048 RGBA32
+239  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_1.png 2048x2048 RGBA32
+249  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_2.png 2048x1240 RGBA32
+259  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_3.png 1568x1488 RGBA32
+282  APAI_BAKED 225
+291  APAI_CHECKED sprites=225 samples=1880 errors=0
+471  Exiting without the bug reporter. Application will terminate with return code 0
+cold.log   54145695B8A934F810754639A6AE44A7429AF720977C6914DF068666B66C951E
+79  Initialize engine version: 2021.3.53f1 (5c710799360e)
+1086  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_0.png 2048x2048 RGBA32
+1098  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_1.png 2048x2048 RGBA32
+1110  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_2.png 2048x1240 RGBA32
+1122  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_3.png 1568x1488 RGBA32
+1134  APAI_CHECKED sprites=225 samples=1880 errors=0
+1145  APAI_POSE Hammer Apai_R2_Hammer_04
+1155  APAI_POSE Hammer Apai_R2_Hammer_09
+1165  APAI_POSE Hammer Apai_R2_Hammer_13
+1175  APAI_POSE Hammer Apai_R2_Hammer_14
+1185  APAI_POSE Hammer Apai_R2_Hammer_24
+1195  APAI_POSE Slide Apai_R2_Slide_01
+1205  APAI_POSE Slide Apai_Slide_03
+1215  APAI_POSE RushPunch Apai_R2_RushPunch_04
+1225  APAI_POSE RushPunch Apai_R2_RushPunch_06
+1235  APAI_POSE Jab Apai_Jab_02
+1245  APAI_POSE Scoop Apai_R2_Scoop_04
+1255  APAI_POSE Scoop Apai_R2_Scoop_07
+1265  APAI_POSE Scoop Apai_R2_Chase_01
+1275  APAI_POSE Chase Apai_Lift_07
+1285  APAI_POSE Chase Apai_R2_Chase_05
+1295  APAI_POSE Slam Apai_Slam_06
+1305  APAI_POSE Bounce Apai_Bounce_07
+1315  APAI_POSE AirHammer Apai_R2_AirHammer_04
+1325  APAI_POSE AirHammer Apai_R2_AirHammer_08
+1335  APAI_POSE AirHammer Apai_R2_AirHammer_09
+1345  APAI_PAIR Skater_Hurt_00 Sprites/Default
+1355  APAI_PAIR Apai_R2_Hammer_14 Sprites/Default
+1365  APAI_PAIR Skater_Hurt_00 Sprites/Default
+1375  APAI_PAIR Apai_R2_RushPunch_06 Sprites/Default
+1385  APAI_PAIR Skater_Hurt_00 Sprites/Default
+1395  APAI_PAIR Apai_R2_Scoop_07 Sprites/Default
+1580  Exiting without the bug reporter. Application will terminate with return code 0
+sync.log   A5C7F19DF8718471EBAAE06C13128105E130D9DFBD2F5E0AFA7B711EFBDA362D
+78  Initialize engine version: 2021.3.53f1 (5c710799360e)
+438  APAI_PLAY 0 tick=10 Swing.Jab Apai_Idle_00 hp=120 hits=0
+448  APAI_PLAY 0 tick=15 Hit.Jab Apai_Jab_05 hp=113 hits=1
+458  APAI_PLAY 0 tick=22 Swing.Elbow Apai_Jab_09 hp=113 hits=1
+468  APAI_PLAY 0 tick=28 Hit.Elbow Apai_Elbow_06 hp=104 hits=2
+478  APAI_PLAY 0 tick=36 Swing.Hammer Apai_R2_Hammer_00 hp=104 hits=2
+488  APAI_PLAY 0 tick=50 Hit.Hammer Apai_R2_Hammer_14 hp=72 hits=3
+498  APAI_PLAY 0 tick=66 Slide.None Apai_R2_Slide_01 hp=72 hits=3
+508  APAI_PLAY 0 tick=69 Swing.RushPunch Apai_R2_Slide_02 hp=72 hits=3
+518  APAI_PLAY 0 tick=75 Hit.RushPunch Apai_R2_RushPunch_06 hp=64 hits=4
+528  APAI_PLAY 0 tick=83 Swing.Jab Apai_Idle_00 hp=64 hits=4
+538  APAI_PLAY 0 tick=88 Hit.Jab Apai_Jab_05 hp=59 hits=5
+548  APAI_PLAY 0 tick=95 Swing.Elbow Apai_Jab_09 hp=59 hits=5
+558  APAI_PLAY 0 tick=101 Hit.Elbow Apai_Elbow_06 hp=53 hits=6
+568  APAI_PLAY 0 tick=109 Swing.Lift Apai_Elbow_10 hp=53 hits=6
+578  APAI_PLAY 0 tick=118 Hit.Lift Apai_Lift_09 hp=45 hits=7
+588  APAI_PLAY 1 tick=10 Swing.Jab Apai_Idle_00 hp=120 hits=0
+598  APAI_PLAY 1 tick=15 Hit.Jab Apai_Jab_05 hp=113 hits=1
+608  APAI_PLAY 1 tick=22 Swing.Elbow Apai_Jab_09 hp=113 hits=1
+618  APAI_PLAY 1 tick=28 Hit.Elbow Apai_Elbow_06 hp=104 hits=2
+628  APAI_PLAY 1 tick=36 Swing.Lift Apai_Elbow_10 hp=104 hits=2
+638  APAI_PLAY 1 tick=45 Hit.Lift Apai_Lift_09 hp=89 hits=3
+648  APAI_PLAY 1 tick=52 Jump.None Apai_R2_Chase_01 hp=89 hits=3
+658  APAI_PLAY 1 tick=54 Swing.AirLeft Apai_Jump_08 hp=89 hits=3
+668  APAI_PLAY 1 tick=59 Hit.AirLeft Apai_AirLeft_05 hp=82 hits=4
+678  APAI_PLAY 1 tick=66 Swing.AirRight Apai_AirLeft_09 hp=82 hits=4
+688  APAI_PLAY 1 tick=72 Hit.AirRight Apai_AirRight_06 hp=74 hits=5
+698  APAI_PLAY 1 tick=80 Swing.Bounce Apai_AirRight_10 hp=74 hits=5
+708  APAI_PLAY 1 tick=87 Hit.Bounce Apai_Bounce_07 hp=61 hits=6
+718  APAI_PLAY 1 tick=103 Land.None,Bounce.None Apai_Land_00 hp=61 hits=6
+728  APAI_PLAY 1 tick=107 Slide.None Apai_R2_Slide_01 hp=61 hits=6
+738  APAI_PLAY 1 tick=110 Swing.Scoop Apai_R2_Slide_02 hp=61 hits=6
+748  APAI_PLAY 1 tick=117 Hit.Scoop Apai_R2_Scoop_07 hp=55 hits=7
+758  APAI_PLAY 1 tick=124 Jump.None Apai_R2_Chase_01 hp=55 hits=7
+768  APAI_PLAY 1 tick=133 Swing.AirHammer Apai_Apex_04 hp=55 hits=7
+778  APAI_PLAY 1 tick=142 Hit.AirHammer Apai_R2_AirHammer_09 hp=41 hits=8
+788  APAI_PLAY 1 tick=158 Land.None Apai_Land_00 hp=41 hits=8
+798  APAI_PLAY 2 tick=10 Swing.Hammer Apai_R2_Hammer_00 hp=120 hits=0
+808  APAI_PLAY 3 tick=10 Jump.None Apai_Idle_32 hp=120 hits=0
+818  APAI_PLAY 3 tick=26 Swing.AirHammer Apai_Apex_04 hp=120 hits=0
+828  APAI_PLAY 3 tick=35 Hit.AirHammer Apai_R2_AirHammer_09 hp=85 hits=1
+838  APAI_PLAY 3 tick=52 Land.None Apai_Land_00 hp=85 hits=0
+848  APAI_PLAY 4 tick=10 Slide.None Apai_R2_Slide_01 hp=120 hits=0
+858  APAI_PLAY 5 tick=10 Swing.Jab Apai_Idle_00 hp=120 hits=0
+868  APAI_PLAY 5 tick=15 Hit.Jab Apai_Jab_05 hp=113 hits=1
+878  APAI_PLAY 5 tick=22 Swing.Hammer Apai_R2_Hammer_00 hp=113 hits=1
+888  APAI_PLAY 5 tick=36 Hit.Hammer Apai_R2_Hammer_14 hp=81 hits=2
+898  APAI_PLAY 6 tick=10 Swing.Hammer Apai_R2_Hammer_00 hp=120 hits=0
+908  APAI_PLAY 6 tick=24 Hit.Hammer Apai_R2_Hammer_14 hp=88 hits=1
+918  APAI_PLAY 7 tick=10 Jump.None Apai_Idle_32 hp=120 hits=0
+928  APAI_PLAY 7 tick=29 Swing.Slam Apai_Apex_04 hp=120 hits=0
+938  APAI_PLAY 7 tick=35 Hit.Slam Apai_Slam_06 hp=104 hits=1
+948  APAI_PLAY 7 tick=50 Land.None Apai_Land_00 hp=104 hits=0
+958  APAI_PLAY 8 tick=10 Jump.None Apai_Idle_32 hp=120 hits=0
+968  APAI_PLAY 8 tick=52 Swing.AirHammer Apai_Apex_04 hp=120 hits=0
+978  APAI_PLAY 8 tick=61 Hit.AirHammer Apai_R2_AirHammer_09 hp=85 hits=1
+988  APAI_PLAY 8 tick=73 Land.None Apai_Land_00 hp=85 hits=1
+998  APAI_PLAY 9 tick=10 Slide.None Apai_R2_Slide_01 hp=120 hits=0
+1008  APAI_PLAY 9 tick=14 Swing.Scoop Apai_R2_Slide_02 hp=120 hits=0
+1018  APAI_PLAY 9 tick=21 Hit.Scoop Apai_R2_Scoop_07 hp=108 hits=1
+1028  APAI_PLAY 9 tick=28 Jump.None Apai_R2_Chase_01 hp=108 hits=1
+1211  Exiting without the bug reporter. Application will terminate with return code 0
+tight.log   F22D155BC456EA66CE4579F82C7A2695A2A1C3F51409922364B8B633955511CD
+78  Initialize engine version: 2021.3.53f1 (5c710799360e)
+229  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_0.png 2048x2048 RGBA32
+239  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_1.png 2048x2048 RGBA32
+249  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_2.png 2048x1240 RGBA32
+259  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_3.png 1568x1488 RGBA32
+284  APAI_BAKED 225
+293  APAI_CHECKED sprites=225 samples=1880 errors=0
+473  Exiting without the bug reporter. Application will terminate with return code 0
+compare.log   62214E50D2ED7F100FDA3685EFAD2D4CA02F18B7B6DDAF786B084FC5AB741502
+78  Initialize engine version: 2021.3.53f1 (5c710799360e)
+243  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_0.png 2048x2048 RGBA32
+254  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_1.png 2048x2048 RGBA32
+265  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_2.png 2048x1240 RGBA32
+276  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_3.png 1568x1488 RGBA32
+287  APAI_CHECKED sprites=225 samples=1880 errors=0
+297  APAI_PLAY 0 tick=10 Swing.Jab Apai_Idle_00 hp=120 hits=0
+307  APAI_PLAY 0 tick=15 Hit.Jab Apai_Jab_05 hp=113 hits=1
+317  APAI_PLAY 0 tick=22 Swing.Elbow Apai_Jab_09 hp=113 hits=1
+327  APAI_PLAY 0 tick=28 Hit.Elbow Apai_Elbow_06 hp=104 hits=2
+337  APAI_PLAY 0 tick=36 Swing.Hammer Apai_R2_Hammer_00 hp=104 hits=2
+347  APAI_PLAY 0 tick=50 Hit.Hammer Apai_R2_Hammer_14 hp=72 hits=3
+357  APAI_PLAY 0 tick=66 Slide.None Apai_R2_Slide_01 hp=72 hits=3
+367  APAI_PLAY 0 tick=69 Swing.RushPunch Apai_R2_Slide_02 hp=72 hits=3
+377  APAI_PLAY 0 tick=75 Hit.RushPunch Apai_R2_RushPunch_06 hp=64 hits=4
+387  APAI_PLAY 0 tick=83 Swing.Jab Apai_Idle_00 hp=64 hits=4
+397  APAI_PLAY 0 tick=88 Hit.Jab Apai_Jab_05 hp=59 hits=5
+407  APAI_PLAY 0 tick=95 Swing.Elbow Apai_Jab_09 hp=59 hits=5
+417  APAI_PLAY 0 tick=101 Hit.Elbow Apai_Elbow_06 hp=53 hits=6
+427  APAI_PLAY 0 tick=109 Swing.Lift Apai_Elbow_10 hp=53 hits=6
+437  APAI_PLAY 0 tick=118 Hit.Lift Apai_Lift_09 hp=45 hits=7
+447  APAI_PLAY 1 tick=10 Swing.Jab Apai_Idle_00 hp=120 hits=0
+457  APAI_PLAY 1 tick=15 Hit.Jab Apai_Jab_05 hp=113 hits=1
+467  APAI_PLAY 1 tick=22 Swing.Elbow Apai_Jab_09 hp=113 hits=1
+477  APAI_PLAY 1 tick=28 Hit.Elbow Apai_Elbow_06 hp=104 hits=2
+487  APAI_PLAY 1 tick=36 Swing.Lift Apai_Elbow_10 hp=104 hits=2
+497  APAI_PLAY 1 tick=45 Hit.Lift Apai_Lift_09 hp=89 hits=3
+507  APAI_PLAY 1 tick=52 Jump.None Apai_R2_Chase_01 hp=89 hits=3
+517  APAI_PLAY 1 tick=54 Swing.AirLeft Apai_AirRight_10 hp=89 hits=3
+527  APAI_PLAY 1 tick=59 Hit.AirLeft Apai_AirLeft_05 hp=82 hits=4
+537  APAI_PLAY 1 tick=66 Swing.AirRight Apai_AirLeft_09 hp=82 hits=4
+547  APAI_PLAY 1 tick=72 Hit.AirRight Apai_AirRight_06 hp=74 hits=5
+557  APAI_PLAY 1 tick=80 Swing.Bounce Apai_AirRight_10 hp=74 hits=5
+567  APAI_PLAY 1 tick=87 Hit.Bounce Apai_Bounce_07 hp=61 hits=6
+577  APAI_PLAY 1 tick=103 Land.None,Bounce.None Apai_Land_00 hp=61 hits=6
+587  APAI_PLAY 1 tick=107 Slide.None Apai_R2_Slide_01 hp=61 hits=6
+597  APAI_PLAY 1 tick=110 Swing.Scoop Apai_R2_Slide_02 hp=61 hits=6
+607  APAI_PLAY 1 tick=117 Hit.Scoop Apai_R2_Scoop_07 hp=55 hits=7
+617  APAI_PLAY 1 tick=124 Jump.None Apai_R2_Chase_01 hp=55 hits=7
+627  APAI_PLAY 1 tick=133 Swing.AirHammer Apai_Apex_04 hp=55 hits=7
+637  APAI_PLAY 1 tick=142 Hit.AirHammer Apai_R2_AirHammer_09 hp=41 hits=8
+647  APAI_PLAY 1 tick=158 Land.None Apai_Land_00 hp=41 hits=8
+657  APAI_PLAY 2 tick=10 Swing.Hammer Apai_R2_Hammer_00 hp=120 hits=0
+667  APAI_PLAY 3 tick=10 Jump.None Apai_Idle_32 hp=120 hits=0
+677  APAI_PLAY 3 tick=26 Swing.AirHammer Apai_Apex_04 hp=120 hits=0
+687  APAI_PLAY 3 tick=35 Hit.AirHammer Apai_R2_AirHammer_09 hp=85 hits=1
+697  APAI_PLAY 3 tick=52 Land.None Apai_Land_00 hp=85 hits=0
+707  APAI_PLAY 4 tick=10 Slide.None Apai_R2_Slide_01 hp=120 hits=0
+717  APAI_PLAY 5 tick=10 Swing.Jab Apai_Idle_00 hp=120 hits=0
+727  APAI_PLAY 5 tick=15 Hit.Jab Apai_Jab_05 hp=113 hits=1
+737  APAI_PLAY 5 tick=22 Swing.Hammer Apai_R2_Hammer_00 hp=113 hits=1
+747  APAI_PLAY 5 tick=36 Hit.Hammer Apai_R2_Hammer_14 hp=81 hits=2
+757  APAI_PLAY 6 tick=10 Swing.Hammer Apai_R2_Hammer_00 hp=120 hits=0
+767  APAI_PLAY 6 tick=24 Hit.Hammer Apai_R2_Hammer_14 hp=88 hits=1
+777  APAI_PLAY 7 tick=10 Jump.None Apai_Idle_32 hp=120 hits=0
+787  APAI_PLAY 7 tick=29 Swing.Slam Apai_Apex_04 hp=120 hits=0
+797  APAI_PLAY 7 tick=35 Hit.Slam Apai_Slam_06 hp=104 hits=1
+807  APAI_PLAY 7 tick=50 Land.None Apai_Land_00 hp=104 hits=0
+817  APAI_PLAY 8 tick=10 Jump.None Apai_Idle_32 hp=120 hits=0
+827  APAI_PLAY 8 tick=52 Swing.AirHammer Apai_Apex_04 hp=120 hits=0
+837  APAI_PLAY 8 tick=61 Hit.AirHammer Apai_R2_AirHammer_09 hp=85 hits=1
+847  APAI_PLAY 8 tick=73 Land.None Apai_Land_00 hp=85 hits=1
+857  APAI_PLAY 9 tick=10 Slide.None Apai_R2_Slide_01 hp=120 hits=0
+867  APAI_PLAY 9 tick=14 Swing.Scoop Apai_R2_Slide_02 hp=120 hits=0
+877  APAI_PLAY 9 tick=21 Hit.Scoop Apai_R2_Scoop_07 hp=108 hits=1
+887  APAI_PLAY 9 tick=28 Jump.None Apai_R2_Chase_01 hp=108 hits=1
+1068  Exiting without the bug reporter. Application will terminate with return code 0
+final.log   E58F48C30EE9C045AA3D07A3A3C8A276D1723217CDE24B27E836AB32E024827D
+79  Initialize engine version: 2021.3.53f1 (5c710799360e)
+1239  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_0.png 2048x2048 RGBA32
+1250  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_1.png 2048x2048 RGBA32
+1261  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_2.png 2048x1240 RGBA32
+1272  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_3.png 1568x1488 RGBA32
+1283  APAI_CHECKED sprites=225 samples=1880 errors=0
+1293  APAI_PLAY 0 tick=10 Swing.Jab Apai_Idle_00 hp=120 hits=0
+1303  APAI_PLAY 0 tick=15 Hit.Jab Apai_Jab_05 hp=113 hits=1
+1313  APAI_PLAY 0 tick=22 Swing.Elbow Apai_Jab_09 hp=113 hits=1
+1323  APAI_PLAY 0 tick=28 Hit.Elbow Apai_Elbow_06 hp=104 hits=2
+1333  APAI_PLAY 0 tick=36 Swing.Hammer Apai_R2_Hammer_00 hp=104 hits=2
+1343  APAI_PLAY 0 tick=50 Hit.Hammer Apai_R2_Hammer_14 hp=72 hits=3
+1353  APAI_PLAY 0 tick=66 Slide.None Apai_R2_Slide_01 hp=72 hits=3
+1363  APAI_PLAY 0 tick=69 Swing.RushPunch Apai_R2_Slide_02 hp=72 hits=3
+1373  APAI_PLAY 0 tick=75 Hit.RushPunch Apai_R2_RushPunch_06 hp=64 hits=4
+1383  APAI_PLAY 0 tick=83 Swing.Jab Apai_Idle_00 hp=64 hits=4
+1393  APAI_PLAY 0 tick=88 Hit.Jab Apai_Jab_05 hp=59 hits=5
+1403  APAI_PLAY 0 tick=95 Swing.Elbow Apai_Jab_09 hp=59 hits=5
+1413  APAI_PLAY 0 tick=101 Hit.Elbow Apai_Elbow_06 hp=53 hits=6
+1423  APAI_PLAY 0 tick=109 Swing.Lift Apai_Elbow_10 hp=53 hits=6
+1433  APAI_PLAY 0 tick=118 Hit.Lift Apai_Lift_09 hp=45 hits=7
+1443  APAI_PLAY 1 tick=10 Swing.Jab Apai_Idle_00 hp=120 hits=0
+1453  APAI_PLAY 1 tick=15 Hit.Jab Apai_Jab_05 hp=113 hits=1
+1463  APAI_PLAY 1 tick=22 Swing.Elbow Apai_Jab_09 hp=113 hits=1
+1473  APAI_PLAY 1 tick=28 Hit.Elbow Apai_Elbow_06 hp=104 hits=2
+1483  APAI_PLAY 1 tick=36 Swing.Lift Apai_Elbow_10 hp=104 hits=2
+1493  APAI_PLAY 1 tick=45 Hit.Lift Apai_Lift_09 hp=89 hits=3
+1503  APAI_PLAY 1 tick=52 Jump.None Apai_R2_Chase_01 hp=89 hits=3
+1513  APAI_PLAY 1 tick=54 Swing.AirLeft Apai_AirRight_10 hp=89 hits=3
+1523  APAI_PLAY 1 tick=59 Hit.AirLeft Apai_AirLeft_05 hp=82 hits=4
+1533  APAI_PLAY 1 tick=66 Swing.AirRight Apai_AirLeft_09 hp=82 hits=4
+1543  APAI_PLAY 1 tick=72 Hit.AirRight Apai_AirRight_06 hp=74 hits=5
+1553  APAI_PLAY 1 tick=80 Swing.Bounce Apai_AirRight_10 hp=74 hits=5
+1563  APAI_PLAY 1 tick=87 Hit.Bounce Apai_Bounce_07 hp=61 hits=6
+1573  APAI_PLAY 1 tick=103 Land.None,Bounce.None Apai_Land_00 hp=61 hits=6
+1583  APAI_PLAY 1 tick=107 Slide.None Apai_R2_Slide_01 hp=61 hits=6
+1593  APAI_PLAY 1 tick=110 Swing.Scoop Apai_R2_Slide_02 hp=61 hits=6
+1603  APAI_PLAY 1 tick=117 Hit.Scoop Apai_R2_Scoop_07 hp=55 hits=7
+1613  APAI_PLAY 1 tick=124 Jump.None Apai_R2_Chase_01 hp=55 hits=7
+1623  APAI_PLAY 1 tick=133 Swing.AirHammer Apai_Apex_04 hp=55 hits=7
+1633  APAI_PLAY 1 tick=142 Hit.AirHammer Apai_R2_AirHammer_09 hp=41 hits=8
+1643  APAI_PLAY 1 tick=158 Land.None Apai_Land_00 hp=41 hits=8
+1653  APAI_PLAY 2 tick=10 Swing.Hammer Apai_R2_Hammer_00 hp=120 hits=0
+1663  APAI_PLAY 3 tick=10 Jump.None Apai_Idle_32 hp=120 hits=0
+1673  APAI_PLAY 3 tick=26 Swing.AirHammer Apai_Apex_04 hp=120 hits=0
+1683  APAI_PLAY 3 tick=35 Hit.AirHammer Apai_R2_AirHammer_09 hp=85 hits=1
+1693  APAI_PLAY 3 tick=52 Land.None Apai_Land_00 hp=85 hits=0
+1703  APAI_PLAY 4 tick=10 Slide.None Apai_R2_Slide_01 hp=120 hits=0
+1713  APAI_PLAY 5 tick=10 Swing.Jab Apai_Idle_00 hp=120 hits=0
+1723  APAI_PLAY 5 tick=15 Hit.Jab Apai_Jab_05 hp=113 hits=1
+1733  APAI_PLAY 5 tick=22 Swing.Hammer Apai_R2_Hammer_00 hp=113 hits=1
+1743  APAI_PLAY 5 tick=36 Hit.Hammer Apai_R2_Hammer_14 hp=81 hits=2
+1753  APAI_PLAY 6 tick=10 Swing.Hammer Apai_R2_Hammer_00 hp=120 hits=0
+1763  APAI_PLAY 6 tick=24 Hit.Hammer Apai_R2_Hammer_14 hp=88 hits=1
+1773  APAI_PLAY 7 tick=10 Jump.None Apai_Idle_32 hp=120 hits=0
+1783  APAI_PLAY 7 tick=29 Swing.Slam Apai_Apex_04 hp=120 hits=0
+1793  APAI_PLAY 7 tick=35 Hit.Slam Apai_Slam_06 hp=104 hits=1
+1803  APAI_PLAY 7 tick=50 Land.None Apai_Land_00 hp=104 hits=0
+1813  APAI_PLAY 8 tick=10 Jump.None Apai_Idle_32 hp=120 hits=0
+1823  APAI_PLAY 8 tick=52 Swing.AirHammer Apai_Apex_04 hp=120 hits=0
+1833  APAI_PLAY 8 tick=61 Hit.AirHammer Apai_R2_AirHammer_09 hp=85 hits=1
+1843  APAI_PLAY 8 tick=73 Land.None Apai_Land_00 hp=85 hits=1
+1853  APAI_PLAY 9 tick=10 Slide.None Apai_R2_Slide_01 hp=120 hits=0
+1863  APAI_PLAY 9 tick=14 Swing.Scoop Apai_R2_Slide_02 hp=120 hits=0
+1873  APAI_PLAY 9 tick=21 Hit.Scoop Apai_R2_Scoop_07 hp=108 hits=1
+1883  APAI_PLAY 9 tick=28 Jump.None Apai_R2_Chase_01 hp=108 hits=1
+1893  APAI_CHECKED sprites=225 samples=1880 errors=0
+1905  APAI_POSE Hammer Apai_R2_Hammer_04
+1916  APAI_POSE Hammer Apai_R2_Hammer_09
+1927  APAI_POSE Hammer Apai_R2_Hammer_13
+1938  APAI_POSE Hammer Apai_R2_Hammer_14
+1949  APAI_POSE Hammer Apai_R2_Hammer_24
+1960  APAI_POSE Slide Apai_R2_Slide_01
+1971  APAI_POSE Slide Apai_Slide_03
+1982  APAI_POSE RushPunch Apai_R2_RushPunch_04
+1993  APAI_POSE RushPunch Apai_R2_RushPunch_06
+2004  APAI_POSE Jab Apai_Jab_02
+2015  APAI_POSE Scoop Apai_R2_Scoop_04
+2026  APAI_POSE Scoop Apai_R2_Scoop_07
+2037  APAI_POSE Scoop Apai_R2_Chase_01
+2048  APAI_POSE Chase Apai_AirLeft_09
+2059  APAI_POSE Chase Apai_Jump_02
+2070  APAI_POSE Slam Apai_Slam_06
+2081  APAI_POSE Bounce Apai_Bounce_07
+2092  APAI_POSE AirHammer Apai_R2_AirHammer_04
+2103  APAI_POSE AirHammer Apai_R2_AirHammer_08
+2114  APAI_POSE AirHammer Apai_R2_AirHammer_09
+2125  APAI_PAIR Skater_RX_HurtJab_00 Sprites/Default
+2136  APAI_PAIR Apai_R2_Hammer_14 Sprites/Default
+2147  APAI_PAIR Skater_RX_HurtJab_00 Sprites/Default
+2158  APAI_PAIR Apai_R2_RushPunch_06 Sprites/Default
+2169  APAI_PAIR Skater_Hurt_00 Sprites/Default
+2180  APAI_PAIR Apai_R2_Scoop_07 Sprites/Default
+2368  Exiting without the bug reporter. Application will terminate with return code 0
+jump.log   FA4BCE35985290E9361F10BD9AA4F90DED07D7AC203EB9E9EB88B9ECE10F4714
+80  Initialize engine version: 2021.3.53f1 (5c710799360e)
+1246  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_0.png 2048x2048 RGBA32
+1257  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_1.png 2048x2048 RGBA32
+1268  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_2.png 2048x1240 RGBA32
+1279  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_3.png 1568x1488 RGBA32
+1306  APAI_BAKED 225
+1316  APAI_CHECKED sprites=225 samples=1880 errors=0
+1327  APAI_CHECKED sprites=225 samples=1880 errors=0
+1338  APAI_PLAY 0 tick=10 Swing.Jab Apai_Idle_00 hp=120 hits=0
+1349  APAI_PLAY 0 tick=15 Hit.Jab Apai_Jab_05 hp=113 hits=1
+1360  APAI_PLAY 0 tick=22 Swing.Elbow Apai_Jab_09 hp=113 hits=1
+1371  APAI_PLAY 0 tick=28 Hit.Elbow Apai_Elbow_06 hp=104 hits=2
+1382  APAI_PLAY 0 tick=36 Swing.Hammer Apai_R2_Hammer_00 hp=104 hits=2
+1393  APAI_PLAY 0 tick=50 Hit.Hammer Apai_R2_Hammer_14 hp=72 hits=3
+1404  APAI_PLAY 0 tick=66 Slide.None Apai_R2_Slide_01 hp=72 hits=3
+1415  APAI_PLAY 0 tick=69 Swing.RushPunch Apai_R2_Slide_02 hp=72 hits=3
+1426  APAI_PLAY 0 tick=75 Hit.RushPunch Apai_R2_RushPunch_06 hp=64 hits=4
+1437  APAI_PLAY 0 tick=83 Swing.Jab Apai_Idle_00 hp=64 hits=4
+1448  APAI_PLAY 0 tick=88 Hit.Jab Apai_Jab_05 hp=59 hits=5
+1459  APAI_PLAY 0 tick=95 Swing.Elbow Apai_Jab_09 hp=59 hits=5
+1470  APAI_PLAY 0 tick=101 Hit.Elbow Apai_Elbow_06 hp=53 hits=6
+1481  APAI_PLAY 0 tick=109 Swing.Lift Apai_Elbow_10 hp=53 hits=6
+1492  APAI_PLAY 0 tick=118 Hit.Lift Apai_Lift_09 hp=45 hits=7
+1503  APAI_PLAY 1 tick=10 Swing.Jab Apai_Idle_00 hp=120 hits=0
+1514  APAI_PLAY 1 tick=15 Hit.Jab Apai_Jab_05 hp=113 hits=1
+1525  APAI_PLAY 1 tick=22 Swing.Elbow Apai_Jab_09 hp=113 hits=1
+1536  APAI_PLAY 1 tick=28 Hit.Elbow Apai_Elbow_06 hp=104 hits=2
+1547  APAI_PLAY 1 tick=36 Swing.Lift Apai_Elbow_10 hp=104 hits=2
+1558  APAI_PLAY 1 tick=45 Hit.Lift Apai_Lift_09 hp=89 hits=3
+1569  APAI_PLAY 1 tick=52 Jump.None Apai_R2_Chase_01 hp=89 hits=3
+1580  APAI_PLAY 1 tick=54 Swing.AirLeft Apai_AirRight_10 hp=89 hits=3
+1591  APAI_PLAY 1 tick=59 Hit.AirLeft Apai_AirLeft_05 hp=82 hits=4
+1602  APAI_PLAY 1 tick=66 Swing.AirRight Apai_AirLeft_09 hp=82 hits=4
+1613  APAI_PLAY 1 tick=72 Hit.AirRight Apai_AirRight_06 hp=74 hits=5
+1624  APAI_PLAY 1 tick=80 Swing.Bounce Apai_AirRight_10 hp=74 hits=5
+1635  APAI_PLAY 1 tick=87 Hit.Bounce Apai_Bounce_07 hp=61 hits=6
+1646  APAI_PLAY 1 tick=103 Land.None,Bounce.None Apai_Land_00 hp=61 hits=6
+1657  APAI_PLAY 1 tick=107 Slide.None Apai_R2_Slide_01 hp=61 hits=6
+1668  APAI_PLAY 1 tick=110 Swing.Scoop Apai_R2_Slide_02 hp=61 hits=6
+1679  APAI_PLAY 1 tick=117 Hit.Scoop Apai_R2_Scoop_07 hp=55 hits=7
+1690  APAI_PLAY 1 tick=124 Jump.None Apai_R2_Chase_01 hp=55 hits=7
+1701  APAI_PLAY 1 tick=133 Swing.AirHammer Apai_Apex_04 hp=55 hits=7
+1712  APAI_PLAY 1 tick=142 Hit.AirHammer Apai_R2_AirHammer_09 hp=41 hits=8
+1723  APAI_PLAY 1 tick=159 Land.None Apai_Land_00 hp=41 hits=8
+1734  APAI_PLAY 2 tick=10 Swing.Hammer Apai_R2_Hammer_00 hp=120 hits=0
+1745  APAI_PLAY 3 tick=10 Jump.None Apai_Jump_02 hp=120 hits=0
+1756  APAI_PLAY 3 tick=26 Swing.AirHammer Apai_Apex_04 hp=120 hits=0
+1767  APAI_PLAY 3 tick=35 Hit.AirHammer Apai_R2_AirHammer_09 hp=85 hits=1
+1778  APAI_PLAY 3 tick=52 Land.None Apai_Land_00 hp=85 hits=0
+1789  APAI_PLAY 4 tick=10 Slide.None Apai_R2_Slide_01 hp=120 hits=0
+1800  APAI_PLAY 5 tick=10 Swing.Jab Apai_Idle_00 hp=120 hits=0
+1811  APAI_PLAY 5 tick=15 Hit.Jab Apai_Jab_05 hp=113 hits=1
+1822  APAI_PLAY 5 tick=22 Swing.Hammer Apai_R2_Hammer_00 hp=113 hits=1
+1833  APAI_PLAY 5 tick=36 Hit.Hammer Apai_R2_Hammer_14 hp=81 hits=2
+1844  APAI_PLAY 6 tick=10 Swing.Hammer Apai_R2_Hammer_00 hp=120 hits=0
+1855  APAI_PLAY 6 tick=24 Hit.Hammer Apai_R2_Hammer_14 hp=88 hits=1
+1866  APAI_PLAY 7 tick=10 Jump.None Apai_Jump_02 hp=120 hits=0
+1877  APAI_PLAY 7 tick=29 Swing.Slam Apai_Apex_04 hp=120 hits=0
+1888  APAI_PLAY 7 tick=35 Hit.Slam Apai_Slam_06 hp=104 hits=1
+1899  APAI_PLAY 7 tick=50 Land.None Apai_Land_00 hp=104 hits=0
+1910  APAI_PLAY 8 tick=10 Jump.None Apai_Jump_02 hp=120 hits=0
+1921  APAI_PLAY 8 tick=52 Swing.AirHammer Apai_Apex_04 hp=120 hits=0
+1932  APAI_PLAY 8 tick=61 Hit.AirHammer Apai_R2_AirHammer_09 hp=85 hits=1
+1943  APAI_PLAY 8 tick=73 Land.None Apai_Land_00 hp=85 hits=1
+1954  APAI_PLAY 9 tick=10 Slide.None Apai_R2_Slide_01 hp=120 hits=0
+1965  APAI_PLAY 9 tick=14 Swing.Scoop Apai_R2_Slide_02 hp=120 hits=0
+1976  APAI_PLAY 9 tick=21 Hit.Scoop Apai_R2_Scoop_07 hp=108 hits=1
+1987  APAI_PLAY 9 tick=28 Jump.None Apai_R2_Chase_01 hp=108 hits=1
+1998  APAI_CHECKED sprites=225 samples=1880 errors=0
+2011  APAI_POSE Hammer Apai_R2_Hammer_04
+2023  APAI_POSE Hammer Apai_R2_Hammer_09
+2035  APAI_POSE Hammer Apai_R2_Hammer_13
+2047  APAI_POSE Hammer Apai_R2_Hammer_14
+2059  APAI_POSE Hammer Apai_R2_Hammer_24
+2071  APAI_POSE Slide Apai_R2_Slide_01
+2083  APAI_POSE Slide Apai_Slide_03
+2095  APAI_POSE RushPunch Apai_R2_RushPunch_04
+2107  APAI_POSE RushPunch Apai_R2_RushPunch_06
+2119  APAI_POSE Jab Apai_Jab_02
+2131  APAI_POSE Scoop Apai_R2_Scoop_04
+2143  APAI_POSE Scoop Apai_R2_Scoop_07
+2155  APAI_POSE Scoop Apai_R2_Chase_01
+2167  APAI_POSE Chase Apai_AirLeft_09
+2179  APAI_POSE Chase Apai_Jump_02
+2191  APAI_POSE Slam Apai_Slam_06
+2203  APAI_POSE Bounce Apai_Bounce_07
+2215  APAI_POSE AirHammer Apai_R2_AirHammer_04
+2227  APAI_POSE AirHammer Apai_R2_AirHammer_08
+2239  APAI_POSE AirHammer Apai_R2_AirHammer_09
+2251  APAI_PAIR Skater_RX_HurtJab_00 Sprites/Default
+2263  APAI_PAIR Apai_R2_Hammer_14 Sprites/Default
+2275  APAI_PAIR Skater_RX_HurtJab_00 Sprites/Default
+2287  APAI_PAIR Apai_R2_RushPunch_06 Sprites/Default
+2299  APAI_PAIR Skater_Hurt_00 Sprites/Default
+2311  APAI_PAIR Apai_R2_Scoop_07 Sprites/Default
+2502  Exiting without the bug reporter. Application will terminate with return code 0
+last.log   0D4500422457F375A4C92F62C127B71A0EB61EDC1A519FFF4A2D770F47FECB5B
+79  Initialize engine version: 2021.3.53f1 (5c710799360e)
+1239  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_0.png 2048x2048 RGBA32
+1250  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_1.png 2048x2048 RGBA32
+1261  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_2.png 2048x1240 RGBA32
+1272  APAI_SHEET Assets/Backbeat/Art/Apai/Apai_3.png 1568x1488 RGBA32
+1283  APAI_CHECKED sprites=225 samples=1880 errors=0
+1293  APAI_PLAY 0 tick=10 Swing.Jab Apai_Idle_00 hp=120 hits=0
+1303  APAI_PLAY 0 tick=15 Hit.Jab Apai_Jab_05 hp=113 hits=1
+1313  APAI_PLAY 0 tick=22 Swing.Elbow Apai_Jab_09 hp=113 hits=1
+1323  APAI_PLAY 0 tick=28 Hit.Elbow Apai_Elbow_06 hp=104 hits=2
+1333  APAI_PLAY 0 tick=36 Swing.Hammer Apai_R2_Hammer_00 hp=104 hits=2
+1343  APAI_PLAY 0 tick=50 Hit.Hammer Apai_R2_Hammer_14 hp=72 hits=3
+1353  APAI_PLAY 0 tick=66 Slide.None Apai_R2_Slide_01 hp=72 hits=3
+1363  APAI_PLAY 0 tick=69 Swing.RushPunch Apai_R2_Slide_02 hp=72 hits=3
+1373  APAI_PLAY 0 tick=75 Hit.RushPunch Apai_R2_RushPunch_06 hp=64 hits=4
+1383  APAI_PLAY 0 tick=83 Swing.Jab Apai_Idle_00 hp=64 hits=4
+1393  APAI_PLAY 0 tick=88 Hit.Jab Apai_Jab_05 hp=59 hits=5
+1403  APAI_PLAY 0 tick=95 Swing.Elbow Apai_Jab_09 hp=59 hits=5
+1413  APAI_PLAY 0 tick=101 Hit.Elbow Apai_Elbow_06 hp=53 hits=6
+1423  APAI_PLAY 0 tick=109 Swing.Lift Apai_Elbow_10 hp=53 hits=6
+1433  APAI_PLAY 0 tick=118 Hit.Lift Apai_Lift_09 hp=45 hits=7
+1443  APAI_PLAY 1 tick=10 Swing.Jab Apai_Idle_00 hp=120 hits=0
+1453  APAI_PLAY 1 tick=15 Hit.Jab Apai_Jab_05 hp=113 hits=1
+1463  APAI_PLAY 1 tick=22 Swing.Elbow Apai_Jab_09 hp=113 hits=1
+1473  APAI_PLAY 1 tick=28 Hit.Elbow Apai_Elbow_06 hp=104 hits=2
+1483  APAI_PLAY 1 tick=36 Swing.Lift Apai_Elbow_10 hp=104 hits=2
+1493  APAI_PLAY 1 tick=45 Hit.Lift Apai_Lift_09 hp=89 hits=3
+1503  APAI_PLAY 1 tick=52 Jump.None Apai_R2_Chase_01 hp=89 hits=3
+1513  APAI_PLAY 1 tick=54 Swing.AirLeft Apai_AirRight_10 hp=89 hits=3
+1523  APAI_PLAY 1 tick=59 Hit.AirLeft Apai_AirLeft_05 hp=82 hits=4
+1533  APAI_PLAY 1 tick=66 Swing.AirRight Apai_AirLeft_09 hp=82 hits=4
+1543  APAI_PLAY 1 tick=72 Hit.AirRight Apai_AirRight_06 hp=74 hits=5
+1553  APAI_PLAY 1 tick=80 Swing.Bounce Apai_AirRight_10 hp=74 hits=5
+1563  APAI_PLAY 1 tick=87 Hit.Bounce Apai_Bounce_07 hp=61 hits=6
+1573  APAI_PLAY 1 tick=103 Land.None,Bounce.None Apai_Land_00 hp=61 hits=6
+1583  APAI_PLAY 1 tick=107 Slide.None Apai_R2_Slide_01 hp=61 hits=6
+1593  APAI_PLAY 1 tick=110 Swing.Scoop Apai_R2_Slide_02 hp=61 hits=6
+1603  APAI_PLAY 1 tick=117 Hit.Scoop Apai_R2_Scoop_07 hp=55 hits=7
+1613  APAI_PLAY 1 tick=124 Jump.None Apai_R2_Chase_01 hp=55 hits=7
+1623  APAI_PLAY 1 tick=133 Swing.AirHammer Apai_Apex_04 hp=55 hits=7
+1633  APAI_PLAY 1 tick=142 Hit.AirHammer Apai_R2_AirHammer_09 hp=41 hits=8
+1643  APAI_PLAY 1 tick=161 Land.None Apai_Land_00 hp=41 hits=0
+1653  APAI_PLAY 2 tick=10 Swing.Hammer Apai_R2_Hammer_00 hp=120 hits=0
+1663  APAI_PLAY 3 tick=10 Jump.None Apai_Jump_02 hp=120 hits=0
+1673  APAI_PLAY 3 tick=26 Swing.AirHammer Apai_Apex_04 hp=120 hits=0
+1683  APAI_PLAY 3 tick=35 Hit.AirHammer Apai_R2_AirHammer_09 hp=85 hits=1
+1693  APAI_PLAY 3 tick=52 Land.None Apai_Land_00 hp=85 hits=0
+1703  APAI_PLAY 4 tick=10 Slide.None Apai_R2_Slide_01 hp=120 hits=0
+1713  APAI_PLAY 5 tick=10 Swing.Jab Apai_Idle_00 hp=120 hits=0
+1723  APAI_PLAY 5 tick=15 Hit.Jab Apai_Jab_05 hp=113 hits=1
+1733  APAI_PLAY 5 tick=22 Swing.Hammer Apai_R2_Hammer_00 hp=113 hits=1
+1743  APAI_PLAY 5 tick=36 Hit.Hammer Apai_R2_Hammer_14 hp=81 hits=2
+1753  APAI_PLAY 6 tick=10 Swing.Hammer Apai_R2_Hammer_00 hp=120 hits=0
+1763  APAI_PLAY 6 tick=24 Hit.Hammer Apai_R2_Hammer_14 hp=88 hits=1
+1773  APAI_PLAY 7 tick=10 Jump.None Apai_Jump_02 hp=120 hits=0
+1783  APAI_PLAY 7 tick=29 Swing.Slam Apai_Apex_04 hp=120 hits=0
+1793  APAI_PLAY 7 tick=35 Hit.Slam Apai_Slam_06 hp=104 hits=1
+1803  APAI_PLAY 7 tick=50 Land.None Apai_Land_00 hp=104 hits=0
+1813  APAI_PLAY 8 tick=10 Jump.None Apai_Jump_02 hp=120 hits=0
+1823  APAI_PLAY 8 tick=52 Swing.AirHammer Apai_Apex_04 hp=120 hits=0
+1833  APAI_PLAY 8 tick=61 Hit.AirHammer Apai_R2_AirHammer_09 hp=85 hits=1
+1843  APAI_PLAY 8 tick=73 Land.None Apai_Land_00 hp=85 hits=1
+1853  APAI_PLAY 9 tick=10 Slide.None Apai_R2_Slide_01 hp=120 hits=0
+1863  APAI_PLAY 9 tick=14 Swing.Scoop Apai_R2_Slide_02 hp=120 hits=0
+1873  APAI_PLAY 9 tick=21 Hit.Scoop Apai_R2_Scoop_07 hp=108 hits=1
+1883  APAI_PLAY 9 tick=28 Jump.None Apai_R2_Chase_01 hp=108 hits=1
+1893  APAI_CHECKED sprites=225 samples=1880 errors=0
+1905  APAI_POSE Hammer Apai_R2_Hammer_04
+1916  APAI_POSE Hammer Apai_R2_Hammer_09
+1927  APAI_POSE Hammer Apai_R2_Hammer_13
+1938  APAI_POSE Hammer Apai_R2_Hammer_14
+1949  APAI_POSE Hammer Apai_R2_Hammer_24
+1960  APAI_POSE Slide Apai_R2_Slide_01
+1971  APAI_POSE Slide Apai_Slide_03
+1982  APAI_POSE RushPunch Apai_R2_RushPunch_04
+1993  APAI_POSE RushPunch Apai_R2_RushPunch_06
+2004  APAI_POSE Jab Apai_Jab_02
+2015  APAI_POSE Scoop Apai_R2_Scoop_04
+2026  APAI_POSE Scoop Apai_R2_Scoop_07
+2037  APAI_POSE Scoop Apai_R2_Chase_01
+2048  APAI_POSE Chase Apai_AirLeft_09
+2059  APAI_POSE Chase Apai_Jump_02
+2070  APAI_POSE Slam Apai_Slam_06
+2081  APAI_POSE Bounce Apai_Bounce_07
+2092  APAI_POSE AirHammer Apai_R2_AirHammer_04
+2103  APAI_POSE AirHammer Apai_R2_AirHammer_08
+2114  APAI_POSE AirHammer Apai_R2_AirHammer_09
+2125  APAI_PAIR Skater_RX_HurtJab_00 Sprites/Default
+2136  APAI_PAIR Apai_R2_Hammer_14 Sprites/Default
+2147  APAI_PAIR Skater_RX_HurtJab_00 Sprites/Default
+2158  APAI_PAIR Apai_R2_RushPunch_06 Sprites/Default
+2169  APAI_PAIR Skater_Hurt_00 Sprites/Default
+2180  APAI_PAIR Apai_R2_Scoop_07 Sprites/Default
+2368  Exiting without the bug reporter. Application will terminate with return code 0

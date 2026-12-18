@@ -1,0 +1,8 @@
+namespace BackbeatArt {
+    public static class CrownWatch {
+        public static void Record(){
+            Bind.Verify();
+            Backbeat.Battle.BattleRound.CrownTake();
+        }
+    }
+}

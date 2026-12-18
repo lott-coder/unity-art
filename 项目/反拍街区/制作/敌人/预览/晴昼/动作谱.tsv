@@ -1,0 +1,1606 @@
+frame	section	localTick	sprites
+0	1	0	Skip_Sun_Walk_00
+1	1	1	Skip_Sun_Walk_00
+2	1	2	Skip_Sun_Walk_00
+3	1	3	Skip_Sun_Walk_03
+4	1	4	Skip_Sun_Walk_03
+5	1	5	Skip_Sun_Walk_03
+6	1	6	Skip_Sun_Walk_06
+7	1	7	Skip_Sun_Walk_06
+8	1	8	Skip_Sun_Walk_06
+9	1	9	Skip_Sun_Walk_09
+10	1	10	Skip_Sun_Walk_09
+11	1	11	Skip_Sun_Walk_09
+12	1	12	Skip_Sun_Walk_12
+13	1	13	Skip_Sun_Walk_12
+14	1	14	Skip_Sun_Walk_12
+15	1	15	Skip_Sun_Walk_15
+16	1	16	Skip_Sun_Walk_15
+17	1	17	Skip_Sun_Walk_15
+18	1	18	Skip_Sun_Walk_18
+19	1	19	Skip_Sun_Walk_18
+20	1	20	Skip_Sun_Walk_18
+21	1	21	Skip_Sun_Walk_21
+22	1	22	Skip_Sun_Walk_21
+23	1	23	Skip_Sun_Walk_21
+24	1	24	Skip_Sun_Walk_24
+25	1	25	Skip_Sun_Walk_24
+26	1	26	Skip_Sun_Walk_24
+27	1	27	Skip_Sun_Walk_27
+28	1	28	Skip_Sun_Walk_27
+29	1	29	Skip_Sun_Walk_27
+30	1	30	Skip_Sun_Idle_00
+31	1	31	Skip_Sun_Idle_00
+32	1	32	Skip_Sun_Idle_00
+33	1	33	Skip_Sun_Idle_00
+34	1	34	Skip_Sun_SkipWheelWindup_04
+35	1	35	Skip_Sun_SkipWheelWindup_04
+36	1	36	Skip_Sun_SkipWheelWindup_04
+37	1	37	Skip_Sun_SkipWheelWindup_04
+38	1	38	Skip_Sun_SkipWheelWindup_08
+39	1	39	Skip_Sun_SkipWheelWindup_08
+40	1	40	Skip_Sun_SkipWheelWindup_08
+41	1	41	Skip_Sun_SkipWheelWindup_08
+42	1	42	Skip_Sun_SkipWheelWindup_08
+43	1	43	Skip_Sun_SkipWheelWindup_08
+44	1	44	Skip_Sun_SkipWheelWindup_08
+45	1	45	Skip_Sun_SkipWheelWindup_08
+46	1	46	Skip_Sun_SkipWheelWindup_08
+47	1	47	Skip_Sun_SkipWheelWindup_08
+48	1	48	Skip_Sun_SkipWheelWindup_08
+49	1	49	Skip_Sun_SkipWheelWindup_19
+50	1	50	Skip_Sun_SkipWheelWindup_19
+51	1	51	Skip_Sun_SkipWheelWindup_19
+52	1	52	Skip_Sun_SkipWheelWindup_19
+53	1	53	Skip_Sun_SkipWheelWindup_19
+54	1	54	Skip_Sun_SkipWheelWindup_24
+55	1	55	Skip_Sun_SkipWheelWindup_24
+56	1	56	Skip_Sun_SkipWheelWindup_24
+57	1	57	Skip_Sun_SkipWheelWindup_24
+58	1	58	Skip_Sun_SkipWheelWindup_28
+59	1	59	Skip_Sun_SkipWheelWindup_28
+60	1	60	Skip_Sun_SkipWheelWindup_28
+61	1	61	Skip_Sun_SkipWheelWindup_28
+62	1	62	Skip_Sun_SkipWheelWindup_32
+63	1	63	Skip_Sun_SkipWheelWindup_32
+64	1	64	Skip_Sun_SkipWheelWindup_32
+65	1	65	Skip_Sun_SkipWheelWindup_32
+66	1	66	Skip_Sun_SkipWheelWindup_36
+67	1	67	Skip_Sun_SkipWheelWindup_36
+68	1	68	Skip_Sun_SkipWheelWindup_36
+69	1	69	Skip_Sun_SkipWheelWindup_36
+70	1	70	Skip_Sun_SkipWheelWindup_36
+71	1	71	Skip_Sun_SkipWheelWindup_36
+72	1	72	Skip_Sun_SkipWheelWindup_36
+73	1	73	Skip_Sun_SkipWheelWindup_36
+74	1	74	Skip_Sun_SkipWheelWindup_36
+75	1	75	Skip_Sun_SkipWheelWindup_45
+76	1	76	Skip_Sun_SkipWheelActive_00
+77	1	77	Skip_Sun_SkipWheelActive_00
+78	1	78	Skip_Sun_SkipWheelActive_00
+79	1	79	Skip_Sun_SkipWheelActive_00
+80	1	80	Skip_Sun_SkipWheelActive_00
+81	1	81	Skip_Sun_SkipWheelActive_00
+82	1	82	Skip_Sun_SkipWheelActive_00
+83	1	83	Skip_Sun_SkipWheelActive_00
+84	1	84	Skip_Sun_SkipWheelActive_00
+85	1	85	Skip_Sun_SkipWheelActive_09
+86	1	86	Skip_Sun_SkipWheelActive_09
+87	1	87	Skip_Sun_SkipWheelActive_09
+88	1	88	Skip_Sun_SkipWheelActive_09
+89	1	89	Skip_Sun_SkipWheelActive_13
+90	1	90	Skip_Sun_SkipWheelActive_13
+91	1	91	Skip_Sun_SkipWheelActive_13
+92	1	92	Skip_Sun_SkipWheelActive_13
+93	1	93	Skip_Sun_SkipWheelActive_13
+94	1	94	Skip_Sun_SkipWheelActive_13
+95	1	95	Skip_Sun_SkipWheelActive_13
+96	1	96	Skip_Sun_SkipWheelActive_13
+97	1	97	Skip_Sun_SkipWheelActive_13
+98	1	98	Skip_Sun_SkipWheelActive_13
+99	1	99	Skip_Sun_SkipWheelActive_13
+100	1	100	Skip_Sun_SkipWheelActive_24
+101	1	101	Skip_Sun_SkipWheelActive_24
+102	1	102	Skip_Sun_SkipWheelActive_24
+103	1	103	Skip_Sun_SkipWheelActive_24
+104	1	104	Skip_Sun_SkipWheelActive_24
+105	1	105	Skip_Sun_SkipWheelActive_24
+106	1	106	Skip_Sun_SkipWheelActive_24
+107	1	107	Skip_Sun_SkipWheelActive_24
+108	1	108	Skip_Sun_SkipWheelActive_24
+109	1	109	Skip_Sun_SkipWheelActive_24
+110	1	110	Skip_Sun_SkipWheelActive_24
+111	1	111	Skip_Sun_SkipWheelActive_35
+112	1	112	Skip_Sun_SkipWheelActive_36
+113	1	113	Skip_Sun_SkipWheelActive_36
+114	1	114	Skip_Sun_SkipWheelActive_36
+115	1	115	Skip_Sun_SkipWheelActive_36
+116	1	116	Skip_Sun_SkipWheelActive_36
+117	1	117	Skip_Sun_SkipWheelActive_36
+118	1	118	Skip_Sun_SkipWheelActive_36
+119	1	119	Skip_Sun_SkipWheelActive_36
+120	1	120	Skip_Sun_SkipWheelActive_44
+121	1	121	Skip_Sun_SkipWheelActive_44
+122	1	122	Skip_Sun_SkipWheelActive_44
+123	1	123	Skip_Sun_SkipWheelActive_44
+124	1	124	Skip_Sun_SkipWheelActive_44
+125	1	125	Skip_Sun_SkipWheelActive_49
+126	1	126	Skip_Sun_SkipWheelActive_49
+127	1	127	Skip_Sun_SkipWheelActive_49
+128	1	128	Skip_Sun_SkipWheelActive_49
+129	1	129	Skip_Sun_SkipWheelActive_53
+130	1	130	Skip_Sun_SkipWheelActive_53
+131	1	131	Skip_Sun_SkipWheelActive_53
+132	1	132	Skip_Sun_SkipWheelActive_53
+133	1	133	Skip_Sun_SkipWheelActive_53
+134	1	134	Skip_Sun_SkipWheelActive_53
+135	1	135	Skip_Sun_SkipWheelActive_53
+136	1	136	Skip_Sun_SkipWheelRecovery_00
+137	1	137	Skip_Sun_SkipWheelRecovery_00
+138	1	138	Skip_Sun_SkipWheelRecovery_00
+139	1	139	Skip_Sun_SkipWheelRecovery_00
+140	1	140	Skip_Sun_SkipWheelRecovery_00
+141	1	141	Skip_Sun_SkipWheelRecovery_00
+142	1	142	Skip_Sun_SkipWheelRecovery_06
+143	1	143	Skip_Sun_SkipWheelRecovery_06
+144	1	144	Skip_Sun_SkipWheelRecovery_06
+145	1	145	Skip_Sun_SkipWheelRecovery_06
+146	1	146	Skip_Sun_SkipWheelRecovery_06
+147	1	147	Skip_Sun_SkipWheelRecovery_06
+148	1	148	Skip_Sun_SkipWheelRecovery_06
+149	1	149	Skip_Sun_SkipWheelRecovery_06
+150	1	150	Skip_Sun_SkipWheelRecovery_06
+151	1	151	Skip_Sun_SkipWheelRecovery_06
+152	1	152	Skip_Sun_SkipWheelRecovery_06
+153	1	153	Skip_Sun_SkipWheelRecovery_06
+154	1	154	Skip_Sun_SkipWheelRecovery_06
+155	1	155	Skip_Sun_SkipWheelRecovery_06
+156	1	156	Skip_Sun_SkipWheelRecovery_06
+157	1	157	Skip_Sun_SkipWheelRecovery_21
+158	1	158	Skip_Sun_SkipWheelRecovery_21
+159	1	159	Skip_Sun_SkipWheelRecovery_21
+160	1	160	Skip_Sun_SkipWheelRecovery_21
+161	1	161	Skip_Sun_SkipWheelRecovery_21
+162	1	162	Skip_Sun_SkipWheelRecovery_26
+163	1	163	Skip_Sun_SkipWheelRecovery_26
+164	1	164	Skip_Sun_SkipWheelRecovery_26
+165	1	165	Skip_Sun_SkipWheelRecovery_26
+166	1	166	Skip_Sun_SkipWheelRecovery_26
+167	1	167	Skip_Sun_SkipWheelRecovery_26
+168	1	168	Skip_Sun_SkipWheelRecovery_32
+169	1	169	Skip_Sun_SkipWheelRecovery_32
+170	1	170	Skip_Sun_SkipWheelRecovery_32
+171	1	171	Skip_Sun_SkipWheelRecovery_32
+172	1	172	Skip_Sun_SkipWheelRecovery_32
+173	1	173	Skip_Sun_SkipWheelRecovery_32
+174	1	174	Skip_Sun_SkipWheelRecovery_38
+175	1	175	Skip_Sun_SkipWheelRecovery_38
+176	1	176	Skip_Sun_SkipWheelRecovery_38
+177	1	177	Skip_Sun_SkipWheelRecovery_38
+178	1	178	Skip_Sun_SkipWheelRecovery_38
+179	1	179	Skip_Sun_SkipWheelRecovery_38
+180	1	180	Skip_Sun_SkipWheelRecovery_44
+181	1	181	Skip_Sun_SkipWheelRecovery_44
+182	1	182	Skip_Sun_SkipWheelRecovery_44
+183	1	183	Skip_Sun_SkipWheelRecovery_44
+184	1	184	Skip_Sun_SkipWheelRecovery_44
+185	1	185	Skip_Sun_SkipWheelRecovery_49
+186	1	186	Skip_Sun_SkipWheelRecovery_49
+187	1	187	Skip_Sun_SkipWheelRecovery_49
+188	1	188	Skip_Sun_SkipWheelRecovery_49
+189	1	189	Skip_Sun_SkipWheelRecovery_49
+190	1	190	Skip_Sun_SkipWheelRecovery_49
+191	1	191	Skip_Sun_SkipWheelRecovery_55
+192	1	192	Skip_Sun_SkipWheelRecovery_55
+193	1	193	Skip_Sun_SkipWheelRecovery_55
+194	1	194	Skip_Sun_SkipWheelRecovery_55
+195	1	195	Skip_Sun_SkipWheelRecovery_55
+196	1	196	Skip_Sun_SkipWheelRecovery_55
+197	1	197	Skip_Sun_SkipWheelRecovery_55
+198	1	198	Skip_Sun_SkipWheelRecovery_55
+199	1	199	Skip_Sun_Idle_00
+200	1	200	Skip_Sun_Idle_00
+201	1	201	Skip_Sun_Idle_00
+202	1	202	Skip_Sun_Idle_00
+203	1	203	Skip_Sun_Idle_00
+204	1	204	Skip_Sun_Idle_04
+205	1	205	Skip_Sun_Idle_04
+206	1	206	Skip_Sun_Idle_04
+207	1	207	Skip_Sun_Idle_04
+208	1	208	Skip_Sun_Idle_04
+209	1	209	Skip_Sun_Idle_09
+210	1	210	Skip_Sun_Idle_09
+211	1	211	Skip_Sun_Idle_09
+212	2	0	Flag_Sun_Walk_00
+213	2	1	Flag_Sun_Walk_00
+214	2	2	Flag_Sun_Walk_00
+215	2	3	Flag_Sun_Walk_00
+216	2	4	Flag_Sun_Walk_04
+217	2	5	Flag_Sun_Walk_04
+218	2	6	Flag_Sun_Walk_04
+219	2	7	Flag_Sun_Walk_07
+220	2	8	Flag_Sun_Walk_07
+221	2	9	Flag_Sun_Walk_07
+222	2	10	Flag_Sun_Walk_07
+223	2	11	Flag_Sun_Walk_11
+224	2	12	Flag_Sun_Walk_11
+225	2	13	Flag_Sun_Walk_11
+226	2	14	Flag_Sun_Walk_11
+227	2	15	Flag_Sun_Walk_15
+228	2	16	Flag_Sun_Walk_15
+229	2	17	Flag_Sun_Walk_15
+230	2	18	Flag_Sun_Walk_18
+231	2	19	Flag_Sun_Walk_18
+232	2	20	Flag_Sun_Walk_18
+233	2	21	Flag_Sun_Walk_18
+234	2	22	Flag_Sun_Walk_22
+235	2	23	Flag_Sun_Walk_22
+236	2	24	Flag_Sun_Walk_22
+237	2	25	Flag_Sun_Walk_22
+238	2	26	Flag_Sun_Walk_26
+239	2	27	Flag_Sun_Walk_26
+240	2	28	Flag_Sun_Walk_26
+241	2	29	Flag_Sun_Walk_29
+242	2	30	Flag_Sun_Idle_00
+243	2	31	Flag_Sun_Idle_00
+244	2	32	Flag_Sun_Idle_00
+245	2	33	Flag_Sun_FlagPressWindup_03
+246	2	34	Flag_Sun_FlagPressWindup_03
+247	2	35	Flag_Sun_FlagPressWindup_03
+248	2	36	Flag_Sun_FlagPressWindup_06
+249	2	37	Flag_Sun_FlagPressWindup_06
+250	2	38	Flag_Sun_FlagPressWindup_06
+251	2	39	Flag_Sun_FlagPressWindup_06
+252	2	40	Flag_Sun_FlagPressWindup_06
+253	2	41	Flag_Sun_FlagPressWindup_11
+254	2	42	Flag_Sun_FlagPressWindup_11
+255	2	43	Flag_Sun_FlagPressWindup_11
+256	2	44	Flag_Sun_FlagPressWindup_11
+257	2	45	Flag_Sun_FlagPressWindup_11
+258	2	46	Flag_Sun_FlagPressWindup_16
+259	2	47	Flag_Sun_FlagPressWindup_16
+260	2	48	Flag_Sun_FlagPressWindup_16
+261	2	49	Flag_Sun_FlagPressWindup_16
+262	2	50	Flag_Sun_FlagPressWindup_20
+263	2	51	Flag_Sun_FlagPressWindup_20
+264	2	52	Flag_Sun_FlagPressWindup_20
+265	2	53	Flag_Sun_FlagPressWindup_20
+266	2	54	Flag_Sun_FlagPressWindup_24
+267	2	55	Flag_Sun_FlagPressWindup_24
+268	2	56	Flag_Sun_FlagPressWindup_24
+269	2	57	Flag_Sun_FlagPressWindup_24
+270	2	58	Flag_Sun_FlagPressWindup_28
+271	2	59	Flag_Sun_FlagPressWindup_28
+272	2	60	Flag_Sun_FlagPressWindup_28
+273	2	61	Flag_Sun_FlagPressWindup_28
+274	2	62	Flag_Sun_FlagPressWindup_32
+275	2	63	Flag_Sun_FlagPressWindup_32
+276	2	64	Flag_Sun_FlagPressWindup_32
+277	2	65	Flag_Sun_FlagPressWindup_35
+278	2	66	Flag_Sun_FlagPressWindup_35
+279	2	67	Flag_Sun_FlagPressWindup_35
+280	2	68	Flag_Sun_FlagPressWindup_35
+281	2	69	Flag_Sun_FlagPressWindup_16
+282	2	70	Flag_Sun_FlagPressWindup_16
+283	2	71	Flag_Sun_FlagPressWindup_16
+284	2	72	Flag_Sun_FlagPressWindup_16
+285	2	73	Flag_Sun_FlagPressWindup_28
+286	2	74	Flag_Sun_FlagPressWindup_28
+287	2	75	Flag_Sun_FlagPressWindup_28
+288	2	76	Flag_Sun_FlagPressWindup_28
+289	2	77	Flag_Sun_FlagPressWindup_47
+290	2	78	Flag_Sun_FlagPressActive_00
+291	2	79	Flag_Sun_FlagPressActive_00
+292	2	80	Flag_Sun_FlagPressActive_00
+293	2	81	Flag_Sun_FlagPressActive_00
+294	2	82	Flag_Sun_FlagPressActive_00
+295	2	83	Flag_Sun_FlagPressActive_00
+296	2	84	Flag_Sun_FlagPressActive_06
+297	2	85	Flag_Sun_FlagPressActive_06
+298	2	86	Flag_Sun_FlagPressActive_06
+299	2	87	Flag_Sun_FlagPressActive_09
+300	2	88	Flag_Sun_FlagPressActive_09
+301	2	89	Flag_Sun_FlagPressActive_09
+302	2	90	Flag_Sun_FlagPressActive_09
+303	2	91	Flag_Sun_FlagPressActive_09
+304	2	92	Flag_Sun_FlagPressRecovery_04
+305	2	93	Flag_Sun_FlagPressRecovery_04
+306	2	94	Flag_Sun_FlagPressRecovery_04
+307	2	95	Flag_Sun_FlagPressRecovery_04
+308	2	96	Flag_Sun_FlagPressRecovery_04
+309	2	97	Flag_Sun_FlagPressRecovery_09
+310	2	98	Flag_Sun_FlagPressRecovery_09
+311	2	99	Flag_Sun_FlagPressRecovery_09
+312	2	100	Flag_Sun_FlagPressRecovery_09
+313	2	101	Flag_Sun_FlagPressRecovery_09
+314	2	102	Flag_Sun_FlagPressRecovery_09
+315	2	103	Flag_Sun_FlagPressRecovery_09
+316	2	104	Flag_Sun_FlagPressRecovery_09
+317	2	105	Flag_Sun_FlagPressRecovery_09
+318	2	106	Flag_Sun_FlagPressRecovery_09
+319	2	107	Flag_Sun_FlagPressRecovery_09
+320	2	108	Flag_Sun_FlagPressRecovery_09
+321	2	109	Flag_Sun_FlagPressRecovery_09
+322	2	110	Flag_Sun_FlagPressRecovery_09
+323	2	111	Flag_Sun_FlagPressRecovery_09
+324	2	112	Flag_Sun_FlagPressRecovery_09
+325	2	113	Flag_Sun_FlagPressRecovery_09
+326	2	114	Flag_Sun_FlagPressRecovery_09
+327	2	115	Flag_Sun_FlagPressRecovery_09
+328	2	116	Flag_Sun_FlagPressRecovery_09
+329	2	117	Flag_Sun_FlagPressRecovery_09
+330	2	118	Flag_Sun_FlagPressRecovery_09
+331	2	119	Flag_Sun_FlagPressRecovery_09
+332	2	120	Flag_Sun_FlagPressRecovery_09
+333	2	121	Flag_Sun_FlagPressRecovery_09
+334	2	122	Flag_Sun_FlagPressRecovery_09
+335	2	123	Flag_Sun_FlagPressRecovery_35
+336	2	124	Flag_Sun_FlagPressRecovery_35
+337	2	125	Flag_Sun_FlagPressRecovery_35
+338	2	126	Flag_Sun_FlagPressRecovery_35
+339	2	127	Flag_Sun_FlagPressRecovery_35
+340	2	128	Flag_Sun_FlagPressRecovery_35
+341	2	129	Flag_Sun_FlagPressRecovery_41
+342	2	130	Flag_Sun_FlagPressRecovery_41
+343	2	131	Flag_Sun_FlagPressRecovery_41
+344	2	132	Flag_Sun_FlagPressRecovery_41
+345	2	133	Flag_Sun_FlagPressRecovery_41
+346	2	134	Flag_Sun_FlagPressRecovery_41
+347	2	135	Flag_Sun_FlagPressRecovery_47
+348	2	136	Flag_Sun_FlagPressRecovery_47
+349	2	137	Flag_Sun_FlagPressRecovery_47
+350	2	138	Flag_Sun_FlagPressRecovery_47
+351	2	139	Flag_Sun_FlagPressRecovery_47
+352	2	140	Flag_Sun_FlagPressRecovery_52
+353	2	141	Flag_Sun_FlagPressRecovery_52
+354	2	142	Flag_Sun_FlagPressRecovery_52
+355	2	143	Flag_Sun_FlagPressRecovery_52
+356	2	144	Flag_Sun_FlagPressRecovery_52
+357	2	145	Flag_Sun_Idle_00
+358	2	146	Flag_Sun_Idle_00
+359	2	147	Flag_Sun_Idle_00
+360	2	148	Flag_Sun_Idle_00
+361	2	149	Flag_Sun_Idle_00
+362	2	150	Flag_Sun_Idle_04
+363	2	151	Flag_Sun_Idle_04
+364	2	152	Flag_Sun_Idle_04
+365	2	153	Flag_Sun_Idle_04
+366	2	154	Flag_Sun_Idle_04
+367	2	155	Flag_Sun_Idle_09
+368	2	156	Flag_Sun_Idle_09
+369	2	157	Flag_Sun_Idle_09
+370	2	158	Flag_Sun_Idle_09
+371	2	159	Flag_Sun_Idle_13
+372	2	160	Flag_Sun_Idle_13
+373	2	161	Flag_Sun_Idle_13
+374	2	162	Flag_Sun_Idle_13
+375	2	163	Flag_Sun_Idle_13
+376	2	164	Flag_Sun_Idle_18
+377	2	165	Flag_Sun_Idle_18
+378	3	0	Helio_Sun_Walk_00
+379	3	1	Helio_Sun_Walk_00
+380	3	2	Helio_Sun_Walk_00
+381	3	3	Helio_Sun_Walk_00
+382	3	4	Helio_Sun_Walk_04
+383	3	5	Helio_Sun_Walk_04
+384	3	6	Helio_Sun_Walk_04
+385	3	7	Helio_Sun_Walk_04
+386	3	8	Helio_Sun_Walk_08
+387	3	9	Helio_Sun_Walk_08
+388	3	10	Helio_Sun_Walk_08
+389	3	11	Helio_Sun_Walk_08
+390	3	12	Helio_Sun_Walk_12
+391	3	13	Helio_Sun_Walk_12
+392	3	14	Helio_Sun_Walk_12
+393	3	15	Helio_Sun_Walk_12
+394	3	16	Helio_Sun_Walk_12
+395	3	17	Helio_Sun_Walk_17
+396	3	18	Helio_Sun_Walk_17
+397	3	19	Helio_Sun_Walk_17
+398	3	20	Helio_Sun_Walk_17
+399	3	21	Helio_Sun_Walk_21
+400	3	22	Helio_Sun_Walk_21
+401	3	23	Helio_Sun_Walk_21
+402	3	24	Helio_Sun_Idle_00
+403	3	25	Helio_Sun_Idle_00
+404	3	26	Helio_Sun_Idle_00
+405	3	27	Helio_Sun_Idle_00
+406	3	28	Helio_Sun_HelioRollWindup_04
+407	3	29	Helio_Sun_HelioRollWindup_04
+408	3	30	Helio_Sun_HelioRollWindup_04
+409	3	31	Helio_Sun_HelioRollWindup_04
+410	3	32	Helio_Sun_HelioRollWindup_04
+411	3	33	Helio_Sun_HelioRollWindup_09
+412	3	34	Helio_Sun_HelioRollWindup_09
+413	3	35	Helio_Sun_HelioRollWindup_09
+414	3	36	Helio_Sun_HelioRollWindup_09
+415	3	37	Helio_Sun_HelioRollWindup_09
+416	3	38	Helio_Sun_HelioRollWindup_09
+417	3	39	Helio_Sun_HelioRollWindup_09
+418	3	40	Helio_Sun_HelioRollWindup_09
+419	3	41	Helio_Sun_HelioRollWindup_09
+420	3	42	Helio_Sun_HelioRollWindup_09
+421	3	43	Helio_Sun_HelioRollWindup_09
+422	3	44	Helio_Sun_HelioRollWindup_09
+423	3	45	Helio_Sun_HelioRollWindup_09
+424	3	46	Helio_Sun_HelioRollWindup_09
+425	3	47	Helio_Sun_HelioRollWindup_23
+426	3	48	Helio_Sun_HelioRollWindup_23
+427	3	49	Helio_Sun_HelioRollWindup_23
+428	3	50	Helio_Sun_HelioRollWindup_23
+429	3	51	Helio_Sun_HelioRollWindup_23
+430	3	52	Helio_Sun_HelioRollWindup_23
+431	3	53	Helio_Sun_HelioRollWindup_29
+432	3	54	Helio_Sun_HelioRollWindup_29
+433	3	55	Helio_Sun_HelioRollWindup_29
+434	3	56	Helio_Sun_HelioRollWindup_29
+435	3	57	Helio_Sun_HelioRollWindup_29
+436	3	58	Helio_Sun_HelioRollWindup_29
+437	3	59	Helio_Sun_HelioRollWindup_35
+438	3	60	Helio_Sun_HelioRollWindup_35
+439	3	61	Helio_Sun_HelioRollWindup_35
+440	3	62	Helio_Sun_HelioRollWindup_35
+441	3	63	Helio_Sun_HelioRollWindup_35
+442	3	64	Helio_Sun_HelioRollWindup_35
+443	3	65	Helio_Sun_HelioRollWindup_35
+444	3	66	Helio_Sun_HelioRollWindup_35
+445	3	67	Helio_Sun_HelioRollWindup_35
+446	3	68	Helio_Sun_HelioRollWindup_35
+447	3	69	Helio_Sun_HelioRollWindup_35
+448	3	70	Helio_Sun_HelioRollWindup_35
+449	3	71	Helio_Sun_HelioRollWindup_35
+450	3	72	Helio_Sun_HelioRollWindup_35
+451	3	73	Helio_Sun_HelioRollWindup_23
+452	3	74	Helio_Sun_HelioRollActive_00
+453	3	75	Helio_Sun_HelioRollActive_00
+454	3	76	Helio_Sun_HelioRollActive_00
+455	3	77	Helio_Sun_HelioRollActive_00
+456	3	78	Helio_Sun_HelioRollActive_00
+457	3	79	Helio_Sun_HelioRollActive_00
+458	3	80	Helio_Sun_HelioRollActive_00
+459	3	81	Helio_Sun_HelioRollActive_00
+460	3	82	Helio_Sun_HelioRollActive_00
+461	3	83	Helio_Sun_HelioRollActive_09
+462	3	84	Helio_Sun_HelioRollActive_09
+463	3	85	Helio_Sun_HelioRollActive_09
+464	3	86	Helio_Sun_HelioRollActive_09
+465	3	87	Helio_Sun_HelioRollActive_09
+466	3	88	Helio_Sun_HelioRollActive_14
+467	3	89	Helio_Sun_HelioRollActive_14
+468	3	90	Helio_Sun_HelioRollActive_14
+469	3	91	Helio_Sun_HelioRollActive_14
+470	3	92	Helio_Sun_HelioRollActive_14
+471	3	93	Helio_Sun_HelioRollActive_14
+472	3	94	Helio_Sun_HelioRollActive_14
+473	3	95	Helio_Sun_HelioRollActive_14
+474	3	96	Helio_Sun_HelioRollActive_14
+475	3	97	Helio_Sun_HelioRollActive_14
+476	3	98	Helio_Sun_HelioRollActive_14
+477	3	99	Helio_Sun_HelioRollActive_14
+478	3	100	Helio_Sun_HelioRollActive_14
+479	3	101	Helio_Sun_HelioRollActive_14
+480	3	102	Helio_Sun_HelioRollActive_14
+481	3	103	Helio_Sun_HelioRollActive_14
+482	3	104	Helio_Sun_HelioRollActive_14
+483	3	105	Helio_Sun_HelioRollActive_14
+484	3	106	Helio_Sun_HelioRollActive_32
+485	3	107	Helio_Sun_HelioRollActive_32
+486	3	108	Helio_Sun_HelioRollActive_32
+487	3	109	Helio_Sun_HelioRollActive_32
+488	3	110	Helio_Sun_HelioRollActive_32
+489	3	111	Helio_Sun_HelioRollActive_32
+490	3	112	Helio_Sun_HelioRollActive_38
+491	3	113	Helio_Sun_HelioRollActive_38
+492	3	114	Helio_Sun_HelioRollActive_38
+493	3	115	Helio_Sun_HelioRollActive_38
+494	3	116	Helio_Sun_HelioRollActive_38
+495	3	117	Helio_Sun_HelioRollActive_14
+496	3	118	Helio_Sun_HelioRollRecovery_00
+497	3	119	Helio_Sun_HelioRollRecovery_00
+498	3	120	Helio_Sun_HelioRollRecovery_00
+499	3	121	Helio_Sun_HelioRollRecovery_00
+500	3	122	Helio_Sun_HelioRollRecovery_00
+501	3	123	Helio_Sun_HelioRollRecovery_00
+502	3	124	Helio_Sun_HelioRollRecovery_00
+503	3	125	Helio_Sun_HelioRollRecovery_00
+504	3	126	Helio_Sun_HelioRollRecovery_00
+505	3	127	Helio_Sun_HelioRollRecovery_00
+506	3	128	Helio_Sun_HelioRollRecovery_00
+507	3	129	Helio_Sun_HelioRollRecovery_00
+508	3	130	Helio_Sun_HelioRollRecovery_00
+509	3	131	Helio_Sun_HelioRollRecovery_00
+510	3	132	Helio_Sun_HelioRollRecovery_00
+511	3	133	Helio_Sun_HelioRollRecovery_00
+512	3	134	Helio_Sun_HelioRollRecovery_00
+513	3	135	Helio_Sun_HelioRollRecovery_00
+514	3	136	Helio_Sun_HelioRollRecovery_18
+515	3	137	Helio_Sun_HelioRollRecovery_18
+516	3	138	Helio_Sun_HelioRollRecovery_18
+517	3	139	Helio_Sun_HelioRollRecovery_18
+518	3	140	Helio_Sun_HelioRollRecovery_18
+519	3	141	Helio_Sun_HelioRollRecovery_18
+520	3	142	Helio_Sun_HelioRollRecovery_24
+521	3	143	Helio_Sun_HelioRollRecovery_24
+522	3	144	Helio_Sun_HelioRollRecovery_24
+523	3	145	Helio_Sun_HelioRollRecovery_24
+524	3	146	Helio_Sun_HelioRollRecovery_24
+525	3	147	Helio_Sun_HelioRollRecovery_24
+526	3	148	Helio_Sun_HelioRollRecovery_30
+527	3	149	Helio_Sun_HelioRollRecovery_30
+528	3	150	Helio_Sun_HelioRollRecovery_30
+529	3	151	Helio_Sun_HelioRollRecovery_30
+530	3	152	Helio_Sun_HelioRollRecovery_30
+531	3	153	Helio_Sun_HelioRollRecovery_30
+532	3	154	Helio_Sun_HelioRollRecovery_36
+533	3	155	Helio_Sun_HelioRollRecovery_36
+534	3	156	Helio_Sun_HelioRollRecovery_36
+535	3	157	Helio_Sun_HelioRollRecovery_36
+536	3	158	Helio_Sun_HelioRollRecovery_36
+537	3	159	Helio_Sun_HelioRollRecovery_36
+538	3	160	Helio_Sun_HelioRollRecovery_42
+539	3	161	Helio_Sun_HelioRollRecovery_42
+540	3	162	Helio_Sun_HelioRollRecovery_42
+541	3	163	Helio_Sun_HelioRollRecovery_42
+542	3	164	Helio_Sun_HelioRollRecovery_42
+543	3	165	Helio_Sun_Idle_00
+544	3	166	Helio_Sun_Idle_00
+545	3	167	Helio_Sun_Idle_00
+546	3	168	Helio_Sun_Idle_00
+547	3	169	Helio_Sun_Idle_00
+548	3	170	Helio_Sun_Idle_04
+549	3	171	Helio_Sun_Idle_04
+550	3	172	Helio_Sun_Idle_04
+551	3	173	Helio_Sun_Idle_04
+552	3	174	Helio_Sun_Idle_04
+553	3	175	Helio_Sun_Idle_09
+554	3	176	Helio_Sun_Idle_09
+555	3	177	Helio_Sun_Idle_09
+556	3	178	Helio_Sun_Idle_09
+557	3	179	Helio_Sun_Idle_13
+558	3	180	Helio_Sun_Idle_13
+559	4	0	Helio_Sun_Idle_00
+560	4	1	Helio_Sun_Idle_00
+561	4	2	Helio_Sun_Idle_00
+562	4	3	Helio_Sun_Idle_00
+563	4	4	Helio_Sun_Idle_04
+564	4	5	Helio_Sun_Idle_04
+565	4	6	Helio_Sun_Idle_04
+566	4	7	Helio_Sun_Idle_04
+567	4	8	Helio_Sun_Idle_04
+568	4	9	Helio_Sun_Idle_09
+569	4	10	Helio_Sun_Idle_09
+570	4	11	Helio_Sun_Idle_09
+571	4	12	Helio_Sun_Idle_09
+572	4	13	Helio_Sun_Idle_13
+573	4	14	Helio_Sun_Idle_13
+574	4	15	Helio_Sun_Idle_13
+575	4	16	Helio_Sun_Idle_13
+576	4	17	Helio_Sun_Idle_13
+577	4	18	Helio_Sun_Idle_18
+578	4	19	Helio_Sun_Idle_18
+579	4	20	Helio_Sun_Idle_18
+580	4	21	Helio_Sun_Idle_18
+581	4	22	Helio_Sun_Idle_18
+582	4	23	Helio_Sun_Idle_18
+583	4	24	Helio_Sun_Idle_24
+584	4	25	Helio_Sun_Idle_24
+585	4	26	Helio_Sun_Idle_24
+586	4	27	Helio_Sun_Idle_00
+587	4	28	Helio_Sun_Idle_00
+588	4	29	Helio_Sun_Idle_00
+589	4	30	Helio_Sun_Idle_00
+590	4	31	Helio_Sun_Idle_00
+591	4	32	Helio_Sun_HelioEclipseWindup_05
+592	4	33	Helio_Sun_HelioEclipseWindup_05
+593	4	34	Helio_Sun_HelioEclipseWindup_05
+594	4	35	Helio_Sun_HelioEclipseWindup_05
+595	4	36	Helio_Sun_HelioEclipseWindup_05
+596	4	37	Helio_Sun_HelioEclipseWindup_10
+597	4	38	Helio_Sun_HelioEclipseWindup_10
+598	4	39	Helio_Sun_HelioEclipseWindup_10
+599	4	40	Helio_Sun_HelioEclipseWindup_10
+600	4	41	Helio_Sun_HelioEclipseWindup_10
+601	4	42	Helio_Sun_HelioEclipseWindup_10
+602	4	43	Helio_Sun_HelioEclipseWindup_16
+603	4	44	Helio_Sun_HelioEclipseWindup_16
+604	4	45	Helio_Sun_HelioEclipseWindup_16
+605	4	46	Helio_Sun_HelioEclipseWindup_16
+606	4	47	Helio_Sun_HelioEclipseWindup_16
+607	4	48	Helio_Sun_HelioEclipseWindup_21
+608	4	49	Helio_Sun_HelioEclipseWindup_21
+609	4	50	Helio_Sun_HelioEclipseWindup_21
+610	4	51	Helio_Sun_HelioEclipseWindup_21
+611	4	52	Helio_Sun_HelioEclipseWindup_21
+612	4	53	Helio_Sun_HelioEclipseWindup_21
+613	4	54	Helio_Sun_HelioEclipseWindup_21
+614	4	55	Helio_Sun_HelioEclipseWindup_21
+615	4	56	Helio_Sun_HelioEclipseWindup_29
+616	4	57	Helio_Sun_HelioEclipseWindup_29
+617	4	58	Helio_Sun_HelioEclipseWindup_29
+618	4	59	Helio_Sun_HelioEclipseWindup_29
+619	4	60	Helio_Sun_HelioEclipseWindup_29
+620	4	61	Helio_Sun_HelioEclipseWindup_29
+621	4	62	Helio_Sun_HelioEclipseWindup_29
+622	4	63	Helio_Sun_HelioEclipseWindup_10
+623	4	64	Helio_Sun_HelioEclipseWindup_10
+624	4	65	Helio_Sun_HelioEclipseWindup_10
+625	4	66	Helio_Sun_HelioEclipseWindup_10
+626	4	67	Helio_Sun_HelioEclipseWindup_10
+627	4	68	Helio_Sun_HelioEclipseWindup_10
+628	4	69	Helio_Sun_HelioEclipseWindup_10
+629	4	70	Helio_Sun_HelioEclipseWindup_10
+630	4	71	Helio_Sun_HelioEclipseWindup_44
+631	4	72	Helio_Sun_HelioEclipseWindup_44
+632	4	73	Helio_Sun_HelioEclipseWindup_44
+633	4	74	Helio_Sun_HelioEclipseWindup_44
+634	4	75	Helio_Sun_HelioEclipseWindup_44
+635	4	76	Helio_Sun_HelioEclipseWindup_44
+636	4	77	Helio_Sun_HelioEclipseWindup_44
+637	4	78	Helio_Sun_HelioEclipseWindup_21
+638	4	79	Helio_Sun_HelioEclipseWindup_21
+639	4	80	Helio_Sun_HelioEclipseWindup_21
+640	4	81	Helio_Sun_HelioEclipseWindup_21
+641	4	82	Helio_Sun_HelioEclipseWindup_21
+642	4	83	Helio_Sun_HelioEclipseWindup_21
+643	4	84	Helio_Sun_HelioEclipseWindup_21
+644	4	85	Helio_Sun_HelioEclipseWindup_21
+645	4	86	Helio_Sun_HelioEclipseWindup_21
+646	4	87	Helio_Sun_HelioEclipseWindup_21
+647	4	88	Helio_Sun_HelioEclipseWindup_21
+648	4	89	Helio_Sun_HelioEclipseWindup_21
+649	4	90	Helio_Sun_HelioEclipseWindup_21
+650	4	91	Helio_Sun_HelioEclipseWindup_21
+651	4	92	Helio_Sun_HelioEclipseWindup_21
+652	4	93	Helio_Sun_HelioEclipseWindup_21
+653	4	94	Helio_Sun_HelioEclipseWindup_67
+654	4	95	Helio_Sun_HelioEclipseActive_00
+655	4	96	Helio_Sun_HelioEclipseActive_00
+656	4	97	Helio_Sun_HelioEclipseActive_00
+657	4	98	Helio_Sun_HelioEclipseActive_00
+658	4	99	Helio_Sun_HelioEclipseActive_00
+659	4	100	Helio_Sun_HelioEclipseActive_00
+660	4	101	Helio_Sun_HelioEclipseActive_00
+661	4	102	Helio_Sun_HelioEclipseActive_00
+662	4	103	Helio_Sun_HelioEclipseActive_00
+663	4	104	Helio_Sun_HelioEclipseActive_09
+664	4	105	Helio_Sun_HelioEclipseActive_09
+665	4	106	Helio_Sun_HelioEclipseActive_09
+666	4	107	Helio_Sun_HelioEclipseActive_09
+667	4	108	Helio_Sun_HelioEclipseActive_09
+668	4	109	Helio_Sun_HelioEclipseRecovery_04
+669	4	110	Helio_Sun_HelioEclipseRecovery_04
+670	4	111	Helio_Sun_HelioEclipseRecovery_04
+671	4	112	Helio_Sun_HelioEclipseRecovery_04
+672	4	113	Helio_Sun_HelioEclipseRecovery_04
+673	4	114	Helio_Sun_HelioEclipseRecovery_09
+674	4	115	Helio_Sun_HelioEclipseRecovery_09
+675	4	116	Helio_Sun_HelioEclipseRecovery_09
+676	4	117	Helio_Sun_HelioEclipseRecovery_09
+677	4	118	Helio_Sun_HelioEclipseRecovery_09
+678	4	119	Helio_Sun_HelioEclipseRecovery_09
+679	4	120	Helio_Sun_HelioEclipseRecovery_09
+680	4	121	Helio_Sun_HelioEclipseRecovery_09
+681	4	122	Helio_Sun_HelioEclipseRecovery_09
+682	4	123	Helio_Sun_HelioEclipseRecovery_09
+683	4	124	Helio_Sun_HelioEclipseRecovery_09
+684	4	125	Helio_Sun_HelioEclipseRecovery_09
+685	4	126	Helio_Sun_HelioEclipseRecovery_09
+686	4	127	Helio_Sun_HelioEclipseRecovery_09
+687	4	128	Helio_Sun_HelioEclipseRecovery_09
+688	4	129	Helio_Sun_HelioEclipseRecovery_09
+689	4	130	Helio_Sun_HelioEclipseRecovery_09
+690	4	131	Helio_Sun_HelioEclipseRecovery_09
+691	4	132	Helio_Sun_HelioEclipseRecovery_09
+692	4	133	Helio_Sun_HelioEclipseRecovery_09
+693	4	134	Helio_Sun_HelioEclipseRecovery_09
+694	4	135	Helio_Sun_HelioEclipseRecovery_09
+695	4	136	Helio_Sun_HelioEclipseRecovery_09
+696	4	137	Helio_Sun_HelioEclipseRecovery_09
+697	4	138	Helio_Sun_HelioEclipseRecovery_09
+698	4	139	Helio_Sun_HelioEclipseRecovery_34
+699	4	140	Helio_Sun_HelioEclipseRecovery_34
+700	4	141	Helio_Sun_HelioEclipseRecovery_34
+701	4	142	Helio_Sun_HelioEclipseRecovery_34
+702	4	143	Helio_Sun_HelioEclipseRecovery_34
+703	4	144	Helio_Sun_HelioEclipseRecovery_34
+704	4	145	Helio_Sun_HelioEclipseRecovery_40
+705	4	146	Helio_Sun_HelioEclipseRecovery_40
+706	4	147	Helio_Sun_HelioEclipseRecovery_40
+707	4	148	Helio_Sun_HelioEclipseRecovery_40
+708	4	149	Helio_Sun_HelioEclipseRecovery_40
+709	4	150	Helio_Sun_HelioRollRecovery_00
+710	4	151	Helio_Sun_HelioRollRecovery_00
+711	4	152	Helio_Sun_HelioRollRecovery_00
+712	4	153	Helio_Sun_HelioRollRecovery_00
+713	4	154	Helio_Sun_HelioRollRecovery_00
+714	4	155	Helio_Sun_HelioRollRecovery_00
+715	4	156	Helio_Sun_HelioEclipseRecovery_51
+716	4	157	Helio_Sun_HelioEclipseRecovery_51
+717	4	158	Helio_Sun_HelioEclipseRecovery_51
+718	4	159	Helio_Sun_HelioEclipseRecovery_51
+719	4	160	Helio_Sun_HelioEclipseRecovery_51
+720	4	161	Helio_Sun_HelioEclipseRecovery_51
+721	4	162	Helio_Sun_Idle_00
+722	4	163	Helio_Sun_Idle_00
+723	4	164	Helio_Sun_Idle_00
+724	4	165	Helio_Sun_Idle_00
+725	4	166	Helio_Sun_Idle_00
+726	4	167	Helio_Sun_Idle_04
+727	4	168	Helio_Sun_Idle_04
+728	4	169	Helio_Sun_Idle_04
+729	4	170	Helio_Sun_Idle_04
+730	4	171	Helio_Sun_Idle_04
+731	4	172	Helio_Sun_Idle_09
+732	4	173	Helio_Sun_Idle_09
+733	4	174	Helio_Sun_Idle_09
+734	5	0	Helio_Sun_Idle_00
+735	5	1	Helio_Sun_Idle_00
+736	5	2	Helio_Sun_Idle_00
+737	5	3	Helio_Sun_Idle_00
+738	5	4	Helio_Sun_Idle_04
+739	5	5	Helio_Sun_Idle_04
+740	5	6	Helio_Sun_Idle_04
+741	5	7	Helio_Sun_Idle_04
+742	5	8	Helio_Sun_Idle_04
+743	5	9	Helio_Sun_Idle_09
+744	5	10	Helio_Sun_Idle_09
+745	5	11	Helio_Sun_Idle_09
+746	5	12	Helio_Sun_Idle_09
+747	5	13	Helio_Sun_Idle_13
+748	5	14	Helio_Sun_Idle_13
+749	5	15	Helio_Sun_Idle_13
+750	5	16	Helio_Sun_Idle_13
+751	5	17	Helio_Sun_Idle_13
+752	5	18	Helio_Sun_Idle_18
+753	5	19	Helio_Sun_Idle_18
+754	5	20	Helio_Sun_Idle_18
+755	5	21	Helio_Sun_Idle_18
+756	5	22	Helio_Sun_Idle_18
+757	5	23	Helio_Sun_Idle_18
+758	5	24	Helio_Sun_Idle_24
+759	5	25	Helio_Sun_Idle_00
+760	5	26	Helio_Sun_Idle_00
+761	5	27	Helio_Sun_Idle_00
+762	5	28	Helio_Sun_Idle_00
+763	5	29	Helio_Sun_Idle_00
+764	5	30	Helio_Sun_HelioFlareWindup_05
+765	5	31	Helio_Sun_HelioFlareWindup_05
+766	5	32	Helio_Sun_HelioFlareWindup_05
+767	5	33	Helio_Sun_HelioFlareWindup_05
+768	5	34	Helio_Sun_HelioFlareWindup_05
+769	5	35	Helio_Sun_HelioFlareWindup_10
+770	5	36	Helio_Sun_HelioFlareWindup_10
+771	5	37	Helio_Sun_HelioFlareWindup_10
+772	5	38	Helio_Sun_HelioFlareWindup_10
+773	5	39	Helio_Sun_HelioFlareWindup_14
+774	5	40	Helio_Sun_HelioFlareWindup_14
+775	5	41	Helio_Sun_HelioFlareWindup_14
+776	5	42	Helio_Sun_HelioFlareWindup_14
+777	5	43	Helio_Sun_HelioFlareWindup_18
+778	5	44	Helio_Sun_HelioFlareWindup_18
+779	5	45	Helio_Sun_HelioFlareWindup_18
+780	5	46	Helio_Sun_HelioFlareWindup_18
+781	5	47	Helio_Sun_HelioFlareWindup_22
+782	5	48	Helio_Sun_HelioFlareWindup_22
+783	5	49	Helio_Sun_HelioFlareWindup_22
+784	5	50	Helio_Sun_HelioFlareWindup_22
+785	5	51	Helio_Sun_HelioFlareWindup_22
+786	5	52	Helio_Sun_HelioFlareWindup_27
+787	5	53	Helio_Sun_HelioFlareWindup_27
+788	5	54	Helio_Sun_HelioFlareWindup_27
+789	5	55	Helio_Sun_HelioFlareWindup_27
+790	5	56	Helio_Sun_HelioFlareWindup_31
+791	5	57	Helio_Sun_HelioFlareWindup_31
+792	5	58	Helio_Sun_HelioFlareWindup_31
+793	5	59	Helio_Sun_HelioFlareWindup_31
+794	5	60	Helio_Sun_HelioFlareWindup_31
+795	5	61	Helio_Sun_HelioFlareWindup_31
+796	5	62	Helio_Sun_HelioFlareWindup_31
+797	5	63	Helio_Sun_HelioFlareWindup_31
+798	5	64	Helio_Sun_HelioFlareWindup_31
+799	5	65	Helio_Sun_HelioFlareWindup_31
+800	5	66	Helio_Sun_HelioFlareWindup_31
+801	5	67	Helio_Sun_HelioFlareWindup_31
+802	5	68	Helio_Sun_HelioFlareWindup_31
+803	5	69	Helio_Sun_HelioFlareWindup_31
+804	5	70	Helio_Sun_HelioFlareWindup_18
+805	5	71	Helio_Sun_HelioFlareActive_00
+806	5	72	Helio_Sun_HelioFlareActive_00
+807	5	73	Helio_Sun_HelioFlareActive_00
+808	5	74	Helio_Sun_HelioFlareActive_00
+809	5	75	Helio_Sun_HelioFlareActive_00
+810	5	76	Helio_Sun_HelioFlareActive_00
+811	5	77	Helio_Sun_HelioFlareActive_00
+812	5	78	Helio_Sun_HelioFlareActive_00
+813	5	79	Helio_Sun_HelioFlareActive_00
+814	5	80	Helio_Sun_HelioFlareActive_09
+815	5	81	Helio_Sun_HelioFlareActive_09
+816	5	82	Helio_Sun_HelioFlareActive_09
+817	5	83	Helio_Sun_HelioFlareActive_09
+818	5	84	Helio_Sun_HelioFlareActive_09
+819	5	85	Helio_Sun_HelioFlareActive_09
+820	5	86	Helio_Sun_HelioFlareRecovery_05
+821	5	87	Helio_Sun_HelioFlareRecovery_05
+822	5	88	Helio_Sun_HelioFlareRecovery_05
+823	5	89	Helio_Sun_HelioFlareRecovery_05
+824	5	90	Helio_Sun_HelioFlareRecovery_05
+825	5	91	Helio_Sun_HelioFlareWindup_10
+826	5	92	Helio_Sun_HelioFlareWindup_10
+827	5	93	Helio_Sun_HelioFlareWindup_10
+828	5	94	Helio_Sun_HelioFlareWindup_10
+829	5	95	Helio_Sun_HelioFlareWindup_10
+830	5	96	Helio_Sun_HelioFlareWindup_10
+831	5	97	Helio_Sun_HelioFlareWindup_10
+832	5	98	Helio_Sun_HelioFlareWindup_10
+833	5	99	Helio_Sun_HelioFlareWindup_10
+834	5	100	Helio_Sun_HelioFlareWindup_10
+835	5	101	Helio_Sun_HelioFlareWindup_10
+836	5	102	Helio_Sun_HelioFlareWindup_10
+837	5	103	Helio_Sun_HelioFlareWindup_10
+838	5	104	Helio_Sun_HelioFlareWindup_10
+839	5	105	Helio_Sun_HelioFlareWindup_10
+840	5	106	Helio_Sun_HelioFlareWindup_10
+841	5	107	Helio_Sun_HelioFlareWindup_10
+842	5	108	Helio_Sun_HelioFlareWindup_10
+843	5	109	Helio_Sun_HelioFlareWindup_10
+844	5	110	Helio_Sun_HelioFlareWindup_10
+845	5	111	Helio_Sun_HelioFlareWindup_10
+846	5	112	Helio_Sun_HelioFlareWindup_10
+847	5	113	Helio_Sun_HelioFlareWindup_10
+848	5	114	Helio_Sun_HelioFlareWindup_10
+849	5	115	Helio_Sun_HelioFlareWindup_10
+850	5	116	Helio_Sun_HelioFlareWindup_10
+851	5	117	Helio_Sun_HelioFlareWindup_10
+852	5	118	Helio_Sun_HelioFlareWindup_10
+853	5	119	Helio_Sun_HelioFlareRecovery_38
+854	5	120	Helio_Sun_HelioFlareRecovery_38
+855	5	121	Helio_Sun_HelioFlareRecovery_38
+856	5	122	Helio_Sun_HelioFlareRecovery_38
+857	5	123	Helio_Sun_HelioFlareRecovery_38
+858	5	124	Helio_Sun_HelioFlareRecovery_43
+859	5	125	Helio_Sun_HelioFlareRecovery_43
+860	5	126	Helio_Sun_HelioFlareRecovery_43
+861	5	127	Helio_Sun_HelioFlareRecovery_43
+862	5	128	Helio_Sun_HelioFlareRecovery_43
+863	5	129	Helio_Sun_HelioFlareRecovery_43
+864	5	130	Helio_Sun_HelioEclipseRecovery_09
+865	5	131	Helio_Sun_HelioEclipseRecovery_09
+866	5	132	Helio_Sun_HelioEclipseRecovery_09
+867	5	133	Helio_Sun_HelioEclipseRecovery_09
+868	5	134	Helio_Sun_HelioEclipseRecovery_09
+869	5	135	Helio_Sun_HelioEclipseRecovery_09
+870	5	136	Helio_Sun_HelioEclipseRecovery_09
+871	5	137	Helio_Sun_HelioEclipseRecovery_09
+872	5	138	Helio_Sun_HelioFlareRecovery_57
+873	5	139	Helio_Sun_HelioFlareRecovery_57
+874	5	140	Helio_Sun_HelioFlareRecovery_57
+875	5	141	Helio_Sun_HelioFlareRecovery_57
+876	5	142	Helio_Sun_HelioFlareRecovery_57
+877	5	143	Helio_Sun_HelioFlareRecovery_57
+878	5	144	Helio_Sun_HelioFlareRecovery_57
+879	5	145	Helio_Sun_Idle_00
+880	5	146	Helio_Sun_Idle_00
+881	5	147	Helio_Sun_Idle_00
+882	5	148	Helio_Sun_Idle_00
+883	5	149	Helio_Sun_Idle_00
+884	5	150	Helio_Sun_Idle_04
+885	5	151	Helio_Sun_Idle_04
+886	5	152	Helio_Sun_Idle_04
+887	5	153	Helio_Sun_Idle_04
+888	5	154	Helio_Sun_Idle_04
+889	5	155	Helio_Sun_Idle_09
+890	5	156	Helio_Sun_Idle_09
+891	5	157	Helio_Sun_Idle_09
+892	6	0	Helio_Sun_Frenzy_00
+893	6	1	Helio_Sun_Frenzy_00
+894	6	2	Helio_Sun_Frenzy_00
+895	6	3	Helio_Sun_Frenzy_00
+896	6	4	Helio_Sun_Frenzy_00
+897	6	5	Helio_Sun_Frenzy_05
+898	6	6	Helio_Sun_Frenzy_05
+899	6	7	Helio_Sun_Frenzy_05
+900	6	8	Helio_Sun_Frenzy_05
+901	6	9	Helio_Sun_Frenzy_05
+902	6	10	Helio_Sun_Frenzy_10
+903	6	11	Helio_Sun_Frenzy_10
+904	6	12	Helio_Sun_Frenzy_10
+905	6	13	Helio_Sun_Frenzy_10
+906	6	14	Helio_Sun_Frenzy_10
+907	6	15	Helio_Sun_Frenzy_05
+908	6	16	Helio_Sun_Frenzy_05
+909	6	17	Helio_Sun_Frenzy_05
+910	6	18	Helio_Sun_Frenzy_05
+911	6	19	Helio_Sun_Frenzy_05
+912	6	20	Helio_Sun_Frenzy_00
+913	6	21	Helio_Sun_Frenzy_00
+914	6	22	Helio_Sun_Frenzy_00
+915	6	23	Helio_Sun_Frenzy_00
+916	6	24	Helio_Sun_Frenzy_00
+917	6	25	Helio_Sun_Frenzy_00
+918	6	26	Helio_Sun_Frenzy_26
+919	6	27	Helio_Sun_Frenzy_26
+920	6	28	Helio_Sun_Frenzy_26
+921	6	29	Helio_Sun_Frenzy_26
+922	6	30	Helio_Sun_Frenzy_26
+923	6	31	Helio_Sun_Frenzy_10
+924	6	32	Helio_Sun_Frenzy_10
+925	6	33	Helio_Sun_Frenzy_10
+926	6	34	Helio_Sun_Frenzy_10
+927	6	35	Helio_Sun_Frenzy_10
+928	6	36	Helio_Sun_Frenzy_10
+929	6	37	Helio_Sun_Frenzy_37
+930	6	38	Helio_Sun_Frenzy_37
+931	6	39	Helio_Sun_Frenzy_37
+932	6	40	Helio_Sun_Frenzy_37
+933	6	41	Helio_Sun_Frenzy_37
+934	6	42	Helio_Sun_SplitIdle_00
+935	6	43	Helio_Sun_SplitIdle_00
+936	6	44	Helio_Sun_SplitIdle_00
+937	6	45	Helio_Sun_SplitIdle_00
+938	6	46	Helio_Sun_SplitIdle_00
+939	6	47	Helio_Sun_SplitHelioEclipseWindup_05
+940	6	48	Helio_Sun_SplitHelioEclipseWindup_05
+941	6	49	Helio_Sun_SplitHelioEclipseWindup_05
+942	6	50	Helio_Sun_SplitHelioEclipseWindup_05
+943	6	51	Helio_Sun_SplitHelioEclipseWindup_05
+944	6	52	Helio_Sun_SplitHelioEclipseWindup_10
+945	6	53	Helio_Sun_SplitHelioEclipseWindup_10
+946	6	54	Helio_Sun_SplitHelioEclipseWindup_10
+947	6	55	Helio_Sun_SplitHelioEclipseWindup_10
+948	6	56	Helio_Sun_SplitHelioEclipseWindup_10
+949	6	57	Helio_Sun_SplitHelioEclipseWindup_10
+950	6	58	Helio_Sun_SplitHelioEclipseWindup_16
+951	6	59	Helio_Sun_SplitHelioEclipseWindup_16
+952	6	60	Helio_Sun_SplitHelioEclipseWindup_16
+953	6	61	Helio_Sun_SplitHelioEclipseWindup_16
+954	6	62	Helio_Sun_SplitHelioEclipseWindup_16
+955	6	63	Helio_Sun_SplitHelioEclipseWindup_21
+956	6	64	Helio_Sun_SplitHelioEclipseWindup_21
+957	6	65	Helio_Sun_SplitHelioEclipseWindup_21
+958	6	66	Helio_Sun_SplitHelioEclipseWindup_21
+959	6	67	Helio_Sun_SplitHelioEclipseWindup_21
+960	6	68	Helio_Sun_SplitHelioEclipseWindup_21
+961	6	69	Helio_Sun_SplitHelioEclipseWindup_21
+962	6	70	Helio_Sun_SplitHelioEclipseWindup_21
+963	6	71	Helio_Sun_SplitHelioEclipseWindup_29
+964	6	72	Helio_Sun_SplitHelioEclipseWindup_29
+965	6	73	Helio_Sun_SplitHelioEclipseWindup_29
+966	6	74	Helio_Sun_SplitHelioEclipseWindup_29
+967	6	75	Helio_Sun_SplitHelioEclipseWindup_29
+968	6	76	Helio_Sun_SplitHelioEclipseWindup_29
+969	6	77	Helio_Sun_SplitHelioEclipseWindup_29
+970	6	78	Helio_Sun_SplitHelioEclipseWindup_10
+971	6	79	Helio_Sun_SplitHelioEclipseWindup_10
+972	6	80	Helio_Sun_SplitHelioEclipseWindup_10
+973	6	81	Helio_Sun_SplitHelioEclipseWindup_10
+974	6	82	Helio_Sun_SplitHelioEclipseWindup_10
+975	6	83	Helio_Sun_SplitHelioEclipseWindup_10
+976	6	84	Helio_Sun_SplitHelioEclipseWindup_10
+977	6	85	Helio_Sun_SplitHelioEclipseWindup_10
+978	6	86	Helio_Sun_SplitHelioEclipseWindup_44
+979	6	87	Helio_Sun_SplitHelioEclipseWindup_44
+980	6	88	Helio_Sun_SplitHelioEclipseWindup_44
+981	6	89	Helio_Sun_SplitHelioEclipseWindup_44
+982	6	90	Helio_Sun_SplitHelioEclipseWindup_44
+983	6	91	Helio_Sun_SplitHelioEclipseWindup_44
+984	6	92	Helio_Sun_SplitHelioEclipseWindup_44
+985	6	93	Helio_Sun_SplitHelioEclipseWindup_21
+986	6	94	Helio_Sun_SplitHelioEclipseWindup_21
+987	6	95	Helio_Sun_SplitHelioEclipseWindup_21
+988	6	96	Helio_Sun_SplitHelioEclipseWindup_21
+989	6	97	Helio_Sun_SplitHelioEclipseWindup_21
+990	6	98	Helio_Sun_SplitHelioEclipseWindup_21
+991	6	99	Helio_Sun_SplitHelioEclipseWindup_21
+992	6	100	Helio_Sun_SplitHelioEclipseWindup_21
+993	6	101	Helio_Sun_SplitHelioEclipseWindup_21
+994	6	102	Helio_Sun_SplitHelioEclipseWindup_21
+995	6	103	Helio_Sun_SplitHelioEclipseWindup_21
+996	6	104	Helio_Sun_SplitHelioEclipseWindup_21
+997	6	105	Helio_Sun_SplitHelioEclipseWindup_21
+998	6	106	Helio_Sun_SplitHelioEclipseWindup_21
+999	6	107	Helio_Sun_SplitHelioEclipseWindup_21
+1000	6	108	Helio_Sun_SplitHelioEclipseWindup_21
+1001	6	109	Helio_Sun_SplitHelioEclipseWindup_67
+1002	6	110	Helio_Sun_SplitHelioEclipseActive_00
+1003	6	111	Helio_Sun_SplitHelioEclipseActive_00
+1004	6	112	Helio_Sun_SplitHelioEclipseActive_00
+1005	6	113	Helio_Sun_SplitHelioEclipseActive_00
+1006	6	114	Helio_Sun_SplitHelioEclipseActive_00
+1007	6	115	Helio_Sun_SplitHelioEclipseActive_00
+1008	6	116	Helio_Sun_SplitHelioEclipseActive_00
+1009	6	117	Helio_Sun_SplitHelioEclipseActive_00
+1010	6	118	Helio_Sun_SplitHelioEclipseActive_00
+1011	6	119	Helio_Sun_SplitHelioEclipseActive_09
+1012	6	120	Helio_Sun_HelioEclipseActive_09
+1013	6	121	Helio_Sun_HelioEclipseActive_09
+1014	6	122	Helio_Sun_HelioEclipseActive_09
+1015	6	123	Helio_Sun_Feint_03
+1016	6	124	Helio_Sun_Feint_03
+1017	6	125	Helio_Sun_Feint_03
+1018	6	126	Helio_Sun_Feint_06
+1019	6	127	Helio_Sun_Feint_06
+1020	6	128	Helio_Sun_Feint_06
+1021	6	129	Helio_Sun_Feint_06
+1022	6	130	Helio_Sun_Feint_06
+1023	6	131	Helio_Sun_Feint_06
+1024	6	132	Helio_Sun_Feint_06
+1025	6	133	Helio_Sun_Feint_06
+1026	6	134	Helio_Sun_Feint_06
+1027	6	135	Helio_Sun_Feint_06
+1028	6	136	Helio_Sun_Feint_06
+1029	6	137	Helio_Sun_Frenzy_10
+1030	6	138	Helio_Sun_Frenzy_10
+1031	6	139	Helio_Sun_Frenzy_10
+1032	6	140	Helio_Sun_Frenzy_10
+1033	6	141	Helio_Sun_Frenzy_10
+1034	6	142	Helio_Sun_Frenzy_10
+1035	6	143	Helio_Sun_SplitHelioFlareWindup_05
+1036	6	144	Helio_Sun_SplitHelioFlareWindup_05
+1037	6	145	Helio_Sun_SplitHelioFlareWindup_05
+1038	6	146	Helio_Sun_SplitHelioFlareWindup_05
+1039	6	147	Helio_Sun_SplitHelioFlareWindup_05
+1040	6	148	Helio_Sun_SplitHelioFlareWindup_10
+1041	6	149	Helio_Sun_SplitHelioFlareWindup_10
+1042	6	150	Helio_Sun_SplitHelioFlareWindup_10
+1043	6	151	Helio_Sun_SplitHelioFlareWindup_10
+1044	6	152	Helio_Sun_SplitHelioFlareWindup_14
+1045	6	153	Helio_Sun_SplitHelioFlareWindup_14
+1046	6	154	Helio_Sun_SplitHelioFlareWindup_14
+1047	6	155	Helio_Sun_SplitHelioFlareWindup_14
+1048	6	156	Helio_Sun_SplitHelioFlareWindup_18
+1049	6	157	Helio_Sun_SplitHelioFlareWindup_18
+1050	6	158	Helio_Sun_SplitHelioFlareWindup_18
+1051	6	159	Helio_Sun_SplitHelioFlareWindup_18
+1052	6	160	Helio_Sun_SplitHelioFlareWindup_22
+1053	6	161	Helio_Sun_SplitHelioFlareWindup_22
+1054	6	162	Helio_Sun_SplitHelioFlareWindup_22
+1055	6	163	Helio_Sun_SplitHelioFlareWindup_22
+1056	6	164	Helio_Sun_SplitHelioFlareWindup_22
+1057	6	165	Helio_Sun_SplitHelioFlareWindup_27
+1058	6	166	Helio_Sun_SplitHelioFlareWindup_27
+1059	6	167	Helio_Sun_SplitHelioFlareWindup_27
+1060	6	168	Helio_Sun_SplitHelioFlareWindup_27
+1061	6	169	Helio_Sun_SplitHelioFlareWindup_31
+1062	6	170	Helio_Sun_SplitHelioFlareWindup_31
+1063	6	171	Helio_Sun_SplitHelioFlareWindup_31
+1064	6	172	Helio_Sun_SplitHelioFlareWindup_31
+1065	6	173	Helio_Sun_SplitHelioFlareWindup_31
+1066	6	174	Helio_Sun_SplitHelioFlareWindup_31
+1067	6	175	Helio_Sun_SplitHelioFlareWindup_31
+1068	6	176	Helio_Sun_SplitHelioFlareWindup_31
+1069	6	177	Helio_Sun_SplitHelioFlareWindup_31
+1070	6	178	Helio_Sun_SplitHelioFlareWindup_31
+1071	6	179	Helio_Sun_SplitHelioFlareWindup_31
+1072	6	180	Helio_Sun_SplitHelioFlareWindup_31
+1073	6	181	Helio_Sun_SplitHelioFlareWindup_31
+1074	6	182	Helio_Sun_SplitHelioFlareWindup_31
+1075	6	183	Helio_Sun_SplitHelioFlareWindup_18
+1076	6	184	Helio_Sun_SplitHelioFlareActive_00
+1077	6	185	Helio_Sun_SplitHelioFlareActive_00
+1078	6	186	Helio_Sun_SplitHelioFlareActive_00
+1079	6	187	Helio_Sun_SplitHelioFlareActive_00
+1080	6	188	Helio_Sun_SplitHelioFlareActive_00
+1081	6	189	Helio_Sun_SplitHelioFlareActive_00
+1082	6	190	Helio_Sun_SplitHelioFlareActive_00
+1083	6	191	Helio_Sun_SplitHelioFlareActive_00
+1084	6	192	Helio_Sun_SplitHelioFlareActive_00
+1085	6	193	Helio_Sun_SplitHelioFlareActive_09
+1086	6	194	Helio_Sun_SplitHelioFlareActive_09
+1087	6	195	Helio_Sun_SplitHelioFlareActive_09
+1088	6	196	Helio_Sun_SplitHelioFlareActive_09
+1089	6	197	Helio_Sun_SplitHelioFlareActive_09
+1090	6	198	Helio_Sun_SplitHelioFlareActive_09
+1091	6	199	Helio_Sun_SplitHelioFlareRecovery_05
+1092	6	200	Helio_Sun_SplitHelioFlareRecovery_05
+1093	6	201	Helio_Sun_SplitHelioFlareRecovery_05
+1094	6	202	Helio_Sun_SplitHelioFlareRecovery_05
+1095	6	203	Helio_Sun_SplitHelioFlareRecovery_05
+1096	6	204	Helio_Sun_SplitHelioFlareWindup_10
+1097	6	205	Helio_Sun_SplitHelioFlareWindup_10
+1098	6	206	Helio_Sun_SplitHelioFlareWindup_10
+1099	6	207	Helio_Sun_SplitHelioFlareWindup_10
+1100	6	208	Helio_Sun_SplitHelioFlareWindup_10
+1101	6	209	Helio_Sun_SplitHelioFlareWindup_10
+1102	6	210	Helio_Sun_SplitHelioFlareWindup_10
+1103	6	211	Helio_Sun_SplitHelioFlareWindup_10
+1104	6	212	Helio_Sun_SplitHelioFlareWindup_10
+1105	6	213	Helio_Sun_SplitHelioFlareWindup_10
+1106	6	214	Helio_Sun_SplitHelioFlareWindup_10
+1107	6	215	Helio_Sun_SplitHelioFlareWindup_10
+1108	6	216	Helio_Sun_SplitHelioFlareWindup_10
+1109	6	217	Helio_Sun_SplitHelioFlareWindup_10
+1110	6	218	Helio_Sun_SplitHelioFlareWindup_10
+1111	6	219	Helio_Sun_SplitHelioFlareWindup_10
+1112	6	220	Helio_Sun_SplitHelioFlareWindup_10
+1113	6	221	Helio_Sun_SplitHelioFlareWindup_10
+1114	6	222	Helio_Sun_SplitHelioFlareWindup_10
+1115	6	223	Helio_Sun_SplitHelioFlareWindup_10
+1116	6	224	Helio_Sun_SplitHelioFlareWindup_10
+1117	6	225	Helio_Sun_SplitHelioFlareWindup_10
+1118	6	226	Helio_Sun_SplitHelioFlareWindup_10
+1119	6	227	Helio_Sun_SplitHelioFlareWindup_10
+1120	6	228	Helio_Sun_SplitHelioFlareWindup_10
+1121	6	229	Helio_Sun_SplitHelioFlareWindup_10
+1122	6	230	Helio_Sun_SplitHelioFlareWindup_10
+1123	6	231	Helio_Sun_SplitHelioFlareWindup_10
+1124	6	232	Helio_Sun_SplitHelioFlareRecovery_38
+1125	6	233	Helio_Sun_SplitHelioFlareRecovery_38
+1126	6	234	Helio_Sun_SplitHelioFlareRecovery_38
+1127	6	235	Helio_Sun_SplitHelioFlareRecovery_38
+1128	6	236	Helio_Sun_SplitHelioFlareRecovery_38
+1129	6	237	Helio_Sun_SplitHelioFlareRecovery_43
+1130	6	238	Helio_Sun_SplitHelioFlareRecovery_43
+1131	6	239	Helio_Sun_SplitHelioFlareRecovery_43
+1132	6	240	Helio_Sun_SplitHelioFlareRecovery_43
+1133	6	241	Helio_Sun_SplitHelioFlareRecovery_43
+1134	6	242	Helio_Sun_SplitHelioFlareRecovery_43
+1135	6	243	Helio_Sun_SplitHelioEclipseRecovery_09
+1136	6	244	Helio_Sun_SplitHelioEclipseRecovery_09
+1137	6	245	Helio_Sun_SplitHelioEclipseRecovery_09
+1138	6	246	Helio_Sun_SplitHelioEclipseRecovery_09
+1139	6	247	Helio_Sun_SplitHelioEclipseRecovery_09
+1140	6	248	Helio_Sun_SplitHelioEclipseRecovery_09
+1141	6	249	Helio_Sun_SplitHelioEclipseRecovery_09
+1142	6	250	Helio_Sun_SplitHelioEclipseRecovery_09
+1143	6	251	Helio_Sun_SplitHelioFlareRecovery_57
+1144	6	252	Helio_Sun_SplitHelioFlareRecovery_57
+1145	6	253	Helio_Sun_SplitHelioFlareRecovery_57
+1146	6	254	Helio_Sun_SplitHelioFlareRecovery_57
+1147	6	255	Helio_Sun_SplitHelioFlareRecovery_57
+1148	6	256	Helio_Sun_SplitHelioFlareRecovery_57
+1149	6	257	Helio_Sun_SplitHelioFlareRecovery_57
+1150	6	258	Helio_Sun_SplitIdle_00
+1151	6	259	Helio_Sun_Frenzy_00
+1152	6	260	Helio_Sun_Frenzy_00
+1153	6	261	Helio_Sun_Frenzy_00
+1154	6	262	Helio_Sun_Frenzy_00
+1155	6	263	Helio_Sun_Frenzy_00
+1156	6	264	Helio_Sun_Frenzy_05
+1157	6	265	Helio_Sun_Frenzy_05
+1158	6	266	Helio_Sun_Frenzy_05
+1159	6	267	Helio_Sun_Frenzy_05
+1160	6	268	Helio_Sun_Frenzy_05
+1161	7	0	Skip_Sun_Idle_00 Flag_Sun_Idle_00 Helio_Sun_Idle_00
+1162	7	1	Skip_Sun_Idle_00 Flag_Sun_Idle_00 Helio_Sun_Idle_00
+1163	7	2	Skip_Sun_Idle_00 Flag_Sun_Idle_00 Helio_Sun_Idle_00
+1164	7	3	Skip_Sun_Idle_00 Flag_Sun_Idle_00 Helio_Sun_Idle_00
+1165	7	4	Skip_Sun_Idle_04 Flag_Sun_Idle_04 Helio_Sun_Idle_04
+1166	7	5	Skip_Sun_Idle_04 Flag_Sun_Idle_04 Helio_Sun_Idle_04
+1167	7	6	Skip_Sun_Idle_04 Flag_Sun_Idle_04 Helio_Sun_Idle_04
+1168	7	7	Skip_Sun_Idle_04 Flag_Sun_Idle_04 Helio_Sun_Idle_04
+1169	7	8	Skip_Sun_Idle_04 Flag_Sun_Idle_04 Helio_Sun_Idle_04
+1170	7	9	Skip_Sun_Idle_09 Flag_Sun_Idle_09 Helio_Sun_Idle_09
+1171	7	10	Skip_Sun_Idle_09 Flag_Sun_Idle_09 Helio_Sun_Idle_09
+1172	7	11	Skip_Sun_Idle_09 Flag_Sun_Idle_09 Helio_Sun_Idle_09
+1173	7	12	Skip_Sun_Idle_09 Flag_Sun_Idle_09 Helio_Sun_Idle_09
+1174	7	13	Skip_Sun_Idle_13 Flag_Sun_Idle_13 Helio_Sun_Idle_13
+1175	7	14	Skip_Sun_Idle_13 Flag_Sun_Idle_13 Helio_Sun_Idle_13
+1176	7	15	Skip_Sun_Idle_13 Flag_Sun_Idle_13 Helio_Sun_Idle_13
+1177	7	16	Skip_Sun_Idle_13 Flag_Sun_Idle_13 Helio_Sun_Idle_13
+1178	7	17	Skip_Sun_Idle_13 Flag_Sun_Idle_13 Helio_Sun_Idle_13
+1179	7	18	Skip_Sun_Idle_18 Flag_Sun_Idle_18 Helio_Sun_Idle_18
+1180	7	19	Skip_Sun_Hurt_00 Flag_Sun_Hurt_00 Helio_Sun_Hurt_00
+1181	7	20	Skip_Sun_Hurt_00 Flag_Sun_Hurt_00 Helio_Sun_Hurt_00
+1182	7	21	Skip_Sun_Hurt_00 Flag_Sun_Hurt_00 Helio_Sun_Hurt_00
+1183	7	22	Skip_Sun_Hurt_03 Flag_Sun_Hurt_03 Helio_Sun_Hurt_03
+1184	7	23	Skip_Sun_Hurt_03 Flag_Sun_Hurt_03 Helio_Sun_Hurt_03
+1185	7	24	Skip_Sun_Hurt_03 Flag_Sun_Hurt_03 Helio_Sun_Hurt_03
+1186	7	25	Skip_Sun_Hurt_06 Flag_Sun_Hurt_06 Helio_Sun_Hurt_06
+1187	7	26	Skip_Sun_Hurt_06 Flag_Sun_Hurt_06 Helio_Sun_Hurt_06
+1188	7	27	Skip_Sun_Hurt_06 Flag_Sun_Hurt_06 Helio_Sun_Hurt_06
+1189	7	28	Skip_Sun_Hurt_09 Flag_Sun_Hurt_09 Helio_Sun_Hurt_09
+1190	7	29	Skip_Sun_Hurt_09 Flag_Sun_Hurt_09 Helio_Sun_Hurt_09
+1191	7	30	Skip_Sun_Hurt_09 Flag_Sun_Hurt_09 Helio_Sun_Hurt_09
+1192	7	31	Skip_Sun_Hurt_09 Flag_Sun_Hurt_09 Helio_Sun_Hurt_09
+1193	7	32	Skip_Sun_Hurt_13 Flag_Sun_Hurt_13 Helio_Sun_Hurt_13
+1194	7	33	Skip_Sun_HurtElbow_00 Flag_Sun_HurtElbow_00 Helio_Sun_HurtElbow_00
+1195	7	34	Skip_Sun_HurtElbow_00 Flag_Sun_HurtElbow_00 Helio_Sun_HurtElbow_00
+1196	7	35	Skip_Sun_HurtElbow_00 Flag_Sun_HurtElbow_00 Helio_Sun_HurtElbow_00
+1197	7	36	Skip_Sun_HurtElbow_03 Flag_Sun_HurtElbow_03 Helio_Sun_HurtElbow_03
+1198	7	37	Skip_Sun_HurtElbow_03 Flag_Sun_HurtElbow_03 Helio_Sun_HurtElbow_03
+1199	7	38	Skip_Sun_HurtElbow_03 Flag_Sun_HurtElbow_03 Helio_Sun_HurtElbow_03
+1200	7	39	Skip_Sun_HurtElbow_06 Flag_Sun_HurtElbow_06 Helio_Sun_HurtElbow_06
+1201	7	40	Skip_Sun_HurtElbow_06 Flag_Sun_HurtElbow_06 Helio_Sun_HurtElbow_06
+1202	7	41	Skip_Sun_HurtElbow_06 Flag_Sun_HurtElbow_06 Helio_Sun_HurtElbow_06
+1203	7	42	Skip_Sun_HurtElbow_06 Flag_Sun_HurtElbow_06 Helio_Sun_HurtElbow_06
+1204	7	43	Skip_Sun_Hurt_09 Flag_Sun_Hurt_09 Helio_Sun_Hurt_09
+1205	7	44	Skip_Sun_Hurt_09 Flag_Sun_Hurt_09 Helio_Sun_Hurt_09
+1206	7	45	Skip_Sun_Hurt_09 Flag_Sun_Hurt_09 Helio_Sun_Hurt_09
+1207	7	46	Skip_Sun_Hurt_09 Flag_Sun_Hurt_09 Helio_Sun_Hurt_09
+1208	7	47	Skip_Sun_Hurt_09 Flag_Sun_Hurt_09 Helio_Sun_Hurt_09
+1209	7	48	Skip_Sun_HurtKick_00 Flag_Sun_HurtKick_00 Helio_Sun_HurtKick_00
+1210	7	49	Skip_Sun_HurtKick_00 Flag_Sun_HurtKick_00 Helio_Sun_HurtKick_00
+1211	7	50	Skip_Sun_HurtKick_00 Flag_Sun_HurtKick_00 Helio_Sun_HurtKick_00
+1212	7	51	Skip_Sun_HurtKick_03 Flag_Sun_HurtKick_03 Helio_Sun_HurtKick_03
+1213	7	52	Skip_Sun_HurtKick_03 Flag_Sun_HurtKick_03 Helio_Sun_HurtKick_03
+1214	7	53	Skip_Sun_HurtKick_03 Flag_Sun_HurtKick_03 Helio_Sun_HurtKick_03
+1215	7	54	Skip_Sun_HurtKick_06 Flag_Sun_HurtKick_06 Helio_Sun_HurtKick_06
+1216	7	55	Skip_Sun_HurtKick_06 Flag_Sun_HurtKick_06 Helio_Sun_HurtKick_06
+1217	7	56	Skip_Sun_HurtKick_06 Flag_Sun_HurtKick_06 Helio_Sun_HurtKick_06
+1218	7	57	Skip_Sun_HurtKick_06 Flag_Sun_HurtKick_06 Helio_Sun_HurtKick_06
+1219	7	58	Skip_Sun_HurtKick_10 Flag_Sun_HurtKick_10 Helio_Sun_HurtKick_10
+1220	7	59	Skip_Sun_HurtKick_10 Flag_Sun_HurtKick_10 Helio_Sun_HurtKick_10
+1221	7	60	Skip_Sun_HurtKick_10 Flag_Sun_HurtKick_10 Helio_Sun_HurtKick_10
+1222	7	61	Skip_Sun_HurtKick_10 Flag_Sun_HurtKick_10 Helio_Sun_HurtKick_10
+1223	7	62	Skip_Sun_HurtKick_14 Flag_Sun_HurtKick_14 Helio_Sun_HurtKick_14
+1224	7	63	Skip_Sun_HurtKick_14 Flag_Sun_HurtKick_14 Helio_Sun_HurtKick_14
+1225	7	64	Skip_Sun_HurtKick_14 Flag_Sun_HurtKick_14 Helio_Sun_HurtKick_14
+1226	7	65	Skip_Sun_HurtKick_14 Flag_Sun_HurtKick_14 Helio_Sun_HurtKick_14
+1227	7	66	Skip_Sun_HurtKick_14 Flag_Sun_HurtKick_14 Helio_Sun_HurtKick_14
+1228	7	67	Skip_Sun_Hurt_13 Flag_Sun_Hurt_13 Helio_Sun_Hurt_13
+1229	7	68	Skip_Sun_Hurt_13 Flag_Sun_Hurt_13 Helio_Sun_Hurt_13
+1230	7	69	Skip_Sun_Hurt_13 Flag_Sun_Hurt_13 Helio_Sun_Hurt_13
+1231	7	70	Skip_Sun_Hurt_13 Flag_Sun_Hurt_13 Helio_Sun_Hurt_13
+1232	7	71	Skip_Sun_Hurt_13 Flag_Sun_Hurt_13 Helio_Sun_Hurt_13
+1233	7	72	Skip_Sun_Hurt_13 Flag_Sun_Hurt_13 Helio_Sun_Hurt_13
+1234	7	73	Skip_Sun_HurtHeavy_00 Flag_Sun_HurtHeavy_00 Helio_Sun_HurtHeavy_00
+1235	7	74	Skip_Sun_HurtHeavy_00 Flag_Sun_HurtHeavy_00 Helio_Sun_HurtHeavy_00
+1236	7	75	Skip_Sun_HurtHeavy_00 Flag_Sun_HurtHeavy_00 Helio_Sun_HurtHeavy_00
+1237	7	76	Skip_Sun_HurtHeavy_03 Flag_Sun_HurtHeavy_03 Helio_Sun_HurtHeavy_03
+1238	7	77	Skip_Sun_HurtHeavy_03 Flag_Sun_HurtHeavy_03 Helio_Sun_HurtHeavy_03
+1239	7	78	Skip_Sun_HurtHeavy_05 Flag_Sun_HurtHeavy_05 Helio_Sun_HurtHeavy_05
+1240	7	79	Skip_Sun_HurtHeavy_05 Flag_Sun_HurtHeavy_05 Helio_Sun_HurtHeavy_05
+1241	7	80	Skip_Sun_HurtHeavy_07 Flag_Sun_HurtHeavy_07 Helio_Sun_HurtHeavy_07
+1242	7	81	Skip_Sun_HurtHeavy_07 Flag_Sun_HurtHeavy_07 Helio_Sun_HurtHeavy_07
+1243	7	82	Skip_Sun_HurtHeavy_07 Flag_Sun_HurtHeavy_07 Helio_Sun_HurtHeavy_07
+1244	7	83	Skip_Sun_HurtHeavy_10 Flag_Sun_HurtHeavy_10 Helio_Sun_HurtHeavy_10
+1245	7	84	Skip_Sun_HurtHeavy_10 Flag_Sun_HurtHeavy_10 Helio_Sun_HurtHeavy_10
+1246	7	85	Skip_Sun_HurtHeavy_10 Flag_Sun_HurtHeavy_10 Helio_Sun_HurtHeavy_10
+1247	7	86	Skip_Sun_HurtHeavy_10 Flag_Sun_HurtHeavy_10 Helio_Sun_HurtHeavy_10
+1248	7	87	Skip_Sun_HurtHeavy_14 Flag_Sun_HurtHeavy_14 Helio_Sun_HurtHeavy_14
+1249	7	88	Skip_Sun_HurtHeavy_14 Flag_Sun_HurtHeavy_14 Helio_Sun_HurtHeavy_14
+1250	7	89	Skip_Sun_HurtHeavy_14 Flag_Sun_HurtHeavy_14 Helio_Sun_HurtHeavy_14
+1251	7	90	Skip_Sun_HurtHeavy_14 Flag_Sun_HurtHeavy_14 Helio_Sun_HurtHeavy_14
+1252	7	91	Skip_Sun_HurtHeavy_14 Flag_Sun_HurtHeavy_14 Helio_Sun_HurtHeavy_14
+1253	7	92	Skip_Sun_HurtHeavy_19 Flag_Sun_HurtHeavy_19 Helio_Sun_HurtHeavy_19
+1254	7	93	Skip_Sun_HurtHeavy_19 Flag_Sun_HurtHeavy_19 Helio_Sun_HurtHeavy_19
+1255	7	94	Skip_Sun_HurtHeavy_19 Flag_Sun_HurtHeavy_19 Helio_Sun_HurtHeavy_19
+1256	7	95	Skip_Sun_HurtHeavy_19 Flag_Sun_HurtHeavy_19 Helio_Sun_HurtHeavy_19
+1257	7	96	Skip_Sun_HurtHeavy_19 Flag_Sun_HurtHeavy_19 Helio_Sun_HurtHeavy_19
+1258	7	97	Skip_Sun_HurtHeavy_24 Flag_Sun_HurtHeavy_24 Helio_Sun_HurtHeavy_24
+1259	7	98	Skip_Sun_HurtHeavy_24 Flag_Sun_HurtHeavy_24 Helio_Sun_HurtHeavy_24
+1260	7	99	Skip_Sun_HurtHeavy_24 Flag_Sun_HurtHeavy_24 Helio_Sun_HurtHeavy_24
+1261	7	100	Skip_Sun_HurtHeavy_24 Flag_Sun_HurtHeavy_24 Helio_Sun_HurtHeavy_24
+1262	7	101	Skip_Sun_HurtHeavy_24 Flag_Sun_HurtHeavy_24 Helio_Sun_HurtHeavy_24
+1263	7	102	Skip_Sun_Hurt_09 Flag_Sun_Hurt_09 Helio_Sun_Hurt_09
+1264	7	103	Skip_Sun_Hurt_09 Flag_Sun_Hurt_09 Helio_Sun_Hurt_09
+1265	7	104	Skip_Sun_Hurt_09 Flag_Sun_Hurt_09 Helio_Sun_Hurt_09
+1266	7	105	Skip_Sun_Hurt_09 Flag_Sun_Hurt_09 Helio_Sun_Hurt_09
+1267	7	106	Skip_Sun_Hurt_09 Flag_Sun_Hurt_09 Helio_Sun_Hurt_09
+1268	7	107	Skip_Sun_Hurt_13 Flag_Sun_Hurt_13 Helio_Sun_Hurt_13
+1269	7	108	Skip_Sun_Hurt_13 Flag_Sun_Hurt_13 Helio_Sun_Hurt_13
+1270	7	109	Skip_Sun_Rebound_00 Flag_Sun_Rebound_00 Helio_Sun_Down_00
+1271	7	110	Skip_Sun_Rebound_00 Flag_Sun_Rebound_00 Helio_Sun_Down_00
+1272	7	111	Skip_Sun_Down_02 Flag_Sun_Down_02 Helio_Sun_Down_02
+1273	7	112	Skip_Sun_Down_02 Flag_Sun_Down_02 Helio_Sun_Down_02
+1274	7	113	Skip_Sun_Rebound_02 Flag_Sun_Rebound_02 Helio_Sun_Down_04
+1275	7	114	Skip_Sun_Rebound_02 Flag_Sun_Rebound_02 Helio_Sun_Down_04
+1276	7	115	Skip_Sun_Rebound_02 Flag_Sun_Rebound_02 Helio_Sun_Down_04
+1277	7	116	Skip_Sun_Down_07 Flag_Sun_Down_07 Helio_Sun_Down_07
+1278	7	117	Skip_Sun_Down_07 Flag_Sun_Down_07 Helio_Sun_Down_07
+1279	7	118	Skip_Sun_Down_07 Flag_Sun_Down_07 Helio_Sun_Down_07
+1280	7	119	Skip_Sun_Down_02 Flag_Sun_Down_02 Helio_Sun_Down_02
+1281	7	120	Skip_Sun_Down_02 Flag_Sun_Down_02 Helio_Sun_Down_02
+1282	7	121	Skip_Sun_Down_02 Flag_Sun_Down_02 Helio_Sun_Down_02
+1283	7	122	Skip_Sun_Down_02 Flag_Sun_Down_02 Helio_Sun_Down_02
+1284	7	123	Skip_Sun_Down_02 Flag_Sun_Down_02 Helio_Sun_Down_02
+1285	7	124	Skip_Sun_Down_02 Flag_Sun_Down_02 Helio_Sun_Down_02
+1286	7	125	Skip_Sun_Down_16 Flag_Sun_Down_16 Helio_Sun_Down_16
+1287	7	126	Skip_Sun_Down_16 Flag_Sun_Down_16 Helio_Sun_Down_16
+1288	7	127	Skip_Sun_Down_16 Flag_Sun_Down_16 Helio_Sun_Down_16
+1289	7	128	Skip_Sun_Down_19 Flag_Sun_Down_19 Helio_Sun_Down_19
+1290	7	129	Skip_Sun_Down_19 Flag_Sun_Down_19 Helio_Sun_Down_19
+1291	7	130	Skip_Sun_Down_19 Flag_Sun_Down_19 Helio_Sun_Down_19
+1292	7	131	Skip_Sun_Down_19 Flag_Sun_Down_19 Helio_Sun_Down_19
+1293	7	132	Skip_Sun_Down_23 Flag_Sun_Down_23 Helio_Sun_Down_23
+1294	7	133	Skip_Sun_Down_23 Flag_Sun_Down_23 Helio_Sun_Down_23
+1295	7	134	Skip_Sun_Down_23 Flag_Sun_Down_23 Helio_Sun_Down_23
+1296	7	135	Skip_Sun_Down_23 Flag_Sun_Down_23 Helio_Sun_Down_23
+1297	7	136	Skip_Sun_Idle_00 Flag_Sun_Idle_00 Helio_Sun_Idle_00
+1298	7	137	Skip_Sun_Idle_00 Flag_Sun_Idle_00 Helio_Sun_Idle_00
+1299	7	138	Skip_Sun_Idle_00 Flag_Sun_Idle_00 Helio_Sun_Idle_00
+1300	7	139	Skip_Sun_Idle_00 Flag_Sun_Idle_00 Helio_Sun_Idle_00
+1301	7	140	Skip_Sun_Idle_04 Flag_Sun_Idle_04 Helio_Sun_Idle_04
+1302	7	141	Skip_Sun_Idle_04 Flag_Sun_Idle_04 Helio_Sun_Idle_04
+1303	7	142	Skip_Sun_Idle_04 Flag_Sun_Idle_04 Helio_Sun_Idle_04
+1304	7	143	Skip_Sun_Idle_04 Flag_Sun_Idle_04 Helio_Sun_Idle_04
+1305	7	144	Skip_Sun_Idle_04 Flag_Sun_Idle_04 Helio_Sun_Idle_04
+1306	7	145	Skip_Sun_Idle_09 Flag_Sun_Idle_09 Helio_Sun_Idle_09
+1307	7	146	Skip_Sun_Idle_09 Flag_Sun_Idle_09 Helio_Sun_Idle_09
+1308	7	147	Skip_Sun_Idle_09 Flag_Sun_Idle_09 Helio_Sun_Idle_09
+1309	7	148	Skip_Sun_Idle_09 Flag_Sun_Idle_09 Helio_Sun_Idle_09
+1310	7	149	Skip_Sun_Idle_13 Flag_Sun_Idle_13 Helio_Sun_Idle_13
+1311	7	150	Skip_Sun_Idle_13 Flag_Sun_Idle_13 Helio_Sun_Idle_13
+1312	8	0	Anchor_City_Idle_00 Skip_Sun_Idle_00 Flag_Sun_Idle_00 Twin_City_Idle_00
+1313	8	1	Anchor_City_Idle_00 Skip_Sun_Idle_00 Flag_Sun_Idle_00 Twin_City_Idle_00
+1314	8	2	Anchor_City_Idle_00 Skip_Sun_Idle_00 Flag_Sun_Idle_00 Twin_City_Idle_00
+1315	8	3	Anchor_City_Idle_00 Skip_Sun_Idle_00 Flag_Sun_Idle_00 Twin_City_Idle_00
+1316	8	4	Anchor_City_Idle_00 Skip_Sun_Idle_04 Flag_Sun_Idle_04 Twin_City_Idle_00
+1317	8	5	Anchor_City_Idle_05 Skip_Sun_Idle_04 Flag_Sun_Idle_04 Twin_City_Idle_05
+1318	8	6	Anchor_City_Idle_05 Skip_Sun_Idle_04 Flag_Sun_Idle_04 Twin_City_Idle_05
+1319	8	7	Anchor_City_Idle_05 Skip_Sun_Idle_04 Flag_Sun_Idle_04 Twin_City_Idle_05
+1320	8	8	Anchor_City_Idle_05 Skip_Sun_Idle_04 Flag_Sun_Idle_04 Twin_City_Idle_05
+1321	8	9	Anchor_City_Idle_05 Skip_Sun_Idle_09 Flag_Sun_Idle_09 Twin_City_Idle_05
+1322	8	10	Anchor_City_Idle_10 Skip_Sun_Idle_09 Flag_Sun_Idle_09 Twin_City_Idle_10
+1323	8	11	Anchor_City_Idle_10 Skip_Sun_Idle_09 Flag_Sun_Idle_09 Twin_City_Idle_10
+1324	8	12	Anchor_City_Idle_10 Skip_Sun_Idle_09 Flag_Sun_Idle_09 Twin_City_Idle_10
+1325	8	13	Anchor_City_Idle_10 Skip_Sun_Idle_13 Flag_Sun_Idle_13 Twin_City_Idle_10
+1326	8	14	Anchor_City_Idle_10 Skip_Sun_Idle_13 Flag_Sun_Idle_13 Twin_City_Idle_10
+1327	8	15	Anchor_City_Idle_10 Skip_Sun_Idle_13 Flag_Sun_Idle_13 Twin_City_Idle_10
+1328	8	16	Anchor_City_Idle_16 Skip_Sun_Idle_13 Flag_Sun_Idle_13 Twin_City_Idle_16
+1329	8	17	Anchor_City_Idle_16 Skip_Sun_Idle_13 Flag_Sun_Idle_13 Twin_City_Idle_16
+1330	8	18	Anchor_City_Idle_16 Skip_Sun_Idle_18 Flag_Sun_Idle_18 Twin_City_Idle_16
+1331	8	19	Anchor_City_Idle_16 Skip_Sun_Idle_18 Flag_Sun_Idle_18 Twin_City_Idle_16
+1332	8	20	Anchor_City_Flung_00 Skip_Sun_Flung_00 Flag_Sun_Flung_00 Twin_City_Flung_00
+1333	8	21	Anchor_City_Flung_00 Skip_Sun_Flung_00 Flag_Sun_Flung_00 Twin_City_Flung_00
+1334	8	22	Anchor_City_Flung_00 Skip_Sun_Flung_00 Flag_Sun_Flung_00 Twin_City_Flung_00
+1335	8	23	Anchor_City_Flung_03 Skip_Sun_Flung_03 Flag_Sun_Flung_03 Twin_City_Flung_03
+1336	8	24	Anchor_City_Flung_03 Skip_Sun_Flung_03 Flag_Sun_Flung_03 Twin_City_Flung_03
+1337	8	25	Anchor_City_Flung_03 Skip_Sun_Flung_03 Flag_Sun_Flung_03 Twin_City_Flung_03
+1338	8	26	Anchor_City_Flung_03 Skip_Sun_Flung_03 Flag_Sun_Flung_03 Twin_City_Flung_03
+1339	8	27	Anchor_City_Flung_07 Skip_Sun_Flung_07 Flag_Sun_Flung_07 Twin_City_Flung_07
+1340	8	28	Anchor_City_Flung_07 Skip_Sun_Flung_07 Flag_Sun_Flung_07 Twin_City_Flung_07
+1341	8	29	Anchor_City_Flung_07 Skip_Sun_Flung_07 Flag_Sun_Flung_07 Twin_City_Flung_07
+1342	8	30	Anchor_City_Flung_07 Skip_Sun_Flung_07 Flag_Sun_Flung_07 Twin_City_Flung_07
+1343	8	31	Anchor_City_Flung_07 Skip_Sun_Flung_07 Flag_Sun_Flung_07 Twin_City_Flung_07
+1344	8	32	Anchor_City_Flung_07 Skip_Sun_Flung_07 Flag_Sun_Flung_07 Twin_City_Flung_07
+1345	8	33	Anchor_City_Flung_03 Skip_Sun_Flung_03 Flag_Sun_Flung_03 Twin_City_Flung_03
+1346	8	34	Anchor_City_Flung_03 Skip_Sun_Flung_03 Flag_Sun_Flung_03 Twin_City_Flung_03
+1347	8	35	Anchor_City_Flung_03 Skip_Sun_Flung_03 Flag_Sun_Flung_03 Twin_City_Flung_03
+1348	8	36	Anchor_City_Flung_03 Skip_Sun_Flung_03 Flag_Sun_Flung_03 Twin_City_Flung_03
+1349	8	37	Anchor_City_Flung_03 Skip_Sun_Flung_03 Flag_Sun_Flung_03 Twin_City_Flung_03
+1350	8	38	Anchor_City_Flung_03 Skip_Sun_Flung_03 Flag_Sun_Flung_03 Twin_City_Flung_03
+1351	8	39	Anchor_City_Flung_03 Skip_Sun_Flung_03 Flag_Sun_Flung_03 Twin_City_Flung_03
+1352	8	40	Anchor_City_Flung_07 Skip_Sun_Flung_07 Flag_Sun_Flung_07 Twin_City_Flung_07
+1353	8	41	Anchor_City_Flung_07 Skip_Sun_Flung_07 Flag_Sun_Flung_07 Twin_City_Flung_07
+1354	8	42	Anchor_City_Collision_00 Skip_Sun_Collision_00 Flag_Sun_Collision_00 Twin_City_Collision_00
+1355	8	43	Anchor_City_Collision_00 Skip_Sun_Collision_00 Flag_Sun_Collision_00 Twin_City_Collision_00
+1356	8	44	Anchor_City_Collision_02 Skip_Sun_Collision_02 Flag_Sun_Collision_02 Twin_City_Collision_02
+1357	8	45	Anchor_City_Collision_02 Skip_Sun_Collision_02 Flag_Sun_Collision_02 Twin_City_Collision_02
+1358	8	46	Anchor_City_Collision_02 Skip_Sun_Collision_02 Flag_Sun_Collision_02 Twin_City_Collision_02
+1359	8	47	Anchor_City_Collision_05 Skip_Sun_Collision_05 Flag_Sun_Collision_05 Twin_City_Collision_05
+1360	8	48	Anchor_City_Collision_05 Skip_Sun_Collision_05 Flag_Sun_Collision_05 Twin_City_Collision_05
+1361	8	49	Anchor_City_Collision_05 Skip_Sun_Collision_05 Flag_Sun_Collision_05 Twin_City_Collision_05
+1362	8	50	Anchor_City_Collision_05 Skip_Sun_Collision_05 Flag_Sun_Collision_05 Twin_City_Collision_05
+1363	8	51	Anchor_City_Collision_09 Skip_Sun_Collision_09 Flag_Sun_Collision_09 Twin_City_Collision_09
+1364	8	52	Anchor_City_Collision_09 Skip_Sun_Collision_09 Flag_Sun_Collision_09 Twin_City_Collision_09
+1365	8	53	Anchor_City_Collision_09 Skip_Sun_Collision_09 Flag_Sun_Collision_09 Twin_City_Collision_09
+1366	8	54	Anchor_City_Collision_09 Skip_Sun_Collision_09 Flag_Sun_Collision_09 Twin_City_Collision_09
+1367	8	55	Anchor_City_Collision_13 Skip_Sun_Collision_13 Flag_Sun_Collision_13 Twin_City_Collision_13
+1368	8	56	Anchor_City_Collision_13 Skip_Sun_Collision_13 Flag_Sun_Collision_13 Twin_City_Collision_13
+1369	8	57	Anchor_City_Collision_13 Skip_Sun_Collision_13 Flag_Sun_Collision_13 Twin_City_Collision_13
+1370	8	58	Anchor_City_Collision_13 Skip_Sun_Collision_13 Flag_Sun_Collision_13 Twin_City_Collision_13
+1371	8	59	Anchor_City_Launch_21 Skip_Sun_Launch_21 Flag_Sun_Launch_21 Twin_City_Launch_21
+1372	8	60	Anchor_City_Launch_21 Skip_Sun_Launch_21 Flag_Sun_Launch_21 Twin_City_Launch_21
+1373	8	61	Anchor_City_Launch_21 Skip_Sun_Launch_21 Flag_Sun_Launch_21 Twin_City_Launch_21
+1374	8	62	Anchor_City_Launch_21 Skip_Sun_Launch_21 Flag_Sun_Launch_21 Twin_City_Launch_21
+1375	8	63	Anchor_City_Launch_21 Skip_Sun_Launch_21 Flag_Sun_Launch_21 Twin_City_Launch_21
+1376	8	64	Anchor_City_Fall_05 Skip_Sun_Fall_05 Flag_Sun_Fall_05 Twin_City_Fall_05
+1377	8	65	Anchor_City_Fall_05 Skip_Sun_Fall_05 Flag_Sun_Fall_05 Twin_City_Fall_05
+1378	8	66	Anchor_City_Fall_05 Skip_Sun_Fall_05 Flag_Sun_Fall_05 Twin_City_Fall_05
+1379	8	67	Anchor_City_Fall_05 Skip_Sun_Fall_05 Flag_Sun_Fall_05 Twin_City_Fall_05
+1380	8	68	Anchor_City_Fall_05 Skip_Sun_Fall_05 Flag_Sun_Fall_05 Twin_City_Fall_05
+1381	8	69	Anchor_City_Fall_10 Skip_Sun_Fall_10 Flag_Sun_Fall_10 Twin_City_Fall_10
+1382	8	70	Anchor_City_Fall_10 Skip_Sun_Fall_10 Flag_Sun_Fall_10 Twin_City_Fall_10
+1383	8	71	Anchor_City_Fall_10 Skip_Sun_Fall_10 Flag_Sun_Fall_10 Twin_City_Fall_10
+1384	8	72	Anchor_City_Fall_10 Skip_Sun_Fall_10 Flag_Sun_Fall_10 Twin_City_Fall_10
+1385	8	73	Anchor_City_Fall_14 Skip_Sun_Fall_14 Flag_Sun_Fall_14 Twin_City_Fall_14
+1386	8	74	Anchor_City_Fall_14 Skip_Sun_Fall_14 Flag_Sun_Fall_14 Twin_City_Fall_14
+1387	8	75	Anchor_City_Rebound_00 Skip_Sun_Rebound_00 Flag_Sun_Rebound_00 Twin_City_Rebound_00
+1388	8	76	Anchor_City_Rebound_00 Skip_Sun_Rebound_00 Flag_Sun_Rebound_00 Twin_City_Rebound_00
+1389	8	77	Anchor_City_Down_02 Skip_Sun_Down_02 Flag_Sun_Down_02 Twin_City_Down_02
+1390	8	78	Anchor_City_Down_02 Skip_Sun_Down_02 Flag_Sun_Down_02 Twin_City_Down_02
+1391	8	79	Anchor_City_Rebound_02 Skip_Sun_Rebound_02 Flag_Sun_Rebound_02 Twin_City_Rebound_02
+1392	8	80	Anchor_City_Rebound_02 Skip_Sun_Rebound_02 Flag_Sun_Rebound_02 Twin_City_Rebound_02
+1393	8	81	Anchor_City_Rebound_02 Skip_Sun_Rebound_02 Flag_Sun_Rebound_02 Twin_City_Rebound_02
+1394	8	82	Anchor_City_Down_07 Skip_Sun_Down_07 Flag_Sun_Down_07 Twin_City_Down_07
+1395	8	83	Anchor_City_Down_07 Skip_Sun_Down_07 Flag_Sun_Down_07 Twin_City_Down_07
+1396	8	84	Anchor_City_Down_07 Skip_Sun_Down_07 Flag_Sun_Down_07 Twin_City_Down_07
+1397	8	85	Anchor_City_Down_02 Skip_Sun_Down_02 Flag_Sun_Down_02 Twin_City_Down_02
+1398	8	86	Anchor_City_Down_02 Skip_Sun_Down_02 Flag_Sun_Down_02 Twin_City_Down_02
+1399	8	87	Anchor_City_Down_02 Skip_Sun_Down_02 Flag_Sun_Down_02 Twin_City_Down_02
+1400	8	88	Anchor_City_Down_02 Skip_Sun_Down_02 Flag_Sun_Down_02 Twin_City_Down_02
+1401	8	89	Anchor_City_Down_02 Skip_Sun_Down_02 Flag_Sun_Down_02 Twin_City_Down_02
+1402	8	90	Anchor_City_Down_02 Skip_Sun_Down_02 Flag_Sun_Down_02 Twin_City_Down_02
+1403	8	91	Anchor_City_Down_16 Skip_Sun_Down_16 Flag_Sun_Down_16 Twin_City_Down_16
+1404	8	92	Anchor_City_Down_16 Skip_Sun_Down_16 Flag_Sun_Down_16 Twin_City_Down_16
+1405	8	93	Anchor_City_Down_16 Skip_Sun_Down_16 Flag_Sun_Down_16 Twin_City_Down_16
+1406	8	94	Anchor_City_Down_19 Skip_Sun_Down_19 Flag_Sun_Down_19 Twin_City_Down_19
+1407	8	95	Anchor_City_Down_19 Skip_Sun_Down_19 Flag_Sun_Down_19 Twin_City_Down_19
+1408	8	96	Anchor_City_Down_19 Skip_Sun_Down_19 Flag_Sun_Down_19 Twin_City_Down_19
+1409	8	97	Anchor_City_Down_19 Skip_Sun_Down_19 Flag_Sun_Down_19 Twin_City_Down_19
+1410	8	98	Anchor_City_Down_23 Skip_Sun_Down_23 Flag_Sun_Down_23 Twin_City_Down_23
+1411	8	99	Anchor_City_Down_23 Skip_Sun_Down_23 Flag_Sun_Down_23 Twin_City_Down_23
+1412	8	100	Anchor_City_Down_23 Skip_Sun_Down_23 Flag_Sun_Down_23 Twin_City_Down_23
+1413	8	101	Anchor_City_Down_23 Skip_Sun_Down_23 Flag_Sun_Down_23 Twin_City_Down_23
+1414	8	102	Anchor_City_Hurt_18 Skip_Sun_Hurt_18 Flag_Sun_Jump_00 Twin_City_Jump_00
+1415	8	103	Anchor_City_Idle_00 Skip_Sun_Idle_00 Flag_Sun_Idle_00 Twin_City_Idle_00
+1416	8	104	Anchor_City_Idle_00 Skip_Sun_Idle_00 Flag_Sun_Idle_00 Twin_City_Idle_00
+1417	8	105	Anchor_City_Idle_00 Skip_Sun_Idle_00 Flag_Sun_Idle_00 Twin_City_Idle_00
+1418	8	106	Anchor_City_Idle_00 Skip_Sun_Idle_00 Flag_Sun_Idle_00 Twin_City_Idle_00
+1419	8	107	Anchor_City_Idle_00 Skip_Sun_Idle_04 Flag_Sun_Idle_04 Twin_City_Idle_00
+1420	8	108	Anchor_City_Idle_05 Skip_Sun_Idle_04 Flag_Sun_Idle_04 Twin_City_Idle_05
+1421	8	109	Anchor_City_Idle_05 Skip_Sun_Idle_04 Flag_Sun_Idle_04 Twin_City_Idle_05
+1422	8	110	Anchor_City_Idle_05 Skip_Sun_Idle_04 Flag_Sun_Idle_04 Twin_City_Idle_05
+1423	8	111	Anchor_City_Idle_05 Skip_Sun_Idle_04 Flag_Sun_Idle_04 Twin_City_Idle_05
+1424	8	112	Anchor_City_Idle_05 Skip_Sun_Idle_09 Flag_Sun_Idle_09 Twin_City_Idle_05
+1425	8	113	Anchor_City_Idle_10 Skip_Sun_Idle_09 Flag_Sun_Idle_09 Twin_City_Idle_10
+1426	8	114	Anchor_City_Idle_10 Skip_Sun_Idle_09 Flag_Sun_Idle_09 Twin_City_Idle_10
+1427	8	115	Anchor_City_Idle_10 Skip_Sun_Idle_09 Flag_Sun_Idle_09 Twin_City_Idle_10
+1428	8	116	Anchor_City_Idle_10 Skip_Sun_Idle_13 Flag_Sun_Idle_13 Twin_City_Idle_10
+1429	8	117	Anchor_City_Idle_10 Skip_Sun_Idle_13 Flag_Sun_Idle_13 Twin_City_Idle_10
+1430	8	118	Anchor_City_Idle_10 Skip_Sun_Idle_13 Flag_Sun_Idle_13 Twin_City_Idle_10
+1431	8	119	Anchor_City_Idle_16 Skip_Sun_Idle_13 Flag_Sun_Idle_13 Twin_City_Idle_16
+1432	8	120	Anchor_City_Idle_16 Skip_Sun_Idle_13 Flag_Sun_Idle_13 Twin_City_Idle_16
+1433	8	121	Anchor_City_Idle_16 Skip_Sun_Idle_18 Flag_Sun_Idle_18 Twin_City_Idle_16
+1434	8	122	Anchor_City_Idle_16 Skip_Sun_Idle_18 Flag_Sun_Idle_18 Twin_City_Idle_16
+1435	8	123	Anchor_City_Idle_16 Skip_Sun_Idle_18 Flag_Sun_Idle_18 Twin_City_Idle_16
+1436	9	0	Helio_Sun_Frenzy_00
+1437	9	1	Helio_Sun_Frenzy_00
+1438	9	2	Helio_Sun_Frenzy_00
+1439	9	3	Helio_Sun_Frenzy_00
+1440	9	4	Helio_Sun_Frenzy_00
+1441	9	5	Helio_Sun_Frenzy_05
+1442	9	6	Helio_Sun_Frenzy_05
+1443	9	7	Helio_Sun_Frenzy_05
+1444	9	8	Helio_Sun_Frenzy_05
+1445	9	9	Helio_Sun_Frenzy_05
+1446	9	10	Helio_Sun_Frenzy_10
+1447	9	11	Helio_Sun_Frenzy_10
+1448	9	12	Helio_Sun_Frenzy_10
+1449	9	13	Helio_Sun_Frenzy_10
+1450	9	14	Helio_Sun_Frenzy_10
+1451	9	15	Helio_Sun_Frenzy_05
+1452	9	16	Helio_Sun_Frenzy_05
+1453	9	17	Helio_Sun_Frenzy_05
+1454	9	18	Helio_Sun_Frenzy_05
+1455	9	19	Helio_Sun_Frenzy_05
+1456	9	20	Helio_Sun_Armored_00
+1457	9	21	Helio_Sun_Armored_00
+1458	9	22	Helio_Sun_Armored_02
+1459	9	23	Helio_Sun_Armored_02
+1460	9	24	Helio_Sun_Idle_09
+1461	9	25	Helio_Sun_Idle_00
+1462	9	26	Helio_Sun_Frenzy_00
+1463	9	27	Helio_Sun_Frenzy_00
+1464	9	28	Helio_Sun_Frenzy_00
+1465	9	29	Helio_Sun_Frenzy_00
+1466	9	30	Helio_Sun_Frenzy_00
+1467	9	31	Helio_Sun_Frenzy_05
+1468	9	32	Helio_Sun_Frenzy_05
+1469	9	33	Helio_Sun_Frenzy_05
+1470	9	34	Helio_Sun_Frenzy_05
+1471	9	35	Helio_Sun_Frenzy_05
+1472	9	36	Helio_Sun_Frenzy_10
+1473	9	37	Helio_Sun_Frenzy_10
+1474	9	38	Helio_Sun_Break_00
+1475	9	39	Helio_Sun_Break_00
+1476	9	40	Helio_Sun_Break_00
+1477	9	41	Helio_Sun_Break_00
+1478	9	42	Helio_Sun_Break_00
+1479	9	43	Helio_Sun_Break_05
+1480	9	44	Helio_Sun_Break_05
+1481	9	45	Helio_Sun_Break_05
+1482	9	46	Helio_Sun_Break_05
+1483	9	47	Helio_Sun_Break_09
+1484	9	48	Helio_Sun_Break_09
+1485	9	49	Helio_Sun_Break_09
+1486	9	50	Helio_Sun_Break_09
+1487	9	51	Helio_Sun_Break_13
+1488	9	52	Helio_Sun_Break_13
+1489	9	53	Helio_Sun_Break_13
+1490	9	54	Helio_Sun_Break_13
+1491	9	55	Helio_Sun_Break_17
+1492	9	56	Helio_Sun_Break_17
+1493	9	57	Helio_Sun_Break_17
+1494	9	58	Helio_Sun_Break_17
+1495	9	59	Helio_Sun_Break_17
+1496	9	60	Helio_Sun_Break_22
+1497	9	61	Helio_Sun_Break_22
+1498	9	62	Helio_Sun_Break_22
+1499	9	63	Helio_Sun_Break_22
+1500	9	64	Helio_Sun_Break_22
+1501	9	65	Helio_Sun_Break_13
+1502	9	66	Helio_Sun_Break_13
+1503	9	67	Helio_Sun_Break_13
+1504	9	68	Helio_Sun_Break_13
+1505	9	69	Helio_Sun_Break_13
+1506	9	70	Helio_Sun_Broken_05
+1507	9	71	Helio_Sun_Broken_05
+1508	9	72	Helio_Sun_Broken_05
+1509	9	73	Helio_Sun_Broken_05
+1510	9	74	Helio_Sun_Broken_05
+1511	9	75	Helio_Sun_Break_22
+1512	9	76	Helio_Sun_Break_22
+1513	9	77	Helio_Sun_Break_22
+1514	9	78	Helio_Sun_Break_22
+1515	9	79	Helio_Sun_Break_22
+1516	9	80	Helio_Sun_Break_22
+1517	9	81	Helio_Sun_Broken_16
+1518	9	82	Helio_Sun_Broken_16
+1519	9	83	Helio_Sun_Broken_16
+1520	9	84	Helio_Sun_Broken_16
+1521	9	85	Helio_Sun_Broken_16
+1522	9	86	Helio_Sun_Broken_16
+1523	9	87	Helio_Sun_Broken_16
+1524	9	88	Helio_Sun_Break_13
+1525	9	89	Helio_Sun_Break_13
+1526	9	90	Helio_Sun_Break_13
+1527	9	91	Helio_Sun_Break_13
+1528	9	92	Helio_Sun_Break_13
+1529	9	93	Helio_Sun_Break_13
+1530	9	94	Helio_Sun_Break_13
+1531	9	95	Helio_Sun_Break_13
+1532	9	96	Helio_Sun_Break_13
+1533	9	97	Helio_Sun_Break_00
+1534	9	98	Helio_Sun_Break_00
+1535	9	99	Helio_Sun_Break_00
+1536	9	100	Helio_Sun_Out_03
+1537	9	101	Helio_Sun_Out_03
+1538	9	102	Helio_Sun_Out_03
+1539	9	103	Helio_Sun_Break_13
+1540	9	104	Helio_Sun_Break_13
+1541	9	105	Helio_Sun_Break_13
+1542	9	106	Helio_Sun_Break_13
+1543	9	107	Helio_Sun_Break_13
+1544	9	108	Helio_Sun_Out_11
+1545	9	109	Helio_Sun_Out_11
+1546	9	110	Helio_Sun_Out_11
+1547	9	111	Helio_Sun_Out_11
+1548	9	112	Helio_Sun_Out_11
+1549	9	113	Helio_Sun_Out_16
+1550	9	114	Helio_Sun_Out_16
+1551	9	115	Helio_Sun_Out_16
+1552	9	116	Helio_Sun_Out_19
+1553	9	117	Helio_Sun_Out_19
+1554	9	118	Helio_Sun_Out_19
+1555	9	119	Helio_Sun_Out_19
+1556	9	120	Helio_Sun_Out_16
+1557	9	121	Helio_Sun_Out_16
+1558	9	122	Helio_Sun_Out_16
+1559	9	123	Helio_Sun_Out_16
+1560	9	124	Helio_Sun_Out_16
+1561	9	125	Helio_Sun_Out_16
+1562	9	126	Helio_Sun_Out_16
+1563	9	127	Helio_Sun_Out_16
+1564	9	128	Helio_Sun_Out_16
+1565	9	129	Helio_Sun_Out_16
+1566	9	130	Helio_Sun_Out_16
+1567	9	131	Helio_Sun_Out_16
+1568	9	132	Helio_Sun_Out_16
+1569	9	133	Helio_Sun_Out_16
+1570	9	134	Helio_Sun_Out_16
+1571	9	135	Helio_Sun_Out_16
+1572	9	136	Helio_Sun_Out_16
+1573	9	137	Helio_Sun_Out_16
+1574	9	138	Helio_Sun_Out_16
+1575	9	139	Helio_Sun_Out_16
+1576	9	140	Helio_Sun_Out_16
+1577	9	141	Helio_Sun_Out_16
+1578	9	142	Helio_Sun_Out_16
+1579	9	143	Helio_Sun_Out_16
+1580	9	144	Helio_Sun_Out_16
+1581	9	145	Helio_Sun_Out_16
+1582	9	146	Helio_Sun_Out_16
+1583	9	147	Helio_Sun_Out_16
+1584	9	148	Helio_Sun_Out_16
+1585	9	149	Helio_Sun_Out_16
+1586	9	150	Helio_Sun_Out_16
+1587	9	151	Helio_Sun_Out_16
+1588	9	152	Helio_Sun_Out_16
+1589	9	153	Helio_Sun_Out_16
+1590	9	154	Helio_Sun_Out_16
+1591	9	155	Helio_Sun_Out_16
+1592	9	156	Helio_Sun_Out_16
+1593	9	157	Helio_Sun_Out_16
+1594	9	158	Helio_Sun_Out_16
+1595	9	159	Helio_Sun_Out_16
+1596	9	160	Helio_Sun_Out_16
+1597	9	161	Helio_Sun_Out_16
+1598	9	162	Helio_Sun_Out_16
+1599	9	163	Helio_Sun_Out_16
+1600	9	164	Helio_Sun_Out_16
+1601	9	165	Helio_Sun_Out_16
+1602	9	166	Helio_Sun_Out_16
+1603	9	167	Helio_Sun_Out_16
+1604	9	168	Helio_Sun_Out_16

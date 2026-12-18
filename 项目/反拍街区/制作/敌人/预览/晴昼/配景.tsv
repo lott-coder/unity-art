@@ -1,0 +1,9 @@
+Sunpier0	Skip	SkipWheelWindup	36	4.4	0	Apai_Idle_08	Skip_Sun_SkipWheelWindup_36
+Sunpier1	Skip	SkipWheelActive	24	4.4	0	Apai_Idle_08	Skip_Sun_SkipWheelActive_24
+Ridge0	Flag	FlagPressWindup	28	4.4	-0.2	Apai_Idle_08	Flag_Sun_FlagPressWindup_28
+Ridge1	Flag	FlagPressActive	1	4.4	-0.2	Apai_Idle_08	Flag_Sun_FlagPressActive_00
+Corona0	Helio	HelioRollWindup	35	3.85	0	Apai_Idle_08	Helio_Sun_HelioRollWindup_35
+Corona1	Helio	SplitHelioEclipseWindup	21	3.85	0	Apai_Idle_08	Helio_Sun_SplitHelioEclipseWindup_21
+Corona2	Helio	SecondHelioFlareWindup	30	3.85	0	Apai_Idle_08	Helio_Sun_SplitHelioFlareWindup_27
+HarborGuest	Skip	SkipWheelActive	24	5.1	0.7	Apai_Idle_08	Skip_Sun_SkipWheelActive_24
+OverpassGuest	Flag	FlagPressWindup	28	-4.4	-0.6	Apai_Idle_08	Flag_Sun_FlagPressWindup_28

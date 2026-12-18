@@ -1,0 +1,9 @@
+554 PASS 15 prefabs, 603 clips, 19046 tick samples, checked sprite, flip and origin.
+564 PASS 82 native poses.
+574 Native venue Rink 64
+584 Native venue Mirror 64
+594 Native venue Sunpier 0
+604 Native venue Ridge 0
+614 Native venue Corona 0
+624 PASS coast review 3625 samples
+634 Batchmode quit successfully invoked - shutting down!

@@ -1,0 +1,462 @@
+{
+ "items": [
+  {
+   "key": "WarnSurgeRoll",
+   "w": 86,
+   "h": 308,
+   "px": 0.5,
+   "py": 0.5,
+   "cols": 4,
+   "steps": [
+    7,
+    7,
+    6,
+    7,
+    7,
+    6,
+    7,
+    7
+   ],
+   "controlled": true,
+   "order": -60,
+   "ppu": 90
+  },
+  {
+   "key": "FireSurgeRoll",
+   "w": 109,
+   "h": 274,
+   "px": 0.4954128440366973,
+   "py": 0.5,
+   "cols": 4,
+   "steps": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ],
+   "controlled": true,
+   "order": -60,
+   "ppu": 80
+  },
+  {
+   "key": "WarnSurgeFlood",
+   "w": 359,
+   "h": 215,
+   "px": 0.5013927576601671,
+   "py": 0.4976744186046511,
+   "cols": 2,
+   "steps": [
+    8,
+    8,
+    7,
+    8,
+    8,
+    7,
+    8,
+    8
+   ],
+   "controlled": true,
+   "order": -60,
+   "ppu": 63
+  },
+  {
+   "key": "FireSurgeFlood",
+   "w": 359,
+   "h": 215,
+   "px": 0.5013927576601671,
+   "py": 0.4976744186046511,
+   "cols": 2,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "controlled": true,
+   "order": -60,
+   "ppu": 63
+  },
+  {
+   "key": "WarnPrismPair",
+   "w": 263,
+   "h": 106,
+   "px": 0.5019011406844106,
+   "py": 0.5,
+   "cols": 2,
+   "steps": [
+    7,
+    7,
+    7,
+    7,
+    6,
+    7,
+    7,
+    7
+   ],
+   "controlled": true,
+   "order": -60,
+   "ppu": 98
+  },
+  {
+   "key": "FirePrismPair",
+   "w": 263,
+   "h": 106,
+   "px": 0.5019011406844106,
+   "py": 0.5,
+   "cols": 2,
+   "steps": [
+    2,
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "controlled": true,
+   "order": -60,
+   "ppu": 98
+  },
+  {
+   "key": "WarnPrismRow",
+   "w": 956,
+   "h": 54,
+   "px": 0.5,
+   "py": 0.5,
+   "cols": 1,
+   "steps": [
+    6,
+    7,
+    7,
+    6,
+    6,
+    7,
+    7,
+    6
+   ],
+   "controlled": true,
+   "order": -60,
+   "ppu": 59
+  },
+  {
+   "key": "FirePrismRow",
+   "w": 956,
+   "h": 54,
+   "px": 0.5,
+   "py": 0.5,
+   "cols": 1,
+   "steps": [
+    2,
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "controlled": true,
+   "order": -60,
+   "ppu": 59
+  },
+  {
+   "key": "WarnPrismColumn",
+   "w": 221,
+   "h": 280,
+   "px": 0.497737556561086,
+   "py": 0.5,
+   "cols": 4,
+   "steps": [
+    6,
+    6,
+    7,
+    6,
+    6,
+    7,
+    6,
+    6
+   ],
+   "controlled": true,
+   "order": -60,
+   "ppu": 82
+  },
+  {
+   "key": "FirePrismColumn",
+   "w": 221,
+   "h": 280,
+   "px": 0.497737556561086,
+   "py": 0.5,
+   "cols": 3,
+   "steps": [
+    2,
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "controlled": true,
+   "order": -60,
+   "ppu": 82
+  },
+  {
+   "key": "SurgeHit",
+   "w": 192,
+   "h": 163,
+   "px": 0.5,
+   "py": 0.5460122699386503,
+   "cols": 2,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "controlled": false,
+   "order": 764,
+   "ppu": 84
+  },
+  {
+   "key": "SurgeBreak",
+   "w": 234,
+   "h": 162,
+   "px": 0.5,
+   "py": 0.32098765432098764,
+   "cols": 2,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3
+   ],
+   "controlled": false,
+   "order": 190,
+   "ppu": 56
+  },
+  {
+   "key": "SurgePhase",
+   "w": 288,
+   "h": 251,
+   "px": 0.5,
+   "py": 0.2071713147410359,
+   "cols": 2,
+   "steps": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "controlled": false,
+   "order": 190,
+   "ppu": 56
+  },
+  {
+   "key": "SurgeOut",
+   "w": 292,
+   "h": 260,
+   "px": 0.5,
+   "py": 0.34615384615384615,
+   "cols": 3,
+   "steps": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4
+   ],
+   "controlled": false,
+   "order": 190,
+   "ppu": 56
+  },
+  {
+   "key": "PrismHit",
+   "w": 203,
+   "h": 202,
+   "px": 0.4630541871921182,
+   "py": 0.5346534653465347,
+   "cols": 3,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "controlled": false,
+   "order": 764,
+   "ppu": 84
+  },
+  {
+   "key": "PrismBreak",
+   "w": 253,
+   "h": 200,
+   "px": 0.49407114624505927,
+   "py": 0.26,
+   "cols": 2,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3
+   ],
+   "controlled": false,
+   "order": 190,
+   "ppu": 56
+  },
+  {
+   "key": "PrismPhase",
+   "w": 300,
+   "h": 257,
+   "px": 0.5,
+   "py": 0.2023346303501945,
+   "cols": 2,
+   "steps": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "controlled": false,
+   "order": 190,
+   "ppu": 56
+  },
+  {
+   "key": "PrismOut",
+   "w": 292,
+   "h": 246,
+   "px": 0.5,
+   "py": 0.36585365853658536,
+   "cols": 3,
+   "steps": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4
+   ],
+   "controlled": false,
+   "order": 190,
+   "ppu": 56
+  },
+  {
+   "key": "SurgeSpout",
+   "w": 326,
+   "h": 295,
+   "px": 0.5,
+   "py": 0.0,
+   "cols": 2,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "controlled": true,
+   "order": 142,
+   "ppu": 62
+  },
+  {
+   "key": "PrismBeam",
+   "w": 172,
+   "h": 474,
+   "px": 0.5,
+   "py": 0.0,
+   "cols": 3,
+   "steps": [
+    1,
+    2,
+    1,
+    2,
+    1,
+    2
+   ],
+   "controlled": true,
+   "order": 142,
+   "ppu": 64
+  },
+  {
+   "key": "SurgeGap",
+   "w": 166,
+   "h": 113,
+   "px": 0.4939759036144578,
+   "py": 0.053097345132743334,
+   "cols": 2,
+   "steps": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "controlled": true,
+   "order": 770,
+   "ppu": 92
+  },
+  {
+   "key": "PrismGap",
+   "w": 166,
+   "h": 113,
+   "px": 0.4939759036144578,
+   "py": 0.053097345132743334,
+   "cols": 2,
+   "steps": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "controlled": true,
+   "order": 770,
+   "ppu": 92
+  }
+ ]
+}

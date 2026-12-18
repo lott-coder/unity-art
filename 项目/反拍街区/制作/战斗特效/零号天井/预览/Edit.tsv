@@ -1,0 +1,21 @@
+File	FirstFrame	StartSeconds	Group	SourceStart	SourceEndInclusive	FPS
+ZeroCourt	0	0.0	Approach	10	136	60
+ZeroCourt	127	2.117	Ring	3	109	60
+ZeroCourt	234	3.9	Cut	4	106	60
+ZeroCourt	337	5.617	Rush	4	196	60
+ZeroCourt	530	8.833	Shift	3	285	60
+ZeroCourt	813	13.55	Rear	90	286	60
+ZeroCourt	1010	16.833	HighJump	114	183	60
+ZeroCourt	1080	18.0	MissJump	191	275	60
+ZeroCourt	1165	19.417	CrownCut	90	201	60
+ZeroCourt	1277	21.283	CrownRush	91	298	60
+ZeroCourt	1485	24.75	Combo	96	189	60
+ZeroCourt	1579	26.317	Break	99	176	60
+ZeroCourt	1657	27.617	CrashBreak	161	273	60
+ZeroCourt	1770	29.5	Encore	3	457	60
+TwoBeats	0	0.0	Stand | Front	92	192	30
+TwoBeats	101	3.367	HighJump | Rear	94	191	30
+TwoBeats	199	6.633	MissJump | Front	176	280	30
+TwoBeats	304	10.133	EarlyJump | Shift	186	274	30
+TwoBeats	393	13.1	Combo | Break	114	176	30
+TwoBeats	456	15.2	EdgeR | Rear	94	191	30

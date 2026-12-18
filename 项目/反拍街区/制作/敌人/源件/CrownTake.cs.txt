@@ -1,0 +1,162 @@
+// Workbench recording. This fixture is kept out of the game.
+#if UNITY_EDITOR
+using System;
+using System.Linq;
+using System.IO;
+using System.Reflection;
+using System.Collections.Generic;
+using UnityEngine;
+using Backbeat.Adventure;
+using Backbeat.Config;
+namespace Backbeat.Battle {
+ public sealed partial class BattleRound {
+    static BattleRound Court(Artist artist){
+        var tour=GameConfig.Current.Tour;
+        var fight=Encounter.DrawTour(tour.Stops[(int)Stage.Summit],new System.Random(71),21,tour);
+        fight.Progress.Open();
+        var r=new BattleRound(fight,RecordStats.BaseHp,artist==Artist.Mio?Vinyl.SlideBase:Vinyl.Breakwater,artist,new FinalMeter());
+        for(int n=0;n<2;n++){
+            for(int j=0;!r.Road.Engaged&&j<550;j++)r.Tick(Vector2.right);
+            if(!r.Road.Engaged||r.InZeroCourt)throw new Exception("Travel "+n);
+            foreach(var other in r.Enemies)other.Hp=0;
+            for(int j=0;!r.Walking&&j<65;j++)r.Tick(Vector2.zero);
+        }
+        for(int j=0;!r.Road.Engaged&&j<550;j++)r.Tick(Vector2.right);
+        if(!r.InZeroCourt||r.CameraX!=64||r.FinalForm!=ZeroForm.Silence||r.Road.Current.Number!=23||r.zero.Hp!=520||r.zero.Poise!=135)
+            throw new Exception("wrong arrival "+r.Center+" "+r.FinalForm);
+        return r;
+    }
+    public static void CrownTake(){
+        var scene=UnityEditor.SceneManagement.EditorSceneManager.NewPreviewScene();
+        var camera=new GameObject("Lens");
+        UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(camera,scene);
+        var lens=camera.AddComponent<Camera>();lens.scene=scene;lens.orthographic=true;lens.orthographicSize=5;lens.aspect=16f/9f;
+        lens.clearFlags=CameraClearFlags.SolidColor;lens.backgroundColor=new Color32(13,11,28,255);
+        lens.transform.position=new Vector3(64,0,-10);
+        var rt=RenderTexture.GetTemporary(1280,720,24);
+        var before=RenderTexture.active;lens.targetTexture=rt;
+        var tex=new Texture2D(1280,720,TextureFormat.RGB24,false);
+        var root=new GameObject("Actors");
+        UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(root,scene);
+        var field=typeof(CastView).GetField("last",BindingFlags.NonPublic|BindingFlags.Instance);
+        var image=typeof(CastView).GetField("body",BindingFlags.NonPublic|BindingFlags.Instance);
+        string folder=Path.GetFullPath("../Frames");
+        Directory.CreateDirectory(folder);
+        var rows=new List<string>{"test\ttick\tframe\tstage\tform\tshift\tphase\tage\tthreat\tsecond\tkey\tsprite\tface\tx\ty\tz\thp\tpoise\tbroken\tline\tactor\theroKey\therox\theroy\theroz\therohp\tinput\tevent\tresult\tshot"};
+        var stages=new Dictionary<string,GameObject>();
+        var clips=new Dictionary<string,AnimationClip>();
+        try{
+            foreach(string id in new[]{"ZeroCourt","ZeroRift","ZeroCourtLive"}){
+                var prefab=Resources.Load<GameObject>("Backbeat/Streets/"+id);
+                if(!prefab)throw new Exception(id);
+                var env=UnityEngine.Object.Instantiate(prefab,root.transform);
+                env.transform.localPosition=Vector3.right*64;
+                var ac=env.GetComponent<Animator>();
+                var clip=ac.runtimeAnimatorController.animationClips.Single();
+                ac.enabled=false;clips.Add(id,clip);
+                stages.Add(id,env);env.SetActive(false);
+                Debug.Log("Review "+id+" "+clip.name+" "+clip.length);
+            }
+            foreach(string test in new[]{"Open","SilenceRush","Shift","Close","Hit","Cut","Rush","Guard","Break","MioBreak","Wall","MioWall","Out"}){
+                bool mio=test.StartsWith("Mio")||test=="Cut"||test=="Hit";
+                var r=Court(mio?Artist.Mio:Artist.Apai);var first=r.zero;var hero=r.Hero;
+                bool reveal=test=="Shift"||test=="Close",open=test=="Open"||test=="SilenceRush",wall=test.EndsWith("Wall"),slide=wall||test=="Guard";
+                bool paired=reveal||test=="Hit"||test=="MioBreak";
+                if(test=="SilenceRush"){first.Hp=260;first.Wait=0;first.Sequence=2;}
+                if(!open){
+                    first.Pos=new Vector2(64.8f,0);first.Hp=1;first.Face=-1;hero.Pos=first.Pos+Vector2.left*1.23f;hero.Face=1;
+                    if(!reveal){
+                        r.Tick(Vector2.zero,Button.Punch);
+                        for(int j=0;j<125&&r.FinalForm!=ZeroForm.Crown;j++)r.Tick(Vector2.zero);
+                        if(r.FinalForm!=ZeroForm.Crown||r.zero.Hp!=700||r.zero.Poise!=155)throw new Exception("Crown setup "+test);
+                        if(test=="Hit")hero.Pos=new Vector2(61.28f,.42f);
+                        if(test=="Cut"||test=="Rush"){
+                            hero.Pos=new Vector2(60.4f,0);r.zero.Pos=new Vector2(67.6f,0);
+                            r.zero.Sequence=test=="Cut"?1:2;
+                        }else if(slide){
+                            hero.Pos=new Vector2(64.65f,0);r.zero.Pos=new Vector2(68.65f,0);
+                            if(wall)r.zero.Poise=3;
+                        }else if(test=="Break")r.zero.Poise=3;
+                        else if(test=="Out")r.zero.Hp=1;
+                    }
+                }
+                if(!paired)hero.Invulnerable=650;
+                var holder=new GameObject("performers");holder.transform.SetParent(root.transform,false);
+                var hv=new CastView(hero,holder.transform);
+                var seen=r.zero;
+                var bv=new CastView(seen,holder.transform);
+                string cue="",last="",shot="",stage=""; int end=0,follow=-1;
+                r.Sounded+=beat=>{if(beat.Actor is Enemy||beat.Kind==Cue.TakeHit||beat.Kind==Cue.Win||beat.Kind==Cue.Clear||beat.Kind==Cue.Jump||beat.Kind==Cue.ZeroEvade)cue+=beat.Kind+" ";};
+                int count=test=="Open"?276:test=="SilenceRush"?232:reveal?331:test=="Rush"?244:test=="Cut"?121:test=="Out"?174:test=="Hit"?209:test=="MioBreak"?193:125;
+                for(int t=0;t<count;t++){
+                    cue="";
+                    var e=r.zero;
+                    Vector2 axis=Vector2.zero;Button input=Button.None;
+                    if(reveal&&t==18)input=Button.Punch;
+                    if(test=="SilenceRush"){
+                        if(t>=14&&t<33)axis=Vector2.up;
+                        if(t>=110&&t<134)axis=Vector2.down;
+                    }
+                    if(r.FinalForm==ZeroForm.Crown){
+                        if(paired){
+                            if(e.Threat==Threat.ZeroMute&&e.Phase==Phase.Windup){
+                                if(test!="Hit"&&e.Age>=10&&hero.Pos.y>-.95f)axis=Vector2.down;
+                                if(test=="Shift"&&e.Age>=26&&e.Age<57)axis=Vector2.left;
+                                if(test=="Hit"&&e.Age==61)input=Button.Jump;
+                            }
+                            if(test=="MioBreak"){
+                                if(e.Phase==Phase.Feint&&follow<0){
+                                    follow=t;
+                                    hero.Pos=e.Pos+Vector2.left*1.34f;
+                                    e.Poise=2*r.Tuning.Basic+1;
+                                }
+                                if(follow>=0&&t-follow<=2)input=t-follow==2?Button.Kick:Button.Punch;
+                            }else if(test!="Hit"&&e.Threat==Threat.ZeroCrash&&e.Phase==Phase.Windup&&e.Age==36)input=Button.Jump;
+                        }else if(test=="Cut"||test=="Rush"){
+                            if(t>=14&&t<33)axis=Vector2.up;
+                            if(test=="Rush"&&t>=110&&t<134)axis=Vector2.down;
+                        }else if(slide){
+                            if(t==0)input=Button.Slide;
+                            if(t==1)input=Button.Heavy;
+                        }else if(t==12)input=Button.Punch;
+                    }
+                    if(r.Result==Result.Playing)r.Tick(axis,input);else ++end;
+                    e=r.zero;
+                    if(e!=seen){
+                        UnityEngine.Object.DestroyImmediate(((SpriteRenderer)image.GetValue(bv)).transform.parent.gameObject);
+                        bv=new CastView(e,holder.transform);seen=e;
+                    }
+                    bool won=r.Result==Result.Cleared&&end>=43;
+                    string id=won?"ZeroCourtLive":r.FinalForm==ZeroForm.Silence?"ZeroCourt":"ZeroRift";
+                    int stageAge=won?end-43:r.FinalForm==ZeroForm.Silence?r.ZeroCourtAge:r.ZeroShiftAge;
+                    if(stage!=id){if(stage!="")stages[stage].SetActive(false);stage=id;stages[id].SetActive(true);}
+                    var clip=clips[id];clip.SampleAnimation(stages[id],Mathf.Min(stageAge*Dt,clip.length));
+                    bv.Draw(r,end);hv.Draw(r,end);
+                    string key=(string)field.GetValue(bv),heroKey=(string)field.GetValue(hv);
+                    var sr=(SpriteRenderer)image.GetValue(bv);
+                    var hr=(SpriteRenderer)image.GetValue(hv);
+                    bool crown=e.Form==ZeroForm.Crown;
+                    string role=crown?"ZeroCrown":"Zero";
+                    if(!Resources.Load<AnimationClip>("Backbeat/Enemies/Motion/"+role+"_"+key)||!sr.sprite||!hr.sprite||sr.color.a<=0||
+                        !sr.sprite.name.StartsWith(crown||r.ChangingZeroForm?"Zero_Crown_":"Zero_City_"))
+                         throw new Exception("bad key "+test+" "+t+" "+key+" "+sr.sprite);
+                    string stamp=id+Mathf.Min(stageAge*Dt,clip.length)+sr.sprite.name+hr.sprite.name+sr.transform.position.ToString("F4")+hr.transform.position.ToString("F4")+sr.flipX+hr.flipX+sr.color.ToString()+hr.color.ToString();
+                    if(last!=stamp){
+                        lens.Render();RenderTexture.active=rt;tex.ReadPixels(new Rect(0,0,1280,720),0,0);tex.Apply();
+                        shot=test+"_"+t+".jpg";File.WriteAllBytes(Path.Combine(folder,shot),tex.EncodeToJPG(98));last=stamp;
+                    }
+                    rows.Add($"{test}\t{t}\t{r.Frame}\t{stage}\t{r.FinalForm}\t{r.ZeroShiftAge}\t{e.Phase}\t{e.Age}\t{e.Threat}\t{e.Second}\t{key}\t{sr.sprite.name}\t{e.Face}\t{e.Pos.x:F3}\t{e.Pos.y:F3}\t{e.Z:F3}\t{e.Hp}\t{e.Poise}\t{e.Broken}\t{e.Line:F3}\t{hero.Artist}\t{heroKey}\t{hero.Pos.x:F3}\t{hero.Pos.y:F3}\t{hero.Z:F3}\t{hero.Hp}\t{input}\t{cue.Trim()}\t{r.Result}\t{shot}");
+                }
+                Debug.Log("PASS take "+test+" "+seen.Form+" "+r.Result+" "+r.Hero.Hp+" "+r.zero.Hp);
+                stages[stage].SetActive(false);UnityEngine.Object.DestroyImmediate(holder);
+            }
+            Debug.Log("PASS 13 sequences "+(rows.Count-1)+" samples, native ZERO.");
+        }finally{
+            File.WriteAllLines(Path.Combine(folder,"drive.tsv"),rows);
+            RenderTexture.active=before;lens.targetTexture=null;RenderTexture.ReleaseTemporary(rt);
+            UnityEngine.Object.DestroyImmediate(tex);UnityEditor.SceneManagement.EditorSceneManager.ClosePreviewScene(scene);
+        }
+    }
+ }
+}
+#endif

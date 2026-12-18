@@ -1,0 +1,137 @@
+// Offline verification only, with native prefab and animation sample. Not a gameplay component.
+using System.Linq;
+using System.Collections.Generic;
+using System.IO;
+using UnityEngine;
+using UnityEditor.SceneManagement;
+namespace BackbeatArt {
+public static class CityPlates {
+    public static void Render() {
+        Bind.Verify();
+        var stage=EditorSceneManager.NewPreviewScene();
+        var host=new GameObject("Lens");
+        UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(host,stage);
+        var lens=host.AddComponent<Camera>(); lens.scene=stage;
+        lens.clearFlags=CameraClearFlags.SolidColor;lens.backgroundColor=new Color32(30,23,48,255);
+        lens.orthographic=true;lens.orthographicSize=5;lens.aspect=16f/9f;
+        lens.transform.position=new Vector3(0,0,-10);
+        var rt=RenderTexture.GetTemporary(1280,720,24);
+        var before=RenderTexture.active;lens.targetTexture=rt;
+        var frame=new Texture2D(1280,720,TextureFormat.RGB24,false);
+        var shots=new List<string>{"shot\trole\tclip\ttick\tpose\tx\ty\tflip\tscreenLeft\tscreenRight"};
+        var current=new List<GameObject>();
+        var folder="StageProof";
+        Directory.CreateDirectory(folder);
+        void Put(string shot,string actor,string key,int tick,float x,float y=-1.8f,bool flip=false) {
+            var ob=Object.Instantiate(Resources.Load<GameObject>("Backbeat/Enemies/"+actor));
+            UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(ob,stage);
+            current.Add(ob);
+            var sr=ob.GetComponent<SpriteRenderer>();
+            sr.flipX=flip;ob.transform.position=new Vector3(x,y,0);sr.sortingOrder=Mathf.RoundToInt(400-y*76);
+            var clip=Resources.Load<AnimationClip>("Backbeat/Enemies/Motion/"+actor+"_"+key);
+            if(!clip) throw new System.Exception(actor+"_"+key);
+            clip.SampleAnimation(ob,Mathf.Min(tick*(1f/60f),clip.length-.0001f));
+            var low=lens.WorldToViewportPoint(sr.bounds.min);var high=lens.WorldToViewportPoint(sr.bounds.max);
+            shots.Add($"{shot}\t{actor}\t{key}\t{tick}\t{sr.sprite.name}\t{x}\t{y}\t{sr.flipX}\t{low.x:F3}\t{high.x:F3}");
+        }
+        void Snap(string shot) {
+            lens.Render();RenderTexture.active=rt;
+            frame.ReadPixels(new Rect(0,0,1280,720),0,0);frame.Apply();
+            File.WriteAllBytes(folder+"/"+shot+".png",frame.EncodeToPNG());
+            foreach(var o in current)Object.DestroyImmediate(o);
+            current.Clear();
+        }
+        try {
+            string[] names={"Hooker","Cutter","Anchor","Twin","Zero"};
+            for(int i=0;i<5;++i) Put("lineup",names[i],"Idle",0,new[]{-7.35f,-4.43f,-1.34f,2.92f,6.32f}[i],-1.8f,i>=3);
+            Snap("lineup");
+            var radio=Object.Instantiate(Resources.Load<GameObject>("Backbeat/Stages/Radio"));
+            UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(radio,stage);
+            string[] keys={"Hook","Cut","AnchorHook","AnchorSlam","TwinCut","TwinWave","ZeroRing","ZeroCut","ZeroRush"};
+            foreach(string t in keys){
+                string actor=t.StartsWith("Anchor")?"Anchor":t.StartsWith("Twin")?"Twin":t.StartsWith("Zero")?"Zero":t=="Hook"?"Hooker":"Cutter";
+                Put(t,actor,t+"Windup",32,-6.3f);
+                Put(t,actor,t+"Active",0,-2.3f);
+                Put(t,actor,(actor=="Hooker"||actor=="Cutter"?"":t)+"Recovery",17,2.7f,-1.8f,true);
+                Put(t,actor,"Idle",0,6.7f,-1.8f,true);
+                Snap(t);
+                if(actor=="Cutter"||actor=="Hooker")continue;
+                string id="second"+t;
+                Put(id,actor,"Frenzy",7,-6.5f);
+                Put(id,actor,"Feint",10,-2.3f,-1.8f,t=="ZeroRush");
+                Put(id,actor,"Second"+t+"WindupArmor",12,2.2f,-1.8f,true);
+                Put(id,actor,"Second"+t+"Active",0,6.5f,-1.8f,true);
+                Snap(id);
+            }
+            foreach(var actor in names.Skip(2)){
+                string id="out"+actor;
+                Put(id,actor,"Armored",0,-6.3f);
+                Put(id,actor,"Break",6,-2.35f);
+                Put(id,actor,"Broken",12,2.2f,-1.8f,true);
+                Put(id,actor,"Out",71,6.35f,-1.8f,true);
+                Snap(id);
+            }
+            Object.DestroyImmediate(radio);
+            var roof=Object.Instantiate(Resources.Load<GameObject>("Backbeat/Stages/Roof"));
+            UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(roof,stage);
+            foreach(var actor in names.Concat(new[]{"Skater","Bass","Treble","Drop"})){
+                string id="impact"+actor;
+                Put(id,actor,"Flung",3,-6.5f,-.71f,true);
+                Put(id,actor,"Collision",0,-2.4f,-.63f,true);
+                Put(id,actor,"Collision",5,1.6f,-.53f,true);
+                Put(id,actor,"Crash",0,6.3f,-1.3f,true);
+                Snap(id);
+            }
+            Put("mixed","Cutter","CutWindup",37,-6.4f,-.98f);
+            Put("mixed","Bass","Guard",23,-3f,-2.54f);
+            Put("mixed","Skater","Collision",4,.05f,-.74f,true);
+            Put("mixed","Treble","WaveWindup",28,3.06f,-2.58f,true);
+            Put("mixed","Hooker","HookWindup",34,6.3f,-1.1f,true);
+            Snap("mixed");
+            Object.DestroyImmediate(roof);
+            foreach(string id in new[]{"Harbor","Overpass","Dock","Rink","Mirror","Theater","Plaza","Summit","Broadcast"}){
+                var env=Object.Instantiate(Resources.Load<GameObject>("Backbeat/Streets/"+id));
+                UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(env,stage);
+                env.transform.position=Vector3.left*64;
+                foreach(var item in new[]{"Sky","Streetwall","Ambient","Rim"}){
+                    var layer=env.transform.Find(item);
+                    layer.localPosition+=Vector3.right*64*(item=="Sky"?.60f:item=="Rim"?-.10f:.10f);
+                }
+                Snap("background"+id);
+                if(id=="Harbor"||id=="Overpass"||id=="Plaza"){
+                    Put(id,"Hooker","HookWindup",35,6,-1.05f,true);
+                    Put(id,"Cutter","CutWindup",29,-5.9f,-2);
+                    Put(id,"Skater","Flung",7,1.3f,-1.01f,true);
+                    Put(id,"Treble","WaveWindup",24,-2.45f,-2.36f);
+                }else if(id=="Summit"){
+                    Put(id,"Zero","ZeroRushActive",4,-6.12f,-1.8f,true);
+                    Put(id,"Zero","Feint",16,-2.4f,-1.8f,false);
+                    Put(id,"Zero","SecondZeroRushWindup",25,1.67f);
+                    Put(id,"Zero","SecondZeroRushActive",1,5.81f);
+                }else if(id=="Broadcast"){
+                    Put(id,"Zero","Out",0,-5.54f);
+                    Put(id,"Zero","Out",24,-.12f);
+                    Put(id,"Zero","Out",72,5.71f,-1.8f,true);
+                }else{
+                    bool an=id=="Dock"||id=="Rink";
+                    string role=an?"Anchor":"Twin";
+                    string start=id=="Dock"?"AnchorSlam":id=="Rink"?"AnchorHook":id=="Mirror"?"TwinCut":"TwinWave";
+                    string tail=id=="Dock"?"AnchorHook":id=="Rink"?"AnchorSlam":id=="Mirror"?"TwinWave":"TwinCut";
+                    Put(id,role,start+"Windup",33,-6.3f);
+                    Put(id,role,start+"Active",0,-2.53f);
+                    Put(id,role,"Feint",12,2.67f,-1.8f,true);
+                    Put(id,role,"Second"+tail+"Windup",31,6.52f,-1.8f,true);
+                }
+                Snap(id);
+                Object.DestroyImmediate(env);
+            }
+            File.WriteAllLines(folder+"/readback.tsv",shots);
+            Debug.Log("PASS real camera "+(shots.Count-1)+" poses.");
+        } finally {
+            RenderTexture.active=before;lens.targetTexture=null;
+            RenderTexture.ReleaseTemporary(rt);Object.DestroyImmediate(frame);
+            EditorSceneManager.ClosePreviewScene(stage);
+        }
+    }
+}
+}

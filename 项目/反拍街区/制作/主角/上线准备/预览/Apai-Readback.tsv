@@ -1,0 +1,10 @@
+name	ticks	loop	keys	samples	failed
+HammerLive	43	False	19	86	0
+DriveChargeLive	35	False	15	70	0
+DriveAlt	31	False	15	62	0
+DriveFinal	62	False	33	124	0
+DriveFinalAir	62	False	33	124	0
+DriveLeft	62	False	24	124	0
+DriveLeftAir	62	False	24	124	0
+DriveRight	62	False	25	124	0
+DriveRightAir	62	False	25	124	0

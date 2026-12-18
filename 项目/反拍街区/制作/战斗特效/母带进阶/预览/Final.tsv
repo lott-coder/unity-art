@@ -1,0 +1,13 @@
+Frame	From	Take	Start	EndExclusive	Speed
+0	hero	ACrushFinal	0	78	1.0
+78	hero	AMatrixFinal	0	96	1.0
+174	hero	MTripleFinal	0	86	1.0
+260	hero	MStarsFinal	0	100	1.0
+360	hero	RFlashFinal	0	77	1.0
+437	hero	RGridFinal	0	93	1.0
+530	hero	NightACrushFinal	0	78	1.0
+608	hero	NightAMatrixFinal	0	96	1.0
+704	hero	NightMTripleFinal	0	86	1.0
+790	hero	NightMStarsFinal	0	100	1.0
+890	hero	NightRFlashFinal	0	77	1.0
+967	hero	NightRGridFinal	0	93	1.0

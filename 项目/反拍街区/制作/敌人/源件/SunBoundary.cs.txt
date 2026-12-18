@@ -1,0 +1,11 @@
+// Disposable character-only fixture. StageView is never instantiated.
+// An accidental call fails this test. No stage, effect or release is simulated.
+#if UNITY_EDITOR
+namespace Backbeat.Battle {
+ sealed partial class StageView {
+    void FadeRelease(Beat beat, BattleRound round) {
+        throw new System.InvalidOperationException("Scene effects are outside this character-only recording.");
+    }
+ }
+}
+#endif

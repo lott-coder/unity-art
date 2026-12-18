@@ -1,0 +1,2 @@
+LIVE_ROUND 2604
+Exiting without the bug reporter. Application will terminate with return code 0

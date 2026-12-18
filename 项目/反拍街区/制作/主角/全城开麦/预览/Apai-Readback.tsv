@@ -1,0 +1,10 @@
+name	ticks	loop	keys	samples	failed
+Charge	61	False	16	122	0
+DriveCharge	35	False	15	70	0
+DriveRush	31	False	15	62	0
+Ultimate	60	False	28	120	0
+UltimateEcho	60	False	20	120	0
+DriveO1	60	False	28	120	0
+DriveO2	60	False	28	120	0
+DriveO3	60	False	28	120	0
+Select	96	True	23	192	0

@@ -1,0 +1,90 @@
+// Disposable Unity review only. Never ship as a runtime asset.
+using UnityEngine;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using System;
+using System.IO;
+using System.Linq;
+using System.Collections.Generic;
+using Obj=UnityEngine.Object;
+namespace BackbeatArt {
+public static class GateWatch {
+    public static void Record() {
+        Bind.Verify();
+        Plates();
+        Backbeat.Battle.BattleRound.GateTake();
+    }
+    static void Plates(){
+        string dir="Boards";
+        Directory.CreateDirectory(dir);
+        var scene=EditorSceneManager.NewPreviewScene();
+        var camera=new GameObject("Lens");
+        UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(camera,scene);
+        var lens=camera.AddComponent<Camera>();lens.scene=scene;
+        lens.orthographic=true;lens.orthographicSize=5;lens.aspect=16f/9f;
+        lens.clearFlags=CameraClearFlags.SolidColor;lens.backgroundColor=new Color32(29,20,43,255);
+        lens.transform.position=new Vector3(0,0,-10);
+        var rt=RenderTexture.GetTemporary(1280,720,24);
+        var before=RenderTexture.active;lens.targetTexture=rt;
+        var tex=new Texture2D(1280,720,TextureFormat.RGB24,false);
+        var rows=new List<string>{"test\trole\tkey\ttick\tsprite\tx\ty\tflip"};
+        var set=new List<GameObject>();
+        void Put(string id,string k,string a,int tick,float x,float y=-1.8f,bool flip=false){
+            var go=Obj.Instantiate(Resources.Load<GameObject>("Backbeat/Enemies/"+k));
+            UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(go,scene);
+            var body=go.GetComponent<SpriteRenderer>();
+            body.flipX=flip;go.transform.position=new Vector3(x,y,0);body.sortingOrder=400;
+            var clip=Resources.Load<AnimationClip>("Backbeat/Enemies/Motion/"+k+"_"+a);
+            if(!clip)throw new Exception(k+" "+a);
+            clip.SampleAnimation(go,Mathf.Min(tick*(1f/60f),clip.length-.0001f));
+            var bounds=body.sprite.textureRect;
+            if(!body.sprite||body.flipX!=flip)throw new Exception("bad sprite");
+            rows.Add($"{id}\t{k}\t{a}\t{tick}\t{body.sprite.name}\t{x}\t{y}\t{flip}");
+            set.Add(go);
+        }
+        void Snap(string id){
+            lens.Render(); RenderTexture.active=rt;tex.ReadPixels(new Rect(0,0,1280,720),0,0);tex.Apply();
+            File.WriteAllBytes(dir+"/"+id+".png",tex.EncodeToPNG());
+            foreach(var go in set)Obj.DestroyImmediate(go);set.Clear();
+        }
+        try{
+            Put("duo","Surge","Idle",0,-3.7f);
+            Put("duo","Prism","Idle",0,3.7f,-1.8f,true);
+            Snap("duo");
+            Put("cast","Anchor","Idle",0,-6.6f);
+            Put("cast","Surge","Idle",0,-2.4f);
+            Put("cast","Prism","Idle",0,2.45f,-1.8f,true);
+            Put("cast","Twin","Idle",0,6.45f,-1.8f,true);
+            Snap("cast");
+            foreach(string k in new[]{"Surge","Prism"}){
+                bool drum=k=="Surge";
+                var bg=Backbeat.Battle.BattleRound.GateStage(drum?"Sluice":"Spire",scene);
+                foreach(var key in drum?new[]{"SurgeRoll","SurgeFlood"}:new[]{"PrismPair","PrismRow","PrismColumn"}){
+                    Put(key,k,key+"Windup",drum?37:35,-5.65f);
+                    Put(key,k,key+"Active",0,-.2f);
+                    Put(key,k,key+"Recovery",16,5.47f,-1.8f,true);
+                    Snap(key);
+                }
+                var fin=drum?"SurgeFlood":"PrismColumn";
+                Put(k+"Beat",k,"Feint",6,-5.5f);
+                Put(k+"Beat",k,"Second"+fin+"Windup",33,0);
+                Put(k+"Beat",k,"Second"+fin+"Active",0,5.55f,-1.8f,true);Snap(k+"Beat");
+                Put(k+"Out",k,"Armored",0,-5.5f);
+                Put(k+"Out",k,"Broken",11,-.25f);
+                Put(k+"Out",k,"Out",72,5.35f,-1.8f,true);
+                Snap(k+"Out");
+                Put(k+"Wall",k,"Flung",3,-5.5f,-1);
+                Put(k+"Wall",k,"Collision",0,-.05f,-.85f);
+                Put(k+"Wall",k,"Collision",5,5.55f,-.62f);
+                Snap(k+"Wall");
+                Obj.DestroyImmediate(bg);
+            }
+            File.WriteAllLines(dir+"/poses.tsv",rows);
+            Debug.Log("PASS "+(rows.Count-1)+" native poses.");
+        }finally{
+            RenderTexture.active=before;lens.targetTexture=null;
+            RenderTexture.ReleaseTemporary(rt);Obj.DestroyImmediate(tex);EditorSceneManager.ClosePreviewScene(scene);
+        }
+    }
+}
+}

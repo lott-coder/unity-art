@@ -1,0 +1,109 @@
+take	f	move	age	result	playerExtra	enemyExtra	old	new	through	target	gap	z	flip	tableKey	strike	link	length	stop
+AJJU	12	Jab	5	Hit	2	2	Apai_Jab_05	Apai_Press_Jab_05	Apai_Press_Jab_06	Skater_Weight_HurtJab_00	1.12	0	False	Jab	5	9	19	2
+AJJU	24	Elbow	6	Hit	3	3	Apai_Elbow_06	Apai_Press_Elbow_06	Apai_Press_Elbow_07	Skater_Weight_HurtElbow_00	1.04	0	False	Elbow	6	10	21	3
+AJJU	45	Hammer	14	Hit	7	7	Apai_Coast_HammerLive_14	Apai_Press_HammerLive_14	Apai_Press_HammerLive_15	Skater_Weight_HurtHeavy_00	1.771	0	False	Hammer	14	20	43	7
+AHammer	21	Hammer	14	Hit	7	7	Apai_Coast_HammerLive_14	Apai_Press_HammerLive_14	Apai_Press_HammerLive_15	Skater_Weight_HurtHeavy_00	1.769	0	False	Hammer	14	20	43	7
+AFull	49	DriveCharge	7	Hit	9	9	Apai_Coast_DriveChargeLive_07	Apai_Press_DriveChargeLive_07	Apai_Press_DriveChargeLive_08	Skater_Weight_Flung_00	0.91	0.005	False	DriveCharge	7	17	35	9
+MJJ	12	BatJab	5	Hit	2	2	Mio_Live_BatJab_05	Mio_Press_BatJabLive_05	Mio_Press_BatJabLive_06	Skater_Weight_HurtJab_00	1.03	0	False	BatJab	5	11	38	2
+MJJ	25	BatBack	5	Hit	3	3	Mio_Live_BatBack_05	Mio_Press_BatBack_05	Mio_Press_BatBack_06	Skater_Weight_HurtElbow_00	1.04	0	False	BatBack	5	10	23	3
+MBeatDrop	12	BatJab	5	Hit	2	2	Mio_Live_BatJab_05	Mio_Press_BatJabLive_05	Mio_Press_BatJabLive_06	Skater_Weight_HurtJab_00	1.03	0	False	BatJab	5	11	38	2
+MBeatDrop	31	BatBeat	6	Hit	5	5	Mio_Live_BatBeat_06	Mio_Press_BatBeatLive_06	Mio_Press_BatBeatLive_07	Skater_Weight_Launch_00	1.024	0.005	False	BatBeat	6	12	34	5
+MBeatDrop	52	BatDrop	7	Hit	6	6	Mio_Coast_BatDropHigh_07	Mio_Press_BatDropHigh_07	Mio_Press_BatDropHigh_08	Skater_Launch_21	0.953	1.884167	False	BatDrop	7	14	32	6
+MBeatSpin	12	BatJab	5	Hit	2	2	Mio_Live_BatJab_05	Mio_Press_BatJabLive_05	Mio_Press_BatJabLive_06	Skater_Weight_HurtJab_00	1.03	0	False	BatJab	5	11	38	2
+MBeatSpin	31	BatBeat	6	Hit	5	5	Mio_Live_BatBeat_06	Mio_Press_BatBeatLive_06	Mio_Press_BatBeatLive_07	Skater_Weight_Launch_00	1.024	0.005	False	BatBeat	6	12	34	5
+MBeatSpin	51	BatSpin	6	Hit	4	4	Mio_Coast_BatSpinHigh_06	Mio_Press_BatSpinHigh_06	Mio_Press_BatSpinHigh_07	Skater_Weight_Launch_00	1.039	1.8075	False	BatSpin	6	12	29	4
+MSwing	17	BatSwing	10	Hit	7	7	Mio_Live_BatSwing_10	Mio_Press_BatSwing_10	Mio_Press_BatSwing_11	Skater_Weight_HurtBat_00	1.766	0	False	BatSwing	10	19	37	7
+MFull	49	BatCharge	7	Hit	10	10	Mio_Coast_BatChargeBeat_07	Mio_Press_BatChargeBeat_07	Mio_Press_BatChargeBeat_08	Skater_Weight_Flung_00	1.04	0.005	False	BatCharge	7	17	35	10
+MLate	63	BatCharge	7	Hit	10	10	Mio_Coast_BatChargeLive_07	Mio_Press_BatChargeLive_07	Mio_Press_BatChargeLive_08	Skater_Weight_Flung_00	1.04	0.005	False	BatCharge	7	17	35	10
+MArcFull	49	MArcFull	7	Hit	10	10	Mio_Master_MArcFullBeat_07	Mio_Press_MArcFullBeat_07	Mio_Press_MArcFullBeat_08	Skater_Weight_Flung_00	0.934	0.005	False	MArcFull	7	15	35	10
+MArc	17	MArc	10	Hit	7	7	Mio_Master_MArc_10	Mio_Press_MArc_10	Mio_Press_MArc_11	Skater_Weight_HurtBat_00	1.763	0.005	False	MArc	10	17	37	7
+RJJ	12	BladeJ	5	Hit	2	2	Rin_Coast_BladeJ_05	Rin_Press_BladeJ_05	Rin_Press_BladeJ_06	Skater_Weight_HurtBlade_00	1.04	0	False	BladeJ	5	10	23	2
+RJJ	24	BladeJJ	5	Hit	3	3	Rin_Coast_BladeJJ_05	Rin_Press_BladeJJ_05	Rin_Press_BladeJJ_06	Skater_Weight_HurtBlade_00	1.04	0	False	BladeJJ	5	10	24	3
+RU	19	BladeU	12	Hit	7	7	Rin_Coast_BladeU_12	Rin_Press_BladeU_12	Rin_Press_BladeU_13	Skater_Weight_Flung_00	1.724	0.005	False	BladeU	12	19	38	7
+RFull	50	RBladeFull	8	Hit	9	9	Rin_Master_RBladeFull_08	Rin_Press_RBladeFull_08	Rin_Press_RBladeFull_09	Skater_Weight_Flung_00	1.04	0.005	False	RBladeFull	8	16	38	9
+RGunFull	50	RGunFull	8	Hit	7	7	Rin_Master_RGunFull_08	Rin_Press_RGunFull_08	Rin_Press_RGunFull_09	Skater_Weight_HurtHeavy_00	1.2	0	False	RGunFull	8	16	38	7
+RGunJJ	12	GunJ	5	Hit	1	1	Rin_Coast_GunJ_05	Rin_Press_GunJ_05	Rin_Press_GunJ_06	Skater_Weight_HurtJab_00	1.3	0	False	GunJ	5	10	23	1
+RGunJJ	23	GunJJ	5	Hit	1	1	Rin_Coast_GunJJ_05	Rin_Press_GunJJ_05	Rin_Press_GunJJ_06	Skater_Weight_HurtJab_00	1.351	0	False	GunJJ	5	10	24	1
+RSwap	12	BladeJ	5	Hit	2	2	Rin_Coast_BladeJ_05	Rin_Press_BladeJ_05	Rin_Press_BladeJ_06	Skater_Weight_HurtBlade_00	1.04	0	False	BladeJ	5	10	23	2
+RSwap	24	BladeJJ	5	Hit	3	3	Rin_Coast_BladeJJ_05	Rin_Press_BladeJJ_05	Rin_Coast_BladeJJ_09	Skater_Weight_HurtBlade_00	1.04	0	False	BladeJJ	5	10	24	3
+RSwap	32	ToGun	4	Hit	2	2	Rin_Coast_ToGun_04	Rin_Press_ToGun_04	Rin_Press_ToGun_05	Skater_Weight_HurtJab_00	2.0	0	False	ToGun	4	9	21	2
+RSwap	44	GunJ	5	Hit	1	1	Rin_Coast_GunJ_05	Rin_Press_GunJ_05	Rin_Press_GunJ_06	Skater_Weight_HurtJab_00	1.95	0	False	GunJ	5	10	23	1
+RSwap	55	GunJJ	5	Hit	1	1	Rin_Coast_GunJJ_05	Rin_Press_GunJJ_05	Rin_Coast_GunJJ_07	Skater_Weight_HurtJab_00	2.001	0	False	GunJJ	5	10	24	1
+RSwap	63	ToBlade	6	Hit	4	4	Rin_Coast_ToBlade_06	Rin_Press_ToBlade_06	Rin_Press_ToBlade_07	Skater_Weight_Launch_00	1.14	0.005	False	ToBlade	6	11	25	4
+RSwap	84	BladeU	12	Hit	7	7	Rin_Coast_BladeUHigh_12	Rin_Press_BladeUHigh_12	Rin_Press_BladeUHigh_13	Skater_Weight_Flung_00	1.81	1.953889	False	BladeU	12	19	38	7
+AHurt	17	None	0	TakeHit	3	3	Apai_Hurt_00	Apai_Press_Hurt_00	Apai_Press_Hurt_01	Bass_Weight_HammerActive_00	1.68	0	False	None				
+MHurt	17	None	0	TakeHit	3	3	Mio_Live_Hurt_00	Mio_Press_Hurt_00	Mio_Press_Hurt_01	Bass_Weight_HammerActive_00	1.68	0	False	None				
+RHurt	17	None	0	TakeHit	3	3	Rin_Coast_Hurt_00	Rin_Press_Hurt_00	Rin_Press_Hurt_01	Bass_Weight_HammerActive_00	1.68	0	False	None				
+RGunHurt	17	None	0	TakeHit	3	3	Rin_Coast_GunHurt_00	Rin_Press_GunHurt_00	Rin_Press_GunHurt_01	Bass_Weight_HammerActive_00	1.68	0	False	None				
+AAirHurt	17	None	0	TakeHit	3	3	Apai_AirHurt_00	Apai_Press_AirHurt_00	Apai_Press_AirHurt_01	Bass_Weight_HammerActive_00	1.68	0	False	None				
+MAirHurt	17	None	0	TakeHit	3	3	Mio_Live_Hurt_00	Mio_Press_AirHurt_00	Mio_Press_AirHurt_01	Bass_Weight_HammerActive_00	1.68	0	False	None				
+RAirHurt	17	None	0	TakeHit	3	3	Rin_Coast_Hurt_00	Rin_Press_AirHurt_00	Rin_Press_AirHurt_01	Bass_Weight_HammerActive_00	1.68	0	False	None				
+RGunAirHurt	17	None	0	TakeHit	3	3	Rin_Coast_GunHurt_00	Rin_Press_GunAirHurt_00	Rin_Press_GunAirHurt_01	Bass_Weight_HammerActive_00	1.68	0	False	None				
+ABreak	16	Sweep	9	Block	2	2	Apai_Sweep_09	Apai_Press_Sweep_09	Apai_Press_Sweep_10	Bass_Weight_Block_00	1.06	0	False	Sweep	9	15	26	3
+ABreak	32	Shoulder	8	Block	2	2	Apai_Shoulder_08	Apai_Press_Shoulder_08	Apai_Press_Shoulder_09	Bass_Weight_Block_00	0.99	0	False	Shoulder	8	13	24	3
+ABreak	51	Break	12	Break	8	8	Apai_Break_12	Apai_Press_Break_12	Apai_Press_Break_13	Bass_Weight_Break_00	1.04	0	False	Break	12	18	36	5
+AGuard	12	Jab	5	Block	2	2	Apai_Jab_05	Apai_Press_Jab_05	Apai_Press_Jab_06	Bass_Weight_Block_00	1.12	0	False	Jab	5	9	19	2
+AQuake	20	AQuake	13	Hit	7	7	Apai_Master_AQuake_13	Apai_Press_AQuake_13	Apai_Press_AQuake_14	Skater_Weight_HurtHeavy_00	1.81	0.005	False	AQuake	13	20	40	7
+MBeatAlt	12	BatJab	5	Hit	2	2	Mio_Live_BatJab_05	Mio_Press_BatJabLive_05	Mio_Press_BatJabLive_06	Skater_Weight_HurtJab_00	1.03	0	False	BatJab	5	11	38	2
+MBeatAlt	31	BatBeat	6	Hit	5	5	Mio_Live_BatBeat_06	Mio_Press_BatBeatLive_06	Mio_Press_BatBeatLive_07	Skater_Weight_Launch_00	1.024	0.005	False	BatBeat	6	12	34	5
+MBeatAlt	53	BatAlt	8	Hit	6	6	Mio_Coast_BatAltHigh_08	Mio_Press_BatAltHigh_08	Mio_Press_BatAltHigh_09	Skater_Weight_Flung_00	1.04	1.953889	False	BatAlt	8	15	34	6
+RGrid	14	RGrid1	7	Hit	1	1	Rin_Master_RGrid_07	Rin_Master_RGrid_07	Rin_Master_RGrid_07	Skater_Weight_HurtJab_00	1.35	0	False	RGrid1	7	12	73	1
+RGrid	22	RGrid2	14	Hit	1	1	Rin_Master_RGrid_14	Rin_Master_RGrid_14	Rin_Master_RGrid_14	Skater_Weight_HurtJab_00	1.35	0	False	RGrid2	14	19	73	1
+RGrid	30	RGrid3	21	Hit	1	1	Rin_Master_RGrid_21	Rin_Master_RGrid_21	Rin_Master_RGrid_21	Skater_Weight_HurtJab_00	1.35	0	False	RGrid3	21	26	73	1
+RGrid	41	RGrid4	31	Hit	1	1	Rin_Master_RGrid_31	Rin_Master_RGrid_31	Rin_Master_RGrid_31	Skater_Weight_HurtJab_00	1.35	0	False	RGrid4	31	36	73	1
+RGrid	62	RGrid5	51	Hit	8	8	Rin_Master_RGrid_51	Rin_Press_RGrid_51	Rin_Master_RGrid_51	Skater_Weight_Flung_00	1.35	0.005	False	RGrid5	51	56	73	8
+AMatrix	17	AMatrix1	10	Hit	0	1	Apai_Master_AMatrix_10	Apai_Master_AMatrix_10	Apai_Master_AMatrix_10	Skater_Weight_HurtJab_00	1.35	0	False	AMatrix1	10	15	76	1
+AMatrix	26	AMatrix2	19	Hit	0	1	Apai_Master_AMatrix_19	Apai_Master_AMatrix_19	Apai_Master_AMatrix_19	Skater_Weight_HurtJab_00	1.35	0	False	AMatrix2	19	24	76	1
+AMatrix	35	AMatrix3	28	Hit	0	1	Apai_Master_AMatrix_28	Apai_Master_AMatrix_28	Apai_Master_AMatrix_28	Skater_Weight_HurtJab_00	1.35	0	False	AMatrix3	28	33	76	1
+AMatrix	44	AMatrix4	37	Hit	0	1	Apai_Master_AMatrix_37	Apai_Master_AMatrix_37	Apai_Master_AMatrix_37	Skater_Weight_HurtJab_00	1.35	0	False	AMatrix4	37	42	76	1
+AMatrix	62	AMatrix5	55	Hit	8	8	Apai_Master_AMatrix_55	Apai_Press_AMatrix_55	Apai_Master_AMatrix_55	Skater_Launch_21	1.35	0.005	False	AMatrix5	55	60	76	8
+MStars	17	MStars1	10	Hit	1	1	Mio_Master_MStars_10	Mio_Master_MStars_10	Mio_Master_MStars_10	Skater_Weight_Launch_00	1.35	0.005	False	MStars1	10	15	80	1
+MStars	50	MStars2	42	Hit	1	1	Mio_Master_MStarsBeatAir_42	Mio_Press_MStarsBeatAir_42	Mio_Master_MStarsBeatAir_42	Skater_Weight_Launch_00	1.35	2.166389	False	MStars2	42	47	80	1
+MStars	67	MStars3	58	Hit	9	9	Mio_Master_MStarsBeatAir_58	Mio_Press_MStarsBeatAir_58	Mio_Master_MStarsBeatAir_58	Skater_Weight_Flung_00	1.35	2.218472	False	MStars3	58	63	80	9
+MTriple	17	MTriple1	10	Hit	1	1	Mio_Master_MTriple_10	Mio_Master_MTriple_10	Mio_Master_MTriple_10	Skater_Weight_HurtJab_00	1.35	0	False	MTriple1	10	15	66	1
+MTriple	32	MTriple2	24	Hit	1	1	Mio_Master_MTriple_24	Mio_Master_MTriple_24	Mio_Master_MTriple_24	Skater_Weight_HurtJab_00	1.35	0	False	MTriple2	24	29	66	1
+MTriple	53	MTriple3	44	Hit	9	9	Mio_Master_MTripleBeat_44	Mio_Press_MTripleBeat_44	Mio_Master_MTripleBeat_44	Skater_Weight_Flung_00	1.35	0.005	False	MTriple3	44	49	66	9
+RFlashGun	14	RFlash1	7	Hit	1	1	Rin_Master_RFlash_07	Rin_Master_RFlash_07	Rin_Master_RFlash_07	Skater_Weight_HurtJab_00	1.35	0	False	RFlash1	7	12	57	1
+RFlashGun	23	RFlash2	15	Hit	1	1	Rin_Master_RFlash_15	Rin_Master_RFlash_15	Rin_Master_RFlash_15	Skater_Weight_HurtJab_00	1.35	0	False	RFlash2	15	20	57	1
+RFlashGun	33	RFlash3	24	Hit	1	1	Rin_Master_RFlash_24	Rin_Master_RFlash_24	Rin_Master_RFlash_24	Skater_Weight_HurtJab_00	1.35	0	False	RFlash3	24	29	57	1
+RFlashGun	49	RFlash4	39	Hit	8	8	Rin_Master_RFlash_39	Rin_Press_RFlash_39	Rin_Master_RFlash_39	Skater_Weight_Flung_00	1.35	0.005	False	RFlash4	39	44	57	8
+ACrush	19	ACrush1	12	Hit	0	1	Apai_Master_ACrush_12	Apai_Master_ACrush_12	Apai_Master_ACrush_12	Skater_Weight_HurtJab_00	1.35	0	False	ACrush1	12	17	58	1
+ACrush	29	ACrush2	22	Hit	0	1	Apai_Master_ACrush_22	Apai_Master_ACrush_22	Apai_Master_ACrush_22	Skater_Weight_HurtJab_00	1.142	0	False	ACrush2	22	27	58	1
+ACrush	45	ACrush3	38	Hit	8	8	Apai_Master_ACrush_38	Apai_Press_ACrush_38	Apai_Master_ACrush_38	Skater_Weight_Launch_00	1.054	0.005	False	ACrush3	38	43	58	8
+MBatFinal	17	BatO1	10	Hit	1	1	Mio_Coast_BatFinal_10	Mio_Coast_BatFinal_10	Mio_Coast_BatFinal_10	Skater_Weight_Launch_00	1.35	0.005	False	BatO1	10	15	80	1
+MBatFinal	66	BatO3	58	Hit	9	9	Mio_Coast_BatFinalBeatAir_58	Mio_Press_BatFinalBeatAir_58	Mio_Coast_BatFinalBeatAir_58	Skater_Weight_Flung_00	1.35	0.6708331	False	BatO2	58	63	80	9
+ADriveFinal	15	DriveO1	8	Hit	0	1	Apai_Coast_DriveFinal_08	Apai_Coast_DriveFinal_08	Apai_Coast_DriveFinal_08	Skater_Weight_Launch_00	1.35	0.005	False	DriveO1	8	13	62	1
+ADriveFinal	22	DriveO2	15	Hit	0	1	Apai_Coast_DriveFinal_15	Apai_Coast_DriveFinal_15	Apai_Coast_DriveFinal_15	Skater_Weight_Launch_00	1.268	0.5216668	False	DriveO2	15	20	62	1
+ADriveFinal	29	DriveO3	22	Hit	0	1	Apai_Coast_DriveFinal_22	Apai_Coast_DriveFinal_22	Apai_Coast_DriveFinal_22	Skater_Weight_Launch_00	1.207	0.556389	False	DriveO3	22	27	62	1
+ADriveFinal	36	DriveO4	29	Hit	0	1	Apai_Coast_DriveFinal_29	Apai_Coast_DriveFinal_29	Apai_Coast_DriveFinal_29	Skater_Weight_Launch_00	1.163	0.5911112	False	DriveO4	29	34	62	1
+ADriveFinal	53	DriveO5	46	Hit	8	8	Apai_Coast_DriveFinalAir_46	Apai_Press_DriveFinalAir_46	Apai_Coast_DriveFinalAir_46	Skater_Launch_21	1.088	0.6952779	False	DriveO5	46	51	62	8
+RRinFinal	13	RinO1	6	Hit	1	1	Rin_Coast_RinFinal_06	Rin_Coast_RinFinal_06	Rin_Coast_RinFinal_06	Skater_Weight_HurtJab_00	1.35	0	False	RinO1	6	11	54	1
+RRinFinal	20	RinO2	12	Hit	1	1	Rin_Coast_GunJJ_05	Rin_Coast_GunJJ_05	Rin_Coast_GunJJ_05	Skater_Weight_HurtJab_00	1.35	0	False	RinO2	12	17	54	1
+RRinFinal	27	RinO3	18	Hit	1	1	Rin_Coast_GunU_12	Rin_Coast_GunU_12	Rin_Coast_GunU_12	Skater_Weight_HurtJab_00	1.35	0	False	RinO3	18	23	54	1
+RRinFinal	45	RinO4	35	Hit	8	8	Rin_Coast_RinFinal_35	Rin_Press_RinFinal_35	Rin_Coast_RinFinal_35	Skater_Weight_Flung_00	1.35	0.005	False	RinO4	35	40	54	8
+MBeatReel	12	BatJab	5	Hit	2	2	Mio_Live_BatJab_05	Mio_Press_BatJabLive_05	Mio_Press_BatJabLive_06	Skater_Weight_HurtJab_00	1.03	0	False	BatJab	5	11	38	2
+MBeatReel	31	BatBeat	6	Hit	5	5	Mio_Live_BatBeat_06	Mio_Press_BatBeatLive_06	Mio_Press_BatBeatLive_07	Skater_Weight_Launch_00	1.024	0.005	False	BatBeat	6	12	34	5
+MBeatReel	52	MReel	7	Hit	5	5	Mio_Master_MReelHigh_07	Mio_Press_MReelHigh_07	Mio_Press_MReelHigh_08	Skater_Weight_Launch_00	1.01	1.884167	False	MReel	7	12	30	5
+RSiege	19	RSiegeBlade	12	Hit	7	7	Rin_Master_RSiegeBlade_12	Rin_Press_RSiegeBlade_12	Rin_Press_RSiegeBlade_13	Skater_Weight_Flung_00	1.737	0.005	False	RSiegeBlade	12	18	38	7
+RGunSiege	19	RSiegeGun	12	Hit	6	6	Rin_Master_RSiegeGun_12	Rin_Press_RSiegeGun_12	Rin_Press_RSiegeGun_13	Skater_Weight_HurtHeavy_00	1.07	0	False	RSiegeGun	12	18	38	6
+AJump	26	AirHammer	9	Hit	6	6	Apai_R2_AirHammer_09	Apai_Press_AirHammer_09	Apai_Press_AirHammer_10	Skater_Weight_Smash_00	1.35	0.005	False	AirHammer	9	15	36	6
+MJump	26	BatDive	9	Hit	6	6	Mio_Live_BatDive_09	Mio_Press_BatDive_09	Mio_Press_BatDive_10	Skater_Weight_Smash_00	1.35	0.005	False	BatDive	9	15	36	6
+RJump	26	BladeAirU	9	Hit	6	6	Rin_Coast_BladeAirU_09	Rin_Press_BladeAirU_09	Rin_Press_BladeAirU_10	Skater_Weight_Smash_00	1.35	0.005	False	BladeAirU	9	15	33	6
+RGunJump	26	GunAirU	9	Hit	4	4	Rin_Coast_GunAirU_09	Rin_Press_GunAirU_09	Rin_Press_GunAirU_10	Skater_Weight_Smash_00	1.35	0.005	False	GunAirU	9	15	33	4
+MBack	12	BatJab	5	Hit	2	2	Mio_Live_BatJab_05	Mio_Press_BatJabLive_05	Mio_Press_BatJabLive_06	Skater_Weight_HurtJab_00	1.03	0	False	BatJab	5	11	38	2
+MBack	27	BatSweep	7	Hit	3	3	Mio_Live_BatSweep_07	Mio_Press_BatSweepLive_07	Mio_Press_BatSweepLive_08	Skater_Weight_HurtKick_00	0.983	0	False	BatSweep	7	13	34	3
+AAway	12	Jab	5	Hit	2	2	Apai_Jab_05	Apai_Press_Jab_05	Apai_Press_Jab_06	Skater_Weight_HurtJab_00	1.51	0	False	Jab	5	9	19	2
+MFullLeft	49	BatCharge	7	Hit	10	10	Mio_Coast_BatChargeBeat_07	Mio_Press_BatChargeBeat_07	Mio_Press_BatChargeBeat_08	Skater_Weight_Flung_00	-1.04	0.005	True	BatCharge	7	17	35	10
+RFullLeft	50	RBladeFull	8	Hit	9	9	Rin_Master_RBladeFull_08	Rin_Press_RBladeFull_08	Rin_Press_RBladeFull_09	Skater_Weight_Flung_00	-1.04	0.005	True	RBladeFull	8	16	38	9
+MBoss	17	BatSwing	10	Armored	4	4	Mio_Live_BatSwing_10	Mio_Press_BatSwing_10	Mio_Press_BatSwing_11	Prism_Weight_Armored_00	1.766	0	False	BatSwing	10	19	37	7
+RBoss	19	BladeU	12	Armored	4	4	Rin_Coast_BladeU_12	Rin_Press_BladeU_12	Rin_Press_BladeU_13	Prism_Weight_Armored_00	1.724	0	False	BladeU	12	19	38	7
+RBladeLate	34	BladeAirU	9	Hit	6	6	Rin_Coast_BladeAirU_09	Rin_Press_BladeAirU_09	Rin_Press_BladeAirU_10	Skater_Weight_Smash_00	1.35	0.005	False	BladeAirU	9	15	33	6
+RShot	19	GunU	12	Hit	5	5	Rin_Coast_GunU_12	Rin_Press_GunU_12	Rin_Press_GunU_13	Skater_Weight_HurtHeavy_00	1.3	0	False	GunU	12	19	38	5
+MHeavyBreak	13	BatLow	6	Block	2	2	Mio_Live_BatLift_04	Mio_Press_BatLow_06	Mio_Press_BatLow_07	Bass_Weight_Block_00	1.12	0	False	BatLow	6	12	25	3
+MHeavyBreak	27	BatPress	6	Block	2	2	Mio_Live_BatPress_06	Mio_Press_BatPress_06	Mio_Press_BatPress_07	Bass_Weight_Block_00	1.014	0	False	BatPress	6	11	25	3
+MHeavyBreak	43	BatBreak	9	Break	8	8	Mio_Live_BatBreak_09	Mio_Press_BatSwing_10	Mio_Press_BatBreak_10	Bass_Weight_Break_00	0.986	0	False	BatBreak	9	16	33	5
+RFullBoss	50	RBladeFull	8	Break	9	9	Rin_Master_RBladeFull_08	Rin_Press_RBladeFull_08	Rin_Press_RBladeFull_09	Prism_Weight_Flung_00	1.04	0.005	False	RBladeFull	8	16	38	9
+MFullBoss	49	BatCharge	7	Break	10	10	Mio_Coast_BatChargeBeat_07	Mio_Press_BatChargeBeat_07	Mio_Press_BatChargeBeat_08	Prism_Weight_Flung_00	1.04	0.005	False	BatCharge	7	17	35	10
+AHurtRear	17	None	0	TakeHit	3	3	Apai_Hurt_00	Apai_Press_Hurt_00	Apai_Press_Hurt_01	Bass_Weight_HammerActive_00	-1.68	0	True	None				
+MHurtRear	17	None	0	TakeHit	3	3	Mio_Live_Hurt_00	Mio_Press_Hurt_00	Mio_Press_Hurt_01	Bass_Weight_HammerActive_00	-1.68	0	True	None				
+RGunHurtRear	17	None	0	TakeHit	3	3	Rin_Coast_GunHurt_00	Rin_Press_GunHurt_00	Rin_Press_GunHurt_01	Bass_Weight_HammerActive_00	-1.68	0	True	None				

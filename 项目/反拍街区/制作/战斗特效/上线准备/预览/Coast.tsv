@@ -1,0 +1,13 @@
+Frame	From	Take	Start	EndExclusive	Speed
+0	day	SkipWheel	0	124	1.0
+124	day	FlagPress	0	76	1.0
+200	day	HelioRoll	0	112	1.0
+312	day	HelioEclipse	0	96	1.0
+408	day	Encore	0	94	1.0
+502	day	Mix	0	72	1.0
+574	day	NightSkipWheel	0	124	1.0
+698	day	NightFlagPress	0	76	1.0
+774	day	NightHelioRoll	0	112	1.0
+886	day	NightHelioEclipse	0	96	1.0
+982	day	NightHelioFlare	0	74	1.0
+1056	day	HelioEvents	0	114	1.0

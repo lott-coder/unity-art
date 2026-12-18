@@ -1,0 +1,607 @@
+{
+ "items": [
+  {
+   "key": "Hit",
+   "w": 124,
+   "h": 102,
+   "cols": 3,
+   "steps": [
+    1,
+    2,
+    2,
+    2,
+    3
+   ],
+   "controlled": false
+  },
+  {
+   "key": "Elbow",
+   "w": 140,
+   "h": 122,
+   "cols": 3,
+   "steps": [
+    1,
+    2,
+    2,
+    2,
+    3
+   ],
+   "controlled": false
+  },
+  {
+   "key": "Heavy",
+   "w": 218,
+   "h": 168,
+   "cols": 3,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
+   "controlled": false
+  },
+  {
+   "key": "EchoHit",
+   "w": 174,
+   "h": 144,
+   "cols": 3,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
+   "controlled": false
+  },
+  {
+   "key": "TakeHit",
+   "w": 170,
+   "h": 154,
+   "cols": 3,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
+   "controlled": false
+  },
+  {
+   "key": "KO",
+   "w": 252,
+   "h": 210,
+   "cols": 3,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
+   "controlled": false
+  },
+  {
+   "key": "Sweep",
+   "w": 252,
+   "h": 120,
+   "cols": 2,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3
+   ],
+   "controlled": false
+  },
+  {
+   "key": "Lift",
+   "w": 176,
+   "h": 250,
+   "cols": 4,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3
+   ],
+   "controlled": false
+  },
+  {
+   "key": "Slam",
+   "w": 202,
+   "h": 246,
+   "cols": 3,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3
+   ],
+   "controlled": false
+  },
+  {
+   "key": "Windmill",
+   "w": 464,
+   "h": 202,
+   "cols": 3,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "controlled": false
+  },
+  {
+   "key": "Block",
+   "w": 160,
+   "h": 150,
+   "cols": 3,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    3,
+    3
+   ],
+   "controlled": false
+  },
+  {
+   "key": "Armored",
+   "w": 160,
+   "h": 150,
+   "cols": 3,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    3,
+    3
+   ],
+   "controlled": false
+  },
+  {
+   "key": "Interrupt",
+   "w": 252,
+   "h": 236,
+   "cols": 3,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    4
+   ],
+   "controlled": false
+  },
+  {
+   "key": "Break",
+   "w": 252,
+   "h": 236,
+   "cols": 3,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    4
+   ],
+   "controlled": false
+  },
+  {
+   "key": "Shadow",
+   "w": 144,
+   "h": 32,
+   "cols": 1,
+   "steps": [
+    1
+   ],
+   "controlled": false
+  },
+  {
+   "key": "Jump",
+   "w": 162,
+   "h": 110,
+   "cols": 3,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
+   "controlled": false
+  },
+  {
+   "key": "Land",
+   "w": 194,
+   "h": 88,
+   "cols": 2,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
+   "controlled": false
+  },
+  {
+   "key": "Bounce",
+   "w": 246,
+   "h": 230,
+   "cols": 3,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
+   "controlled": false
+  },
+  {
+   "key": "Slide",
+   "w": 288,
+   "h": 64,
+   "cols": 2,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    3,
+    3
+   ],
+   "controlled": false
+  },
+  {
+   "key": "AirSlide",
+   "w": 288,
+   "h": 102,
+   "cols": 2,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    3,
+    3
+   ],
+   "controlled": false
+  },
+  {
+   "key": "Swap",
+   "w": 300,
+   "h": 108,
+   "cols": 2,
+   "steps": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    2
+   ],
+   "controlled": false
+  },
+  {
+   "key": "Dodge",
+   "w": 160,
+   "h": 170,
+   "cols": 3,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    3,
+    3
+   ],
+   "controlled": false
+  },
+  {
+   "key": "EchoOut",
+   "w": 246,
+   "h": 198,
+   "cols": 3,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    3,
+    3
+   ],
+   "controlled": false
+  },
+  {
+   "key": "Pincer",
+   "w": 314,
+   "h": 214,
+   "cols": 3,
+   "steps": [
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "controlled": false
+  },
+  {
+   "key": "Win",
+   "w": 384,
+   "h": 330,
+   "cols": 4,
+   "steps": [
+    2,
+    2,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    6
+   ],
+   "controlled": false
+  },
+  {
+   "key": "WarnRush",
+   "w": 420,
+   "h": 70,
+   "cols": 2,
+   "steps": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    6,
+    6
+   ],
+   "controlled": true
+  },
+  {
+   "key": "FireRush",
+   "w": 420,
+   "h": 70,
+   "cols": 1,
+   "steps": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "controlled": true
+  },
+  {
+   "key": "WarnHammer",
+   "w": 310,
+   "h": 116,
+   "cols": 2,
+   "steps": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    6,
+    6
+   ],
+   "controlled": true
+  },
+  {
+   "key": "FireHammer",
+   "w": 310,
+   "h": 116,
+   "cols": 2,
+   "steps": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "controlled": true
+  },
+  {
+   "key": "WarnWave",
+   "w": 840,
+   "h": 68,
+   "cols": 1,
+   "steps": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    6,
+    6
+   ],
+   "controlled": true
+  },
+  {
+   "key": "FireWave",
+   "w": 100,
+   "h": 82,
+   "cols": 3,
+   "steps": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "controlled": true
+  },
+  {
+   "key": "WarnTrack",
+   "w": 1008,
+   "h": 84,
+   "cols": 1,
+   "steps": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    6,
+    6
+   ],
+   "controlled": true
+  },
+  {
+   "key": "FireTrack",
+   "w": 1008,
+   "h": 84,
+   "cols": 1,
+   "steps": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "controlled": true
+  },
+  {
+   "key": "WarnQuake",
+   "w": 564,
+   "h": 146,
+   "cols": 2,
+   "steps": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    6,
+    6
+   ],
+   "controlled": true
+  },
+  {
+   "key": "FireQuake",
+   "w": 564,
+   "h": 146,
+   "cols": 2,
+   "steps": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "controlled": true
+  },
+  {
+   "key": "WarnSecond",
+   "w": 1008,
+   "h": 84,
+   "cols": 1,
+   "steps": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    6,
+    6
+   ],
+   "controlled": true
+  },
+  {
+   "key": "FireSecond",
+   "w": 1008,
+   "h": 84,
+   "cols": 1,
+   "steps": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "controlled": true
+  },
+  {
+   "key": "Double",
+   "w": 128,
+   "h": 92,
+   "cols": 3,
+   "steps": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "controlled": true
+  }
+ ]
+}
