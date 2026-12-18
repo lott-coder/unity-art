@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unity 界面与动效"
+  short_description: "按 Unity 项目原生界面管线制作图标、控件与转场，复查焦点和中断"
+  default_prompt: "使用 $unity-art-ui 检查菜单快速往返时的选中状态与焦点恢复。"

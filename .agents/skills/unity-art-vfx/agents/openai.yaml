@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unity 战斗与环境特效"
+  short_description: "按 Unity 管线与同屏预算制作特效，复查技能释放、命中和危险预警"
+  default_prompt: "使用 $unity-art-vfx 复查正常特效下的命中接触与预警遮挡。"

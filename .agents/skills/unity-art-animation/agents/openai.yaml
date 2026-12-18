@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unity 角色动作与 Spine"
+  short_description: "制作与复查 Unity 角色动作、绑定和 Spine 分件，定位步态与衔接问题"
+  default_prompt: "使用 $unity-art-animation 定位角色跑步脚滑最早出现在哪个播放环节。"

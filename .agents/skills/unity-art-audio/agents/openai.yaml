@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unity 音效与配乐"
+  short_description: "按 Unity 项目声场制作音效与配乐，复查混音、同拍反馈和辨听条件"
+  default_prompt: "使用 $unity-art-audio 按原事件与听距比较双路预警单听和混战合听。"

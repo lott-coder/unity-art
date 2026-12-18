@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unity 3D 模型与材质"
+  short_description: "按 Unity 项目镜头和预算制作角色、道具，复核模型细节与材质"
+  default_prompt: "使用 $unity-art-3d 对照设定与项目视距复查角色模型和材质。"

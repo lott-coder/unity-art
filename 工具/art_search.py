@@ -33,10 +33,16 @@ def slug(title):
     return re.sub(r"[^\w -]", "", title).replace(" ", "-")
 
 
+def skill_paths(root):
+    """Only the workbench's own family of skills participates in routing."""
+    yield root / SKILL
+    yield from sorted((root / SKILL).parents[1].glob("unity-art-*/SKILL.md"))
+
+
 def routes(body):
-    """The skill's two-column table is also the CLI's task map."""
+    """Each skill owns its task words and the links that implement them."""
     for row in body.splitlines():
-        if row.startswith("|") and "](" in row:
+        if row.startswith("|") and not row.startswith(("| 任务 |", "| ---")):
             cells = row.strip("| ").split("|")
             if len(cells) != 2:
                 raise ValueError(f"任务表应为两列 {row}")
@@ -45,6 +51,15 @@ def routes(body):
             if not all(labels) or not links:
                 raise ValueError(f"任务名或规范入口缺失 {row}")
             yield labels, links
+
+
+def task_table(root):
+    for path in skill_paths(root):
+        if path.resolve() != path:
+            raise ValueError(f"技能路径重定向 {path}")
+        key = path.relative_to(root).as_posix()
+        for names, links in routes(path.read_text(encoding="utf-8-sig")):
+            yield key, names, links
 
 
 def sections(body):
@@ -96,7 +111,10 @@ def build_index(root, documents, cache=True):
                 and isinstance(record[1], list) and record[1]
                 and all(isinstance(s, list) and len(s) == 3 and isinstance(s[0], int)
                         and isinstance(s[1], str) and isinstance(s[2], str) for s in record[1])):
-            record = [digest, list(sections(data.decode("utf-8-sig")))]
+            try:
+                record = [digest, list(sections(data.decode("utf-8-sig")))]
+            except UnicodeDecodeError as error:
+                raise ValueError(f"{key} 无法读取为 UTF-8，字节位置 {error.start}") from error
         current[key] = record
     if cache and old != current:
         try:
@@ -113,12 +131,52 @@ RELATED = (
     ("菜单", "界面", "UI"), ("转场", "切换", "过渡"),
     ("动作", "动画"), ("角色", "人物"), ("待机", "Idle"),
     ("模型", "建模"), ("特效", "VFX"), ("场景", "关卡"),
-    ("灯光", "打光", "光照"), ("授权", "许可", "权限"),
+    ("灯光", "打光", "光照"), ("授权", "许可", "权限"), ("声音", "原声"),
 )
 
 
 def folded(text):
     return re.sub(r"\s+", "", normalize("NFKC", text).casefold())
+
+
+def word_pattern(word):
+    if word.isascii() and word.isalpha():
+        return r"(?<![a-z])" + re.escape(word) + r"(?![a-z])"
+    if word == "读招":
+        return r"读招(?!牌)"
+    return re.escape(word)
+
+
+def task_words(task, labels):
+    """Prefer the specific phrase at each position, e.g. 2D关卡 over 关卡."""
+    # Ignore spaces inside 2D 角色 but keep the break between UI and VFX.
+    source = normalize("NFKC", task).casefold()
+    compact = folded(re.sub(r"(?<=[a-z])\s+(?=[a-z])", "·", source))
+    names = sorted(set(map(folded, labels)), key=lambda s: (-len(s), s))
+    pattern = "|".join(map(word_pattern, names))
+    return set(re.findall(pattern, compact)) if pattern else set()
+
+
+def matched_words(table, task):
+    common = [n for key, names, _ in table if key == SKILL for n in names]
+    labels = [n for key, names, _ in table if key != SKILL for n in names]
+    # A specific topic like 地图返工 must still pick up the common 返工 workflow.
+    return task_words(task, common) | task_words(task, labels)
+
+
+def select_routes(table, words, limited=False):
+    for key, names, links in table:
+        hits = words.intersection(map(folded, names))
+        if not hits:
+            continue
+        if limited:
+            links = [(label, ref) for label, ref in links
+                     if not ref.startswith("../../../规范/UI动效与转场.md")]
+            # A static character alone doesn't imply a request for skeletal animation.
+            if hits <= {"2d角色", "2d人物"}:
+                links = [(label, ref) for label, ref in links if not ref.endswith("#spine-分件与播放")]
+        if links:
+            yield key, names, links
 
 
 def terms(query, labels=()):
@@ -141,9 +199,8 @@ def terms(query, labels=()):
         key = folded(word)
         aliases = next((g for g in RELATED if key in map(folded, g)), (word,))
         groups.setdefault(aliases, word)
-    return [(word, re.compile("|".join(
-        r"(?<![a-z])" + re.escape(t) + r"(?![a-z])" if t.isascii() and t.isalpha()
-        else re.escape(t) for t in aliases), re.I)) for aliases, word in groups.items()]
+    return [(word, re.compile("|".join(map(word_pattern, aliases)), re.I))
+            for aliases, word in groups.items()]
 
 
 def score(key, section, groups):
@@ -186,7 +243,19 @@ def score(key, section, groups):
     return rank, start + pos, heading or name, "、".join(dict.fromkeys(m for m, _ in matches)), snippet
 
 
-def ranked(index, groups, project=None):
+def practice_notes(root):
+    """Use the topic column only. A research note can also link to a local experiment."""
+    notes = set()
+    for row in (root / "knowledge/README.md").read_text(encoding="utf-8-sig").splitlines():
+        topic = row.split("|", 2)
+        if len(topic) == 3 and topic[1].strip().startswith("练习 ·"):
+            link = LINK.search(topic[1])
+            if link:
+                notes.add("knowledge/" + unquote(link[2].split("#")[0]))
+    return notes
+
+
+def ranked(index, groups, project=None, practices=()):
     """At most one result per file. A project's rules take precedence on ties."""
     results = []
     for key, (_, parts) in index.items():
@@ -205,9 +274,9 @@ def ranked(index, groups, project=None):
         primary = key.startswith(("spec/", "规范/", "knowledge/", "项目/")) or key == "AGENTS.md"
         local = project and (key == "AGENTS.md" or key.split("/")[1:2] == [project])
         # A navigation page listing many topics should not outrank the underlying work.
-        navigation = key == SKILL or key in ("README.md", "示例/README.md") or (
+        navigation = key.startswith(".agents/skills/") or key in ("README.md", "示例/README.md") or (
             key.count("/") == 1 and key.endswith("/README.md"))
-        return not navigation, rank[0], bool(local), primary, rank[1:]
+        return not navigation, rank[0], bool(local), primary, rank[1:], key not in practices
 
     return sorted(results, key=priority, reverse=True)
 
@@ -250,17 +319,15 @@ def permissions(root, project):
     return project, None
 
 
-def route_lines(root, index, table, task):
+def route_lines(root, index, selected):
     seen = set()
-    for labels, links in table:
-        if not any(folded(label) in folded(task) for label in labels):
-            continue
+    for skill, _, links in selected:
         for label, ref in links:
             if ref in seen:
                 continue
             seen.add(ref)
             url, _, fragment = unquote(ref).partition("#")
-            key = (root / SKILL).parent.joinpath(url).resolve().relative_to(root).as_posix()
+            key = (root / skill).parent.joinpath(url).resolve().relative_to(root).as_posix()
             parts = index.get(key, (None, []))[1]
             line = next((n for n, title, _ in parts if not fragment or slug(title) == fragment), None)
             if not line:
@@ -270,97 +337,166 @@ def route_lines(root, index, table, task):
 
 def card_links(root, card, specs, index):
     """Follow the handoff and evidence on the same card row as the selected spec."""
+    links = {item[0]: [] for item in specs}
     if card not in index or not specs:
-        return []
-    links = []
+        return links
     for line in (root / card).read_text(encoding="utf-8-sig").splitlines():
         refs = [unquote(path).split("#")[0] for _, path in LINK.findall(line)]
-        if any(ref.endswith("/" + item[0]) for ref in refs for item in specs):
+        for spec in links:
+            if not any(ref.endswith("/" + spec) for ref in refs):
+                continue
             for ref in refs:
                 if ref.endswith(".md") and not re.match(r"^[/\\]|^[\w+.-]+:", ref):
                     key = Path(os.path.normpath(Path(card).parent / ref)).as_posix()
                     if key in index:
-                        links.append(key)
+                        links[spec].append(key)
     return links
 
 
-def context(root, index, project, rule, task, groups, table, order):
-    related = []
-    if project:
-        yield f"项目 · {project}"
-        if rule:
-            yield f"AGENTS.md:{rule[0]} · {rule[2]}"
-        card = f"项目/{project}/项目卡.md"
-        yield card if card in index else "未找到项目卡，先核对实际工程和权限。"
-        local = ranked(dict(scoped(index, project)), groups)
-        specs = [r for r in local if r[0].startswith("spec/")][:2]
-        if len(specs) > 1 and specs[1][1][:2] < specs[0][1][:2]:
-            specs.pop()
-        for item in specs:
-            yield "现行 · " + result_text(item, index, compact=True)
-        if not specs:
-            yield "未命中现行规格，回查项目约定和原件。"
-        related = card_links(root, card, specs, index)
-        linked = [k for k in related if k.startswith(f"项目/{project}/") and k != card]
-        handoffs = [r for r in local if r[0].startswith("项目/") and r[0] != card]
+def project_specs(candidates, topics):
+    """Preserve the best asset match, then cover explicitly named disciplines."""
+    if not candidates:
+        return []
+    specs = candidates[:1]
+    if len(topics) <= 1:
+        if len(candidates) > 1 and candidates[1][1][:2] == specs[0][1][:2]:
+            specs.append(candidates[1])
+        return specs
+    for topic in topics:
+        patterns = terms(topic)
+        named = next((item for item in candidates
+                      if any(p.search(Path(item[0]).stem) for _, p in patterns)), None)
+        if named and named not in specs:
+            specs.append(named)
+    return specs
+
+
+def project_context(root, index, project, rule, groups, topics, order):
+    """List the most relevant spec, source and follow-up for each module."""
+    related = set()
+    yield f"项目 · {project}"
+    if rule:
+        yield f"AGENTS.md:{rule[0]} · {rule[2]}"
+    card = f"项目/{project}/项目卡.md"
+    yield card if card in index else "未找到项目卡，先核对实际工程和权限。"
+    local = dict(scoped(index, project))
+    rules = {k: v for k, v in local.items() if k.startswith("spec/")}
+    specs = project_specs(ranked(rules, groups), topics)
+    for item in specs:
+        yield "现行 · " + result_text(item, index, compact=True)
+    if not specs:
+        yield "未命中现行规格，回查项目约定和原件。"
+    links = card_links(root, card, specs, index)
+    sources = {k: v for k, v in local.items() if k.startswith("项目/") and k != card}
+    requested = {k for row in links.values() for k in row if k in sources}
+    handoffs = ranked({k: sources[k] for k in sorted(requested)} if requested else sources, groups)
+    shown = set()
+    for row in links.values():
+        related.update(row)
+        linked = [k for k in row if k.startswith(f"项目/{project}/") and k != card]
         if linked:
-            handoffs = [r for r in handoffs if r[0] in linked] or ranked({linked[0]: index[linked[0]]}, [])
-        if handoffs:
-            yield "原件入口 · " + result_text(handoffs[0], index, compact=True)
-        modules = {Path(r[0]).stem for r in specs}
-        # A follow-up in a matching module may only mention the asset name.
-        history = local
-        if modules:
-            history = ranked({k: v for k, v in scoped(index, project)
-                              if k.startswith("change/") and Path(k).parent.name in modules}, [])
-        changes = chronological(history, order)
-        for item in changes[:2]:
-            yield "相关变更 · " + result_text(item, index, compact=True)
+            item = next((r for r in handoffs if r[0] in linked), None)
+            item = item or ranked({linked[0]: index[linked[0]]}, [])[0]
+            if item[0] not in shown:
+                yield "原件入口 · " + result_text(item, index, compact=True)
+                shown.add(item[0])
+    if not shown and handoffs:
+        yield "原件入口 · " + result_text(handoffs[0], index, compact=True)
+    modules = {Path(r[0]).stem for r in specs}
+    # A follow-up in a matching module may only mention the asset name.
+    history = {k: v for k, v in local.items() if k.startswith("change/")
+               and (not modules or Path(k).parent.name in modules)}
+    changes = chronological(ranked(history, [] if modules else groups), order)
+    if len(modules) > 1:
+        # Each module gets its latest change, even on a busy publication day.
+        latest = {}
+        for item in changes:
+            latest.setdefault(Path(item[0]).parent.name, item)
+        changes = list(latest.values())
+    else:
+        changes = changes[:2]
+    for item in changes:
+        yield "相关变更 · " + result_text(item, index, compact=True)
 
-    selected = list(route_lines(root, index, table, task))
-    yield "开工 · 核对工程原件和授权，按 规范/美术工作.md#参考选择标准 筛选用途、风格、质量与证据，再按共同条件复验。"
-    if not selected:
-        selected = [result_text(item, index, compact=True) for item in ranked(
+    return related
+
+
+def context(root, index, project, rule, phrase, table, order):
+    words = matched_words(table, phrase)
+    limited = bool(re.search(r"静态|[只仅](?:做)?盘点", phrase) and not
+                   re.search(r"动效|转场|翻页|切换|(?:UI|菜单|界面|按钮)动画", phrase, re.I))
+    selected = list(select_routes(table, words, limited))
+    # The first word in each specialty's table names its subject for project lookup.
+    subjects = {}
+    for key, names, _ in table:
+        subjects.setdefault(key, names[0])
+    topics = list(dict.fromkeys(subjects[k] for k, _, _ in selected if k != SKILL))
+    labels = list(dict.fromkeys(n for _, names, _ in table for n in names if folded(n) in words))
+    groups = terms(" ".join([phrase, *topics]), labels)
+    related = set()
+    if project:
+        related = yield from project_context(root, index, project, rule, groups, topics, order)
+
+    yield "开工 · 核对项目要求、工程原件和授权。按 规范/美术工作.md#参考选择标准 选质量标杆。"
+    yield "对标 · 优先筛选外部成熟作品，核对用途、风格、完成度、原件与多人反馈。练习只供排错，缺少合格标杆时注明缺口。"
+    if "盘点" in words:
+        yield "盘点 · 模板/资产盘点.md · 分列候选、依赖、许可、差距和待试装项，按委托范围止步。"
+    for skill in dict.fromkeys(k for k, _, _ in selected if k != SKILL):
+        yield "技能 · " + skill
+    targets = list(route_lines(root, index, selected))
+    if not targets:
+        targets = [result_text(item, index, compact=True) for item in ranked(
             {k: v for k, v in index.items() if k.startswith("规范/")}, groups)[:2]]
-    for target in selected or [f"{SKILL} · 未命中品类，请核对任务表"]:
+    for target in targets or [f"{SKILL} · 未命中品类，请核对任务表"]:
         yield "专项 · " + target
+    # Do not let implicit subject names drown out the reported symptom.
+    if limited:
+        method_groups = terms(" ".join(sorted(words - {"ui", "2d", "界面", "菜单", "盘点"})))
+    else:
+        method_groups = terms(phrase, labels)
+    practices = practice_notes(root)
     knowledge = {k: v for k, v in scoped(index, project or "工作台", shared=True)
-                 if k.startswith("knowledge/")}
-    evidence = ranked(knowledge, groups)
-    evidence.sort(key=lambda item: item[0] not in related)
-    for item in evidence[:2]:
-        yield "经验 · " + result_text(item, index, compact=True)
+                 if k.startswith("knowledge/") and k not in practices}
+    methods = ranked(knowledge, method_groups, project) if method_groups else []
+    methods.sort(key=lambda item: item[0] not in related)
+    for item in methods[:2]:
+        yield "方法线索 · " + result_text(item, index, compact=True)
 
 
-def query(root, documents, args):
-    project, rule = permissions(root, args.project)
-    table = list(routes((root / SKILL).read_text(encoding="utf-8-sig")))
-    labels = [word for names, _ in table for word in names]
-    phrase = args.query
-    if args.command == "context":
-        for names, _ in table:
-            if names[0] in ("动作", "UI", "特效", "声音") and any(folded(n) in folded(phrase) for n in names):
-                phrase += " " + names[0]
-    groups = terms(phrase, labels)
-    if not groups and (args.command != "recent" or args.query):
+def query(root, documents, args, rule):
+    project = args.project
+    if not re.search(r"[\w-]", args.query) and (args.command != "recent" or args.query):
         raise ValueError("请输入有效的检索词或任务名")
     if args.command != "context" and args.limit < 1:
         raise ValueError("返回条数必须为正整数")
-    index = build_index(root, documents, not args.no_cache)
+    table = list(task_table(root))
+    # Never replace the shared full-text cache with a partial project index.
+    index = build_index(root, documents, args.command != "context" and not args.no_cache)
     order = ["change/" + unquote(path) for _, path in LINK.findall(
         (root / "change/README.md").read_text(encoding="utf-8-sig"))]
     if args.command == "context":
-        yield from context(root, index, project, rule, args.query, groups, table, order)
+        yield from context(root, index, project, rule, args.query, table, order)
         return
+    labels = list(dict.fromkeys(word for _, names, _ in table for word in names))
+    groups = terms(args.query, labels)
+    practices = practice_notes(root) if args.command == "find" else set()
     selected = dict(scoped(index, project, args.command == "find"))
     if args.command == "find" and rule:
         selected["AGENTS.md"] = [index["AGENTS.md"][0], [rule]]
     if args.command == "recent":
         selected = {k: v for k, v in selected.items() if k.startswith("change/")}
-    hits = ranked(selected, groups, project)
+    hits = ranked(selected, groups, project, practices)
     if args.command == "recent":
         hits = chronological(hits, order)
     if not hits:
         yield "未命中，请核对项目代号、模块或检索词。"
     for item in hits[:args.limit]:
-        yield result_text(item, index, args.sha256)
+        result = result_text(item, index, args.sha256)
+        if args.command == "find":
+            if item[0] in practices or item[0].startswith("change/独立练习/"):
+                result += " · 练习复盘，仅供查方法"
+            elif item[0].startswith("示例/"):
+                result += " · 示例，仅供查方法"
+            elif item[0].startswith("change/"):
+                result += " · 历史记录，现行要求查 spec"
+        yield result
