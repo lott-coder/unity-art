@@ -1,0 +1,129 @@
+﻿path,line,excerpt,SHA256
+Assets\Backbeat\Battle\BattleMix.cs,36,"bool doubleBeat, ended, cityTour;",b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,90,foreach (var channel in tracks) channel.Stop();,b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,91,foreach (var channel in warnings) channel.Stop();,b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,106,"System.Array.Clear(callers, 0, callers.Length);",b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,109,ended = doubleBeat = false;,b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,114,"place == Stage.Summit ? (tour ? ""Ascent"" : ""Zero"") : place == Stage.Sluice ? ""Surge"" : place == Stage.Spire ? ""Prism"" : null;",b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,115,"StartTracks(group ?? (boss ? ""Drop"" : ""Street""));",b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,120,void StartTracks(string group),b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,128,channel.Stop();,b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,135,foreach (var channel in tracks) if (channel.clip) channel.PlayScheduled(start);,b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,185,"else if (impact.Kind == Cue.Break) One(impact.Form == ZeroForm.Crown ? ""CrownBreak"" :",b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,186,"impact.Actor.Role >= Role.Anchor ? impact.Actor.Role + ""Break"" :",b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,194,"if (impact.Form == ZeroForm.Crown && impact.Kind != Cue.KO) One(""CrownHurt"", .24f);",b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,201,if (frame != impactFrame || beat.Kind == Cue.Win || beat.Kind == Cue.Lose) Flush();,b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,212,"key = beat.Kind == Cue.Double ? (beat.Hazard == Threat.ZeroRush ? ""ZeroGap"" : beat.Hazard == Threat.ZeroCrash ? ""ZeroCrashGap"" :",b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,220,BalanceWarnings();,b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,223,"case Cue.Engage: One(tracks[0].clip && tracks[0].clip.name == ""Drop"" ? ""DropIntro"" : ""WaveStart"", .48f); return;",b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,224,case Cue.BossIntro:,b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,226,if (trackGroup != group) StartTracks(group);,b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,232,foreach (var track in tracks) track.Stop();,b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,237,"case Cue.ZeroArena: One(""ZeroCourt"", .49f); return;",b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,238,case Cue.ZeroShift:,b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,239,foreach (var track in tracks) track.Stop();,b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,240,foreach (var channel in warnings) channel.Stop();,b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,241,"System.Array.Clear(callers, 0, callers.Length);",b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,242,doubleBeat = false;,b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,243,"One(""ZeroMorph"", .57f);",b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,245,"case Cue.ZeroCrown: StartTracks(""Crown""); One(""CrownIntro"", .39f); return;",b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,246,"case Cue.ZeroEvade: One(""ZeroEvade"", .31f); return;",b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,247,"case Cue.BossPhase: One(beat.Actor.Role + ""Phase"", .46f); doubleBeat = true; return;",b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,249,case Cue.TakeHit:,b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,250,if (beat.Form == ZeroForm.Crown),b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,251,"One(BattleRound.IsCrownHazard(beat.Hazard) ? beat.Hazard + ""Hit"" : ""CrownHit"", .50f);",b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,285,"if (beat.Kind == Cue.KO && beat.Actor.Role >= Role.Anchor) One(beat.Form == ZeroForm.Crown ? ""CrownDown"" : beat.Actor.Role + ""Down"", .49f);",b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,288,case Cue.Win:,b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,291,foreach (var track in tracks) track.Stop();,b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,293,"One(cityTour && stage == Stage.Summit && beat.Kind == Cue.Win ? ""CityLive"" : key, .72f);",b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,307,void BalanceWarnings(),b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,323,if (caller == null || caller.Telegraph || caller.Phase == Phase.Feint) continue;,b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,327,BalanceWarnings();,b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,330,"if (round.Enemies.Count > 0 && round.Enemies[0].Alive && round.Enemies[0].Frenzy && !doubleBeat) { One(""Frenzy"", .53f); doubleBeat = true; }",b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,332,"tracks[1].volume = Mathf.MoveTowards(tracks[1].volume, rank >= 2 || doubleBeat ? .54f : 0, fade);",b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\BattleMix.cs,333,"tracks[2].volume = Mathf.MoveTowards(tracks[2].volume, doubleBeat || !round.Final && rank >= 4 ? .54f : 0, fade);",b2e5cbca97ba8329da765e9933c4cad8ab9ee0fe930ff097698d7345fc5edb1e
+Assets\Backbeat\Battle\ZeroFinale.cs,9,"public const string ZeroCourt = ""ZeroCourt"";",c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,10,public bool InZeroCourt => zero != null;,c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,11,public ZeroForm FinalForm => zero?.Form ?? ZeroForm.None;,c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,12,public bool ChangingZeroForm => FinalForm == ZeroForm.Shifting;,c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,13,public int ZeroShiftAge { get; private set; },c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,14,public int ZeroCourtAge => InZeroCourt ? Frame - zeroCourtFrame : 0;,c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,16,public int ZeroShiftLength => PublicRules.ZeroShift;,c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,18,bool pendingZeroIntro;,c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,20,void BindZeroCourt(),c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,22,if (!PublicCombat || Encounter.Stage != Stage.Summit || !Road.IsLast) return;,c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,25,zero.Form = ZeroForm.Silence;,c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,27,pendingZeroIntro = true;,c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,30,static bool IsSilence(Enemy enemy) => enemy.Form == ZeroForm.Silence;,c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,32,bool TryStartZeroShift(),c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,34,if (zero == null || !IsSilence(zero) || zero.Alive || !Hero.Alive) return false;,c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,35,zero.Form = ZeroForm.Shifting;,c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,36,ZeroShiftAge = 0;,c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,48,"Emit(Cue.ZeroShift, zero);",c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,61,void AdvanceZeroShift(),c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,65,if (Hero.Move != Move.None || Hero.Stun > 0 || Hero.SlideTicks > 0 || ZeroShiftAge == 0) ResetZeroHero();,c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,71,if (++ZeroShiftAge < ZeroShiftLength) return;,c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,74,"var crown = new Enemy(++nextId, Role.Zero, PublicRules.ZeroCrownHp, zero.Pos.x, zero.Pos.y, 0,",c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,75,"PublicRules.ZeroCrownGuard, PublicRules.PhasePct) { Face = Sign(Hero.Pos.x - zero.Pos.x), Form = ZeroForm.Crown };",c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,79,"Emit(Cue.ZeroCrown, zero);",c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\ZeroFinale.cs,82,internal static bool IsCrownHazard(Threat threat) => threat == Threat.ZeroMute || threat == Threat.ZeroCrash;,c80bac57a03289d68e5ca908b22fab9d368222899b18d6998c068f82de69df42
+Assets\Backbeat\Battle\Actors.cs,16,"Hook, Cut, AnchorHook, AnchorSlam, TwinWave, TwinCut, ZeroRing, ZeroCut, ZeroRush, SurgeRoll, SurgeFlood, PrismPair, PrismRow, PrismColumn, ZeroMute, ZeroCrash }",5121cbfdb72c9d649121657833a2748450d020e258460d62c82d592c600242cf
+Assets\Backbeat\Battle\Actors.cs,17,"public enum ZeroForm { None, Silence, Shifting, Crown }",5121cbfdb72c9d649121657833a2748450d020e258460d62c82d592c600242cf
+Assets\Backbeat\Battle\Actors.cs,24,"ChargeStart, ChargeFull, ChargeLate, ChargeRelease, SuperReady, BossIntro, BossPhase, HookPull, HookReel, BeatEarly, ZeroArena, ZeroShift, ZeroCrown, ZeroEvade",5121cbfdb72c9d649121657833a2748450d020e258460d62c82d592c600242cf
+Assets\Backbeat\Battle\Actors.cs,44,public readonly ZeroForm Form;,5121cbfdb72c9d649121657833a2748450d020e258460d62c82d592c600242cf
+Assets\Backbeat\Battle\Actors.cs,57,Form = threatSource?.Form ?? ZeroForm.None;,5121cbfdb72c9d649121657833a2748450d020e258460d62c82d592c600242cf
+Assets\Backbeat\Battle\Actors.cs,130,public ZeroForm Form { get; internal set; },5121cbfdb72c9d649121657833a2748450d020e258460d62c82d592c600242cf
+Assets\Backbeat\Battle\Actors.cs,142,public bool Frenzy => Boss && Hp * 100L <= MaxHp * (long)phasePercent;,5121cbfdb72c9d649121657833a2748450d020e258460d62c82d592c600242cf
+Assets\Backbeat\Battle\StreetBattle.cs,80,BindZeroCourt();,830613501e6518b8956097344fe8f730883778930cee29c6aa241f8d8fe2d167
+Assets\Backbeat\Battle\StreetBattle.cs,81,"if (!InZeroCourt) Emit(Cue.Engage, Hero);",830613501e6518b8956097344fe8f730883778930cee29c6aa241f8d8fe2d167
+Assets\Backbeat\Battle\StreetBattle.cs,86,"else if (foe.Role >= Role.Anchor) Emit(Cue.BossIntro, foe);",830613501e6518b8956097344fe8f730883778930cee29c6aa241f8d8fe2d167
+Assets\Backbeat\Battle\HitResolver.cs,133,"Sounded?.Invoke(new Beat(IsSilence(e) ? (armored ? Cue.Armored : Cue.Hit) : Cue.KO,",4d59ecfea4498c4beb35bfecacb0449130e2ea0d0033b332f273fd5bf33bb6c8
+Assets\Backbeat\Battle\HitResolver.cs,343,"Emit(Cue.TakeHit, h, attacker: e);",4d59ecfea4498c4beb35bfecacb0449130e2ea0d0033b332f273fd5bf33bb6c8
+Assets\Backbeat\Battle\BattleRound.cs,25,public bool Final => Encounter == null ? Wave == 3 : Encounter.Stop == null ? Encounter.Stage == Stage.Radio : Encounter.Stage == Stage.Summit;,56914c2c3053a79cb903742c03f7371be6ab06142a26ac215167d991dbee5fa8
+Assets\Backbeat\Battle\BattleRound.cs,129,if (ChangingZeroForm || closing != 0 || key == Button.None || Hero.Stun != 0 || Result != Result.Playing ||,56914c2c3053a79cb903742c03f7371be6ab06142a26ac215167d991dbee5fa8
+Assets\Backbeat\Battle\BattleRound.cs,145,if (ChangingZeroForm) { AdvanceZeroShift(); return; },56914c2c3053a79cb903742c03f7371be6ab06142a26ac215167d991dbee5fa8
+Assets\Backbeat\Battle\BattleRound.cs,146,if (pendingZeroIntro),56914c2c3053a79cb903742c03f7371be6ab06142a26ac215167d991dbee5fa8
+Assets\Backbeat\Battle\BattleRound.cs,148,pendingZeroIntro = false;,56914c2c3053a79cb903742c03f7371be6ab06142a26ac215167d991dbee5fa8
+Assets\Backbeat\Battle\BattleRound.cs,149,"Emit(Cue.ZeroArena, zero);",56914c2c3053a79cb903742c03f7371be6ab06142a26ac215167d991dbee5fa8
+Assets\Backbeat\Battle\BattleRound.cs,150,"Emit(Cue.BossIntro, zero);",56914c2c3053a79cb903742c03f7371be6ab06142a26ac215167d991dbee5fa8
+Assets\Backbeat\Battle\BattleRound.cs,152,"foreach (var boss in pendingGateIntro) Emit(Cue.BossIntro, boss);",56914c2c3053a79cb903742c03f7371be6ab06142a26ac215167d991dbee5fa8
+Assets\Backbeat\Battle\BattleRound.cs,163,if (TryStartZeroShift()) return;,56914c2c3053a79cb903742c03f7371be6ab06142a26ac215167d991dbee5fa8
+Assets\Backbeat\Battle\BattleRound.cs,165,if (TryStartZeroShift()) return;,56914c2c3053a79cb903742c03f7371be6ab06142a26ac215167d991dbee5fa8
+Assets\Backbeat\Battle\BattleRound.cs,171,if (TryStartZeroShift()) return;,56914c2c3053a79cb903742c03f7371be6ab06142a26ac215167d991dbee5fa8
+Assets\Backbeat\Battle\BattleRound.cs,206,bool priorFrenzy = e.Frenzy;,56914c2c3053a79cb903742c03f7371be6ab06142a26ac215167d991dbee5fa8
+Assets\Backbeat\Battle\BattleRound.cs,208,"if (e.Alive && e.Role >= Role.Anchor && !priorFrenzy && e.Frenzy) Emit(Cue.BossPhase, e);",56914c2c3053a79cb903742c03f7371be6ab06142a26ac215167d991dbee5fa8
+Assets\Backbeat\Battle\BattleRound.cs,216,"Emit(result == Result.Lost ? Cue.Lose : Final ? Cue.Win : Cue.Clear, Hero);",56914c2c3053a79cb903742c03f7371be6ab06142a26ac215167d991dbee5fa8
+Assets\Backbeat\Battle\Patrol.cs,46,else if (e.Armored && e.Phase == Phase.Active && (IsGateBoss(e.Role) || IsCrownHazard(e.Threat))),c98b964e0bd9ad233b69844f9924a12fb86f01c94596ada3386d1c486190f1f5
+Assets\Backbeat\Battle\Patrol.cs,99,if (IsGateBoss(e.Role) || e.Form == ZeroForm.Crown),c98b964e0bd9ad233b69844f9924a12fb86f01c94596ada3386d1c486190f1f5
+Assets\Backbeat\Battle\Patrol.cs,216,speed = e.Frenzy ? 3.9f : 3.05f;,c98b964e0bd9ad233b69844f9924a12fb86f01c94596ada3386d1c486190f1f5
+Assets\Backbeat\Battle\Patrol.cs,256,if (!second || threat <= Threat.Quake || IsGateHazard(threat) || IsCrownHazard(threat)),c98b964e0bd9ad233b69844f9924a12fb86f01c94596ada3386d1c486190f1f5
+Assets\Backbeat\Battle\Patrol.cs,313,if ((!e.Held(Frame) || IsGateBoss(e.Role) || IsCrownHazard(e.Threat)) && (e.Age >= e.Duration || WaveExited(e))) EndAttack(e);,c98b964e0bd9ad233b69844f9924a12fb86f01c94596ada3386d1c486190f1f5
+Assets\Backbeat\Battle\Patrol.cs,318,"if (IsCrownHazard(e.Threat) && !e.Touch && Hero.Alive) Emit(Cue.ZeroEvade, Hero, attacker: e);",c98b964e0bd9ad233b69844f9924a12fb86f01c94596ada3386d1c486190f1f5
+Assets\Backbeat\Battle\Patrol.cs,320,if (e.Role == Role.Drop && e.Frenzy && !e.Second),c98b964e0bd9ad233b69844f9924a12fb86f01c94596ada3386d1c486190f1f5
+Assets\Backbeat\Battle\PublicPatrol.cs,24,if (e.Form == ZeroForm.Crown) return e.Sequence % 3 == 0 ? Threat.ZeroMute :,5c866fa49611d6948145cbae87e9c5197260dc8761126cef5993a9a5cad259cf
+Assets\Backbeat\Battle\PublicPatrol.cs,57,e.Threat = Threat.ZeroCrash;,5c866fa49611d6948145cbae87e9c5197260dc8761126cef5993a9a5cad259cf
+Assets\Backbeat\Battle\PublicPatrol.cs,61,if (!e.Frenzy && e.Form != ZeroForm.Crown) return false;,5c866fa49611d6948145cbae87e9c5197260dc8761126cef5993a9a5cad259cf
+Assets\Backbeat\Battle\PublicPatrol.cs,129,case Threat.ZeroCrash:,5c866fa49611d6948145cbae87e9c5197260dc8761126cef5993a9a5cad259cf
+Assets\Backbeat\Battle\BackbeatStage.cs,133,"audioMix.Transition(Run.Hp > 0 ? ""UnfoldWin"" : ""UnfoldLoss"", .37f);",618d496351932b79f2aee9c22f547a185ce4da0534371ff590201b20c9f286f8
+Assets\Backbeat\Battle\StageView.cs,32,"crown = new Ink(root.transform, paint, ""Zero Crown silhouette"", 100);",d15dbfd0ad663ae806b795a6ceea9176e7ad9cdde695fe0e31a0f73de5816ead
+Assets\Backbeat\Battle\StageView.cs,143,case Cue.ZeroShift:,d15dbfd0ad663ae806b795a6ceea9176e7ad9cdde695fe0e31a0f73de5816ead
+Assets\Backbeat\Battle\StageView.cs,144,case Cue.ZeroCrown:,d15dbfd0ad663ae806b795a6ceea9176e7ad9cdde695fe0e31a0f73de5816ead
+Assets\Backbeat\Battle\StageView.cs,147,case Cue.ZeroArena: return;,d15dbfd0ad663ae806b795a6ceea9176e7ad9cdde695fe0e31a0f73de5816ead
+Assets\Backbeat\Battle\StageView.cs,148,case Cue.ZeroEvade:,d15dbfd0ad663ae806b795a6ceea9176e7ad9cdde695fe0e31a0f73de5816ead
+Assets\Backbeat\Battle\StageView.cs,149,"fx.Show(""ZeroEvade"", at + Vector3.up * 1.16f, 744, actor.Face);",d15dbfd0ad663ae806b795a6ceea9176e7ad9cdde695fe0e31a0f73de5816ead
+Assets\Backbeat\Battle\StageView.cs,151,case Cue.BossPhase:,d15dbfd0ad663ae806b795a6ceea9176e7ad9cdde695fe0e31a0f73de5816ead
+Assets\Backbeat\Battle\StageView.cs,154,case Cue.TakeHit:,d15dbfd0ad663ae806b795a6ceea9176e7ad9cdde695fe0e31a0f73de5816ead
+Assets\Backbeat\Battle\StageView.cs,156,if (BattleRound.IsCrownHazard(beat.Hazard)),d15dbfd0ad663ae806b795a6ceea9176e7ad9cdde695fe0e31a0f73de5816ead
+Assets\Backbeat\Battle\StageView.cs,157,"fx.Show(beat.Hazard + ""Hit"", at + Vector3.up * .9f, 764, beat.Facing);",d15dbfd0ad663ae806b795a6ceea9176e7ad9cdde695fe0e31a0f73de5816ead
+Assets\Backbeat\Battle\StageView.cs,163,case Cue.BossIntro: case Cue.HookPull: case Cue.HookReel:,d15dbfd0ad663ae806b795a6ceea9176e7ad9cdde695fe0e31a0f73de5816ead
+Assets\Backbeat\Battle\StageView.cs,165,case Cue.Engage:,d15dbfd0ad663ae806b795a6ceea9176e7ad9cdde695fe0e31a0f73de5816ead
+Assets\Backbeat\Battle\StageView.cs,214,case Cue.Win:,d15dbfd0ad663ae806b795a6ceea9176e7ad9cdde695fe0e31a0f73de5816ead
+Assets\Backbeat\Battle\StageView.cs,218,if (beat.Form == ZeroForm.Crown && (beat.Kind == Cue.KO || beat.Kind == Cue.Break)),d15dbfd0ad663ae806b795a6ceea9176e7ad9cdde695fe0e31a0f73de5816ead
+Assets\Backbeat\Battle\StageView.cs,250,if (round.InZeroCourt),d15dbfd0ad663ae806b795a6ceea9176e7ad9cdde695fe0e31a0f73de5816ead
+Assets\Backbeat\Battle\StageView.cs,252,"string key = won ? ""ZeroCourtLive"" : round.FinalForm == ZeroForm.Silence ? BattleRound.ZeroCourt : ""ZeroRift"";",d15dbfd0ad663ae806b795a6ceea9176e7ad9cdde695fe0e31a0f73de5816ead
+Assets\Backbeat\Battle\StageView.cs,256,int age = won ? outro - 43 : round.FinalForm == ZeroForm.Silence ? round.ZeroCourtAge : round.ZeroShiftAge;,d15dbfd0ad663ae806b795a6ceea9176e7ad9cdde695fe0e31a0f73de5816ead
+Assets\Backbeat\Battle\StageView.cs,270,"if (round.InZeroCourt && courtFallback) DrawZeroCourt(round, won, outro);",d15dbfd0ad663ae806b795a6ceea9176e7ad9cdde695fe0e31a0f73de5816ead
+Assets\Backbeat\Battle\StageView.cs,280,"if (e.Role == Role.Zero && e.Form != ZeroForm.None) DrawZeroRig(e, round, outro);",d15dbfd0ad663ae806b795a6ceea9176e7ad9cdde695fe0e31a0f73de5816ead
+Assets\Backbeat\Battle\PublicStageView.cs,39,"second && threat == Threat.ZeroRush ? ""ZeroReturn"" : threat.ToString();",efa893904f97c37ed6bd86e4029a18fa3d3fe6c7bdcc9dc81cf1f309fd718d6a
+Assets\Backbeat\Battle\PublicStageView.cs,99,if (BattleRound.IsCrownHazard(e.Threat)),efa893904f97c37ed6bd86e4029a18fa3d3fe6c7bdcc9dc81cf1f309fd718d6a
+Assets\Backbeat\Battle\PublicStageView.cs,157,"if (feint && e.Threat == Threat.ZeroRush) fx.Show(""ZeroGap"", Body(e) + Vector3.up * 2.7f, 770, e.Face, t);",efa893904f97c37ed6bd86e4029a18fa3d3fe6c7bdcc9dc81cf1f309fd718d6a

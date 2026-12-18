@@ -1,0 +1,555 @@
+{
+  "chromium": "153.0.8010.12",
+  "show": 76,
+  "layers": {
+    "Lyra": [
+      6582857,
+      6582857,
+      6582857
+    ],
+    "Volt": [
+      5529600,
+      5529600,
+      5529600
+    ]
+  },
+  "moves": {
+    "双面压片": 5,
+    "万象分轨": 9,
+    "万象 · 挥空": 2,
+    "三垒 · 正拍": 7,
+    "三垒 · 常规": 7,
+    "星港 · 正拍": 7,
+    "星港 · 常规": 7,
+    "瞬狱 · 刀起": 6,
+    "瞬狱 · 枪起": 6,
+    "天幕 · 枪起": 9,
+    "天幕 · 刀起": 7,
+    "纳刀蓄满": 6,
+    "双枪蓄满": 7,
+    "早松接破军": 4,
+    "抢垒接反打": 16,
+    "长虹 · 正拍": 6,
+    "轮舞 · 三级": 4,
+    "扫街 · 三级": 4,
+    "树上换招": 6,
+    "升级至满级": 3,
+    "喷漆 · 受创": 3,
+    "滚轴 · 跳过": 2,
+    "贝斯盾 · 受创": 3,
+    "风筝 · 走开": 2,
+    "鲸弦 · 拨潮": 3,
+    "涡心接鲸跃": 5,
+    "鲸跃中破势": 5,
+    "霆翼 · 接地": 3,
+    "翼幕接掠空": 5,
+    "掠空中破势": 5
+  },
+  "markers": [
+    0,
+    6,
+    14,
+    22,
+    32,
+    40,
+    48,
+    57,
+    64,
+    68
+  ],
+  "full": [
+    0.5400000214576721,
+    0.5400000214576721,
+    0.5400000214576721
+  ],
+  "cool": [
+    0.5400000214576721,
+    0,
+    0
+  ],
+  "stops": {
+    "鲸跃中破势": [
+      1.7999999999999998,
+      0
+    ],
+    "掠空中破势": [
+      1.8400000000000007,
+      0
+    ]
+  },
+  "records": [
+    [
+      "ProcEcho",
+      "Master1",
+      "ProcEcho"
+    ],
+    [
+      "ProcEcho",
+      "Master2",
+      "ProcEcho"
+    ],
+    [
+      "ProcEcho",
+      "Master3",
+      "ProcEcho"
+    ],
+    [
+      "ProcAir",
+      "Master4",
+      "ProcAir"
+    ],
+    [
+      "ProcAir",
+      "Master5",
+      "ProcAir"
+    ],
+    [
+      "ProcAir",
+      "Master6",
+      "ProcAir"
+    ],
+    [
+      "ProcBreak",
+      "Master7",
+      "ProcBreak"
+    ],
+    [
+      "ProcBreak",
+      "Master8",
+      "ProcBreak"
+    ],
+    [
+      "ProcBreak",
+      "Master9",
+      "ProcBreak"
+    ],
+    [
+      "ProcOverload",
+      "Master10",
+      "ProcOverload"
+    ],
+    [
+      "ProcBreakwater",
+      "Master11",
+      "ProcBreakwater"
+    ],
+    [
+      "ProcSlideBase",
+      "Master12",
+      "ProcSlideBase"
+    ],
+    [
+      "ProcRetune",
+      "Master13",
+      "ProcRetune"
+    ],
+    [
+      "ProcSustain",
+      "Master14",
+      "ProcSustain"
+    ],
+    [
+      "ProcLowCut",
+      "Master15",
+      "ProcLowCut"
+    ],
+    [
+      "ProcReturnTicket",
+      "Master16",
+      "ProcReturnTicket"
+    ],
+    [
+      "ProcSoundboard",
+      "Master17",
+      "ProcSoundboard"
+    ],
+    [
+      "ProcAmplifier",
+      "Master18",
+      "ProcAmplifier"
+    ],
+    [
+      "ProcAfterglow",
+      "Master19",
+      "ProcAfterglow"
+    ],
+    [
+      "ProcEncoreShow",
+      "Master20",
+      "ProcEncoreShow"
+    ],
+    [
+      "ProcBarricade",
+      "Master21",
+      "ProcBarricade"
+    ],
+    [
+      "ProcBackbeat",
+      "Master22",
+      "ProcBackbeat"
+    ],
+    [
+      "ProcKickDrum",
+      "Master23",
+      "ProcKickDrum"
+    ],
+    [
+      "ProcChainScore",
+      "Master24",
+      "ProcChainScore"
+    ],
+    [
+      "ProcOutfield",
+      "Master25",
+      "ProcOutfield"
+    ],
+    [
+      "ProcRoundDance",
+      "Master26",
+      "ProcRoundDance"
+    ],
+    [
+      "ProcStreetSweep",
+      "Master27",
+      "ProcStreetSweep"
+    ],
+    [
+      "ProcScar",
+      "Master28",
+      "ProcScar"
+    ],
+    [
+      "ProcTracer",
+      "Master29",
+      "ProcTracer"
+    ],
+    [
+      "ProcQuickClip",
+      "Master30",
+      "ProcQuickClip"
+    ],
+    [
+      "ProcSheath",
+      "Master31",
+      "ProcSheath"
+    ],
+    [
+      "Proc32",
+      "Master32",
+      "ProcKeenEdge"
+    ],
+    [
+      "Proc33",
+      "Master33",
+      "ProcReturnBlade"
+    ],
+    [
+      "Proc34",
+      "Master34",
+      "ProcSplitPath"
+    ],
+    [
+      "Proc35",
+      "Master35",
+      "ProcReverseSpin"
+    ],
+    [
+      "Proc36",
+      "Master36",
+      "ProcLowAccent"
+    ],
+    [
+      "Proc37",
+      "Master37",
+      "ProcTearDown"
+    ],
+    [
+      "Proc38",
+      "Master38",
+      "ProcFireworks"
+    ],
+    [
+      "Proc39",
+      "Master39",
+      "ProcSpotlight"
+    ],
+    [
+      "Proc40",
+      "Master40",
+      "ProcEchoWall"
+    ],
+    [
+      "Proc41",
+      "Master41",
+      "ProcTurntable"
+    ],
+    [
+      "Proc42",
+      "Master42",
+      "ProcCoda"
+    ],
+    [
+      "Proc43",
+      "Master43",
+      "ProcEndurance"
+    ]
+  ],
+  "width": 390,
+  "decode": {
+    "ABorer": 6672,
+    "ACrush1": 7320,
+    "ACrush2": 9456,
+    "ACrush3": 12528,
+    "ACrushEnd": 13600,
+    "ACrushStart": 32000,
+    "AFracture": 11712,
+    "AMatrix1": 6520,
+    "AMatrix2": 6520,
+    "AMatrix3": 6520,
+    "AMatrix4": 9456,
+    "AMatrix5": 15216,
+    "AMatrixEnd": 14400,
+    "AMatrixStart": 45600,
+    "AMeteor": 14448,
+    "AQuake": 16128,
+    "AxleHit": 11520,
+    "BaffleHit": 11520,
+    "BatBeat": 13392,
+    "BatWide": 7920,
+    "BatWind": 3744,
+    "Beat2Open": 8736,
+    "Beat2Prep": 5808,
+    "Beat2Sweet": 8688,
+    "BeatOpen": 7200,
+    "BeatPrep": 3744,
+    "BeatSweet": 8928,
+    "BladeChargeFull": 11280,
+    "BladeChargeRelease": 6672,
+    "BladeChargeStart": 22704,
+    "BladeLU": 12864,
+    "BladeWide": 8976,
+    "ChargeFull": 8832,
+    "ChargeRelease": 8544,
+    "ChargeStart": 15504,
+    "DiscLevel": 19008,
+    "DiscMax": 26928,
+    "DiscPreview": 5376,
+    "FireAxleSlide": 18672,
+    "FireBafflePulse": 8608,
+    "FireInkJet": 13408,
+    "FireKiteDrop": 7008,
+    "FireLyraBreach": 8608,
+    "FireLyraString": 31152,
+    "FireLyraWell": 8608,
+    "FireVoltDive": 16608,
+    "FireVoltRod": 8608,
+    "FireVoltWings": 8608,
+    "GunChargeFull": 11280,
+    "GunChargeRelease": 6672,
+    "GunChargeStart": 22704,
+    "GunLU": 12864,
+    "GunVolley": 8784,
+    "InkHit": 11520,
+    "KiteHit": 11520,
+    "Lyra": 6582857,
+    "LyraBreak": 27360,
+    "LyraDown": 54480,
+    "LyraGap": 14064,
+    "LyraHeat": 6582857,
+    "LyraHit": 11520,
+    "LyraIntro": 35040,
+    "LyraPeak": 6582857,
+    "LyraPhase": 35472,
+    "MArc": 12384,
+    "MArcFull": 18192,
+    "MArcSweet": 18192,
+    "MComet": 15024,
+    "MReel": 10608,
+    "MStars1": 9456,
+    "MStars2": 9456,
+    "MStars2Sweet": 9456,
+    "MStars3": 15216,
+    "MStars3Sweet": 15216,
+    "MStarsClose": 3744,
+    "MStarsEnd": 15200,
+    "MStarsLock": 8208,
+    "MStarsOpen": 7872,
+    "MStarsStart": 48000,
+    "MSteal": 6192,
+    "MTriple1": 9456,
+    "MTriple2": 9456,
+    "MTriple3": 12528,
+    "MTriple3Sweet": 12528,
+    "MTripleClose": 3744,
+    "MTripleEnd": 15200,
+    "MTripleLock": 8208,
+    "MTripleOpen": 7872,
+    "MTripleStart": 36800,
+    "Master1": 10752,
+    "Master10": 12288,
+    "Master11": 11568,
+    "Master12": 10512,
+    "Master13": 8640,
+    "Master14": 10032,
+    "Master15": 8736,
+    "Master16": 9120,
+    "Master17": 9408,
+    "Master18": 5664,
+    "Master19": 12048,
+    "Master2": 7680,
+    "Master20": 10464,
+    "Master21": 10128,
+    "Master22": 7536,
+    "Master23": 10704,
+    "Master24": 9024,
+    "Master25": 13488,
+    "Master26": 10224,
+    "Master27": 9024,
+    "Master28": 8160,
+    "Master29": 8208,
+    "Master3": 9552,
+    "Master30": 7152,
+    "Master31": 8688,
+    "Master32": 11184,
+    "Master33": 8304,
+    "Master34": 8784,
+    "Master35": 7920,
+    "Master36": 11472,
+    "Master37": 10560,
+    "Master38": 12144,
+    "Master39": 9024,
+    "Master4": 8736,
+    "Master40": 11376,
+    "Master41": 7200,
+    "Master42": 13056,
+    "Master43": 12480,
+    "Master5": 9792,
+    "Master6": 8976,
+    "Master7": 10800,
+    "Master8": 12480,
+    "Master9": 7728,
+    "Proc32": 7008,
+    "Proc33": 7008,
+    "Proc34": 7008,
+    "Proc35": 7008,
+    "Proc36": 9072,
+    "Proc37": 7008,
+    "Proc38": 7008,
+    "Proc39": 7008,
+    "Proc40": 7008,
+    "Proc41": 7008,
+    "Proc42": 9072,
+    "Proc43": 9072,
+    "ProcAfterglow": 10272,
+    "ProcAir": 12048,
+    "ProcAmplifier": 10272,
+    "ProcBackbeat": 9792,
+    "ProcBarricade": 12048,
+    "ProcBreak": 12048,
+    "ProcBreakwater": 10272,
+    "ProcChainScore": 9792,
+    "ProcCoda": 7776,
+    "ProcEcho": 12048,
+    "ProcEchoWall": 6144,
+    "ProcEncoreShow": 12048,
+    "ProcEndurance": 7776,
+    "ProcFireworks": 6144,
+    "ProcKeenEdge": 6144,
+    "ProcKickDrum": 13056,
+    "ProcLowAccent": 7776,
+    "ProcLowCut": 10272,
+    "ProcOutfield": 13056,
+    "ProcOverload": 10272,
+    "ProcQuickClip": 9792,
+    "ProcRetune": 10272,
+    "ProcReturnBlade": 6144,
+    "ProcReturnTicket": 10272,
+    "ProcReverseSpin": 6144,
+    "ProcRoundDance": 9792,
+    "ProcScar": 9792,
+    "ProcSheath": 13056,
+    "ProcSlideBase": 10272,
+    "ProcSoundboard": 12048,
+    "ProcSplitPath": 6144,
+    "ProcSpotlight": 6144,
+    "ProcStreetSweep": 9792,
+    "ProcSustain": 12048,
+    "ProcTearDown": 6144,
+    "ProcTracer": 9792,
+    "ProcTurntable": 6144,
+    "RBladeFull": 19728,
+    "RBridgeBlade": 10848,
+    "RBridgeGun": 9648,
+    "RBuoy": 10128,
+    "RChaseBlade": 8832,
+    "RChaseGun": 8352,
+    "RFlash1": 5720,
+    "RFlash2": 6520,
+    "RFlash3": 9456,
+    "RFlash4": 12528,
+    "RFlashEndBlade": 12000,
+    "RFlashEndGun": 12000,
+    "RFlashStartBlade": 32800,
+    "RFlashStartGun": 32800,
+    "RGrid1": 4920,
+    "RGrid2": 4920,
+    "RGrid3": 7320,
+    "RGrid4": 9456,
+    "RGrid5": 15216,
+    "RGridEndBlade": 15200,
+    "RGridEndGun": 15200,
+    "RGridStartBlade": 42400,
+    "RGridStartGun": 42400,
+    "RGunFull": 19200,
+    "RSiegeBlade": 14736,
+    "RSiegeGun": 15168,
+    "StormDeck": 54720,
+    "TideHall": 59040,
+    "TreeApai": 20496,
+    "TreeCombo": 6960,
+    "TreeEquip": 10128,
+    "TreeFinal": 8016,
+    "TreeLevel": 13968,
+    "TreeMax": 20256,
+    "TreeMio": 20496,
+    "TreeNode": 3072,
+    "TreePower": 7968,
+    "TreeRestore": 10128,
+    "TreeRin": 20496,
+    "TreeUltimate": 30768,
+    "TreeUnlock": 16896,
+    "Volt": 5529600,
+    "VoltBreak": 27360,
+    "VoltDown": 54480,
+    "VoltGap": 14064,
+    "VoltHeat": 5529600,
+    "VoltHit": 11520,
+    "VoltIntro": 35040,
+    "VoltPeak": 5529600,
+    "VoltPhase": 35472,
+    "WarnAxleSlide": 24000,
+    "WarnBafflePulse": 32800,
+    "WarnInkJet": 27200,
+    "WarnKiteDrop": 33600,
+    "WarnLyraBreach": 38400,
+    "WarnLyraString": 35200,
+    "WarnLyraWell": 46400,
+    "WarnVoltDive": 30400,
+    "WarnVoltRod": 41600,
+    "WarnVoltWings": 48000,
+    "三轨接缝": 345600,
+    "两场追拍与打断": 564480,
+    "五盘并发": 67296,
+    "六种终场": 478080,
+    "凌的蓄锋与收势": 500640,
+    "十八种接触": 700704,
+    "双台等响": 1152000,
+    "四位巡查": 309888,
+    "四十三张对照": 1981440,
+    "大招的锁定与落空": 386400,
+    "工坊与升盘": 396000,
+    "弥音两拍与新终场": 316800,
+    "母带进阶": 3648000,
+    "鲸跃与箱震对照": 240000
+  }
+}

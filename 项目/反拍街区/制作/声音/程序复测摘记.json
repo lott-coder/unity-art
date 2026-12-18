@@ -1,0 +1,19 @@
+{
+  "results": "Logs/BackbeatBattle/PlayMode-2ruh4jsw/results.xml",
+  "sha256": "2B50976ECC6F8F27ADD79A11F9FF94D92726376DFDBD89A065D03BA2CC20BF5F",
+  "editor": "Logs/BackbeatBattle/PlayMode-2ruh4jsw/Editor.log",
+  "editor_sha256": "654C2CEAB22B4F1812F25D7EA7B211D86E52D58E5E3FBDDF88861AC0617E3011",
+  "clone_line": 29,
+  "tests": [
+    {
+      "line": 28,
+      "name": "DropArmorDoubleAndBreak",
+      "result": "Passed"
+    },
+    {
+      "line": 102,
+      "name": "WarningEndsOnInterruptAndKeepsMusic",
+      "result": "Passed"
+    }
+  ]
+}

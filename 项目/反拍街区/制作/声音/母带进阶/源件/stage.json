@@ -1,0 +1,154 @@
+{
+  "TideHall": [
+    "首领",
+    "潮鸣水剧场"
+  ],
+  "LyraIntro": [
+    "首领",
+    "鲸弦登场"
+  ],
+  "LyraPhase": [
+    "首领",
+    "鲸弦半血"
+  ],
+  "LyraGap": [
+    "首领",
+    "鲸弦追拍间隙"
+  ],
+  "LyraBreak": [
+    "首领",
+    "鲸弦破势"
+  ],
+  "LyraDown": [
+    "首领",
+    "鲸弦落败"
+  ],
+  "StormDeck": [
+    "首领",
+    "引雷云台"
+  ],
+  "VoltIntro": [
+    "首领",
+    "霆翼登场"
+  ],
+  "VoltPhase": [
+    "首领",
+    "霆翼半血"
+  ],
+  "VoltGap": [
+    "首领",
+    "霆翼追拍间隙"
+  ],
+  "VoltBreak": [
+    "首领",
+    "霆翼破势"
+  ],
+  "VoltDown": [
+    "首领",
+    "霆翼落败"
+  ],
+  "WarnInkJet": [
+    "预告",
+    "喷漆横喷预告"
+  ],
+  "FireInkJet": [
+    "出手",
+    "喷漆横喷出手"
+  ],
+  "WarnAxleSlide": [
+    "预告",
+    "滚轴飞铲预告"
+  ],
+  "FireAxleSlide": [
+    "出手",
+    "滚轴飞铲出手"
+  ],
+  "WarnBafflePulse": [
+    "预告",
+    "贝斯箱震预告"
+  ],
+  "FireBafflePulse": [
+    "出手",
+    "贝斯箱震出手"
+  ],
+  "WarnKiteDrop": [
+    "预告",
+    "风筝坠剪预告"
+  ],
+  "FireKiteDrop": [
+    "出手",
+    "风筝坠剪出手"
+  ],
+  "WarnLyraString": [
+    "预告",
+    "拨潮预告"
+  ],
+  "FireLyraString": [
+    "出手",
+    "拨潮出手"
+  ],
+  "WarnLyraWell": [
+    "预告",
+    "涡心预告"
+  ],
+  "FireLyraWell": [
+    "出手",
+    "涡心出手"
+  ],
+  "WarnLyraBreach": [
+    "预告",
+    "鲸跃预告"
+  ],
+  "FireLyraBreach": [
+    "出手",
+    "鲸跃出手"
+  ],
+  "WarnVoltDive": [
+    "预告",
+    "掠空预告"
+  ],
+  "FireVoltDive": [
+    "出手",
+    "掠空出手"
+  ],
+  "WarnVoltRod": [
+    "预告",
+    "接地预告"
+  ],
+  "FireVoltRod": [
+    "出手",
+    "接地出手"
+  ],
+  "WarnVoltWings": [
+    "预告",
+    "翼幕预告"
+  ],
+  "FireVoltWings": [
+    "出手",
+    "翼幕出手"
+  ],
+  "InkHit": [
+    "受创",
+    "喷漆手打实"
+  ],
+  "AxleHit": [
+    "受创",
+    "滚轴客打实"
+  ],
+  "BaffleHit": [
+    "受创",
+    "贝斯盾打实"
+  ],
+  "KiteHit": [
+    "受创",
+    "风筝客打实"
+  ],
+  "LyraHit": [
+    "受创",
+    "鲸弦打实"
+  ],
+  "VoltHit": [
+    "受创",
+    "霆翼打实"
+  ]
+}

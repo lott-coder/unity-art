@@ -1,0 +1,84 @@
+{
+  "chromium": "153.0.8010.12",
+  "show": 48,
+  "layers": {
+    "Surge": [
+      6144000,
+      6144000,
+      6144000
+    ],
+    "Prism": [
+      5040000,
+      5040000,
+      5040000
+    ]
+  },
+  "moves": {
+    "破堤鼓 · 闪过": 2,
+    "回灌 · 闪过": 2,
+    "双曝 · 闪过": 2,
+    "横裁 · 闪过": 2,
+    "纵裁 · 闪过": 2,
+    "破堤鼓 · 打实": 3,
+    "回灌 · 打实": 3,
+    "双曝 · 打实": 3,
+    "横裁 · 打实": 3,
+    "纵裁 · 打实": 3,
+    "低浪接回灌": 5,
+    "横裁接纵裁": 5,
+    "怒潮破势弹墙": 4,
+    "折光破势弹墙": 4,
+    "落败收招": 3
+  },
+  "full": [
+    0.5400000214576721,
+    0.5391920804977417,
+    0.5391920804977417
+  ],
+  "cool": [
+    0.5400000214576721,
+    0.00026902067475020885,
+    0.00026902067475020885
+  ],
+  "width": 390,
+  "decode": {
+    "FirePrismColumn": 5824,
+    "FirePrismPair": 5824,
+    "FirePrismRow": 5888,
+    "FireSurgeFlood": 8224,
+    "FireSurgeRoll": 18976,
+    "Prism": 5040000,
+    "PrismBreak": 22864,
+    "PrismDown": 37984,
+    "PrismGap": 12688,
+    "PrismHeat": 5040000,
+    "PrismHit": 9280,
+    "PrismIntro": 45568,
+    "PrismPeak": 5040000,
+    "PrismPhase": 33040,
+    "Sluice": 47680,
+    "Spire": 46480,
+    "Surge": 6144000,
+    "SurgeBreak": 22864,
+    "SurgeDown": 37984,
+    "SurgeGap": 12688,
+    "SurgeHeat": 6144000,
+    "SurgeHit": 9280,
+    "SurgeIntro": 45568,
+    "SurgePeak": 6144000,
+    "SurgePhase": 33040,
+    "WarnPrismColumn": 36672,
+    "WarnPrismPair": 40672,
+    "WarnPrismRow": 38272,
+    "WarnSurgeFlood": 46272,
+    "WarnSurgeRoll": 39872,
+    "两线决战": 2304000,
+    "五招预告与释放": 480000,
+    "两种追加": 333120,
+    "破势与打断": 281280,
+    "怒潮预告前后": 303360,
+    "FlyWall": 14400,
+    "Hammer": 18544,
+    "BatCharge": 15568
+  }
+}

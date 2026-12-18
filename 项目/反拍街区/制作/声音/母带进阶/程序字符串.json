@@ -1,0 +1,39 @@
+{
+  "Lyra": [
+    "BattleMix.cs"
+  ],
+  "Volt": [
+    "BattleMix.cs"
+  ],
+  "AFracture": [
+    "MasterCombat.cs"
+  ],
+  "ABorer": [
+    "MasterCombat.cs"
+  ],
+  "AQuake": [
+    "MasterCombat.cs"
+  ],
+  "AMeteor": [
+    "MasterCombat.cs"
+  ],
+  "MReel": [
+    "MasterCombat.cs"
+  ],
+  "MSteal": [
+    "MasterCombat.cs"
+  ],
+  "MArc": [
+    "MasterCombat.cs",
+    "MasterCombat.cs"
+  ],
+  "MComet": [
+    "MasterCombat.cs"
+  ],
+  "RBuoy": [
+    "MasterCombat.cs"
+  ],
+  "DiscMax": [
+    "TourCatalog.cs"
+  ]
+}

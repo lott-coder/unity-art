@@ -1,0 +1,1158 @@
+{
+  "old": [
+    {
+      "warning": "Rush",
+      "hit": "Hammer",
+      "result": "KO",
+      "peak": -0.08608057508278522,
+      "mono_120ms": -5.7854235602063735,
+      "mono_1.5_4k": 6.3143198621895955
+    },
+    {
+      "warning": "Rush",
+      "hit": "Hammer",
+      "result": "Interrupt",
+      "peak": -0.628813376905202,
+      "mono_120ms": -5.471242486635246,
+      "mono_1.5_4k": 6.2326048275798875
+    },
+    {
+      "warning": "Rush",
+      "hit": "AirHammer",
+      "result": "KO",
+      "peak": -1.129218988769911,
+      "mono_120ms": -4.9566682713543475,
+      "mono_1.5_4k": 6.4315620832299025
+    },
+    {
+      "warning": "Rush",
+      "hit": "AirHammer",
+      "result": "Interrupt",
+      "peak": -2.266110977008778,
+      "mono_120ms": -5.269568056890611,
+      "mono_1.5_4k": 6.488173702650833
+    },
+    {
+      "warning": "Rush",
+      "hit": "Scoop",
+      "result": "KO",
+      "peak": -1.2715360032533827,
+      "mono_120ms": -3.7485971154988,
+      "mono_1.5_4k": 4.1306390297402125
+    },
+    {
+      "warning": "Rush",
+      "hit": "Scoop",
+      "result": "Interrupt",
+      "peak": -1.8147707098009183,
+      "mono_120ms": -3.8188544955873436,
+      "mono_1.5_4k": 4.057846541716877
+    },
+    {
+      "warning": "Rush",
+      "hit": "RushPunch",
+      "result": "KO",
+      "peak": -1.0741571233765037,
+      "mono_120ms": -3.2602634828875985,
+      "mono_1.5_4k": 5.833158165835915
+    },
+    {
+      "warning": "Rush",
+      "hit": "RushPunch",
+      "result": "Interrupt",
+      "peak": -1.5830415849931747,
+      "mono_120ms": -3.3696947831888178,
+      "mono_1.5_4k": 5.866882856158586
+    },
+    {
+      "warning": "Rush",
+      "hit": "Jab",
+      "result": "KO",
+      "peak": -1.4228521651150476,
+      "mono_120ms": -3.396039556865219,
+      "mono_1.5_4k": 5.809134118976875
+    },
+    {
+      "warning": "Rush",
+      "hit": "Jab",
+      "result": "Interrupt",
+      "peak": -1.6889184084229047,
+      "mono_120ms": -2.64365769457922,
+      "mono_1.5_4k": 5.758355488112439
+    },
+    {
+      "warning": "Rush",
+      "hit": "Sweep",
+      "result": "KO",
+      "peak": -2.199825743079932,
+      "mono_120ms": -3.0823589757821352,
+      "mono_1.5_4k": 5.229413619187717
+    },
+    {
+      "warning": "Rush",
+      "hit": "Sweep",
+      "result": "Interrupt",
+      "peak": -2.33923635843071,
+      "mono_120ms": -3.126669107486517,
+      "mono_1.5_4k": 5.27131791400851
+    },
+    {
+      "warning": "Hammer",
+      "hit": "Hammer",
+      "result": "KO",
+      "peak": -0.8397194469744225,
+      "mono_120ms": -6.387029606171346,
+      "mono_1.5_4k": 1.8698529569681597
+    },
+    {
+      "warning": "Hammer",
+      "hit": "Hammer",
+      "result": "Interrupt",
+      "peak": -2.0465032398948937,
+      "mono_120ms": -5.763686722405179,
+      "mono_1.5_4k": 1.8494854521061193
+    },
+    {
+      "warning": "Hammer",
+      "hit": "AirHammer",
+      "result": "KO",
+      "peak": -0.41033561629663734,
+      "mono_120ms": -4.849800315017417,
+      "mono_1.5_4k": 2.052510172395781
+    },
+    {
+      "warning": "Hammer",
+      "hit": "AirHammer",
+      "result": "Interrupt",
+      "peak": -2.342535283219139,
+      "mono_120ms": -4.914351760134453,
+      "mono_1.5_4k": 2.1859984860186152
+    },
+    {
+      "warning": "Hammer",
+      "hit": "Scoop",
+      "result": "KO",
+      "peak": -1.0203702756624038,
+      "mono_120ms": -4.574331675861126,
+      "mono_1.5_4k": -0.3636303418319784
+    },
+    {
+      "warning": "Hammer",
+      "hit": "Scoop",
+      "result": "Interrupt",
+      "peak": -2.0214370555896695,
+      "mono_120ms": -4.260039260854619,
+      "mono_1.5_4k": -0.4004893237220166
+    },
+    {
+      "warning": "Hammer",
+      "hit": "RushPunch",
+      "result": "KO",
+      "peak": -1.865035254276617,
+      "mono_120ms": -4.036960055891711,
+      "mono_1.5_4k": 1.278870005405384
+    },
+    {
+      "warning": "Hammer",
+      "hit": "RushPunch",
+      "result": "Interrupt",
+      "peak": -2.3528403794023682,
+      "mono_120ms": -3.7154687433124387,
+      "mono_1.5_4k": 1.373873255887581
+    },
+    {
+      "warning": "Hammer",
+      "hit": "Jab",
+      "result": "KO",
+      "peak": -2.0232855370714447,
+      "mono_120ms": -3.9018218861887544,
+      "mono_1.5_4k": 1.3110460492741218
+    },
+    {
+      "warning": "Hammer",
+      "hit": "Jab",
+      "result": "Interrupt",
+      "peak": -2.5561237892495026,
+      "mono_120ms": -2.4772551478653,
+      "mono_1.5_4k": 1.3166626211981374
+    },
+    {
+      "warning": "Hammer",
+      "hit": "Sweep",
+      "result": "KO",
+      "peak": -2.3049975915862038,
+      "mono_120ms": -4.45185257987351,
+      "mono_1.5_4k": 0.7364183922813758
+    },
+    {
+      "warning": "Hammer",
+      "hit": "Sweep",
+      "result": "Interrupt",
+      "peak": -2.6674095975080414,
+      "mono_120ms": -4.0904105403519875,
+      "mono_1.5_4k": 0.8335941424696465
+    },
+    {
+      "warning": "Wave",
+      "hit": "Hammer",
+      "result": "KO",
+      "peak": 0.19304793584893115,
+      "mono_120ms": -4.2749819936786615,
+      "mono_1.5_4k": 7.66626611812984
+    },
+    {
+      "warning": "Wave",
+      "hit": "Hammer",
+      "result": "Interrupt",
+      "peak": -1.049197971100179,
+      "mono_120ms": -3.7585104826265905,
+      "mono_1.5_4k": 7.550692466476416
+    },
+    {
+      "warning": "Wave",
+      "hit": "AirHammer",
+      "result": "KO",
+      "peak": -2.090993293220154,
+      "mono_120ms": -3.3370531965852823,
+      "mono_1.5_4k": 7.840097534841529
+    },
+    {
+      "warning": "Wave",
+      "hit": "AirHammer",
+      "result": "Interrupt",
+      "peak": -2.4718883011754906,
+      "mono_120ms": -3.6272511586224265,
+      "mono_1.5_4k": 7.8741902412209726
+    },
+    {
+      "warning": "Wave",
+      "hit": "Scoop",
+      "result": "KO",
+      "peak": -0.23653596521041625,
+      "mono_120ms": -2.618492892476848,
+      "mono_1.5_4k": 5.372715192887714
+    },
+    {
+      "warning": "Wave",
+      "hit": "Scoop",
+      "result": "Interrupt",
+      "peak": -1.5943509115808872,
+      "mono_120ms": -2.554035876314318,
+      "mono_1.5_4k": 5.279630728509904
+    },
+    {
+      "warning": "Wave",
+      "hit": "RushPunch",
+      "result": "KO",
+      "peak": -2.2962280885288253,
+      "mono_120ms": -1.9191109341347623,
+      "mono_1.5_4k": 7.066020221926447
+    },
+    {
+      "warning": "Wave",
+      "hit": "RushPunch",
+      "result": "Interrupt",
+      "peak": -1.7563358856863254,
+      "mono_120ms": -1.8825298351896453,
+      "mono_1.5_4k": 7.078090775989303
+    },
+    {
+      "warning": "Wave",
+      "hit": "Jab",
+      "result": "KO",
+      "peak": -0.3844863834074033,
+      "mono_120ms": -1.9667538443594328,
+      "mono_1.5_4k": 7.0946838955249945
+    },
+    {
+      "warning": "Wave",
+      "hit": "Jab",
+      "result": "Interrupt",
+      "peak": -1.8408059132762222,
+      "mono_120ms": -0.7836460490631509,
+      "mono_1.5_4k": 7.016728753859422
+    },
+    {
+      "warning": "Wave",
+      "hit": "Sweep",
+      "result": "KO",
+      "peak": -1.9065330534266032,
+      "mono_120ms": -2.0837618896213588,
+      "mono_1.5_4k": 6.550260571303223
+    },
+    {
+      "warning": "Wave",
+      "hit": "Sweep",
+      "result": "Interrupt",
+      "peak": -2.0973969072989167,
+      "mono_120ms": -1.9666996257959184,
+      "mono_1.5_4k": 6.574541329014583
+    },
+    {
+      "warning": "Track",
+      "hit": "Hammer",
+      "result": "KO",
+      "peak": -2.20347373596576,
+      "mono_120ms": -4.536394010448838,
+      "mono_1.5_4k": 4.657138812528061
+    },
+    {
+      "warning": "Track",
+      "hit": "Hammer",
+      "result": "Interrupt",
+      "peak": -0.5339912608089239,
+      "mono_120ms": -3.981918069778226,
+      "mono_1.5_4k": 4.55499251614237
+    },
+    {
+      "warning": "Track",
+      "hit": "AirHammer",
+      "result": "KO",
+      "peak": -2.2250510785172533,
+      "mono_120ms": -3.582121205556863,
+      "mono_1.5_4k": 4.8326599640442005
+    },
+    {
+      "warning": "Track",
+      "hit": "AirHammer",
+      "result": "Interrupt",
+      "peak": -1.9357645533738068,
+      "mono_120ms": -3.9334022587328885,
+      "mono_1.5_4k": 4.880041928605635
+    },
+    {
+      "warning": "Track",
+      "hit": "Scoop",
+      "result": "KO",
+      "peak": -2.6087163266048434,
+      "mono_120ms": -2.7906863149810377,
+      "mono_1.5_4k": 2.345223488136
+    },
+    {
+      "warning": "Track",
+      "hit": "Scoop",
+      "result": "Interrupt",
+      "peak": -2.206992275092333,
+      "mono_120ms": -2.7527077797535497,
+      "mono_1.5_4k": 2.2606347420928685
+    },
+    {
+      "warning": "Track",
+      "hit": "RushPunch",
+      "result": "KO",
+      "peak": -2.2172982172277913,
+      "mono_120ms": -2.3344023046422997,
+      "mono_1.5_4k": 4.059704321767015
+    },
+    {
+      "warning": "Track",
+      "hit": "RushPunch",
+      "result": "Interrupt",
+      "peak": -2.538210234212983,
+      "mono_120ms": -2.3341700553025184,
+      "mono_1.5_4k": 4.082960069618814
+    },
+    {
+      "warning": "Track",
+      "hit": "Jab",
+      "result": "KO",
+      "peak": -3.018168496850271,
+      "mono_120ms": -2.203650716448003,
+      "mono_1.5_4k": 4.064899803025156
+    },
+    {
+      "warning": "Track",
+      "hit": "Jab",
+      "result": "Interrupt",
+      "peak": -3.367981568086295,
+      "mono_120ms": -0.9037166757778508,
+      "mono_1.5_4k": 3.998948847872555
+    },
+    {
+      "warning": "Track",
+      "hit": "Sweep",
+      "result": "KO",
+      "peak": -2.0235629391075562,
+      "mono_120ms": -2.5425398191931468,
+      "mono_1.5_4k": 3.5481126101609597
+    },
+    {
+      "warning": "Track",
+      "hit": "Sweep",
+      "result": "Interrupt",
+      "peak": -2.904845386154267,
+      "mono_120ms": -2.455586058745011,
+      "mono_1.5_4k": 3.582290905752153
+    },
+    {
+      "warning": "Quake",
+      "hit": "Hammer",
+      "result": "KO",
+      "peak": 0.325886672499769,
+      "mono_120ms": -6.764037232344492,
+      "mono_1.5_4k": 6.033530035330649
+    },
+    {
+      "warning": "Quake",
+      "hit": "Hammer",
+      "result": "Interrupt",
+      "peak": -0.9675093636028285,
+      "mono_120ms": -6.400420527550109,
+      "mono_1.5_4k": 5.903750058829328
+    },
+    {
+      "warning": "Quake",
+      "hit": "AirHammer",
+      "result": "KO",
+      "peak": -0.8797178575150304,
+      "mono_120ms": -5.598905352205524,
+      "mono_1.5_4k": 6.2044043143885546
+    },
+    {
+      "warning": "Quake",
+      "hit": "AirHammer",
+      "result": "Interrupt",
+      "peak": -2.806926175347809,
+      "mono_120ms": -5.946380501825528,
+      "mono_1.5_4k": 6.218773964358267
+    },
+    {
+      "warning": "Quake",
+      "hit": "Scoop",
+      "result": "KO",
+      "peak": -0.17198854689978593,
+      "mono_120ms": -4.4445355506397135,
+      "mono_1.5_4k": 3.7191948876139236
+    },
+    {
+      "warning": "Quake",
+      "hit": "Scoop",
+      "result": "Interrupt",
+      "peak": -1.590845210968585,
+      "mono_120ms": -4.4981059293109364,
+      "mono_1.5_4k": 3.618848376598695
+    },
+    {
+      "warning": "Quake",
+      "hit": "RushPunch",
+      "result": "KO",
+      "peak": -3.4355118230196195,
+      "mono_120ms": -4.0776307265506695,
+      "mono_1.5_4k": 5.445541416934503
+    },
+    {
+      "warning": "Quake",
+      "hit": "RushPunch",
+      "result": "Interrupt",
+      "peak": -3.0106618954548643,
+      "mono_120ms": -4.171140869687608,
+      "mono_1.5_4k": 5.441643998196284
+    },
+    {
+      "warning": "Quake",
+      "hit": "Jab",
+      "result": "KO",
+      "peak": -0.6503751278908108,
+      "mono_120ms": -3.957399379086871,
+      "mono_1.5_4k": 5.483444739571311
+    },
+    {
+      "warning": "Quake",
+      "hit": "Jab",
+      "result": "Interrupt",
+      "peak": -2.1061709929465824,
+      "mono_120ms": -2.992731919465154,
+      "mono_1.5_4k": 5.391813626599291
+    },
+    {
+      "warning": "Quake",
+      "hit": "Sweep",
+      "result": "KO",
+      "peak": -1.8973081218941135,
+      "mono_120ms": -4.277277921284824,
+      "mono_1.5_4k": 4.898927378616207
+    },
+    {
+      "warning": "Quake",
+      "hit": "Sweep",
+      "result": "Interrupt",
+      "peak": -1.5773362915911273,
+      "mono_120ms": -4.293639885968929,
+      "mono_1.5_4k": 4.908572135071335
+    },
+    {
+      "warning": "Second",
+      "hit": "Hammer",
+      "result": "KO",
+      "peak": 0.2923166021112763,
+      "mono_120ms": -4.368458357636751,
+      "mono_1.5_4k": 7.560882131429615
+    },
+    {
+      "warning": "Second",
+      "hit": "Hammer",
+      "result": "Interrupt",
+      "peak": -0.28678637187278244,
+      "mono_120ms": -3.7465342006703253,
+      "mono_1.5_4k": 7.320141701969195
+    },
+    {
+      "warning": "Second",
+      "hit": "AirHammer",
+      "result": "KO",
+      "peak": -0.4149932075850363,
+      "mono_120ms": -3.430238945145824,
+      "mono_1.5_4k": 7.758381875175061
+    },
+    {
+      "warning": "Second",
+      "hit": "AirHammer",
+      "result": "Interrupt",
+      "peak": -1.4055327992108493,
+      "mono_120ms": -3.596526786597405,
+      "mono_1.5_4k": 7.641922205684342
+    },
+    {
+      "warning": "Second",
+      "hit": "Scoop",
+      "result": "KO",
+      "peak": -1.2285508080744973,
+      "mono_120ms": -2.5665844147555887,
+      "mono_1.5_4k": 5.423934943914919
+    },
+    {
+      "warning": "Second",
+      "hit": "Scoop",
+      "result": "Interrupt",
+      "peak": -1.6609496623029822,
+      "mono_120ms": -2.3429645253512454,
+      "mono_1.5_4k": 5.25268008937223
+    },
+    {
+      "warning": "Second",
+      "hit": "RushPunch",
+      "result": "KO",
+      "peak": -0.407524614061221,
+      "mono_120ms": -2.1353939063559544,
+      "mono_1.5_4k": 7.098264038155996
+    },
+    {
+      "warning": "Second",
+      "hit": "RushPunch",
+      "result": "Interrupt",
+      "peak": -0.7455966776425933,
+      "mono_120ms": -1.926744629189967,
+      "mono_1.5_4k": 6.9832140588730205
+    },
+    {
+      "warning": "Second",
+      "hit": "Jab",
+      "result": "KO",
+      "peak": -0.926802594309575,
+      "mono_120ms": -2.1352496018124256,
+      "mono_1.5_4k": 7.119775175553613
+    },
+    {
+      "warning": "Second",
+      "hit": "Jab",
+      "result": "Interrupt",
+      "peak": -0.8936911590671317,
+      "mono_120ms": -0.7733419166345037,
+      "mono_1.5_4k": 6.922948303527868
+    },
+    {
+      "warning": "Second",
+      "hit": "Sweep",
+      "result": "KO",
+      "peak": -1.362299373266393,
+      "mono_120ms": -1.899260771553644,
+      "mono_1.5_4k": 6.549582068277772
+    },
+    {
+      "warning": "Second",
+      "hit": "Sweep",
+      "result": "Interrupt",
+      "peak": -1.450570948438519,
+      "mono_120ms": -1.5891014356310489,
+      "mono_1.5_4k": 6.460209880675485
+    }
+  ],
+  "final": [
+    {
+      "warning": "Rush",
+      "hit": "Hammer",
+      "result": "KO",
+      "peak": -0.5605510348425509,
+      "mono_120ms": -4.919777565391453,
+      "mono_1.5_4k": 7.869167180993042
+    },
+    {
+      "warning": "Rush",
+      "hit": "Hammer",
+      "result": "Interrupt",
+      "peak": -0.8303983488827847,
+      "mono_120ms": -4.9442946534540475,
+      "mono_1.5_4k": 7.909745860764364
+    },
+    {
+      "warning": "Rush",
+      "hit": "AirHammer",
+      "result": "KO",
+      "peak": -2.6480567822443053,
+      "mono_120ms": -4.829859770860853,
+      "mono_1.5_4k": 8.209812760834225
+    },
+    {
+      "warning": "Rush",
+      "hit": "AirHammer",
+      "result": "Interrupt",
+      "peak": -2.384697480117203,
+      "mono_120ms": -4.8698157986249875,
+      "mono_1.5_4k": 8.134865235831544
+    },
+    {
+      "warning": "Rush",
+      "hit": "Scoop",
+      "result": "KO",
+      "peak": -1.7099811459581005,
+      "mono_120ms": -2.899279518242208,
+      "mono_1.5_4k": 4.933530446910044
+    },
+    {
+      "warning": "Rush",
+      "hit": "Scoop",
+      "result": "Interrupt",
+      "peak": -2.0298567258155673,
+      "mono_120ms": -2.9858007444595334,
+      "mono_1.5_4k": 4.891861457435258
+    },
+    {
+      "warning": "Rush",
+      "hit": "RushPunch",
+      "result": "KO",
+      "peak": -2.7235302108040575,
+      "mono_120ms": -2.6871209310140447,
+      "mono_1.5_4k": 7.471132687457757
+    },
+    {
+      "warning": "Rush",
+      "hit": "RushPunch",
+      "result": "Interrupt",
+      "peak": -2.9905606305782566,
+      "mono_120ms": -2.7667245118975288,
+      "mono_1.5_4k": 7.492669584396356
+    },
+    {
+      "warning": "Rush",
+      "hit": "Jab",
+      "result": "KO",
+      "peak": -3.6039272690464967,
+      "mono_120ms": -2.339795671424623,
+      "mono_1.5_4k": 7.228763633687102
+    },
+    {
+      "warning": "Rush",
+      "hit": "Jab",
+      "result": "Interrupt",
+      "peak": -3.2980301447545846,
+      "mono_120ms": -2.410538277040418,
+      "mono_1.5_4k": 7.22426542464984
+    },
+    {
+      "warning": "Rush",
+      "hit": "Sweep",
+      "result": "KO",
+      "peak": -2.3463702769157018,
+      "mono_120ms": -2.324381670039589,
+      "mono_1.5_4k": 6.543604382913475
+    },
+    {
+      "warning": "Rush",
+      "hit": "Sweep",
+      "result": "Interrupt",
+      "peak": -2.7641094604471217,
+      "mono_120ms": -2.3240933875501533,
+      "mono_1.5_4k": 6.49328936668778
+    },
+    {
+      "warning": "Hammer",
+      "hit": "Hammer",
+      "result": "KO",
+      "peak": -2.9039713676643917,
+      "mono_120ms": -5.080550054350175,
+      "mono_1.5_4k": 3.6824168631999648
+    },
+    {
+      "warning": "Hammer",
+      "hit": "Hammer",
+      "result": "Interrupt",
+      "peak": -1.9398809843634248,
+      "mono_120ms": -5.114047927090255,
+      "mono_1.5_4k": 3.632994926864818
+    },
+    {
+      "warning": "Hammer",
+      "hit": "AirHammer",
+      "result": "KO",
+      "peak": -2.3833293497644474,
+      "mono_120ms": -4.270120738533702,
+      "mono_1.5_4k": 4.163228730387164
+    },
+    {
+      "warning": "Hammer",
+      "hit": "AirHammer",
+      "result": "Interrupt",
+      "peak": -1.6892572096807337,
+      "mono_120ms": -4.331755407496431,
+      "mono_1.5_4k": 3.9724438516324554
+    },
+    {
+      "warning": "Hammer",
+      "hit": "Scoop",
+      "result": "KO",
+      "peak": -3.0160819313488663,
+      "mono_120ms": -3.1564667553650594,
+      "mono_1.5_4k": 0.5518894824619487
+    },
+    {
+      "warning": "Hammer",
+      "hit": "Scoop",
+      "result": "Interrupt",
+      "peak": -2.879085151276961,
+      "mono_120ms": -3.264739357870079,
+      "mono_1.5_4k": 0.46109151802140147
+    },
+    {
+      "warning": "Hammer",
+      "hit": "RushPunch",
+      "result": "KO",
+      "peak": -3.4943772463838667,
+      "mono_120ms": -2.867369273806432,
+      "mono_1.5_4k": 3.1127167934834326
+    },
+    {
+      "warning": "Hammer",
+      "hit": "RushPunch",
+      "result": "Interrupt",
+      "peak": -3.2517719112014625,
+      "mono_120ms": -2.9695319050585773,
+      "mono_1.5_4k": 3.0528081115183063
+    },
+    {
+      "warning": "Hammer",
+      "hit": "Jab",
+      "result": "KO",
+      "peak": -3.467638371666867,
+      "mono_120ms": -2.0226306391003632,
+      "mono_1.5_4k": 2.9323181312843296
+    },
+    {
+      "warning": "Hammer",
+      "hit": "Jab",
+      "result": "Interrupt",
+      "peak": -3.3071700857157094,
+      "mono_120ms": -2.125689329759627,
+      "mono_1.5_4k": 2.8478707342435996
+    },
+    {
+      "warning": "Hammer",
+      "hit": "Sweep",
+      "result": "KO",
+      "peak": -3.17897837860553,
+      "mono_120ms": -3.240610193213623,
+      "mono_1.5_4k": 2.229989701955816
+    },
+    {
+      "warning": "Hammer",
+      "hit": "Sweep",
+      "result": "Interrupt",
+      "peak": -2.9428225559794896,
+      "mono_120ms": -3.2460967596730477,
+      "mono_1.5_4k": 2.107751756773613
+    },
+    {
+      "warning": "Wave",
+      "hit": "Hammer",
+      "result": "KO",
+      "peak": -1.2212665149325743,
+      "mono_120ms": -3.056851061687741,
+      "mono_1.5_4k": 9.42917772621697
+    },
+    {
+      "warning": "Wave",
+      "hit": "Hammer",
+      "result": "Interrupt",
+      "peak": -1.3820453245718634,
+      "mono_120ms": -3.108213782290303,
+      "mono_1.5_4k": 9.37447418920895
+    },
+    {
+      "warning": "Wave",
+      "hit": "AirHammer",
+      "result": "KO",
+      "peak": -2.8859345732204327,
+      "mono_120ms": -3.0912154265702956,
+      "mono_1.5_4k": 9.894596906721265
+    },
+    {
+      "warning": "Wave",
+      "hit": "AirHammer",
+      "result": "Interrupt",
+      "peak": -3.349268353706179,
+      "mono_120ms": -3.1621184972489953,
+      "mono_1.5_4k": 9.697337800931507
+    },
+    {
+      "warning": "Wave",
+      "hit": "Scoop",
+      "result": "KO",
+      "peak": -1.6912718014021837,
+      "mono_120ms": -1.4938482383219807,
+      "mono_1.5_4k": 6.248802687723515
+    },
+    {
+      "warning": "Wave",
+      "hit": "Scoop",
+      "result": "Interrupt",
+      "peak": -1.8528871939374016,
+      "mono_120ms": -1.625944605182072,
+      "mono_1.5_4k": 6.155803199226533
+    },
+    {
+      "warning": "Wave",
+      "hit": "RushPunch",
+      "result": "KO",
+      "peak": -4.05526021049793,
+      "mono_120ms": -1.0793863102527332,
+      "mono_1.5_4k": 8.85843068419717
+    },
+    {
+      "warning": "Wave",
+      "hit": "RushPunch",
+      "result": "Interrupt",
+      "peak": -3.6861803201793615,
+      "mono_120ms": -1.2100482205798215,
+      "mono_1.5_4k": 8.793736969641184
+    },
+    {
+      "warning": "Wave",
+      "hit": "Jab",
+      "result": "KO",
+      "peak": -1.867009072095627,
+      "mono_120ms": -0.4536165011881188,
+      "mono_1.5_4k": 8.670163739796624
+    },
+    {
+      "warning": "Wave",
+      "hit": "Jab",
+      "result": "Interrupt",
+      "peak": -2.029647178965196,
+      "mono_120ms": -0.5830265126619096,
+      "mono_1.5_4k": 8.58102664729283
+    },
+    {
+      "warning": "Wave",
+      "hit": "Sweep",
+      "result": "KO",
+      "peak": -3.46425730021126,
+      "mono_120ms": -1.0884320490607848,
+      "mono_1.5_4k": 8.019080266688327
+    },
+    {
+      "warning": "Wave",
+      "hit": "Sweep",
+      "result": "Interrupt",
+      "peak": -3.4399883364348396,
+      "mono_120ms": -1.115763627360419,
+      "mono_1.5_4k": 7.890966899668186
+    },
+    {
+      "warning": "Track",
+      "hit": "Hammer",
+      "result": "KO",
+      "peak": -2.208195737793349,
+      "mono_120ms": -3.2247781896827252,
+      "mono_1.5_4k": 6.471962807417906
+    },
+    {
+      "warning": "Track",
+      "hit": "Hammer",
+      "result": "Interrupt",
+      "peak": -2.275963753224619,
+      "mono_120ms": -3.2699106139544174,
+      "mono_1.5_4k": 6.439152122289936
+    },
+    {
+      "warning": "Track",
+      "hit": "AirHammer",
+      "result": "KO",
+      "peak": -2.5948791342832003,
+      "mono_120ms": -3.3774993329666394,
+      "mono_1.5_4k": 6.9444513057166795
+    },
+    {
+      "warning": "Track",
+      "hit": "AirHammer",
+      "result": "Interrupt",
+      "peak": -2.685081777453399,
+      "mono_120ms": -3.443266718318874,
+      "mono_1.5_4k": 6.769915006622448
+    },
+    {
+      "warning": "Track",
+      "hit": "Scoop",
+      "result": "KO",
+      "peak": -3.9522818942824682,
+      "mono_120ms": -1.5910397442392892,
+      "mono_1.5_4k": 3.2425382506433102
+    },
+    {
+      "warning": "Track",
+      "hit": "Scoop",
+      "result": "Interrupt",
+      "peak": -3.9203959451149464,
+      "mono_120ms": -1.724757967483896,
+      "mono_1.5_4k": 3.1605929625935083
+    },
+    {
+      "warning": "Track",
+      "hit": "RushPunch",
+      "result": "KO",
+      "peak": -3.264219472619809,
+      "mono_120ms": -1.5321327235026558,
+      "mono_1.5_4k": 5.896684992065744
+    },
+    {
+      "warning": "Track",
+      "hit": "RushPunch",
+      "result": "Interrupt",
+      "peak": -3.0891200449415575,
+      "mono_120ms": -1.652170907458835,
+      "mono_1.5_4k": 5.851112569755422
+    },
+    {
+      "warning": "Track",
+      "hit": "Jab",
+      "result": "KO",
+      "peak": -5.031743127599629,
+      "mono_120ms": -0.5984395955240736,
+      "mono_1.5_4k": 5.674066768223824
+    },
+    {
+      "warning": "Track",
+      "hit": "Jab",
+      "result": "Interrupt",
+      "peak": -4.88807137704325,
+      "mono_120ms": -0.7224810439006397,
+      "mono_1.5_4k": 5.603600551783401
+    },
+    {
+      "warning": "Track",
+      "hit": "Sweep",
+      "result": "KO",
+      "peak": -3.2234339263052973,
+      "mono_120ms": -1.5803236764976631,
+      "mono_1.5_4k": 5.055934745023418
+    },
+    {
+      "warning": "Track",
+      "hit": "Sweep",
+      "result": "Interrupt",
+      "peak": -3.073341759111085,
+      "mono_120ms": -1.5894802937735157,
+      "mono_1.5_4k": 4.943138503145754
+    },
+    {
+      "warning": "Quake",
+      "hit": "Hammer",
+      "result": "KO",
+      "peak": -1.0659065386576891,
+      "mono_120ms": -5.943306735904578,
+      "mono_1.5_4k": 7.7734851301017365
+    },
+    {
+      "warning": "Quake",
+      "hit": "Hammer",
+      "result": "Interrupt",
+      "peak": -1.305073068264844,
+      "mono_120ms": -5.978970439584124,
+      "mono_1.5_4k": 7.7192719800067415
+    },
+    {
+      "warning": "Quake",
+      "hit": "AirHammer",
+      "result": "KO",
+      "peak": -2.948686969979237,
+      "mono_120ms": -5.596928839179119,
+      "mono_1.5_4k": 8.225817930839312
+    },
+    {
+      "warning": "Quake",
+      "hit": "AirHammer",
+      "result": "Interrupt",
+      "peak": -2.425393037392397,
+      "mono_120ms": -5.652644311002769,
+      "mono_1.5_4k": 8.034129042884729
+    },
+    {
+      "warning": "Quake",
+      "hit": "Scoop",
+      "result": "KO",
+      "peak": -1.62173421318949,
+      "mono_120ms": -3.6678158650566957,
+      "mono_1.5_4k": 4.581752804955915
+    },
+    {
+      "warning": "Quake",
+      "hit": "Scoop",
+      "result": "Interrupt",
+      "peak": -1.9628919725317577,
+      "mono_120ms": -3.782207874867346,
+      "mono_1.5_4k": 4.491423720256982
+    },
+    {
+      "warning": "Quake",
+      "hit": "RushPunch",
+      "result": "KO",
+      "peak": -4.10141052922202,
+      "mono_120ms": -3.6545795563308445,
+      "mono_1.5_4k": 7.215218033204124
+    },
+    {
+      "warning": "Quake",
+      "hit": "RushPunch",
+      "result": "Interrupt",
+      "peak": -3.928336311737863,
+      "mono_120ms": -3.757081827115668,
+      "mono_1.5_4k": 7.151326293198466
+    },
+    {
+      "warning": "Quake",
+      "hit": "Jab",
+      "result": "KO",
+      "peak": -2.201166667291062,
+      "mono_120ms": -2.9269421803768303,
+      "mono_1.5_4k": 7.046864245071113
+    },
+    {
+      "warning": "Quake",
+      "hit": "Jab",
+      "result": "Interrupt",
+      "peak": -2.367029587668713,
+      "mono_120ms": -3.029541802481617,
+      "mono_1.5_4k": 6.958919547275457
+    },
+    {
+      "warning": "Quake",
+      "hit": "Sweep",
+      "result": "KO",
+      "peak": -3.073288861684808,
+      "mono_120ms": -3.7156678174522337,
+      "mono_1.5_4k": 6.3388669807128295
+    },
+    {
+      "warning": "Quake",
+      "hit": "Sweep",
+      "result": "Interrupt",
+      "peak": -3.3588934064316947,
+      "mono_120ms": -3.7306619111086583,
+      "mono_1.5_4k": 6.214714635878156
+    },
+    {
+      "warning": "Second",
+      "hit": "Hammer",
+      "result": "KO",
+      "peak": -1.5667354987712478,
+      "mono_120ms": -3.145045937004621,
+      "mono_1.5_4k": 8.99051860721125
+    },
+    {
+      "warning": "Second",
+      "hit": "Hammer",
+      "result": "Interrupt",
+      "peak": -1.225043705061294,
+      "mono_120ms": -3.1791601778258,
+      "mono_1.5_4k": 8.950511327270569
+    },
+    {
+      "warning": "Second",
+      "hit": "AirHammer",
+      "result": "KO",
+      "peak": -1.8691966663195034,
+      "mono_120ms": -3.159104841489915,
+      "mono_1.5_4k": 9.43560872647437
+    },
+    {
+      "warning": "Second",
+      "hit": "AirHammer",
+      "result": "Interrupt",
+      "peak": -1.2233647146106361,
+      "mono_120ms": -3.2128966341794722,
+      "mono_1.5_4k": 9.277429958980726
+    },
+    {
+      "warning": "Second",
+      "hit": "Scoop",
+      "result": "KO",
+      "peak": -3.025069902326418,
+      "mono_120ms": -1.3767049103926325,
+      "mono_1.5_4k": 6.17265437564328
+    },
+    {
+      "warning": "Second",
+      "hit": "Scoop",
+      "result": "Interrupt",
+      "peak": -2.8835310285735156,
+      "mono_120ms": -1.4886696753143305,
+      "mono_1.5_4k": 6.09123612362508
+    },
+    {
+      "warning": "Second",
+      "hit": "RushPunch",
+      "result": "KO",
+      "peak": -2.4290793058721865,
+      "mono_120ms": -1.291471525001711,
+      "mono_1.5_4k": 8.624634451855599
+    },
+    {
+      "warning": "Second",
+      "hit": "RushPunch",
+      "result": "Interrupt",
+      "peak": -2.573390837495589,
+      "mono_120ms": -1.3917200482439611,
+      "mono_1.5_4k": 8.573224454598712
+    },
+    {
+      "warning": "Second",
+      "hit": "Jab",
+      "result": "KO",
+      "peak": -2.7261201807306046,
+      "mono_120ms": -0.6307622020321304,
+      "mono_1.5_4k": 8.45277680428557
+    },
+    {
+      "warning": "Second",
+      "hit": "Jab",
+      "result": "Interrupt",
+      "peak": -2.8256585556724416,
+      "mono_120ms": -0.7267159504279448,
+      "mono_1.5_4k": 8.379447891426558
+    },
+    {
+      "warning": "Second",
+      "hit": "Sweep",
+      "result": "KO",
+      "peak": -3.285481509749154,
+      "mono_120ms": -0.7995045863176209,
+      "mono_1.5_4k": 7.7924860280188355
+    },
+    {
+      "warning": "Second",
+      "hit": "Sweep",
+      "result": "Interrupt",
+      "peak": -3.4634424202005416,
+      "mono_120ms": -0.8004729643189847,
+      "mono_1.5_4k": 7.684379911637507
+    }
+  ]
+}

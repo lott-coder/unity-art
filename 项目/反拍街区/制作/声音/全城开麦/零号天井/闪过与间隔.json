@@ -1,0 +1,12 @@
+{
+  "air_ms": 147.0,
+  "gap_ms": 262.0,
+  "silentBeforeWarnMs": 38.0,
+  "bothPeak": -14.51890559582045,
+  "monoRmsDelta": -6.137693411449952,
+  "residualSamples": 0,
+  "warnMargin": {
+    "mono_120ms": 0.25605648021316085,
+    "mono_1.5_4k": 19.902575687819407
+  }
+}

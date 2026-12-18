@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>全城开麦 • 反拍电台 96 FM</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101319;color:#f9f6ed;font-family:"Microsoft YaHei",sans-serif;--acid:#d3fc39;--sky:#64eddb;--red:#ff6455}main{width:min(1120px,93%);margin:24px auto}
+header,nav,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;padding:6px 0 14px;border-bottom:2px solid #eee}header b{font:italic 1000 24px Arial;letter-spacing:-1.5px}header a{font-size:13px;letter-spacing:2px}
+button,select{color:inherit;background:#232a34;cursor:pointer;font:bold 14px "Microsoft YaHei",sans-serif;border:1px solid #404955;padding:10px 16px;transition:.12s;min-height:41px;border-radius:2px}button:hover,select:hover{border-color:#fff;background:#384450}button:active{transform:translateY(2px)}button.active,#start{background:var(--acid);color:#111618;border-color:var(--acid)}button:focus-visible{outline:2px solid white;outline-offset:2px}
+#stop{border:1px solid var(--red);background:var(--red);color:#171614}#title{display:grid;grid-template-columns:1.13fr 1fr;gap:12px;margin:16px 0}
+.poster{isolation:isolate;overflow:hidden;position:relative;min-height:198px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:24px;background:var(--acid);color:#0d141c}
+.poster:after{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(#618313 1px,transparent 1px);background-size:5px 5px;mask-image:linear-gradient(120deg,transparent 25%,black)}
+.disk{width:314px;height:314px;position:absolute;right:-62px;top:-46px;z-index:-1;border-radius:50%;background:radial-gradient(circle,#16181d 0 2%,var(--sky) 2.2% 18%,#0e181d 18.4% 19%,transparent 19.2%),repeating-radial-gradient(#12161c 0 4px,#28313a 4px 5px)}
+.disk:before{content:'B';color:#101319;position:absolute;left:45%;top:37%;font:900 italic 23px Arial}
+.poster h1{font-size:clamp(43px,5.4vw,72px);margin:2px 0 10px;font-weight:1000;transform:skew(-9deg);letter-spacing:-3px;text-shadow:3px 2px var(--acid)}
+.poster small{background:#101319;color:var(--acid);font:900 italic 15px Arial;letter-spacing:2px;padding:4px 9px}
+.poster button{color:white;background:#101319;padding:9px 19px}
+.deck,article{padding:19px 21px;border:1px solid #384049;background:#191e26}.deck{display:flex;flex-direction:column;justify-content:center;gap:11px}
+.deck select{flex:1;background:#101319}h2{font-size:18px;margin:0;letter-spacing:1px}h2 i{margin-right:10px;font:italic 1000 17px Arial;color:var(--acid)}
+p,footer,#tempo,#stamp{font-size:13px;color:#bcc6ce;margin:7px 0;line-height:1.6}
+#tempo,#stamp{margin:0;color:var(--sky);font-family:Consolas,monospace}
+#layers{gap:6px}#layers button{flex:1;padding:8px}#layers .active{background:var(--sky);border-color:var(--sky)}
+article{margin-top:12px}.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin-top:13px}.grid button{padding:10px 4px}
+#cats{margin:15px 0 10px;gap:5px}#cats button{font-size:13px;padding:7px 14px;min-height:34px}#rack{display:flex;gap:6px;flex-wrap:wrap}#rack button{background:#141920;padding:7px 13px}
+#rack button:hover,#rack button.active{border-color:var(--sky);color:var(--sky)}
+#status{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#0b1015;color:var(--sky);padding:10px 17px;font-size:14px;border-left:4px solid var(--sky)}#track{width:100%;accent-color:var(--sky);cursor:pointer;flex:1;min-width:90px}#message{max-width:41%}
+footer{margin-top:14px;font-size:12px}label{font-size:12px}#volume{max-width:108px;vertical-align:middle;accent-color:var(--acid)}
+@media(max-width:890px){#title{grid-template-columns:1fr}.poster{min-height:172px}.grid{grid-template-columns:repeat(3,1fr)}.disk{width:235px;height:235px;top:-19px;right:-65px}header a{display:none}}
+@media(max-width:520px){main{margin:10px auto}.deck,article,.poster{padding:14px}.grid button,#rack button{font-size:13px}button{padding:8px 10px}#volume{width:72px}header b{font-size:19px}.poster h1{letter-spacing:-2px}.disk{right:-88px}.deck select{max-width:58%}#cats button{padding:6px 9px}#stamp{font-size:11px}#status{padding:9px}#message{font-size:12px}} 
+</style>
+<main><header><b>BACKBEAT / 96 FM</b><a>反拍街区　地下电台</a><nav><label>音量 <input type=range id=volume min=0 max=100 value=68></label><button id=stop>■ 全停</button></nav></header>
+<section id=title><div class=poster><div class=disk></div><small>ON AIR × CITY LIVE</small><h1>全城开麦</h1><button id=demo>▶　90 秒巡演混剪</button></div>
+<div class=deck><h2><i>01</i>切换战区</h2><div class=row><select id=zone aria-label=选择战区></select><button id=start>▶ 播放</button></div>
+<div class=row id=layers><button data-level=0 class=active>底轨</button><button data-level=1>升温</button><button data-level=2>满层</button><button data-level=-1>断连</button></div><div id=tempo></div></div></section>
+<div id=status aria-live=polite><span id=message>等待落针</span><input type=range id=track min=0 max=1000 value=0 disabled aria-label=播放进度><span id=stamp>00:00 / 00:00</span></div>
+<article><h2><i>02</i>按动作试听</h2><p>可叠在战斗曲上试听。挑月第 16–28 帧，蓄力第 32–44 帧。两次终场技分别在第 8、24、44 帧打实。</p><div id=actions class=grid></div></article>
+<article><h2><i>03</i>独听与对照</h2><nav id=cats></nav><div id=rack></div><p id=hint>从巡演混剪进入。第 9 秒听旧台失联，第 54 秒听反向回冲，第 61 秒全城复播。</p></article>
+<footer>公测候选 · 原创录音室母版的压缩试听。动作切片按 60 帧制编排，卡肉示例额外停顿 5 帧。巡演剪入两种分支，游戏中单局择一。Esc 全停。</footer>
+</main>
+<script>
+const bank=___BANK___,labels=___LABELS___,moves=___MOVES___,sets=___SETS___
+const $=id=>document.getElementById(id),zone=$('zone'),bar=$('track'),say=s=>$('message').textContent=s
+let ctx,master,playing=null,level=0,turn=0,epoch=0,fx=[],cache=new Map(),display=''
+function init(){
+ if(!ctx){ctx=new AudioContext({sampleRate:48000});master=ctx.createGain();master.connect(ctx.destination);volume()}
+ if(ctx.state==='suspended')ctx.resume()
+}
+function volume(){if(master)master.gain.value=Number($('volume').value)/100}
+$('volume').oninput=volume
+function unpack(k){const raw=atob(bank[k]);const a=new Uint8Array(raw.length);for(let i=0;i<raw.length;i++)a[i]=raw.charCodeAt(i);return ctx.decodeAudioData(a.buffer)}
+function sound(k){if(!cache.has(k))cache.set(k,unpack(k));return cache.get(k)}
+function button(parent,text,handler){const el=document.createElement('button');el.textContent=text;el.onclick=()=>handler(el);$(parent).append(el);return el}
+function mark(parent,btn){for(const b of $(parent).querySelectorAll('button'))b.classList.toggle('active',b===btn)}
+function quiet(items){for(const item of items){item.g.gain.cancelScheduledValues(ctx.currentTime);item.g.gain.setTargetAtTime(0,ctx.currentTime,.006);item.s.stop(ctx.currentTime+.028)}}
+function cancelFx(){epoch++;quiet(fx);fx=[];mark('actions',null)}
+function stop(){turn++;cancelFx();if(playing)quiet(playing.items);playing=null;mark('rack',null);bar.disabled=true;bar.value=0;$('stamp').textContent='00:00 / 00:00';say('等待落针');$('start').textContent='▶ 播放'}
+function spawn(buffer,t,gain,loop=false,offset=0){
+ const s=ctx.createBufferSource(),g=ctx.createGain();s.buffer=buffer;s.connect(g);g.connect(master);s.loop=loop
+ g.gain.value=0;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(gain,t+((loop||offset) ? .012 : .00004));s.start(t,offset);return{s,g}}
+function fmt(d){return String(Math.floor(d/60)).padStart(2,'0')+':'+String(Math.floor(d%60)).padStart(2,'0')}
+function begin(title,buffers,loop,offset=0){
+ const t=ctx.currentTime+.046,duration=buffers[0].duration,items=buffers.map((x,i)=>spawn(x,t,loop?(i<=level ? .54 : 0):1,loop,offset))
+ playing={title,buffers,items,t,duration,loop,offset};bar.disabled=false;say(title);$('start').textContent=loop?'■ 停播':'▶ 播放'
+ if(!loop)items[0].s.onended=()=>{if(playing&&playing.items===items){playing=null;bar.disabled=true;bar.value=1000;mark('rack',null);say('播放完毕')}}
+}
+function tick(){
+ if(playing){let t=Math.max(0,ctx.currentTime-playing.t)+playing.offset,d=playing.duration;t=playing.loop?t%d:Math.min(d,t)
+ if(!bar.matches(':active'))bar.value=t/d*1000;$('stamp').textContent=fmt(t)+' / '+fmt(d)}
+ requestAnimationFrame(tick)
+}
+tick()
+bar.onchange=()=>{if(playing){let p=playing;quiet(p.items);begin(p.title,p.buffers,p.loop,Math.min(p.duration-.005,p.duration*bar.value/1000))}}
+function err(e){stop();say('无法解码，请用桌面版 Chrome 或 Edge 打开');console.error(e)}
+async function tune(){
+ stop();init();let now=turn,k=zone.value;say('读取分轨…')
+ try{const buffers=await Promise.all(['','Heat','Peak'].map(l=>unpack(k+l)));if(now===turn)begin(sets[k][0],buffers,true)}catch(e){if(now===turn)err(e)}
+}
+async function solo(k,name,btn){
+ stop();init();let now=turn;say(name);if(btn)mark('rack',btn)
+ try{const b=await unpack(k);if(now===turn)begin(name,[b],false)}catch(e){if(now===turn)err(e)}
+}
+async function act(title,btn){
+ if(!playing?.loop)stop();cancelFx();init();let now=epoch;mark('actions',btn)
+ try{const a=moves[title],buffers=await Promise.all(a.map(row=>sound(row[1])));if(now!==epoch)return
+ const t=ctx.currentTime+.021;fx=a.map(([at,k,g],i)=>spawn(buffers[i],t+at,g));say(title)
+ const end=Math.max(...a.map(([at],i)=>at+buffers[i].duration))
+ setTimeout(()=>{if(epoch===now){fx=[];mark('actions',null);say(playing?.title||'等待落针')}},(end+.048)*1000)
+ }catch(e){if(now===epoch)err(e)}
+}
+for(const [k,v] of Object.entries(sets))zone.add(new Option(v[0],k))
+function info(){const [_,b,n]=sets[zone.value];$('tempo').textContent=b+' BPM　/　'+n+' 小节　/　'+fmt(240*n/b)+' 循环'}
+zone.onchange=()=>{info();tune()};info()
+$('start').onclick=()=>playing?.loop?stop():tune();$('stop').onclick=stop;$('demo').onclick=()=>solo('全城开麦','全城开麦 • 巡演')
+for(const b of $('layers').children)b.onclick=()=>{
+ level=Math.max(0,+b.dataset.level);mark('layers',b)
+ if(!playing?.loop)return tune();const t=Math.max(ctx.currentTime,playing.t+.014)
+ playing.items.forEach(({g},i)=>{let v=g.gain;if(i===0)return;v.cancelAndHoldAtTime(t);v.linearRampToValueAtTime(i<=level ? .54 : 0,t+1.35)})
+}
+for(const title of Object.keys(moves))button('actions',title,b=>act(title,b))
+const tips={'试听剪辑':'巡演第 9 秒听旧台失联，第 54 秒听反向回冲，第 61 秒全城复播。拖钩前后只改变预告的余振。','危险':'预告与出手分离。回冲有自己的预告，假停期间不会自动出手。','唱片':'按唱片实际生效播放。装入稀有唱片的声音在地图与界面。','弥音':'先听握柄与回抽，再对比横贯、全垒打和正拍全垒打。','双人终场':'起手只有运镜与风声。想听三次接触连起来的效果，请用上方动作。'}
+for(const [group,list] of Object.entries(labels))button('cats',group,btn=>{
+ mark('cats',btn);$('rack').replaceChildren()
+ for(const [k,title] of list){const b=button('rack',title,el=>solo(k,title,el));b.title=k}
+ $('hint').textContent=tips[group]||'点击单个声音可独听，重新选择会中断上一段。'
+})
+$('cats').firstChild.click()
+document.onkeydown=e=>{if(e.key==='Escape')stop()}
+</script></html>

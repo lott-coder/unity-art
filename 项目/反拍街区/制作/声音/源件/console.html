@@ -1,0 +1,76 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>反拍街区 · 反拍电台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111315;color:#f0f0e5;font-family:"Microsoft Yahei",sans-serif;--acid:#ceff36;--teal:#49eee7;--red:#ff6758}body:before{position:fixed;inset:0;z-index:-1;content:"";background:radial-gradient(#33363b 1px,transparent 1px) 0 0/7px 7px;opacity:.62}
+main{width:min(1100px,94vw);margin:24px auto 50px}.nav,.flex,.mix,.mixBtns,.labels{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.nav{font:bold 13px Consolas,monospace;letter-spacing:1.5px;color:#bbb;border-bottom:1px solid #4c5053;padding-bottom:11px}.nav strong{color:var(--acid)}
+header{position:relative;overflow:hidden;background:#1a1f22;border-bottom:5px solid var(--acid);margin:15px 0 0;padding:28px 30px 25px;isolation:isolate}
+header:before{content:"";position:absolute;z-index:-1;inset:0;background:repeating-linear-gradient(125deg,transparent 0 18px,#0d0f11 18px 22px) right/47% 100% no-repeat;opacity:.7}
+h1{font:italic 500 clamp(54px,10.7vw,135px)/.91 Impact,"Arial Black",sans-serif;letter-spacing:.012em;margin:6px 0 13px;transform:rotate(-3deg);transform-origin:left;color:var(--acid);text-shadow:4px 5px #080909,7px 8px var(--teal)}
+.sub{font-weight:900;font-size:21px;letter-spacing:4px}.sub span{color:var(--teal);font:700 14px Consolas,monospace;letter-spacing:1px}
+.disc{position:absolute;right:1%;top:-30%;width:min(36%,390px);aspect-ratio:1;z-index:-1;border:5px solid #0e0f10;border-radius:50%;background:radial-gradient(circle,#141719 0 2%,#d6fc43 2% 2.8%,#090a0c 2.8% 4%,var(--red) 4% 25%,#080a0c 25% 27%,transparent 27%),conic-gradient(from 40deg,#4648488c,#09090911 20%,#9994,#09090911 50%,#4447,#09090911 80%,#4648488c),repeating-radial-gradient(#121316 0 3px,#353639 3px 4px);box-shadow:0 0 0 10px #46dfdb}
+.disc:after{content:"96";font:900 clamp(13px,3vw,34px)/1 Impact,sans-serif;color:#181b1b;position:absolute;top:33%;left:43%;transform:rotate(-23deg)}
+section{border:1px solid #3b4144;background:#191c1f;padding:20px 24px;margin-bottom:14px}
+h2{font-size:17px;margin:0 0 14px}h2 i{font:bold italic 15px Consolas,monospace;color:var(--acid);margin-right:10px}p{font-size:13px;color:#b9bfc2;margin:8px 0 12px;line-height:1.55}
+button,select{font:bold 14px "Microsoft Yahei",sans-serif;background:#292f33;color:inherit;cursor:pointer;border:1px solid #4e5559;min-height:41px;padding:8px 14px;border-radius:2px}
+button:hover,select:hover,button:focus-visible{border-color:#f7f8ea;color:white;outline:none}button:active{transform:translateY(2px)}button.on,button.play{color:#101315;background:var(--acid);border-color:var(--acid)}button.alt.on{background:var(--teal);border-color:var(--teal)}
+button.play{font-size:17px;min-width:118px}.flex{justify-content:flex-start;gap:6px}.mix{gap:18px}.left{flex:1;min-width:min(410px,100%)}
+.tracks{flex:1;min-width:min(320px,100%)}.line{display:grid;grid-template-columns:105px 1fr 42px;gap:12px;align-items:center;font:14px Consolas,monospace;margin:13px 0}
+.meter{background:#313638;overflow:hidden;position:relative;height:14px}.meter b{display:block;width:0;background:repeating-linear-gradient(90deg,var(--teal) 0 7px,transparent 7px 10px);height:100%}.line:first-child b{background:repeating-linear-gradient(90deg,var(--acid) 0 7px,transparent 7px 10px)}
+.line span:last-child{text-align:right;font-size:12px;color:#c8cdd0}.rack{display:grid;grid-template-columns:repeat(auto-fit,minmax(127px,1fr));gap:7px;margin:12px 0 0}.rack button{text-align:left;line-height:1.3;border-left:4px solid var(--teal);padding:10px 9px}
+.rack button small{display:block;font:12px Consolas,monospace;color:#acb6bd;margin-top:4px}.rack button.playing{background:#144443}.rack.red button{border-left-color:var(--red)}.rack.red button.playing{background:#562925}.split{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center}
+#player{width:100%;height:44px}#song{width:100%;max-width:100%;margin-bottom:2px}#status{color:var(--teal);font-size:13px}#stop{color:var(--red)}label{font-size:12px;white-space:nowrap;display:flex;gap:5px;align-items:center}input{accent-color:var(--acid);width:104px}#combo{border-color:var(--red);color:var(--red)}
+footer{color:#a9afb4;font-size:12px;line-height:1.8}footer b{color:#efece0}
+@media(max-width:680px){main{margin:13px auto}.nav{font-size:10px;gap:5px}header{padding:26px 13px 17px}.sub{font-size:16px}.sub span{font-size:10px}.disc{top:5%;opacity:.64}section{padding:15px 12px}button,select{padding:8px 10px;font-size:13px}.split{grid-template-columns:1fr;gap:2px}.mix{gap:6px}.line{margin:8px 0;gap:6px}.rack{grid-template-columns:repeat(3,1fr)}.rack button{font-size:13px;padding:8px 6px}.rack button small{font-size:10px}.nav span:last-child{display:none}h1{font-size:13.2vw}.sub{letter-spacing:1.8px}}
+</style></head><body>
+<main><div class="nav"><strong>● FM 96.0　/　反拍电台</strong><span>BACKBEAT　·　ORIGINAL SOUNDTRACK</span><span>STEREO　/　48 kHz</span></div>
+<header><div class="disc"></div><h1>BACKBEAT</h1><div class="sub">反拍街区　<span>午夜试播　/　NIGHT SHIFT</span></div></header>
+<section><div class="split"><div><h2><i>01</i>先听一局</h2><select id="song" aria-label="选择试听段"></select></div>
+<div><audio id="player" controls preload="metadata"></audio><p id="caption"></p></div></div></section>
+<section><div class="labels"><h2><i>02</i>现场混音</h2><div class="flex"><label>监听音量<input type="range" id="vol" value="78" min="0" max="100"></label><button id="stop">全停</button></div></div>
+<div class="mix"><div class="left"><div class="flex" id="scene"><button class="play" id="play">▶ 开播</button><button class="on" data-sc="0">街战 · 96</button><button data-sc="1">总控 · 112.5</button></div>
+<p>开播后切换层次。断连时加层渐退，底轨继续走。</p>
+<div class="flex" id="levels"><button data-lv="0" class="alt on">底轨</button><button class="alt" data-lv="1">升温</button><button class="alt" data-lv="2">满层</button><button class="alt" data-lv="-1">断连</button></div></div>
+<div class="tracks"><div id="gauges"></div><span id="status" role="status">待机　/　随时落针</span></div></div></section>
+<section><div class="labels"><h2><i>03</i>叠加音效</h2><div class="flex"><button id="duo">反拍夹击</button><button id="combo">总控双拍</button></div></div>
+<p>可在满层音乐上直接点按。总控首击后留 16 帧假停顿，再听 26 帧独立预告。单段长曲可用全停收尾。</p>
+<div class="flex" id="categories"></div><div class="rack" id="rack"></div></section>
+<footer><b>BACKBEAT　/　声音工作台</b>　85 条原创声音，10 条配乐分轨与结局，75 条事件音。此页为压缩试听，原始 WAV 与 MIDI 分见「母版」和「总谱」。<br>混音台按 2D 同听距演示，可单独调整监听音量。离线对照段用于检查预警、尾音和接缝，游戏实际时序以程序驱动为准。</footer>
+</main>
+<script>
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],bank=__BANK__,groups=__GROUPS__,reels=__REEL__;
+const sets=[['Street','Heat','Hype'],['Drop','DropHeat','DropDouble']];
+let ctx,master,scene=0,level=0,gen=0,fxGen=0,active=false,music=[],voices=new Set(),data=new Map(),pauseAt=0,playingAt=0,transition={start:0,init:[0,0,0]};
+function init(){if(!ctx){ctx=new AudioContext({sampleRate:48000});master=ctx.createGain();master.connect(ctx.destination);applyVol()}ctx.resume()}
+function applyVol(){const vol=+$('#vol').value/100;if(master)master.gain.value=vol;$('#player').volume=vol}
+function decode(k){if(!data.has(k)){const s=atob(bank[k]),a=Uint8Array.from(s,c=>c.charCodeAt(0));data.set(k,ctx.decodeAudioData(a.buffer))}return data.get(k)}
+function graph(){return [1,level>0?1:0,level>1?1:0]}
+function values(){let target=graph();return target.map((v,i)=>{if(!active||!music.length)return 0;let from=transition.init[i],amt=Math.max(0,ctx.currentTime-transition.start)/1.35;return from+Math.sign(v-from)*Math.min(Math.abs(v-from),amt)})}
+function ramp(from){transition={start:ctx.currentTime,init:from};let aim=graph();music.forEach(({f},i)=>{let t=ctx.currentTime;f.gain.cancelScheduledValues(t);f.gain.setValueAtTime(from[i]*.54,t);f.gain.linearRampToValueAtTime(aim[i]*.54,t+Math.max(.01,1.35*Math.abs(aim[i]-from[i])))})}
+function stopMusic(){gen++;active=false;for(let {src,f} of music){const t=ctx.currentTime;f.gain.cancelScheduledValues(t);f.gain.setTargetAtTime(0,t,.007);src.stop(t+.044)}music=[];$('#play').textContent='▶ 开播'}
+function stopFx(){fxGen++;for(let src of voices)src.stop();voices.clear();all('.playing').forEach(b=>b.classList.remove('playing'))}
+function stopAll(){stopMusic();stopFx();$('#player').pause();$('#player').currentTime=0;$('#status').textContent='待机　/　随时落针'}
+async function start(){init();$('#player').pause();stopMusic();active=true;let id=gen;$('#play').textContent='Ⅱ 暂停';$('#status').textContent='对齐三轨…';let clips=await Promise.all(sets[scene].map(decode));if(id!==gen)return;
+playingAt=ctx.currentTime+.065;let desired=graph();transition={start:playingAt,init:desired};
+music=clips.map((b,i)=>{let src=ctx.createBufferSource(),f=ctx.createGain();src.buffer=b;src.loop=true;src.connect(f).connect(master);f.gain.setValueAtTime(0,playingAt);f.gain.linearRampToValueAtTime(desired[i]*.54,playingAt+.025);src.start(playingAt,pauseAt%b.duration);return{src,f}});
+$('#status').textContent=scene?'直播间　/　总控 DROP':'街区　/　阿拍'}
+function refresh(){let a=values();all('.line').forEach((l,i)=>{l.firstChild.textContent=sets[scene][i];l.querySelector('b').style.width=(a[i]*100)+'%';l.lastChild.textContent=Math.round(a[i]*100)+'%'})}
+function color(nodes,node){all(nodes).forEach(b=>b.classList.toggle('on',b===node))}
+function fxGain(k){return k.startsWith('Warn')?.78:k.startsWith('Fire')||k==='Double'?.52:k.startsWith('Rank')?.42:k.startsWith('Swing')?.38:k==='Shadow'?.51:['Title','Select','Win','Lose'].includes(k)?.72:.54}
+async function trigger(tuples){init();$('#player').pause();const id=fxGen;const clips=await Promise.all(tuples.map(t=>decode(t[1])));if(id!==fxGen)return;let now=ctx.currentTime+.018;
+tuples.forEach(([time,k,g],i)=>{let src=ctx.createBufferSource(),f=ctx.createGain();src.buffer=clips[i];src.connect(f).connect(master);f.gain.value=g||fxGain(k);src.start(now+time);voices.add(src);const b=$('[data-k="'+k+'"]');setTimeout(()=>{if(id!==fxGen)return;b?.classList.add('playing');$('#status').textContent='触发　/　'+k},time*1000);src.onended=()=>{voices.delete(src);b?.classList.remove('playing')}})}
+function group(g){$('#rack').className='rack'+(g==='危险'?' red':'');$('#rack').innerHTML='';for(const [k,label] of groups[g]){let b=document.createElement('button');b.dataset.k=k;b.innerHTML=label+'<small>'+k+'</small>';b.onclick=()=>{if(['Title','Win','Select','Lose'].includes(k)){stopMusic();stopFx();pauseAt=0}trigger([[0,k]])};$('#rack').append(b)}}
+$('#gauges').innerHTML=sets[0].map(k=>'<div class="line"><span>'+k+'</span><div class="meter"><b></b></div><span>0%</span></div>').join('');
+for(const g of Object.keys(groups)){let b=document.createElement('button');b.textContent=g;b.onclick=()=>{color('#categories button',b);group(g)};$('#categories').append(b)}
+$('#categories button').click();setInterval(refresh,48);
+$('#play').onclick=()=>{if(active){if(music.length)pauseAt+=Math.max(0,ctx.currentTime-playingAt);stopMusic();$('#play').textContent='▶ 继续';$('#status').textContent='暂停'}else start()};
+all('[data-sc]').forEach(b=>b.onclick=()=>{if(scene===+b.dataset.sc)return;scene=+b.dataset.sc;pauseAt=0;color('[data-sc]',b);if(active)start()});
+all('[data-lv]').forEach(b=>b.onclick=()=>{let from=values();level=+b.dataset.lv;color('[data-lv]',b);if(music.length)ramp(from)});
+$('#duo').onclick=()=>trigger([[0,'Jab'],[.211,'Elbow'],[.329,'Swap'],[.479,'Shadow'],[.479,'Lift',.38],[.695,'Pincer'],[.695,'AirLeft']]);
+$('#combo').onclick=()=>trigger([[0,'WarnTrack'],[.95,'FireTrack'],[1.1,'Double'],[82/60,'WarnSecond'],[1.8,'FireSecond']]);
+$('#stop').onclick=()=>{stopAll();pauseAt=0};$('#vol').oninput=applyVol;
+reels.forEach(([k,l],i)=>$('#song').add(new Option('0'+(i+1)+'　'+l,i)));
+function reel(){let [k,l,c]=reels[+$('#song').value];$('#caption').textContent=c;$('#player').src='data:audio/ogg;base64,'+bank[k]}
+$('#song').onchange=()=>{reel();$('#player').play()};$('#player').onplay=()=>{stopMusic();stopFx();pauseAt=0;$('#status').textContent='试听段播放中'};$('#player').onended=()=>{$('#status').textContent='待机　/　随时落针'};reel();applyVol();
+window.addEventListener('unhandledrejection',e=>{$('#status').textContent='播放失败，请用桌面 Chrome 打开本地文件'});
+</script></body></html>

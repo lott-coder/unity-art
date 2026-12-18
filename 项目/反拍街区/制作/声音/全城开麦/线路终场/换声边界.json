@@ -1,0 +1,56 @@
+[
+  {
+    "source": "before",
+    "key": "FireSurgeRoll",
+    "length": 0.669,
+    "replaceAt": 0.43333333333333335,
+    "cutFrames": 11312,
+    "margin_ms": -235.66666666666666,
+    "levelAtEdge": -33.83951411578834
+  },
+  {
+    "source": "before",
+    "key": "SurgeGap",
+    "length": 0.332,
+    "replaceAt": 0.3,
+    "cutFrames": 1536,
+    "margin_ms": -32.0,
+    "levelAtEdge": -49.095041892122126
+  },
+  {
+    "source": "before",
+    "key": "PrismGap",
+    "length": 0.332,
+    "replaceAt": 0.3,
+    "cutFrames": 1536,
+    "margin_ms": -32.0,
+    "levelAtEdge": -53.40703789890922
+  },
+  {
+    "source": "now",
+    "key": "FireSurgeRoll",
+    "length": 0.398,
+    "replaceAt": 0.43333333333333335,
+    "cutFrames": 0,
+    "margin_ms": 35.333333333333336,
+    "levelAtEdge": null
+  },
+  {
+    "source": "now",
+    "key": "SurgeGap",
+    "length": 0.267,
+    "replaceAt": 0.3,
+    "cutFrames": 0,
+    "margin_ms": 33.0,
+    "levelAtEdge": null
+  },
+  {
+    "source": "now",
+    "key": "PrismGap",
+    "length": 0.267,
+    "replaceAt": 0.3,
+    "cutFrames": 0,
+    "margin_ms": 33.0,
+    "levelAtEdge": null
+  }
+]

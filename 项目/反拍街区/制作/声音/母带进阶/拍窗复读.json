@@ -1,0 +1,16 @@
+{
+  "BeatOpen": 14,
+  "BeatClose": 30,
+  "BeatNextOpen": 13,
+  "BeatNextClose": 28,
+  "ChargeFull": 32,
+  "ChargePerfectEnd": 44,
+  "BatOOpen": 34,
+  "BatOClose": 51,
+  "TripleOpen": 24,
+  "TripleClose": 38,
+  "StarsOpen": 26,
+  "StarsClose": 39,
+  "CoastFollow": 20,
+  "DiscMax": 3
+}

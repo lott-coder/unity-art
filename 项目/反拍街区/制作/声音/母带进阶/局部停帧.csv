@@ -1,0 +1,21 @@
+﻿move,weapon,perfect,pause,hits,release,end
+ACrush,,False,False,12 22 38,41,58
+ACrush,,False,True,12 23 40,49,66
+AMatrix,,False,False,10 19 28 37 55,58,76
+AMatrix,,False,True,10 20 30 40 59,68,86
+MTriple,,True,False,10 24 44,47,66
+MTriple,,True,True,10 25 46,55,74
+MTriple,,False,False,10 24 44,47,66
+MTriple,,False,True,10 25 46,55,74
+MStars,,True,False,10 42 58,61,80
+MStars,,True,True,10 43 60,69,88
+MStars,,False,False,10 42 58,61,80
+MStars,,False,True,10 43 60,69,88
+RFlash,Blade,False,False,7 15 24 39,42,57
+RFlash,Blade,False,True,7 16 26 42,51,66
+RFlash,Gun,False,False,7 15 24 39,42,57
+RFlash,Gun,False,True,7 16 26 42,51,66
+RGrid,Blade,False,False,7 14 21 31 51,54,73
+RGrid,Blade,False,True,7 15 23 34 55,64,83
+RGrid,Gun,False,False,7 14 21 31 51,54,73
+RGrid,Gun,False,True,7 15 23 34 55,64,83

@@ -1,0 +1,13 @@
+﻿number,symbol,name,input,effect,proc,compact,ordinary,added,gesture
+32,KeenEdge,蓄锋,刀或枪长按 U,地面可蓄力，满蓄拔刀横斩或聚能贯穿。,双武蓄力,ProcKeenEdge,Proc32,Master32,刀鸣与枪机同时亮起
+33,ReturnBlade,返刃,空 U 打实,落点追加回身刃伤害。,空降回刃,ProcReturnBlade,Proc33,Master33,单次旋刃回到中心
+34,SplitPath,裂径,枪 JJK 命中,命中处迸出碎片波及附近目标。,枪花破片,ProcSplitPath,Proc34,Master34,破片多侧分叉
+35,ReverseSpin,逆转盘,LJ 命中,冲拳卷起近身旋风。,钻拳风眼,ProcReverseSpin,Proc35,Master35,唱针绕行向内抽空
+36,LowAccent,低重音,空 U 打实,触地时震出扩散低波。,低音扩波,ProcLowAccent,Proc36,Master36,贴地低波沿两端扩散
+37,TearDown,拆台,KJK 命中,脚下出现裂地冲击，破防与否均可触发。,裂地追击,ProcTearDown,Proc37,Master37,地层错开再断裂
+38,Fireworks,花火,正拍二段 J,棒头炸出环形花火。,回棒花火,ProcFireworks,Proc38,Master38,三簇火星远近交错
+39,Spotlight,追光,LJ 命中,冲进人群后留下一圈音环。,音环追击,ProcSpotlight,Proc39,Master39,冲刺余音在高处成环
+40,EchoWall,回音壁,空 U 命中,落地音符跃起，追击附近目标。,返跳音符,ProcEchoWall,Proc40,Master40,弹回三次逐次缩短
+41,Turntable,回转,精准滑避,擦身避开招式时，额外获得终场能量。,滑避加速,ProcTurntable,Proc41,Master41,橡胶擦过再回卷
+42,Coda,尾奏,O 末击打实,终场收束时在命中点补一圈尾爆。,末击追爆,ProcCoda,Proc42,Master42,沉击之后短促的泛音圈
+43,Endurance,续航,首次真连八击,每场接战首次对同一目标连到八击，回复生命。,八击回补,ProcEndurance,Proc43,Master43,两下心音接亮音
