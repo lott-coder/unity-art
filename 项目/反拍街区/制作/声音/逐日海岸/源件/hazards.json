@@ -1,0 +1,82 @@
+{
+  "WarnSkipWheel": [
+    "独立预告",
+    "去轮 · 预告"
+  ],
+  "FireSkipWheel": [
+    "真实出手",
+    "去轮 · 出手"
+  ],
+  "WarnSkipReturn": [
+    "独立预告",
+    "回轮 · 预告"
+  ],
+  "FireSkipReturn": [
+    "真实出手",
+    "回轮 · 出手"
+  ],
+  "WarnFlagPress": [
+    "独立预告",
+    "落旗 · 预告"
+  ],
+  "FireFlagPress": [
+    "真实出手",
+    "落旗 · 出手"
+  ],
+  "WarnHelioRoll": [
+    "独立预告",
+    "逐日 · 预告"
+  ],
+  "FireHelioRoll": [
+    "真实出手",
+    "逐日 · 出手"
+  ],
+  "WarnHelioEclipse": [
+    "独立预告",
+    "合蚀 · 预告"
+  ],
+  "FireHelioEclipse": [
+    "真实出手",
+    "合蚀 · 出手"
+  ],
+  "WarnHelioFlare": [
+    "独立预告",
+    "日珥 · 预告"
+  ],
+  "FireHelioFlare": [
+    "真实出手",
+    "日珥 · 出手"
+  ],
+  "HelioIntro": [
+    "日轮",
+    "发令官登场"
+  ],
+  "HelioPhase": [
+    "日轮",
+    "巨环分裂"
+  ],
+  "HelioGap": [
+    "日轮",
+    "合蚀追拍间隔"
+  ],
+  "HelioBreak": [
+    "日轮",
+    "真破势"
+  ],
+  "HelioDown": [
+    "日轮",
+    "日冕散开"
+  ],
+  "HelioHit": [
+    "实打受伤",
+    "主角被日轮打中"
+  ],
+  "SkipHit": [
+    "实打受伤",
+    "飞轮实打"
+  ],
+  "FlagHit": [
+    "实打受伤",
+    "落旗实打"
+  ]
+}

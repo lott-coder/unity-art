@@ -1,0 +1,11 @@
+﻿id,name,vinyl,key,enumLine
+2097152,背拍,Backbeat,ProcBackbeat,33
+4194304,底鼓,KickDrum,ProcKickDrum,34
+8388608,连谱,ChainScore,ProcChainScore,35
+16777216,界外,Outfield,ProcOutfield,36
+33554432,轮舞,RoundDance,ProcRoundDance,37
+67108864,扫街,StreetSweep,ProcStreetSweep,38
+134217728,残刃,Scar,ProcScar,39
+268435456,曳光,Tracer,ProcTracer,40
+536870912,快匣,QuickClip,ProcQuickClip,41
+1073741824,收鞘,Sheath,ProcSheath,42

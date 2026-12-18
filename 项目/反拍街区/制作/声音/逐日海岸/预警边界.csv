@@ -1,0 +1,7 @@
+﻿hazard,name,key,windup,warningFrames,release,fireFrames,hit
+SkipWheel,去轮,SkipWheel,46,42.0,24,20.46,SkipHit
+SkipWheel,回轮,SkipReturn,12,10.0,24,21.24,SkipHit
+FlagPress,落旗,FlagPress,48,44.0,10,8.22,FlagHit
+HelioRoll,逐日,HelioRoll,50,46.0,44,28.14,HelioHit
+HelioEclipse,合蚀,HelioEclipse,68,64.0,10,8.22,HelioHit
+HelioFlare,日珥,HelioFlare,46,42.0,10,8.34,HelioHit

@@ -1,0 +1,26 @@
+{
+  "DriveAlt": [
+    "MasteringStudio.cs"
+  ],
+  "BatAlt": [
+    "MasteringStudio.cs"
+  ],
+  "RinAlt": [
+    "MasteringStudio.cs"
+  ],
+  "Helio": [
+    "CastView.cs"
+  ],
+  "BladeWide": [
+    "StageView.cs"
+  ],
+  "BladeWind": [
+    "StageView.cs"
+  ],
+  "HelioGap": [
+    "SunReleaseView.cs"
+  ],
+  "WarnSkipReturn": [
+    "SunReleaseView.cs"
+  ]
+}

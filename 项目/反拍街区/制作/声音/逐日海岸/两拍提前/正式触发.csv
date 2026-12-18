@@ -1,0 +1,79 @@
+﻿path,line,text,SHA256
+Assets\Resources\Backbeat\Config\tbmix.json,3,"""id"": ""BeatOpen"",",0faa5f8a81a9251c884e6fff4db12b540a7f5e9005cdccd4f2578b289cd89361
+Assets\Resources\Backbeat\Config\tbmix.json,5,"""value"": 14,",0faa5f8a81a9251c884e6fff4db12b540a7f5e9005cdccd4f2578b289cd89361
+Assets\Resources\Backbeat\Config\tbmix.json,10,"""id"": ""BeatClose"",",0faa5f8a81a9251c884e6fff4db12b540a7f5e9005cdccd4f2578b289cd89361
+Assets\Resources\Backbeat\Config\tbmix.json,12,"""value"": 30,",0faa5f8a81a9251c884e6fff4db12b540a7f5e9005cdccd4f2578b289cd89361
+Assets\Resources\Backbeat\Config\tbmix.json,17,"""id"": ""ChargeFull"",",0faa5f8a81a9251c884e6fff4db12b540a7f5e9005cdccd4f2578b289cd89361
+Assets\Resources\Backbeat\Config\tbmix.json,19,"""value"": 32,",0faa5f8a81a9251c884e6fff4db12b540a7f5e9005cdccd4f2578b289cd89361
+Assets\Resources\Backbeat\Config\tbmix.json,24,"""id"": ""ChargePerfectEnd"",",0faa5f8a81a9251c884e6fff4db12b540a7f5e9005cdccd4f2578b289cd89361
+Assets\Resources\Backbeat\Config\tbmix.json,26,"""value"": 44,",0faa5f8a81a9251c884e6fff4db12b540a7f5e9005cdccd4f2578b289cd89361
+Assets\Resources\Backbeat\Config\tbmix.json,346,"""id"": ""BeatNextOpen"",",0faa5f8a81a9251c884e6fff4db12b540a7f5e9005cdccd4f2578b289cd89361
+Assets\Resources\Backbeat\Config\tbmix.json,348,"""value"": 13,",0faa5f8a81a9251c884e6fff4db12b540a7f5e9005cdccd4f2578b289cd89361
+Assets\Resources\Backbeat\Config\tbmix.json,353,"""id"": ""BeatNextClose"",",0faa5f8a81a9251c884e6fff4db12b540a7f5e9005cdccd4f2578b289cd89361
+Assets\Resources\Backbeat\Config\tbmix.json,355,"""value"": 28,",0faa5f8a81a9251c884e6fff4db12b540a7f5e9005cdccd4f2578b289cd89361
+Assets\Resources\Backbeat\Config\tbmix.json,360,"""id"": ""BatOOpen"",",0faa5f8a81a9251c884e6fff4db12b540a7f5e9005cdccd4f2578b289cd89361
+Assets\Resources\Backbeat\Config\tbmix.json,362,"""value"": 34,",0faa5f8a81a9251c884e6fff4db12b540a7f5e9005cdccd4f2578b289cd89361
+Assets\Resources\Backbeat\Config\tbmix.json,367,"""id"": ""BatOClose"",",0faa5f8a81a9251c884e6fff4db12b540a7f5e9005cdccd4f2578b289cd89361
+Assets\Resources\Backbeat\Config\tbmix.json,369,"""value"": 51,",0faa5f8a81a9251c884e6fff4db12b540a7f5e9005cdccd4f2578b289cd89361
+Assets\Backbeat\Battle\BattleRound.cs,21,int actionFrame;,02d2b5f9fb692180e77843e34049eeda69ed73cd20d8fbdfbb0751dd8dee427b
+Assets\Backbeat\Battle\BattleRound.cs,147,if (buffer.Count == 0) opened = actionFrame;,02d2b5f9fb692180e77843e34049eeda69ed73cd20d8fbdfbb0751dd8dee427b
+Assets\Backbeat\Battle\BattleRound.cs,148,"buffer.Enqueue((key, Vector2.ClampMagnitude(axis, 1), actionFrame));",02d2b5f9fb692180e77843e34049eeda69ed73cd20d8fbdfbb0751dd8dee427b
+Assets\Backbeat\Battle\BattleRound.cs,171,if (Hero.Alive && !Hero.Held(Frame)),02d2b5f9fb692180e77843e34049eeda69ed73cd20d8fbdfbb0751dd8dee427b
+Assets\Backbeat\Battle\BattleRound.cs,173,++actionFrame;,02d2b5f9fb692180e77843e34049eeda69ed73cd20d8fbdfbb0751dd8dee427b
+Assets\Backbeat\Battle\BattleRound.cs,196,if (!Hero.Held(Frame)) Finish(Result.Lost);,02d2b5f9fb692180e77843e34049eeda69ed73cd20d8fbdfbb0751dd8dee427b
+Assets\Backbeat\Battle\BattleRound.cs,286,lastUse[(int)move] = actionFrame;,02d2b5f9fb692180e77843e34049eeda69ed73cd20d8fbdfbb0751dd8dee427b
+Assets\Backbeat\Battle\BattleMix.cs,297,case Cue.BeatNextOpen: case Cue.BeatNextPrep: case Cue.BeatNextClose:,1f40d1a5f92fdf8326e6253047b2c6e0c5107aa6028cf88ee8d748034a608036
+Assets\Backbeat\Battle\BattleMix.cs,298,"One(key.Replace(""Next"", ""2""), beat.Kind == Cue.BeatNextClose ? .16f : .29f); return;",1f40d1a5f92fdf8326e6253047b2c6e0c5107aa6028cf88ee8d748034a608036
+Assets\Backbeat\Battle\BattleMix.cs,301,case Cue.BeatEarly: return;,1f40d1a5f92fdf8326e6253047b2c6e0c5107aa6028cf88ee8d748034a608036
+Assets\Backbeat\Battle\BattleMix.cs,302,"case Cue.BeatClose: One(key, .17f); return;",1f40d1a5f92fdf8326e6253047b2c6e0c5107aa6028cf88ee8d748034a608036
+Assets\Backbeat\Battle\BattleMix.cs,303,"case Cue.BeatSweet: One(Step.NextBeat(move) ? ""Beat2Sweet"" : key, .33f); return;",1f40d1a5f92fdf8326e6253047b2c6e0c5107aa6028cf88ee8d748034a608036
+Assets\Backbeat\Battle\BattleMix.cs,304,"case Cue.BeatPrep: case Cue.BeatOpen: One(key, .29f); return;",1f40d1a5f92fdf8326e6253047b2c6e0c5107aa6028cf88ee8d748034a608036
+Assets\Backbeat\Battle\BattleMix.cs,305,case Cue.ChargeStart: case Cue.ChargeFull: case Cue.ChargeLate: case Cue.ChargeRelease:,1f40d1a5f92fdf8326e6253047b2c6e0c5107aa6028cf88ee8d748034a608036
+Assets\Backbeat\Battle\BattleMix.cs,319,"key = move >= Move.BatJab && move <= Move.BatDive || Step.NextBeat(move) ? (Step.Downward(move) ? ""BatDown"" : Step.For(move).Heavy ? ""BatWide"" : ""BatWind"") :",1f40d1a5f92fdf8326e6253047b2c6e0c5107aa6028cf88ee8d748034a608036
+Assets\Backbeat\Battle\PublicFighter.cs,11,"int chargeStart, chargeReleased = -1, beatStart = -1;",98f5a535394c5c02b8a2bc3dcdfa3fb5e2879766c26dbf678825c1cfae9a3152
+Assets\Backbeat\Battle\PublicFighter.cs,17,public bool NinthWindow => UltimateActive && Mio && Hero.Age >= PublicRules.BatOOpen && Hero.Age <= PublicRules.BatOClose;,98f5a535394c5c02b8a2bc3dcdfa3fb5e2879766c26dbf678825c1cfae9a3152
+Assets\Backbeat\Battle\PublicFighter.cs,18,public bool SecondBeat => secondBeat && beatStart >= 0;,98f5a535394c5c02b8a2bc3dcdfa3fb5e2879766c26dbf678825c1cfae9a3152
+Assets\Backbeat\Battle\PublicFighter.cs,19,public int BeatOpen => SecondBeat ? PublicRules.BeatNextOpen : PublicRules.BeatOpen;,98f5a535394c5c02b8a2bc3dcdfa3fb5e2879766c26dbf678825c1cfae9a3152
+Assets\Backbeat\Battle\PublicFighter.cs,20,public int BeatClose => SecondBeat ? PublicRules.BeatNextClose : PublicRules.BeatClose;,98f5a535394c5c02b8a2bc3dcdfa3fb5e2879766c26dbf678825c1cfae9a3152
+Assets\Backbeat\Battle\PublicFighter.cs,39,public bool BeatReady => BeatAt(actionFrame) && Hero.Hit && !Hero.Air;,98f5a535394c5c02b8a2bc3dcdfa3fb5e2879766c26dbf678825c1cfae9a3152
+Assets\Backbeat\Battle\PublicFighter.cs,56,bool BeatAt(int frame) => beatStart >= 0 && frame - beatStart >= BeatOpen && frame - beatStart <= BeatClose;,98f5a535394c5c02b8a2bc3dcdfa3fb5e2879766c26dbf678825c1cfae9a3152
+Assets\Backbeat\Battle\PublicFighter.cs,60,if ((input.key == Button.Kick || SecondBeat && input.key == Button.Punch) && BeatAt(input.frame)) return true;,98f5a535394c5c02b8a2bc3dcdfa3fb5e2879766c26dbf678825c1cfae9a3152
+Assets\Backbeat\Battle\PublicFighter.cs,88,chargeStart = actionFrame;,98f5a535394c5c02b8a2bc3dcdfa3fb5e2879766c26dbf678825c1cfae9a3152
+Assets\Backbeat\Battle\PublicFighter.cs,99,if (n >= PublicRules.ChargeFull),98f5a535394c5c02b8a2bc3dcdfa3fb5e2879766c26dbf678825c1cfae9a3152
+Assets\Backbeat\Battle\PublicFighter.cs,102,perfectCharge = Mio && n <= PublicRules.ChargePerfectEnd;,98f5a535394c5c02b8a2bc3dcdfa3fb5e2879766c26dbf678825c1cfae9a3152
+Assets\Backbeat\Battle\PublicFighter.cs,103,"if (perfectCharge) Emit(Cue.BeatSweet, Hero);",98f5a535394c5c02b8a2bc3dcdfa3fb5e2879766c26dbf678825c1cfae9a3152
+Assets\Backbeat\Battle\PublicFighter.cs,181,"if (h.Age == PublicRules.BatOOpen) Emit(Cue.NinthOpen, h, Move.BatO2);",98f5a535394c5c02b8a2bc3dcdfa3fb5e2879766c26dbf678825c1cfae9a3152
+Assets\Backbeat\Battle\PublicFighter.cs,182,"if (h.Age == PublicRules.BatOClose + 1) Emit(Cue.NinthClose, h, Move.BatO2);",98f5a535394c5c02b8a2bc3dcdfa3fb5e2879766c26dbf678825c1cfae9a3152
+Assets\Backbeat\Battle\PublicCombatRules.cs,23,"internal readonly int BeatNextOpen, BeatNextClose, BatOOpen, BatOClose, BatOPct, SwapCost, DrumDamage, ChainI,",9084104ea51811858dc67ddebf7a63780c83e5d32614116ba0489068fd2f3ed1
+Assets\Backbeat\Battle\PublicCombatRules.cs,26,"internal readonly int BeatOpen, BeatClose, ChargeFull, ChargePerfectEnd, PerfectPct;",9084104ea51811858dc67ddebf7a63780c83e5d32614116ba0489068fd2f3ed1
+Assets\Backbeat\Battle\PublicCombatRules.cs,69,"BeatNextOpen = Int(""BeatNextOpen""); BeatNextClose = Int(""BeatNextClose"");",9084104ea51811858dc67ddebf7a63780c83e5d32614116ba0489068fd2f3ed1
+Assets\Backbeat\Battle\PublicCombatRules.cs,70,"BatOOpen = Int(""BatOOpen""); BatOClose = Int(""BatOClose""); BatOPct = Int(""BatOPct"");",9084104ea51811858dc67ddebf7a63780c83e5d32614116ba0489068fd2f3ed1
+Assets\Backbeat\Battle\PublicCombatRules.cs,77,if (BeatNextOpen < 1 || BeatNextOpen > BeatNextClose || BatOOpen <= Action(Move.BatO1).Strike ||,9084104ea51811858dc67ddebf7a63780c83e5d32614116ba0489068fd2f3ed1
+Assets\Backbeat\Battle\PublicCombatRules.cs,78,BatOClose < BatOOpen || BatOClose >= Action(Move.BatO2).Strike || SwapCost <= 0 ||,9084104ea51811858dc67ddebf7a63780c83e5d32614116ba0489068fd2f3ed1
+Assets\Backbeat\Battle\PublicCombatRules.cs,82,"BeatOpen = Int(""BeatOpen""); BeatClose = Int(""BeatClose"");",9084104ea51811858dc67ddebf7a63780c83e5d32614116ba0489068fd2f3ed1
+Assets\Backbeat\Battle\PublicCombatRules.cs,83,"ChargeFull = Int(""ChargeFull""); ChargePerfectEnd = Int(""ChargePerfectEnd""); PerfectPct = Int(""PerfectPct"");",9084104ea51811858dc67ddebf7a63780c83e5d32614116ba0489068fd2f3ed1
+Assets\Backbeat\Battle\PublicCombatRules.cs,105,if (BeatOpen < 1 || BeatClose < BeatOpen || ChargeFull < 1 || ChargePerfectEnd < ChargeFull || SuperCap == 0 ||,9084104ea51811858dc67ddebf7a63780c83e5d32614116ba0489068fd2f3ed1
+Assets\Backbeat\Battle\FighterControl.cs,30,"if (BeatAge == BeatOpen && (h.Hit || h.PreviousHit) && CanDisplayBeat) Emit(SecondBeat ? Cue.BeatNextOpen : Cue.BeatOpen, h, h.Move);",b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\FighterControl.cs,32,bool closingBeat = BeatAge > BeatClose && !beatMissed && (h.Hit || h.PreviousHit);,b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\FighterControl.cs,33,"if (charging && ChargeFrames == PublicRules.ChargeFull) Emit(Cue.ChargeFull, h);",b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\FighterControl.cs,34,"if (charging && Mio && ChargeFrames == PublicRules.ChargePerfectEnd + 1) Emit(Cue.ChargeLate, h);",b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\FighterControl.cs,40,if (beatStart >= 0 && h.Hit && (h.Move == Move.BatJab || h.Move == Move.BatDash || SecondBeat)),b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\FighterControl.cs,41,"retain = Mathf.Max(retain, BeatClose - (actionFrame - beatStart) + 2);",b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\FighterControl.cs,45,if (closingBeat && beatStart == previousStart && beatStart >= 0 && !HasBufferedBeatKick() && CanDisplayBeat),b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\FighterControl.cs,48,"Emit(SecondBeat ? Cue.BeatNextClose : Cue.BeatClose, h, h.Move);",b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\FighterControl.cs,52,"else if (charging) h.Age = Mathf.Min(ChargeFrames, PublicRules.ChargePerfectEnd);",b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\FighterControl.cs,91,opened = actionFrame;,b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\FighterControl.cs,112,opened = actionFrame;,b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\FighterControl.cs,171,beatStart = -1;,b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\FighterControl.cs,222,bool next = SecondBeat && BeatAt(pressedAt) && (busy ? h.Hit : h.PreviousHit) &&,b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\FighterControl.cs,228,(busy ? wasOnTarget : priorContact) && BeatAt(pressedAt);,b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\FighterControl.cs,236,"if (onBeat || next) Emit(Cue.BeatSweet, h, h.Move);",b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\FighterControl.cs,240,"if (beatInputAge < PublicRules.BeatOpen) Emit(Cue.BeatEarly, h);",b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\FighterControl.cs,241,else if (beatInputAge > PublicRules.BeatClose && !alreadyMissedBeat),b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\FighterControl.cs,242,"Emit(Cue.BeatClose, h);",b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\FighterControl.cs,261,if (retain == 0) beatStart = -1;,b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\FighterControl.cs,280,beatStart = move == Move.BatJab || move == Move.BatDash || secondBeat ? actionFrame : -1;,b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\FighterControl.cs,311,"if (beatStart >= 0 && CanDisplayBeat) Emit(secondBeat ? Cue.BeatNextPrep : Cue.BeatPrep, h, move);",b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\FighterControl.cs,324,float range = Step.GunShot(h.Move) || h.Move == Move.ToBlade || Step.NextBeat(h.Move) ? Step.For(h.Move).Reach + Mathf.Abs(Step.For(h.Move).Travel) : Step.IsRush(h.Move) || Step.IsScoop(h.Move) ? 4.25f : 2.85f;,b5c23434fe8f3d60fcc02327bc0abe24caad1e3528c7a0c27ca14c69c80dcec4
+Assets\Backbeat\Battle\Steps.cs,47,internal static bool NextBeat(Move m) => m is Move.BatDrop or Move.BatSpin or Move.BatAlt;,300dfd5cd17973025d698dee75c8a77ecf38e3da290aa46df5a39dedacbafac6
+Assets\Backbeat\Battle\Steps.cs,113,if (IsUltimate(move) || NextBeat(move) || Switching(move) || GunShot(move)),300dfd5cd17973025d698dee75c8a77ecf38e3da290aa46df5a39dedacbafac6
