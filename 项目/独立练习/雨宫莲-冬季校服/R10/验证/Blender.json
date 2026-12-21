@@ -1,0 +1,297 @@
+{
+  "blender": "5.2.5 LTS",
+  "bones": 58,
+  "weights": {
+    "weighted_vertices": 19119,
+    "max_weights": 2,
+    "min_weights": 1,
+    "sum_error": 2.9802322387695312e-08
+  },
+  "source": {
+    "meshes": 31,
+    "verts": 19119,
+    "tris": 36428,
+    "quads": 16848,
+    "faces": 19564,
+    "uv_degenerate": 0,
+    "zero_area": 0,
+    "loose": 0,
+    "bounds": [
+      [
+        -0.847188,
+        -0.196417,
+        0.0
+      ],
+      [
+        0.847188,
+        0.117815,
+        1.795114
+      ]
+    ],
+    "lens": [
+      [
+        "Wellington | acetate",
+        1240
+      ],
+      [
+        "Wellington | clear lenses",
+        84
+      ]
+    ]
+  },
+  "keys": {
+    "Face | sculpt": [
+      "Smile",
+      "Frown",
+      "A",
+      "I",
+      "U",
+      "E",
+      "O"
+    ],
+    "Eyes | gaze and ink": [
+      "Blink_L",
+      "Blink_R",
+      "Focus",
+      "BrowUp",
+      "SoftEyes"
+    ],
+    "Sleeve R": [
+      "ElbowFlex_R"
+    ],
+    "Sleeve L": [
+      "ElbowFlex_L"
+    ],
+    "Check | R": [
+      "KneeFlex_R"
+    ],
+    "Check | L": [
+      "KneeFlex_L"
+    ]
+  },
+  "face": {
+    "Neutral": {
+      "self": 0,
+      "eye_head": 0,
+      "eye_frame": 0
+    },
+    "Smile": {
+      "self": 0,
+      "eye_head": 0,
+      "eye_frame": 0
+    },
+    "Frown": {
+      "self": 0,
+      "eye_head": 0,
+      "eye_frame": 0
+    },
+    "A": {
+      "self": 0,
+      "eye_head": 0,
+      "eye_frame": 0
+    },
+    "I": {
+      "self": 0,
+      "eye_head": 0,
+      "eye_frame": 0
+    },
+    "U": {
+      "self": 0,
+      "eye_head": 0,
+      "eye_frame": 0
+    },
+    "E": {
+      "self": 0,
+      "eye_head": 0,
+      "eye_frame": 0
+    },
+    "O": {
+      "self": 0,
+      "eye_head": 0,
+      "eye_frame": 0
+    },
+    "Smile+A": {
+      "self": 0,
+      "eye_head": 0,
+      "eye_frame": 0
+    },
+    "Frown+O": {
+      "self": 0,
+      "eye_head": 0,
+      "eye_frame": 0
+    },
+    "Blink_L": {
+      "self": 0,
+      "eye_head": 0,
+      "eye_frame": 0
+    },
+    "Blink_R": {
+      "self": 0,
+      "eye_head": 0,
+      "eye_frame": 0
+    },
+    "Focus": {
+      "self": 0,
+      "eye_head": 0,
+      "eye_frame": 0
+    },
+    "SoftEyes": {
+      "self": 0,
+      "eye_head": 0,
+      "eye_frame": 0
+    },
+    "BrowUp": {
+      "self": 0,
+      "eye_head": 0,
+      "eye_frame": 0
+    },
+    "Blink_L+Blink_R": {
+      "self": 0,
+      "eye_head": 0,
+      "eye_frame": 0
+    }
+  },
+  "limbs": {
+    "L0": {
+      "Check | L": [
+        0,
+        122.63
+      ],
+      "Sleeve L": [
+        0,
+        92.29
+      ]
+    },
+    "L30": {
+      "Check | L": [
+        0,
+        124.58
+      ],
+      "Sleeve L": [
+        0,
+        93.67
+      ]
+    },
+    "L55": {
+      "Check | L": [
+        0,
+        127.52
+      ],
+      "Sleeve L": [
+        0,
+        95.83
+      ]
+    },
+    "L75": {
+      "Check | L": [
+        0,
+        128.36
+      ],
+      "Sleeve L": [
+        0,
+        96.45
+      ]
+    },
+    "L90": {
+      "Check | L": [
+        0,
+        126.5
+      ],
+      "Sleeve L": [
+        0,
+        95.08
+      ]
+    },
+    "L100": {
+      "Check | L": [
+        0,
+        123.43
+      ],
+      "Sleeve L": [
+        0,
+        92.79
+      ]
+    },
+    "L110": {
+      "Check | L": [
+        0,
+        117.92
+      ],
+      "Sleeve L": [
+        0,
+        89.07
+      ]
+    },
+    "R0": {
+      "Check | R": [
+        0,
+        122.63
+      ],
+      "Sleeve R": [
+        0,
+        92.29
+      ]
+    },
+    "R30": {
+      "Check | R": [
+        0,
+        124.58
+      ],
+      "Sleeve R": [
+        0,
+        93.67
+      ]
+    },
+    "R55": {
+      "Check | R": [
+        0,
+        127.52
+      ],
+      "Sleeve R": [
+        0,
+        95.83
+      ]
+    },
+    "R75": {
+      "Check | R": [
+        0,
+        128.36
+      ],
+      "Sleeve R": [
+        0,
+        96.45
+      ]
+    },
+    "R90": {
+      "Check | R": [
+        0,
+        126.5
+      ],
+      "Sleeve R": [
+        0,
+        95.08
+      ]
+    },
+    "R100": {
+      "Check | R": [
+        0,
+        123.43
+      ],
+      "Sleeve R": [
+        0,
+        92.79
+      ]
+    },
+    "R110": {
+      "Check | R": [
+        0,
+        117.92
+      ],
+      "Sleeve R": [
+        0,
+        89.07
+      ]
+    }
+  },
+  "glasses_or_eyes_against_hair": {}
+}

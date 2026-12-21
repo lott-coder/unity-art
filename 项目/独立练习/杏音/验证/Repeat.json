@@ -1,0 +1,39 @@
+{
+  "GLB_SHA256": "5fb284226b01b712d1f22937630a82323bd20f0f6e46be979afafacea63a2fee",
+  "exported_textures": {
+    "Brioche | ribbing": [
+      "Rib",
+      "Rib_Normal"
+    ],
+    "Brioche | wool": [
+      "Honey",
+      "Honey_Normal"
+    ]
+  },
+  "repeated_export_textures": {
+    "Brioche | ribbing": [
+      "Rib",
+      "Rib_Normal"
+    ],
+    "Brioche | wool": [
+      "Honey",
+      "Honey_Normal"
+    ]
+  },
+  "pixel_max_abs_diff": {
+    "Porcelain": 0,
+    "Maple": 0,
+    "Lagoon": 0,
+    "Rib_Normal": 0,
+    "Rib": 0,
+    "Honey_Normal": 0,
+    "Honey": 0,
+    "Knee": 0
+  },
+  "mesh_attribute_max_abs_diff": {
+    "POSITION": 0,
+    "NORMAL": 0,
+    "TEXCOORD_0": 4.76837158203125e-07,
+    "indices": 0
+  }
+}

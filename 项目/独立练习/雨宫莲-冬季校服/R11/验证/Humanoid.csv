@@ -1,0 +1,53 @@
+Transform,Humanoid
+Hips,Hips
+UpperLeg.L,LeftUpperLeg
+UpperLeg.R,RightUpperLeg
+LowerLeg.L,LeftLowerLeg
+LowerLeg.R,RightLowerLeg
+Foot.L,LeftFoot
+Foot.R,RightFoot
+Spine,Spine
+Chest,Chest
+Neck,Neck
+Head,Head
+Shoulder.L,LeftShoulder
+Shoulder.R,RightShoulder
+UpperArm.L,LeftUpperArm
+UpperArm.R,RightUpperArm
+LowerArm.L,LeftLowerArm
+LowerArm.R,RightLowerArm
+Hand.L,LeftHand
+Hand.R,RightHand
+Toes.L,LeftToes
+Toes.R,RightToes
+Thumb1.L,Left Thumb Proximal
+Thumb2.L,Left Thumb Intermediate
+Thumb3.L,Left Thumb Distal
+Index1.L,Left Index Proximal
+Index2.L,Left Index Intermediate
+Index3.L,Left Index Distal
+Middle1.L,Left Middle Proximal
+Middle2.L,Left Middle Intermediate
+Middle3.L,Left Middle Distal
+Ring1.L,Left Ring Proximal
+Ring2.L,Left Ring Intermediate
+Ring3.L,Left Ring Distal
+Little1.L,Left Little Proximal
+Little2.L,Left Little Intermediate
+Little3.L,Left Little Distal
+Thumb1.R,Right Thumb Proximal
+Thumb2.R,Right Thumb Intermediate
+Thumb3.R,Right Thumb Distal
+Index1.R,Right Index Proximal
+Index2.R,Right Index Intermediate
+Index3.R,Right Index Distal
+Middle1.R,Right Middle Proximal
+Middle2.R,Right Middle Intermediate
+Middle3.R,Right Middle Distal
+Ring1.R,Right Ring Proximal
+Ring2.R,Right Ring Intermediate
+Ring3.R,Right Ring Distal
+Little1.R,Right Little Proximal
+Little2.R,Right Little Intermediate
+Little3.R,Right Little Distal
+UpperChest,UpperChest

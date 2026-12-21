@@ -1,0 +1,2461 @@
+{
+  "objects": {
+    "Anzu | face loops": {
+      "verts": 4352,
+      "tri": 8700,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "01  Face"
+    },
+    "Ear": {
+      "verts": 312,
+      "tri": 620,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "01  Face"
+    },
+    "Concha": {
+      "verts": 220,
+      "tri": 436,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "01  Face"
+    },
+    "Helix": {
+      "verts": 128,
+      "tri": 252,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "01  Face"
+    },
+    "Inner": {
+      "verts": 80,
+      "tri": 156,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "01  Face"
+    },
+    "Ear.001": {
+      "verts": 312,
+      "tri": 620,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "01  Face"
+    },
+    "Concha.001": {
+      "verts": 220,
+      "tri": 436,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "01  Face"
+    },
+    "Helix.001": {
+      "verts": 128,
+      "tri": 252,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "01  Face"
+    },
+    "Inner.001": {
+      "verts": 80,
+      "tri": 156,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "01  Face"
+    },
+    "Eye.R": {
+      "verts": 495,
+      "tri": 896,
+      "nonmanifold": 92,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "02  Expression"
+    },
+    "Liner.R": {
+      "verts": 168,
+      "tri": 332,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "02  Expression"
+    },
+    "Canthus.R": {
+      "verts": 78,
+      "tri": 152,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "02  Expression"
+    },
+    "Flick.R": {
+      "verts": 42,
+      "tri": 80,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "02  Expression"
+    },
+    "Lower.R": {
+      "verts": 60,
+      "tri": 116,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "02  Expression"
+    },
+    "Crease.R": {
+      "verts": 60,
+      "tri": 116,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "02  Expression"
+    },
+    "Eyebrow.R": {
+      "verts": 96,
+      "tri": 188,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "02  Expression"
+    },
+    "Eye.L": {
+      "verts": 495,
+      "tri": 896,
+      "nonmanifold": 92,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "02  Expression"
+    },
+    "Liner.L": {
+      "verts": 168,
+      "tri": 332,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "02  Expression"
+    },
+    "Canthus.L": {
+      "verts": 78,
+      "tri": 152,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "02  Expression"
+    },
+    "Flick.L": {
+      "verts": 42,
+      "tri": 80,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "02  Expression"
+    },
+    "Lower.L": {
+      "verts": 60,
+      "tri": 116,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "02  Expression"
+    },
+    "Crease.L": {
+      "verts": 60,
+      "tri": 116,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "02  Expression"
+    },
+    "Eyebrow.L": {
+      "verts": 96,
+      "tri": 188,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "02  Expression"
+    },
+    "Panto": {
+      "verts": 640,
+      "tri": 1280,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "03  Spectacles"
+    },
+    "Lenses": {
+      "verts": 240,
+      "tri": 384,
+      "nonmanifold": 96,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "03  Spectacles"
+    },
+    "Hinge": {
+      "verts": 144,
+      "tri": 284,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "03  Spectacles"
+    },
+    "Stud": {
+      "verts": 84,
+      "tri": 164,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "03  Spectacles"
+    },
+    "Temple": {
+      "verts": 290,
+      "tri": 576,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "03  Spectacles"
+    },
+    "Gilt": {
+      "verts": 50,
+      "tri": 96,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "03  Spectacles"
+    },
+    "Pad": {
+      "verts": 144,
+      "tri": 284,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "03  Spectacles"
+    },
+    "Pad arm": {
+      "verts": 24,
+      "tri": 44,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "03  Spectacles"
+    },
+    "Panto.001": {
+      "verts": 640,
+      "tri": 1280,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "03  Spectacles"
+    },
+    "Lenses.001": {
+      "verts": 240,
+      "tri": 384,
+      "nonmanifold": 96,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "03  Spectacles"
+    },
+    "Hinge.001": {
+      "verts": 144,
+      "tri": 284,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "03  Spectacles"
+    },
+    "Stud.001": {
+      "verts": 84,
+      "tri": 164,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "03  Spectacles"
+    },
+    "Temple.001": {
+      "verts": 290,
+      "tri": 576,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "03  Spectacles"
+    },
+    "Gilt.001": {
+      "verts": 50,
+      "tri": 96,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "03  Spectacles"
+    },
+    "Pad.001": {
+      "verts": 144,
+      "tri": 284,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "03  Spectacles"
+    },
+    "Pad arm.001": {
+      "verts": 24,
+      "tri": 44,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "03  Spectacles"
+    },
+    "Saddle": {
+      "verts": 130,
+      "tri": 256,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "03  Spectacles"
+    },
+    "Underlayer": {
+      "verts": 3072,
+      "tri": 6144,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | undercut": {
+      "verts": 170,
+      "tri": 336,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | undercut.001": {
+      "verts": 170,
+      "tri": 336,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | undercut.002": {
+      "verts": 170,
+      "tri": 336,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | undercut.003": {
+      "verts": 170,
+      "tri": 336,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | undercut.004": {
+      "verts": 170,
+      "tri": 336,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | undercut.005": {
+      "verts": 170,
+      "tri": 336,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | undercut.006": {
+      "verts": 170,
+      "tri": 336,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | undercut.007": {
+      "verts": 170,
+      "tri": 336,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | petal": {
+      "verts": 300,
+      "tri": 596,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Air": {
+      "verts": 126,
+      "tri": 248,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | petal.001": {
+      "verts": 300,
+      "tri": 596,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | petal.002": {
+      "verts": 300,
+      "tri": 596,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Air.001": {
+      "verts": 126,
+      "tri": 248,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | petal.003": {
+      "verts": 300,
+      "tri": 596,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | petal.004": {
+      "verts": 300,
+      "tri": 596,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Air.002": {
+      "verts": 126,
+      "tri": 248,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | petal.005": {
+      "verts": 300,
+      "tri": 596,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | undercut.008": {
+      "verts": 170,
+      "tri": 336,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | undercut.009": {
+      "verts": 170,
+      "tri": 336,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | undercut.010": {
+      "verts": 170,
+      "tri": 336,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | undercut.011": {
+      "verts": 170,
+      "tri": 336,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | undercut.012": {
+      "verts": 170,
+      "tri": 336,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | undercut.013": {
+      "verts": 170,
+      "tri": 336,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | undercut.014": {
+      "verts": 170,
+      "tri": 336,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | undercut.015": {
+      "verts": 170,
+      "tri": 336,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | petal.006": {
+      "verts": 300,
+      "tri": 596,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Air.003": {
+      "verts": 126,
+      "tri": 248,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | petal.007": {
+      "verts": 300,
+      "tri": 596,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | petal.008": {
+      "verts": 300,
+      "tri": 596,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Air.004": {
+      "verts": 126,
+      "tri": 248,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | petal.009": {
+      "verts": 300,
+      "tri": 596,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | petal.010": {
+      "verts": 300,
+      "tri": 596,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Air.005": {
+      "verts": 126,
+      "tri": 248,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Bob | petal.011": {
+      "verts": 300,
+      "tri": 596,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Cheek curl": {
+      "verts": 350,
+      "tri": 696,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Cheek curl.001": {
+      "verts": 350,
+      "tri": 696,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Tendril": {
+      "verts": 147,
+      "tri": 290,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Nape": {
+      "verts": 130,
+      "tri": 256,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Ends": {
+      "verts": 119,
+      "tri": 234,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Nape.001": {
+      "verts": 130,
+      "tri": 256,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Nape.002": {
+      "verts": 130,
+      "tri": 256,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Ends.001": {
+      "verts": 119,
+      "tri": 234,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Nape.003": {
+      "verts": 130,
+      "tri": 256,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Nape.004": {
+      "verts": 130,
+      "tri": 256,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Ends.002": {
+      "verts": 119,
+      "tri": 234,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Nape.005": {
+      "verts": 130,
+      "tri": 256,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Nape.006": {
+      "verts": 130,
+      "tri": 256,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Ends.003": {
+      "verts": 119,
+      "tri": 234,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Cheek curl.002": {
+      "verts": 350,
+      "tri": 696,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Cheek curl.003": {
+      "verts": 350,
+      "tri": 696,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Tendril.001": {
+      "verts": 147,
+      "tri": 290,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Nape.007": {
+      "verts": 130,
+      "tri": 256,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Ends.004": {
+      "verts": 119,
+      "tri": 234,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Nape.008": {
+      "verts": 130,
+      "tri": 256,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Nape.009": {
+      "verts": 130,
+      "tri": 256,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Ends.005": {
+      "verts": 119,
+      "tri": 234,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Nape.010": {
+      "verts": 130,
+      "tri": 256,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Nape.011": {
+      "verts": 130,
+      "tri": 256,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Ends.006": {
+      "verts": 119,
+      "tri": 234,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Nape.012": {
+      "verts": 130,
+      "tri": 256,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Nape.013": {
+      "verts": 130,
+      "tri": 256,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Ends.007": {
+      "verts": 119,
+      "tri": 234,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "04  Bob"
+    },
+    "Fringe | sweep": {
+      "verts": 300,
+      "tri": 596,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "05  Bangs"
+    },
+    "Fringe": {
+      "verts": 462,
+      "tri": 920,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "05  Bangs"
+    },
+    "Fringe.001": {
+      "verts": 406,
+      "tri": 808,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "05  Bangs"
+    },
+    "Fringe.002": {
+      "verts": 406,
+      "tri": 808,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "05  Bangs"
+    },
+    "Fringe.003": {
+      "verts": 406,
+      "tri": 808,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "05  Bangs"
+    },
+    "Fringe.004": {
+      "verts": 406,
+      "tri": 808,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "05  Bangs"
+    },
+    "Fringe.005": {
+      "verts": 406,
+      "tri": 808,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "05  Bangs"
+    },
+    "Wisp": {
+      "verts": 147,
+      "tri": 290,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "05  Bangs"
+    },
+    "Wisp.001": {
+      "verts": 147,
+      "tri": 290,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "05  Bangs"
+    },
+    "Wisp.002": {
+      "verts": 147,
+      "tri": 290,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "05  Bangs"
+    },
+    "Wisp.003": {
+      "verts": 182,
+      "tri": 360,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "05  Bangs"
+    },
+    "Wisp.004": {
+      "verts": 147,
+      "tri": 290,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "05  Bangs"
+    },
+    "Sprout": {
+      "verts": 250,
+      "tri": 496,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "05  Bangs"
+    },
+    "Mount": {
+      "verts": 144,
+      "tri": 284,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Apricot | petal": {
+      "verts": 84,
+      "tri": 164,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Filament": {
+      "verts": 12,
+      "tri": 20,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Pollen": {
+      "verts": 32,
+      "tri": 60,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Filament.001": {
+      "verts": 12,
+      "tri": 20,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Pollen.001": {
+      "verts": 32,
+      "tri": 60,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Apricot | petal.001": {
+      "verts": 84,
+      "tri": 164,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Filament.002": {
+      "verts": 12,
+      "tri": 20,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Pollen.002": {
+      "verts": 32,
+      "tri": 60,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Filament.003": {
+      "verts": 12,
+      "tri": 20,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Pollen.003": {
+      "verts": 32,
+      "tri": 60,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Apricot | petal.002": {
+      "verts": 84,
+      "tri": 164,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Filament.004": {
+      "verts": 12,
+      "tri": 20,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Pollen.004": {
+      "verts": 32,
+      "tri": 60,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Filament.005": {
+      "verts": 12,
+      "tri": 20,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Pollen.005": {
+      "verts": 32,
+      "tri": 60,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Apricot | petal.003": {
+      "verts": 84,
+      "tri": 164,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Filament.006": {
+      "verts": 12,
+      "tri": 20,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Pollen.006": {
+      "verts": 32,
+      "tri": 60,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Filament.007": {
+      "verts": 12,
+      "tri": 20,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Pollen.007": {
+      "verts": 32,
+      "tri": 60,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Apricot | petal.004": {
+      "verts": 84,
+      "tri": 164,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Filament.008": {
+      "verts": 12,
+      "tri": 20,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Pollen.008": {
+      "verts": 32,
+      "tri": 60,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Filament.009": {
+      "verts": 12,
+      "tri": 20,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Pollen.009": {
+      "verts": 32,
+      "tri": 60,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Nectar": {
+      "verts": 198,
+      "tri": 392,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "06  Blossom"
+    },
+    "Cardigan | gathered": {
+      "verts": 1984,
+      "tri": 3964,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Hem | knit": {
+      "verts": 640,
+      "tri": 1276,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Lantern sleeve": {
+      "verts": 2642,
+      "tri": 5280,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Cuff": {
+      "verts": 400,
+      "tri": 800,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Cuff | edge": {
+      "verts": 240,
+      "tri": 480,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Cuff | edge.001": {
+      "verts": 240,
+      "tri": 480,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Pocket": {
+      "verts": 554,
+      "tri": 1104,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Pocket | welt": {
+      "verts": 320,
+      "tri": 636,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Pocket | seam": {
+      "verts": 186,
+      "tri": 368,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Cable": {
+      "verts": 174,
+      "tri": 344,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Cable.001": {
+      "verts": 174,
+      "tri": 344,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Cable.002": {
+      "verts": 174,
+      "tri": 344,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Cable.003": {
+      "verts": 174,
+      "tri": 344,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Lantern sleeve.001": {
+      "verts": 2642,
+      "tri": 5280,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Cuff.001": {
+      "verts": 400,
+      "tri": 800,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Cuff | edge.002": {
+      "verts": 240,
+      "tri": 480,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Cuff | edge.003": {
+      "verts": 240,
+      "tri": 480,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Pocket.001": {
+      "verts": 554,
+      "tri": 1104,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Pocket | welt.001": {
+      "verts": 320,
+      "tri": 636,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Pocket | seam.001": {
+      "verts": 186,
+      "tri": 368,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Cable.004": {
+      "verts": 174,
+      "tri": 344,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Cable.005": {
+      "verts": 174,
+      "tri": 344,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Cable.006": {
+      "verts": 174,
+      "tri": 344,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Cable.007": {
+      "verts": 174,
+      "tri": 344,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Button placket": {
+      "verts": 860,
+      "tri": 1716,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Piped edge": {
+      "verts": 168,
+      "tri": 332,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Piped edge.001": {
+      "verts": 168,
+      "tri": 332,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Horn button": {
+      "verts": 128,
+      "tri": 252,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Button | lip": {
+      "verts": 108,
+      "tri": 216,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Button | thread": {
+      "verts": 18,
+      "tri": 32,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Horn button.001": {
+      "verts": 128,
+      "tri": 252,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Button | lip.001": {
+      "verts": 108,
+      "tri": 216,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Button | thread.001": {
+      "verts": 18,
+      "tri": 32,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Horn button.002": {
+      "verts": 128,
+      "tri": 252,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Button | lip.002": {
+      "verts": 108,
+      "tri": 216,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Button | thread.002": {
+      "verts": 18,
+      "tri": 32,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Horn button.003": {
+      "verts": 128,
+      "tri": 252,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Button | lip.003": {
+      "verts": 108,
+      "tri": 216,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Button | thread.003": {
+      "verts": 18,
+      "tri": 32,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Horn button.004": {
+      "verts": 128,
+      "tri": 252,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Button | lip.004": {
+      "verts": 108,
+      "tri": 216,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Button | thread.004": {
+      "verts": 18,
+      "tri": 32,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "07  Cardigan"
+    },
+    "Square flap": {
+      "verts": 1226,
+      "tri": 2448,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Sailor"
+    },
+    "Dickie": {
+      "verts": 742,
+      "tri": 1480,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Sailor"
+    },
+    "Bib | braid": {
+      "verts": 138,
+      "tri": 272,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Sailor"
+    },
+    "Bib | braid.001": {
+      "verts": 138,
+      "tri": 272,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Sailor"
+    },
+    "Neckline": {
+      "verts": 1362,
+      "tri": 2720,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Sailor"
+    },
+    "Sailor collar": {
+      "verts": 796,
+      "tri": 1588,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Sailor"
+    },
+    "Sailor | braid": {
+      "verts": 520,
+      "tri": 1036,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Sailor"
+    },
+    "Sailor | braid.001": {
+      "verts": 512,
+      "tri": 1020,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Sailor"
+    },
+    "Sailor collar.001": {
+      "verts": 796,
+      "tri": 1588,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Sailor"
+    },
+    "Sailor | braid.002": {
+      "verts": 520,
+      "tri": 1036,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Sailor"
+    },
+    "Sailor | braid.003": {
+      "verts": 512,
+      "tri": 1020,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Sailor"
+    },
+    "Bow | loop": {
+      "verts": 456,
+      "tri": 908,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Ribbon"
+    },
+    "Bow | fall": {
+      "verts": 706,
+      "tri": 1408,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Ribbon"
+    },
+    "Bow | selvage": {
+      "verts": 90,
+      "tri": 176,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Ribbon"
+    },
+    "Bow | loop.001": {
+      "verts": 456,
+      "tri": 908,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Ribbon"
+    },
+    "Bow | fall.001": {
+      "verts": 706,
+      "tri": 1408,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Ribbon"
+    },
+    "Bow | selvage.001": {
+      "verts": 90,
+      "tri": 176,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Ribbon"
+    },
+    "Knot": {
+      "verts": 144,
+      "tri": 284,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Ribbon"
+    },
+    "Rosette": {
+      "verts": 392,
+      "tri": 780,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Ribbon"
+    },
+    "Rosette | rim": {
+      "verts": 288,
+      "tri": 576,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Ribbon"
+    },
+    "Intarsia": {
+      "verts": 84,
+      "tri": 164,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Ribbon"
+    },
+    "Intarsia.001": {
+      "verts": 84,
+      "tri": 164,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Ribbon"
+    },
+    "Intarsia.002": {
+      "verts": 84,
+      "tri": 164,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Ribbon"
+    },
+    "Intarsia.003": {
+      "verts": 84,
+      "tri": 164,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Ribbon"
+    },
+    "Intarsia.004": {
+      "verts": 84,
+      "tri": 164,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Ribbon"
+    },
+    "Seed": {
+      "verts": 144,
+      "tri": 284,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "09  Ribbon"
+    },
+    "Hand.R": {
+      "verts": 1902,
+      "tri": 3800,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "08  Hands"
+    },
+    "Hand.L": {
+      "verts": 1902,
+      "tri": 3800,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "08  Hands"
+    },
+    "Knife pleats": {
+      "verts": 5148,
+      "tri": 10296,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "10  Skirt"
+    },
+    "Lining": {
+      "verts": 220,
+      "tri": 436,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "10  Skirt"
+    },
+    "Leg": {
+      "verts": 1298,
+      "tri": 2592,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "11  Legs"
+    },
+    "Socks": {
+      "verts": 1202,
+      "tri": 2400,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "11  Legs"
+    },
+    "Sock | welt": {
+      "verts": 192,
+      "tri": 384,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "11  Legs"
+    },
+    "Leg.001": {
+      "verts": 1298,
+      "tri": 2592,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "11  Legs"
+    },
+    "Socks.001": {
+      "verts": 1202,
+      "tri": 2400,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "11  Legs"
+    },
+    "Sock | welt.001": {
+      "verts": 192,
+      "tri": 384,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "11  Legs"
+    },
+    "Outsole": {
+      "verts": 288,
+      "tri": 572,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Stacked welt": {
+      "verts": 288,
+      "tri": 572,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Heel": {
+      "verts": 180,
+      "tri": 356,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Heel | rand": {
+      "verts": 216,
+      "tri": 432,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Quarter": {
+      "verts": 2242,
+      "tri": 4480,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Apron": {
+      "verts": 360,
+      "tri": 716,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.001": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.002": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.003": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.004": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.005": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.006": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.007": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.008": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.009": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.010": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.011": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.012": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.013": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.014": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.015": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.016": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.017": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.018": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.019": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.020": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.021": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.022": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.023": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.024": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.025": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.026": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.027": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Counter": {
+      "verts": 78,
+      "tri": 152,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Counter.001": {
+      "verts": 78,
+      "tri": 152,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Heel collar": {
+      "verts": 936,
+      "tri": 1728,
+      "nonmanifold": 144,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Topline": {
+      "verts": 352,
+      "tri": 704,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Tongue": {
+      "verts": 630,
+      "tri": 1256,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Penny strap": {
+      "verts": 724,
+      "tri": 1444,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Binding": {
+      "verts": 231,
+      "tri": 458,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Binding.001": {
+      "verts": 231,
+      "tri": 458,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Keeper": {
+      "verts": 104,
+      "tri": 204,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Outsole.001": {
+      "verts": 288,
+      "tri": 572,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Stacked welt.001": {
+      "verts": 288,
+      "tri": 572,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Heel.001": {
+      "verts": 180,
+      "tri": 356,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Heel | rand.001": {
+      "verts": 216,
+      "tri": 432,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Quarter.001": {
+      "verts": 2242,
+      "tri": 4480,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Apron.001": {
+      "verts": 360,
+      "tri": 716,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.028": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.029": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.030": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.031": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.032": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.033": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.034": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.035": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.036": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.037": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.038": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.039": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.040": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.041": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.042": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.043": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.044": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.045": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.046": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.047": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.048": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.049": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.050": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.051": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.052": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.053": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.054": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Saddle stitch.055": {
+      "verts": 15,
+      "tri": 26,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Counter.002": {
+      "verts": 78,
+      "tri": 152,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Counter.003": {
+      "verts": 78,
+      "tri": 152,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Heel collar.001": {
+      "verts": 936,
+      "tri": 1728,
+      "nonmanifold": 144,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Topline.001": {
+      "verts": 352,
+      "tri": 704,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Tongue.001": {
+      "verts": 630,
+      "tri": 1256,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Penny strap.001": {
+      "verts": 724,
+      "tri": 1444,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Binding.002": {
+      "verts": 231,
+      "tri": 458,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Binding.003": {
+      "verts": 231,
+      "tri": 458,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    },
+    "Keeper.001": {
+      "verts": 104,
+      "tri": 204,
+      "nonmanifold": 0,
+      "self_intersections": 0,
+      "degenerate": 0,
+      "group": "12  Penny loafers"
+    }
+  },
+  "contacts": {}
+}

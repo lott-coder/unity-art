@@ -1,0 +1,137 @@
+{
+  "hands": {
+    "Hand R": {
+      "components": 1,
+      "non_manifold_edges": 0,
+      "overlapping_triangle_pairs_without_shared_vertex": 0,
+      "verts": 1038,
+      "quads": 988,
+      "tris": 2072
+    },
+    "Hand L": {
+      "components": 1,
+      "non_manifold_edges": 0,
+      "overlapping_triangle_pairs_without_shared_vertex": 0,
+      "verts": 1038,
+      "quads": 988,
+      "tris": 2072
+    }
+  },
+  "modifiers": 0,
+  "vertex_colors": 0,
+  "emission_nodes": 0,
+  "lights": [
+    "Key | Sun",
+    "Fill | front"
+  ],
+  "shadows": true,
+  "head": {
+    "components": 1,
+    "non_manifold_edges": 0,
+    "self_intersections": 0,
+    "Eyes | gaze and ink overlap": 0,
+    "eye to head min mm": 0.58,
+    "Wellington | acetate overlap": 0,
+    "Wellington | clear lenses overlap": 0,
+    "landmarks_mm": {
+      "R05": {
+        "chin": [
+          0.0,
+          -118.45,
+          1549.0
+        ],
+        "below_lip": [
+          0.0,
+          -119.68,
+          1561.5
+        ],
+        "lower_lip": [
+          0.0,
+          -124.377,
+          1569.0
+        ],
+        "upper_lip": [
+          0.0,
+          -126.032,
+          1575.6
+        ],
+        "tip": [
+          0.0,
+          -140.64,
+          1589.3
+        ],
+        "root": [
+          0.0,
+          -127.045,
+          1634.0
+        ],
+        "brow": [
+          6.441,
+          -129.985,
+          1649.6
+        ],
+        "jaw": [
+          44.8,
+          -77.4,
+          1575.6
+        ],
+        "zygoma": [
+          48.164,
+          -99.402,
+          1601.0
+        ],
+        "brow_root_depth_difference_mm": 2.94,
+        "tip_to_chin_horizontal_mm": 22.19
+      },
+      "R06": {
+        "chin": [
+          0.0,
+          -123.15,
+          1549.0
+        ],
+        "below_lip": [
+          0.0,
+          -121.75,
+          1561.5
+        ],
+        "lower_lip": [
+          0.0,
+          -127.35,
+          1569.0
+        ],
+        "upper_lip": [
+          0.0,
+          -128.531,
+          1575.6
+        ],
+        "tip": [
+          0.0,
+          -143.001,
+          1589.3
+        ],
+        "root": [
+          0.0,
+          -124.463,
+          1634.0
+        ],
+        "brow": [
+          6.441,
+          -132.323,
+          1649.6
+        ],
+        "jaw": [
+          44.921,
+          -52.252,
+          1571.491
+        ],
+        "zygoma": [
+          50.521,
+          -103.325,
+          1601.807
+        ],
+        "brow_root_depth_difference_mm": 7.86,
+        "tip_to_chin_horizontal_mm": 19.85
+      }
+    }
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "Unity": "2022.3.52f1c1, Built-in, StandaloneWindows64",
+  "fps": 30,
+  "meshTriangles": 36428,
+  "sourceVertices": 19119,
+  "sourceMeshes": 31,
+  "bones": 58,
+  "morphs": [
+    "Smile",
+    "Frown",
+    "A",
+    "I",
+    "U",
+    "E",
+    "O",
+    "Blink_L",
+    "Blink_R",
+    "Focus",
+    "BrowUp",
+    "SoftEyes",
+    "ElbowFlex_R",
+    "ElbowFlex_L",
+    "KneeFlex_R",
+    "KneeFlex_L",
+    "SmileEyes",
+    "BrowArch_L",
+    "Gaze_L",
+    "Gaze_R",
+    "HalfSmile"
+  ],
+  "presetWeights01": {
+    "Neutral": {},
+    "Blink": {
+      "Blink_L": 1,
+      "Blink_R": 1
+    },
+    "Wink": {
+      "Blink_R": 1,
+      "BrowArch_L": 0.65,
+      "HalfSmile": 0.48,
+      "Smile": 0.5
+    },
+    "Resolve": {
+      "Focus": 1,
+      "Frown": 0.82
+    },
+    "Smile": {
+      "SoftEyes": 0.65,
+      "Smile": 0.78,
+      "BrowUp": 0.22
+    },
+    "Ask": {
+      "BrowArch_L": 1,
+      "BrowUp": 0.16,
+      "O": 0.36
+    },
+    "Speak": {
+      "SoftEyes": 0.42,
+      "Smile": 0.52,
+      "HalfSmile": 0.31,
+      "A": 0.62,
+      "Gaze_L": 0.26
+    },
+    "Joy": {
+      "SmileEyes": 1,
+      "Smile": 0.85,
+      "A": 0.22
+    },
+    "Knowing": {
+      "HalfSmile": 0.9,
+      "Focus": 0.24,
+      "BrowArch_L": 0.94,
+      "Gaze_L": 0.46
+    },
+    "LookLeft": {
+      "Gaze_L": 1
+    },
+    "LookRight": {
+      "Gaze_R": 1
+    },
+    "Vowel_A": {
+      "A": 1
+    },
+    "Vowel_I": {
+      "I": 1
+    },
+    "Vowel_U": {
+      "U": 1
+    },
+    "Vowel_E": {
+      "E": 1
+    },
+    "Vowel_O": {
+      "O": 1
+    }
+  },
+  "package": [
+    "Assets/RenSchool",
+    "Assets/RenSchool/Expressions",
+    "Assets/RenSchool/Expressions/Ask.anim",
+    "Assets/RenSchool/Expressions/Blink.anim",
+    "Assets/RenSchool/Expressions/Greeting_Face.anim",
+    "Assets/RenSchool/Expressions/Greeting_Gaze.anim",
+    "Assets/RenSchool/Expressions/Greeting_Mouth.anim",
+    "Assets/RenSchool/Expressions/Joy.anim",
+    "Assets/RenSchool/Expressions/Knowing.anim",
+    "Assets/RenSchool/Expressions/LookLeft.anim",
+    "Assets/RenSchool/Expressions/LookRight.anim",
+    "Assets/RenSchool/Expressions/Neutral.anim",
+    "Assets/RenSchool/Expressions/Resolve.anim",
+    "Assets/RenSchool/Expressions/Smile.anim",
+    "Assets/RenSchool/Expressions/Speak.anim",
+    "Assets/RenSchool/Expressions/Vowel_A.anim",
+    "Assets/RenSchool/Expressions/Vowel_E.anim",
+    "Assets/RenSchool/Expressions/Vowel_I.anim",
+    "Assets/RenSchool/Expressions/Vowel_O.anim",
+    "Assets/RenSchool/Expressions/Vowel_U.anim",
+    "Assets/RenSchool/Expressions/Wink.anim",
+    "Assets/RenSchool/Generic.controller",
+    "Assets/RenSchool/Glass.mat",
+    "Assets/RenSchool/Humanoid.controller",
+    "Assets/RenSchool/Ink.mat",
+    "Assets/RenSchool/RenClear.shader",
+    "Assets/RenSchool/RenInk.shader",
+    "Assets/RenSchool/Ren_Generic.prefab",
+    "Assets/RenSchool/Ren_Human.fbx",
+    "Assets/RenSchool/Ren_Humanoid.prefab",
+    "Assets/RenSchool/Ren_Review.unity",
+    "Assets/RenSchool/Ren_Rig.fbx",
+    "Assets/RenSchool/Tartan.mat",
+    "Assets/RenSchool/Textures",
+    "Assets/RenSchool/Textures/Ren_Atlas.png",
+    "Assets/RenSchool/Textures/Ren_FaceSDF.png",
+    "Assets/RenSchool/Textures/Ren_Palm.png",
+    "Assets/RenSchool/Textures/Ren_Tartan.png"
+  ],
+  "assetChecks": [
+    "AUDIT Human map count 52",
+    "AUDIT Generic keys 21 triangles 36428 clips 4",
+    "AUDIT DEFORM Smile 841 vertices 0.002966",
+    "AUDIT DEFORM Frown 783 vertices 0.002220",
+    "AUDIT DEFORM A 906 vertices 0.010825",
+    "AUDIT DEFORM I 908 vertices 0.003435",
+    "AUDIT DEFORM U 918 vertices 0.004834",
+    "AUDIT DEFORM E 910 vertices 0.005722",
+    "AUDIT DEFORM O 916 vertices 0.007594",
+    "AUDIT DEFORM Blink_L 350 vertices 0.012091",
+    "AUDIT DEFORM Blink_R 350 vertices 0.012096",
+    "AUDIT DEFORM Focus 700 vertices 0.005973",
+    "AUDIT DEFORM BrowUp 64 vertices 0.007690",
+    "AUDIT DEFORM SoftEyes 700 vertices 0.003674",
+    "AUDIT DEFORM ElbowFlex_R 128 vertices 0.101292",
+    "AUDIT DEFORM ElbowFlex_L 128 vertices 0.102484",
+    "AUDIT DEFORM KneeFlex_R 220 vertices 0.129820",
+    "AUDIT DEFORM KneeFlex_L 220 vertices 0.129820",
+    "AUDIT DEFORM SmileEyes 700 vertices 0.011200",
+    "AUDIT DEFORM BrowArch_L 29 vertices 0.007510",
+    "AUDIT DEFORM Gaze_L 240 vertices 0.007235",
+    "AUDIT DEFORM Gaze_R 240 vertices 0.007364",
+    "AUDIT DEFORM HalfSmile 802 vertices 0.004046",
+    "AUDIT Humanoid keys 21 triangles 36428 clips 4",
+    "AUDIT DEFORM Smile 841 vertices 0.002966",
+    "AUDIT DEFORM Frown 783 vertices 0.002220",
+    "AUDIT DEFORM A 906 vertices 0.010825",
+    "AUDIT DEFORM I 908 vertices 0.003435",
+    "AUDIT DEFORM U 918 vertices 0.004834",
+    "AUDIT DEFORM E 910 vertices 0.005722",
+    "AUDIT DEFORM O 916 vertices 0.007594",
+    "AUDIT DEFORM Blink_L 350 vertices 0.012091",
+    "AUDIT DEFORM Blink_R 350 vertices 0.012096",
+    "AUDIT DEFORM Focus 700 vertices 0.005973",
+    "AUDIT DEFORM BrowUp 64 vertices 0.007690",
+    "AUDIT DEFORM SoftEyes 700 vertices 0.003674",
+    "AUDIT DEFORM ElbowFlex_R 128 vertices 0.101185",
+    "AUDIT DEFORM ElbowFlex_L 128 vertices 0.101910",
+    "AUDIT DEFORM KneeFlex_R 220 vertices 0.129815",
+    "AUDIT DEFORM KneeFlex_L 220 vertices 0.129815",
+    "AUDIT DEFORM SmileEyes 700 vertices 0.011200",
+    "AUDIT DEFORM BrowArch_L 29 vertices 0.007510",
+    "AUDIT DEFORM Gaze_L 240 vertices 0.007235",
+    "AUDIT DEFORM Gaze_R 240 vertices 0.007364",
+    "AUDIT DEFORM HalfSmile 802 vertices 0.004046",
+    "AUDIT 16 face clips checked Ren_Body",
+    "AUDIT layer Gaze 9 curves 4",
+    "AUDIT layer Mouth 8 curves 4",
+    "AUDIT layer Face 17 curves 4",
+    "AUDIT package ok",
+    "AUDIT build result Succeeded 0"
+  ],
+  "cleanImport": [
+    "AUDIT Reimport 52 human mappings",
+    "AUDIT Imported Ren_Body 58 Ink,Tartan",
+    "AUDIT Imported Ren_Frames 58 Ink",
+    "AUDIT Imported Ren_Lenses 58 Glass",
+    "AUDIT Rebuilt Succeeded 0"
+  ],
+  "windows": [
+    "R11 H Avatar True True NVIDIA GeForce RTX 4060 Laptop GPU",
+    "R11 H loop done",
+    "R11 H flex 23710 Center: (-0.01, 0.86, -0.20), Extents: (0.29, 0.94, 0.40) Center: (-0.01, 0.20, 0.86), Extents: (0.29, 0.40, 0.94) 67.75",
+    "R11 G Avatar False True NVIDIA GeForce RTX 4060 Laptop GPU",
+    "R11 G loop done",
+    "R11 G flex 23710 Center: (-0.01, 0.86, -0.20), Extents: (0.28, 0.94, 0.40) Center: (-0.01, 0.20, 0.86), Extents: (0.28, 0.40, 0.94) 67.75"
+  ],
+  "H": {
+    "loopHandGapMm": 0.00015620499351942652,
+    "loopFootGapMm": 2.9999999999821836e-05,
+    "peakTotalVowels": 58.45999,
+    "peakAbsErrorPctPoints": 0.0008107943725619293,
+    "peakSmileEyesPct": 100.0001,
+    "pinkyIndexDistanceMmDuringWave": [
+      77.3221,
+      79.69094
+    ]
+  },
+  "G": {
+    "loopHandGapMm": 5.999999999964367e-05,
+    "loopFootGapMm": 0.0,
+    "peakTotalVowels": 58.45999,
+    "peakAbsErrorPctPoints": 0.0008107943725619293,
+    "peakSmileEyesPct": 100.0001,
+    "pinkyIndexDistanceMmDuringWave": [
+      75.67465,
+      78.21325
+    ]
+  },
+  "sourceChecks": {
+    "basis": "Blender 5.2.5, 31 meshes, 1 armature, 4 packed textures and 10 materials per source",
+    "upperLidArcMm": {
+      "Blink_L": -5.9271,
+      "SmileEyes": 2.4961
+    },
+    "frameSequence": "0-120 inclusive, 1-121 in Blender",
+    "collisionPairsMax": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "inputs": {
+    "R10_HandSource": "9638573230f0e55efb9cdeb2e34c6e227a7afff1e863bb158eb586de0429c666",
+    "R10_player": "b27cc441120e3abc80489ca5cade751e424b4f2d9464664fd8f3f6d04aea6ce1",
+    "CRS_FBX": "ad96ae1a5b3797debd3d52f3342f5997fc92fc9972efa3b5b740abbbcbad3860"
+  }
+}

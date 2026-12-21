@@ -1,0 +1,129 @@
+{
+  "hands": {
+    "Hand R": {
+      "components": 1,
+      "non_manifold_edges": 0,
+      "overlapping_triangle_pairs_without_shared_vertex": 0,
+      "verts": 1038,
+      "quads": 988,
+      "tris": 2072
+    },
+    "Hand L": {
+      "components": 1,
+      "non_manifold_edges": 0,
+      "overlapping_triangle_pairs_without_shared_vertex": 0,
+      "verts": 1038,
+      "quads": 988,
+      "tris": 2072
+    }
+  },
+  "modifiers": 0,
+  "vertex_colors": 0,
+  "emission_nodes": 0,
+  "lights": [
+    "Key | Sun",
+    "Fill | front"
+  ],
+  "shadows": true,
+  "Hand max bilateral error mm": 0.0,
+  "Sleeve max bilateral error mm": 0.0,
+  "Derby max bilateral error mm": 0.0,
+  "Check | max bilateral error mm": 0.0,
+  "head": {
+    "components": 1,
+    "non_manifold_edges": 0,
+    "self_intersections": 0,
+    "Eyes | gaze and ink overlap": 0,
+    "eye to head min mm": 0.45,
+    "Wellington | acetate overlap": 0,
+    "Wellington | clear lenses overlap": 0
+  },
+  "hair": {
+    "01 Scalp": {
+      "closed_shells": 1,
+      "negative_volume": 0,
+      "non_manifold_edges": 0,
+      "intersections_within_individual_locks": {}
+    },
+    "02 Nape": {
+      "closed_shells": 8,
+      "negative_volume": 0,
+      "non_manifold_edges": 0,
+      "intersections_within_individual_locks": {}
+    },
+    "03 Side sweep": {
+      "closed_shells": 8,
+      "negative_volume": 0,
+      "non_manifold_edges": 0,
+      "intersections_within_individual_locks": {}
+    },
+    "04 Crown": {
+      "closed_shells": 8,
+      "negative_volume": 0,
+      "non_manifold_edges": 0,
+      "intersections_within_individual_locks": {}
+    },
+    "05 Temple locks": {
+      "closed_shells": 8,
+      "negative_volume": 0,
+      "non_manifold_edges": 0,
+      "intersections_within_individual_locks": {}
+    },
+    "06 Fringe | inner": {
+      "closed_shells": 5,
+      "negative_volume": 0,
+      "non_manifold_edges": 0,
+      "intersections_within_individual_locks": {}
+    },
+    "07 Fringe | outer": {
+      "closed_shells": 9,
+      "negative_volume": 0,
+      "non_manifold_edges": 0,
+      "intersections_within_individual_locks": {}
+    },
+    "08 Whorl & strays": {
+      "closed_shells": 12,
+      "negative_volume": 0,
+      "non_manifold_edges": 0,
+      "intersections_within_individual_locks": {}
+    },
+    "09 Contour curls": {
+      "closed_shells": 10,
+      "negative_volume": 0,
+      "non_manifold_edges": 0,
+      "intersections_within_individual_locks": {}
+    },
+    "10 Swept tips": {
+      "closed_shells": 12,
+      "negative_volume": 0,
+      "non_manifold_edges": 0,
+      "intersections_within_individual_locks": {}
+    }
+  },
+  "contacts": {
+    "hair vs Eyes | gaze and ink": {},
+    "hair vs Wellington | acetate": {},
+    "hair vs Wellington | clear lenses": {},
+    "ankle L": 0,
+    "ankle R": 0
+  },
+  "face_loops": {
+    "Lid.L": {
+      "rings": 4,
+      "vertices_per_ring": 32
+    },
+    "Lid.R": {
+      "rings": 4,
+      "vertices_per_ring": 32
+    },
+    "Lip": {
+      "rings": 3,
+      "vertices_per_ring": 36
+    }
+  },
+  "shading": {
+    "SDF": "Ren_FaceSDF",
+    "contour": true,
+    "anisotropy": 0.6700000166893005
+  }
+}

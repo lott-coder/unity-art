@@ -1,0 +1,47 @@
+{
+  "01 Portrait": {
+    "Face | sculpt": 2904,
+    "Ears": 844,
+    "Eyes | gaze and ink": 920,
+    "Neck": 240
+  },
+  "02 Eyewear": {
+    "Wellington | acetate": 1744,
+    "Wellington | clear lenses": 84
+  },
+  "03 Hair": {
+    "01 Scalp": 448,
+    "02 Nape": 1248,
+    "03 Side sweep": 1248,
+    "04 Crown": 1632,
+    "05 Temple locks": 960,
+    "06 Fringe | inner": 636,
+    "07 Fringe | outer": 2424,
+    "08 Whorl & strays": 1200,
+    "09 Contour curls": 1200,
+    "10 Swept tips": 1856
+  },
+  "04 Winter uniform": {
+    "High neck | rib knit": 882,
+    "Year two | double chevron": 16,
+    "Blazer | tailored panels": 2466,
+    "Peak lapels & welts": 1536,
+    "Sleeve R": 974,
+    "Sleeve L": 974,
+    "Oxblood | four buttons": 546,
+    "Shujin | breast badge": 412
+  },
+  "05 Hands": {
+    "Hand R": 2072,
+    "Hand L": 2072
+  },
+  "06 Trousers": {
+    "Waist & seat": 216,
+    "Check | R": 1248,
+    "Check | L": 1248
+  },
+  "07 Footwear": {
+    "Derby R": 1718,
+    "Derby L": 1718
+  }
+}

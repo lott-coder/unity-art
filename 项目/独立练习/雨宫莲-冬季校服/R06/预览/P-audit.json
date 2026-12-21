@@ -1,0 +1,291 @@
+{
+  "source": {
+    "meshes": 31,
+    "verts": 20119,
+    "tris": 38376,
+    "quads": 17758,
+    "faces": 20618,
+    "uv_degenerate": 0,
+    "zero_area": 0,
+    "loose": 0,
+    "bounds": [
+      [
+        -0.8472,
+        -0.196417,
+        0.0
+      ],
+      [
+        0.8472,
+        0.116739,
+        1.797103
+      ]
+    ],
+    "lens": [
+      [
+        "Wellington | acetate",
+        1744
+      ],
+      [
+        "Wellington | clear lenses",
+        84
+      ]
+    ],
+    "face_uv": {
+      "triangles_with_face_detail_uv": 228,
+      "other_triangles_in_detail_core": 0,
+      "uv_projection_max_error_px": 0.0,
+      "dark_sample_points_xz_mm_and_atlas_xy_px": [
+        [
+          -4,
+          1585.7,
+          1252,
+          1980
+        ],
+        [
+          4,
+          1585.7,
+          1347,
+          1980
+        ],
+        [
+          -13,
+          1574,
+          1144,
+          1872
+        ],
+        [
+          -6,
+          1573.65,
+          1227,
+          1869
+        ],
+        [
+          0,
+          1573,
+          1300,
+          1863
+        ],
+        [
+          5,
+          1573.57,
+          1360,
+          1868
+        ],
+        [
+          12,
+          1574,
+          1443,
+          1872
+        ]
+      ]
+    }
+  },
+  "glb": {
+    "meshes": 3,
+    "verts": 25792,
+    "tris": 38376,
+    "quads": 0,
+    "faces": 38376,
+    "uv_degenerate": 0,
+    "zero_area": 0,
+    "loose": 0,
+    "bounds": [
+      [
+        -0.8472,
+        -0.196417,
+        0.0
+      ],
+      [
+        0.8472,
+        0.116739,
+        1.797103
+      ]
+    ],
+    "lens": [
+      [
+        "Ren_Wellington_acetate",
+        1744
+      ],
+      [
+        "Ren_Wellington_clear_lenses",
+        84
+      ]
+    ],
+    "face_uv": {
+      "triangles_with_face_detail_uv": 228,
+      "other_triangles_in_detail_core": 0,
+      "uv_projection_max_error_px": 0.0,
+      "dark_sample_points_xz_mm_and_atlas_xy_px": [
+        [
+          -4,
+          1585.7,
+          1252,
+          1980
+        ],
+        [
+          4,
+          1585.7,
+          1347,
+          1980
+        ],
+        [
+          -13,
+          1574,
+          1144,
+          1872
+        ],
+        [
+          -6,
+          1573.65,
+          1227,
+          1869
+        ],
+        [
+          0,
+          1573,
+          1300,
+          1863
+        ],
+        [
+          5,
+          1573.57,
+          1360,
+          1868
+        ],
+        [
+          12,
+          1574,
+          1443,
+          1872
+        ]
+      ]
+    },
+    "textures": {
+      "REN P_Clear": [],
+      "REN P_Iris": [
+        [
+          "Ren_Iris.001",
+          512
+        ]
+      ],
+      "REN P_Plaid": [
+        [
+          "Ren_Tartan.001",
+          512
+        ]
+      ],
+      "REN P_Tailoring": [
+        [
+          "Ren_Tailoring.001",
+          2048
+        ]
+      ]
+    },
+    "vertex_colors": 0,
+    "emission_nodes": 0
+  },
+  "fbx": {
+    "meshes": 3,
+    "verts": 20119,
+    "tris": 38376,
+    "quads": 0,
+    "faces": 38376,
+    "uv_degenerate": 0,
+    "zero_area": 0,
+    "loose": 0,
+    "bounds": [
+      [
+        -0.8472,
+        -0.196417,
+        -0.0
+      ],
+      [
+        0.8472,
+        0.116739,
+        1.797103
+      ]
+    ],
+    "lens": [
+      [
+        "Ren_Wellington_acetate",
+        1744
+      ],
+      [
+        "Ren_Wellington_clear_lenses",
+        84
+      ]
+    ],
+    "face_uv": {
+      "triangles_with_face_detail_uv": 228,
+      "other_triangles_in_detail_core": 0,
+      "uv_projection_max_error_px": 0.0,
+      "dark_sample_points_xz_mm_and_atlas_xy_px": [
+        [
+          -4,
+          1585.7,
+          1252,
+          1980
+        ],
+        [
+          4,
+          1585.7,
+          1347,
+          1980
+        ],
+        [
+          -13,
+          1574,
+          1144,
+          1872
+        ],
+        [
+          -6,
+          1573.65,
+          1228,
+          1869
+        ],
+        [
+          0,
+          1573,
+          1300,
+          1863
+        ],
+        [
+          5,
+          1573.57,
+          1360,
+          1868
+        ],
+        [
+          12,
+          1574,
+          1444,
+          1872
+        ]
+      ]
+    },
+    "textures": {
+      "REN P_Clear": [],
+      "REN P_Iris": [
+        [
+          "Ren_Iris",
+          512
+        ]
+      ],
+      "REN P_Plaid": [
+        [
+          "Ren_Tartan",
+          512
+        ]
+      ],
+      "REN P_Tailoring": [
+        [
+          "Ren_Tailoring",
+          2048
+        ]
+      ]
+    },
+    "vertex_colors": 0,
+    "emission_nodes": 0
+  }
+}

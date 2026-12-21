@@ -1,0 +1,83 @@
+{
+  "package_sha256": "063b37e35587fc0bbc62b1badc9031fd9af03af9b47cdfe08bcf877d7c6e39ba",
+  "platform": "Windows x64, D3D11",
+  "unity": "2022.3.52f1c1",
+  "remapped": 52,
+  "initial": [
+    "Initialize engine version: 2022.3.52f1c1 (f5e26ee28457)",
+    "AUDIT Human map count 52",
+    "AUDIT Generic keys 16 triangles 36428 clips 4",
+    "AUDIT DEFORM Smile 841 vertices 0.002966",
+    "AUDIT DEFORM Frown 783 vertices 0.002220",
+    "AUDIT DEFORM A 906 vertices 0.010825",
+    "AUDIT DEFORM I 908 vertices 0.003435",
+    "AUDIT DEFORM U 918 vertices 0.004834",
+    "AUDIT DEFORM E 910 vertices 0.005722",
+    "AUDIT DEFORM O 916 vertices 0.007594",
+    "AUDIT DEFORM Blink_L 350 vertices 0.012091",
+    "AUDIT DEFORM Blink_R 350 vertices 0.012096",
+    "AUDIT DEFORM Focus 700 vertices 0.005973",
+    "AUDIT DEFORM BrowUp 64 vertices 0.007690",
+    "AUDIT DEFORM SoftEyes 700 vertices 0.003674",
+    "AUDIT DEFORM ElbowFlex_R 128 vertices 0.101292",
+    "AUDIT DEFORM ElbowFlex_L 128 vertices 0.102484",
+    "AUDIT DEFORM KneeFlex_R 220 vertices 0.129820",
+    "AUDIT DEFORM KneeFlex_L 220 vertices 0.129820",
+    "AUDIT Humanoid keys 16 triangles 36428 clips 4",
+    "AUDIT DEFORM Smile 841 vertices 0.002966",
+    "AUDIT DEFORM Frown 783 vertices 0.002220",
+    "AUDIT DEFORM A 906 vertices 0.010825",
+    "AUDIT DEFORM I 908 vertices 0.003435",
+    "AUDIT DEFORM U 918 vertices 0.004834",
+    "AUDIT DEFORM E 910 vertices 0.005722",
+    "AUDIT DEFORM O 916 vertices 0.007594",
+    "AUDIT DEFORM Blink_L 350 vertices 0.012091",
+    "AUDIT DEFORM Blink_R 350 vertices 0.012096",
+    "AUDIT DEFORM Focus 700 vertices 0.005973",
+    "AUDIT DEFORM BrowUp 64 vertices 0.007690",
+    "AUDIT DEFORM SoftEyes 700 vertices 0.003674",
+    "AUDIT DEFORM ElbowFlex_R 128 vertices 0.101185",
+    "AUDIT DEFORM ElbowFlex_L 128 vertices 0.101910",
+    "AUDIT DEFORM KneeFlex_R 220 vertices 0.129815",
+    "AUDIT DEFORM KneeFlex_L 220 vertices 0.129815",
+    "AUDIT 12 face clips checked Ren_Body",
+    "AUDIT package ok",
+    "AUDIT build result Succeeded 0",
+    "Exiting batchmode successfully now!",
+    "Exiting without the bug reporter. Application will terminate with return code 0"
+  ],
+  "import": [
+    "Initialize engine version: 2022.3.52f1c1 (f5e26ee28457)",
+    "Exiting batchmode successfully now!",
+    "Exiting without the bug reporter. Application will terminate with return code 0"
+  ],
+  "from_package": [
+    "Initialize engine version: 2022.3.52f1c1 (f5e26ee28457)",
+    "AUDIT Reimport 52 human mappings",
+    "AUDIT Imported Ren_Body 58 Ink,Tartan",
+    "AUDIT Imported Ren_Frames 58 Ink",
+    "AUDIT Imported Ren_Lenses 58 Glass",
+    "AUDIT Rebuilt Succeeded 0",
+    "Exiting batchmode successfully now!",
+    "Exiting without the bug reporter. Application will terminate with return code 0"
+  ],
+  "player": [
+    "Initialize engine version: 2022.3.52f1c1 (f5e26ee28457)",
+    "R10 H Avatar True True NVIDIA GeForce RTX 4060 Laptop GPU",
+    "R10 H loop done",
+    "R10 H flex 23710 Center: (-0.01, 0.86, -0.20), Extents: (0.29, 0.94, 0.40) Center: (-0.01, 0.20, 0.86), Extents: (0.29, 0.40, 0.94) 67.75",
+    "R10 G Avatar False True NVIDIA GeForce RTX 4060 Laptop GPU",
+    "R10 G loop done",
+    "R10 G flex 23710 Center: (-0.01, 0.86, -0.20), Extents: (0.28, 0.94, 0.40) Center: (-0.01, 0.20, 0.86), Extents: (0.28, 0.40, 0.94) 67.75"
+  ],
+  "H": {
+    "wrist_return_mm": 0.00015620499351942652,
+    "max_ankle_drift_mm": 0.00018874321180545727,
+    "left_wrist_height_change_m": 0.6991514000000001
+  },
+  "G": {
+    "wrist_return_mm": 5.999999999964367e-05,
+    "max_ankle_drift_mm": 0.0,
+    "left_wrist_height_change_m": 0.6991510000000001
+  }
+}

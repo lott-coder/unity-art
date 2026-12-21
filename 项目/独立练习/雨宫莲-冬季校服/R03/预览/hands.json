@@ -1,0 +1,50 @@
+{
+  "R02": {
+    "Hand R": {
+      "components": 15,
+      "non_manifold_edges": 0,
+      "overlapping_triangle_pairs_without_shared_vertex": 359,
+      "verts": 666,
+      "quads": 548,
+      "tris": 1272
+    },
+    "Hand L": {
+      "components": 15,
+      "non_manifold_edges": 0,
+      "overlapping_triangle_pairs_without_shared_vertex": 336,
+      "verts": 666,
+      "quads": 548,
+      "tris": 1272
+    }
+  },
+  "R03": {
+    "Hand R": {
+      "components": 1,
+      "non_manifold_edges": 0,
+      "overlapping_triangle_pairs_without_shared_vertex": 0,
+      "verts": 1038,
+      "quads": 988,
+      "tris": 2072
+    },
+    "Hand L": {
+      "components": 1,
+      "non_manifold_edges": 0,
+      "overlapping_triangle_pairs_without_shared_vertex": 0,
+      "verts": 1038,
+      "quads": 988,
+      "tris": 2072
+    }
+  },
+  "R03_hand_to_clothing": {
+    "Hand R / Blazer | tailored panels": 0,
+    "Hand R / Peak lapels & welts": 0,
+    "Hand R / Waist & seat": 0,
+    "Hand R / Check | R": 0,
+    "Hand R / Check | L": 0,
+    "Hand L / Blazer | tailored panels": 0,
+    "Hand L / Peak lapels & welts": 0,
+    "Hand L / Waist & seat": 0,
+    "Hand L / Check | R": 0,
+    "Hand L / Check | L": 0
+  }
+}

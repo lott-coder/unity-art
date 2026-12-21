@@ -1,0 +1,44 @@
+{
+  "01 Portrait": {
+    "Face | sculpt": 5400,
+    "Brows & features": 6558,
+    "Neck": 576
+  },
+  "02 Eyewear": {
+    "Wellington | acetate": 3760,
+    "Wellington | clear lenses": 112
+  },
+  "03 Hair": {
+    "01 Underlayer": 1408,
+    "02 Nape": 3536,
+    "03 Sides": 5100,
+    "04 Crown": 7464,
+    "05 Temple locks": 6236,
+    "06 Fringe | inner": 2120,
+    "07 Fringe | waves": 6822,
+    "08 Flyaways": 2478
+  },
+  "04 Winter uniform": {
+    "High neck | rib knit": 2748,
+    "Year II | collar pin": 260,
+    "Blazer | tailored panels": 6252,
+    "Peak lapels & welts": 3274,
+    "Sleeve R": 2358,
+    "Sleeve L": 2358,
+    "Oxblood | four buttons": 3384,
+    "Shujin | breast badge": 4830
+  },
+  "05 Hands": {
+    "Hand R": 2678,
+    "Hand L": 2678
+  },
+  "06 Trousers": {
+    "Waist & seat": 704,
+    "Check | R": 3692,
+    "Check | L": 3692
+  },
+  "07 Footwear": {
+    "Loafer R": 5062,
+    "Loafer L": 5062
+  }
+}

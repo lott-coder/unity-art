@@ -1,0 +1,140 @@
+{
+  "source": {
+    "meshes": 28,
+    "verts": 51829,
+    "tris": 100602,
+    "quads": 46787,
+    "faces": 53815,
+    "uv_degenerate": 0,
+    "zero_area": 0,
+    "loose": 0,
+    "bounds": [
+      [
+        -0.238135,
+        -0.192093,
+        0.0
+      ],
+      [
+        0.222645,
+        0.118414,
+        1.782092
+      ]
+    ],
+    "lens": [
+      [
+        "Wellington | acetate",
+        3760
+      ],
+      [
+        "Wellington | clear lenses",
+        112
+      ]
+    ]
+  },
+  "fbx": {
+    "meshes": 28,
+    "verts": 51829,
+    "tris": 100602,
+    "quads": 0,
+    "faces": 100602,
+    "uv_degenerate": 0,
+    "zero_area": 0,
+    "loose": 0,
+    "bounds": [
+      [
+        -0.238135,
+        -0.192093,
+        -0.0
+      ],
+      [
+        0.222645,
+        0.118414,
+        1.782092
+      ]
+    ],
+    "lens": [
+      [
+        "Ren_Wellington_acetate",
+        3760
+      ],
+      [
+        "Ren_Wellington_clear_lenses",
+        112
+      ]
+    ],
+    "textures": {
+      "REN P_Clear": [],
+      "REN P_Iris": [
+        [
+          "Ren_Iris",
+          512
+        ]
+      ],
+      "REN P_Plaid": [
+        [
+          "Ren_Tartan",
+          512
+        ]
+      ],
+      "REN P_Tailoring": [
+        [
+          "Ren_Tailoring",
+          2048
+        ]
+      ]
+    }
+  },
+  "glb": {
+    "meshes": 28,
+    "verts": 67112,
+    "tris": 100602,
+    "quads": 0,
+    "faces": 100602,
+    "uv_degenerate": 0,
+    "zero_area": 0,
+    "loose": 0,
+    "bounds": [
+      [
+        -0.238135,
+        -0.192093,
+        0.0
+      ],
+      [
+        0.222645,
+        0.118414,
+        1.782092
+      ]
+    ],
+    "lens": [
+      [
+        "Ren_Wellington_acetate",
+        3760
+      ],
+      [
+        "Ren_Wellington_clear_lenses",
+        112
+      ]
+    ],
+    "textures": {
+      "REN P_Clear": [],
+      "REN P_Iris": [
+        [
+          "Ren_Iris.001",
+          512
+        ]
+      ],
+      "REN P_Plaid": [
+        [
+          "Ren_Tartan.001",
+          512
+        ]
+      ],
+      "REN P_Tailoring": [
+        [
+          "Ren_Tailoring.001",
+          2048
+        ]
+      ]
+    }
+  }
+}

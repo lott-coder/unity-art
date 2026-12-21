@@ -1,0 +1,32 @@
+{
+  "hands": {
+    "Hand R": {
+      "components": 1,
+      "non_manifold_edges": 0,
+      "overlapping_triangle_pairs_without_shared_vertex": 0,
+      "verts": 1038,
+      "quads": 988,
+      "tris": 2072
+    },
+    "Hand L": {
+      "components": 1,
+      "non_manifold_edges": 0,
+      "overlapping_triangle_pairs_without_shared_vertex": 0,
+      "verts": 1038,
+      "quads": 988,
+      "tris": 2072
+    }
+  },
+  "modifiers": 0,
+  "vertex_colors": 0,
+  "emission_nodes": 0,
+  "lights": [
+    "Key | Sun",
+    "Fill | front"
+  ],
+  "shadows": true,
+  "Hand max bilateral error mm": 0.0,
+  "Sleeve max bilateral error mm": 0.0,
+  "Derby max bilateral error mm": 0.0,
+  "Check | max bilateral error mm": 0.0
+}
