@@ -60,6 +60,9 @@ class NewDrafts(LocalFixture):
             if name == "场景与灯光.md":
                 self.assertIn(self.root / "规范/3D关卡空间设计与验收.md", links)
                 self.assertIn(self.root / "示例/云腹货场空间推演.md", links)
+            else:
+                for section in ("建模取舍与复查", "成品是否忠实于设计稿", "整件面数与材质开销"):
+                    self.assertIn("制作与验收.md#" + section, page.read_text(encoding="utf-8"))
         self.assertFalse(issues, issues)
 
     def test_new_drafts_separate_production_targets_from_experiments(self):
@@ -439,6 +442,49 @@ class SearchCommands(unittest.TestCase):
                     self.assertNotIn("UI动效与转场.md", out)
                 if "2D 关卡" in task:
                     self.assertNotIn("3D关卡空间设计与验收.md", out)
+
+    def test_model_review_for_new_assets_and_repairs(self):
+        for task in ("后续的建模", "做一个静态三维人物", "用 Blender 做一把匕首",
+                     "角色布线和减面", "护甲重拓扑", "侧脸嘴线悬空", "低模道具换材质"):
+            with self.subTest(task=task):
+                out = self.cli("context", "--task", task)
+                self.assertIn("unity-art-3d/SKILL.md", out)
+                self.assertEqual(out.count("· 建模取舍与复查"), 1)
+                self.assertNotIn("unity-art-animation/", out)
+                self.assertNotIn("冬季校服模型复查", out)
+        rig = self.cli("context", "--task", "3D 角色绑定")
+        self.assertIn("建模取舍与复查", rig)
+        self.assertIn("片段与挂点", rig)
+        for task in ("静态 2D 角色立绘", "只做角色挥手动画", "关卡布点"):
+            with self.subTest(task=task):
+                out = self.cli("context", "--task", task)
+                self.assertNotIn("unity-art-3d/", out)
+                self.assertNotIn("建模取舍与复查", out)
+
+    def test_model_fidelity_and_cost_are_independent_of_round_trip(self):
+        fidelity = "· 成品是否忠实于设计稿"
+        cost = "· 整件面数与材质开销"
+        for task in ("短发眼镜少女建模", "模型是否忠实于设计稿", "你的三角面就过多了", "角色布线和减面", "护甲重拓扑"):
+            with self.subTest(task=task):
+                out = self.cli("context", "--task", task)
+                self.assertEqual(out.count(fidelity), 1)
+                self.assertEqual(out.count(cost), 1)
+                self.assertNotIn("杏音建模复盘", out)
+        for task in ("还有人脸似乎也和一开始的设计图有较大差别", "静态 2D 立绘是否忠实于设计稿"):
+            with self.subTest(task=task):
+                out = self.cli("context", "--task", task)
+                self.assertEqual(out.count(fidelity), 1)
+                self.assertNotIn(cost, out)
+                self.assertNotIn("unity-art-3d/", out)
+
+    def test_smear_frames_and_spine_can_share_one_action(self):
+        for task in ("手绘逐帧和速度变形帧", "Spine 挥刀加拖影帧", "局部逐帧 Smear Frames"):
+            with self.subTest(task=task):
+                out = self.cli("context", "--task", task)
+                self.assertEqual(out.count("unity-art-animation/SKILL.md"), 1)
+                self.assertIn("Spine 分件与播放", out)
+                self.assertIn("用逐帧表现速度和冲击", out)
+        self.assertNotIn("unity-art-animation/", self.cli("context", "--task", "用拖尾特效表现速度感"))
 
     def test_inventory_and_static_requests_keep_project_limits(self):
         inventory = self.cli("context", "--project", "灰钟挽歌", "--task", "只盘点菜单中角色待机和出现特效")
