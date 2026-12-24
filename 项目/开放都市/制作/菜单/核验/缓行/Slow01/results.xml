@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="13" result="Failed(Child)" total="13" passed="11" failed="2" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-24 08:29:40Z" end-time="2026-12-24 08:29:43Z" duration="3.4522438">
+  <test-suite type="TestSuite" id="1000" name="开放都市" fullname="开放都市" runstate="Runnable" testcasecount="77" result="Failed" site="Child" start-time="2026-12-24 08:29:40Z" end-time="2026-12-24 08:29:43Z" duration="3.452244" total="13" passed="11" failed="2" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1092" name="Starter.PlayMode.dll" fullname="D:/やりたい放題/开放都市_clone_0/Library/ScriptAssemblies/Starter.PlayMode.dll" runstate="Runnable" testcasecount="77" result="Failed" site="Child" start-time="2026-12-24 08:29:40Z" end-time="2026-12-24 08:29:43Z" duration="3.445656" total="13" passed="11" failed="2" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="35148" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1093" name="Starter" fullname="Starter" runstate="Runnable" testcasecount="77" result="Failed" site="Child" start-time="2026-12-24 08:29:40Z" end-time="2026-12-24 08:29:43Z" duration="3.444859" total="13" passed="11" failed="2" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1094" name="Tests" fullname="Starter.Tests" runstate="Runnable" testcasecount="77" result="Failed" site="Child" start-time="2026-12-24 08:29:40Z" end-time="2026-12-24 08:29:43Z" duration="3.444422" total="13" passed="11" failed="2" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestFixture" id="1001" name="PauseCapture" fullname="Starter.Tests.PauseCapture" classname="Starter.Tests.PauseCapture" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-24 08:29:40Z" end-time="2026-12-24 08:29:42Z" duration="2.197014" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1002" name="RenderMenus" fullname="Starter.Tests.PauseCapture.RenderMenus" methodname="RenderMenus" classname="Starter.Tests.PauseCapture" runstate="Runnable" seed="1362754926" result="Passed" start-time="2026-12-24 08:29:40Z" end-time="2026-12-24 08:29:42Z" duration="2.186911" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[YooAssets initialize !
+Create resource package : DefaultPackage
+The package DefaultPackage create file system : YooAsset.DefaultBuildinFileSystem
+YooAsset use default settings.
+Save application foot print : 1.0
+Search cache files elapsed time 0.0 seconds
+Work threads : 1600, IO threads : 200
+Verify max concurrency : 200
+Verify cache files elapsed time 0.0 seconds
+Package 'DefaultPackage' 'DefaultUnpackFileSystem' cached files count : 0
+Package 'DefaultPackage' buildin catalog files count : 10
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1003" name="PauseMenuTests" fullname="Starter.Tests.PauseMenuTests" classname="Starter.Tests.PauseMenuTests" runstate="Runnable" testcasecount="9" result="Failed" site="Child" start-time="2026-12-24 08:29:42Z" end-time="2026-12-24 08:29:43Z" duration="1.186738" total="9" passed="8" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1007" name="AllPagesEscapeImmediatelyAndOpenInRoam" fullname="Starter.Tests.PauseMenuTests.AllPagesEscapeImmediatelyAndOpenInRoam" methodname="AllPagesEscapeImmediatelyAndOpenInRoam" classname="Starter.Tests.PauseMenuTests" runstate="Runnable" seed="833571216" result="Passed" start-time="2026-12-24 08:29:42Z" end-time="2026-12-24 08:29:42Z" duration="0.192878" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+            </test-case>
+            <test-case id="1004" name="ClockRollsOverAndCancellationPreservesFractionalTime" fullname="Starter.Tests.PauseMenuTests.ClockRollsOverAndCancellationPreservesFractionalTime" methodname="ClockRollsOverAndCancellationPreservesFractionalTime" classname="Starter.Tests.PauseMenuTests" runstate="Runnable" seed="1878979486" result="Passed" start-time="2026-12-24 08:29:42Z" end-time="2026-12-24 08:29:42Z" duration="0.011893" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1011" name="FourPresetsReachStreetLightingWithoutMovingTheCamera" fullname="Starter.Tests.PauseMenuTests.FourPresetsReachStreetLightingWithoutMovingTheCamera" methodname="FourPresetsReachStreetLightingWithoutMovingTheCamera" classname="Starter.Tests.PauseMenuTests" runstate="Runnable" seed="422836729" result="Passed" start-time="2026-12-24 08:29:42Z" end-time="2026-12-24 08:29:42Z" duration="0.076459" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+            </test-case>
+            <test-case id="1006" name="InterruptedAdjustmentCancelsOnRebindDisableAndLostFocus" fullname="Starter.Tests.PauseMenuTests.InterruptedAdjustmentCancelsOnRebindDisableAndLostFocus" methodname="InterruptedAdjustmentCancelsOnRebindDisableAndLostFocus" classname="Starter.Tests.PauseMenuTests" runstate="Runnable" seed="1917757242" result="Passed" start-time="2026-12-24 08:29:42Z" end-time="2026-12-24 08:29:42Z" duration="0.014691" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1008" name="OppositeInputsTakeOverWithoutReplayingOldPage" fullname="Starter.Tests.PauseMenuTests.OppositeInputsTakeOverWithoutReplayingOldPage" methodname="OppositeInputsTakeOverWithoutReplayingOldPage" classname="Starter.Tests.PauseMenuTests" runstate="Runnable" seed="1088613073" result="Passed" start-time="2026-12-24 08:29:42Z" end-time="2026-12-24 08:29:42Z" duration="0.022594" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1010" name="PointerTargetsOnlyLiveSelection" fullname="Starter.Tests.PauseMenuTests.PointerTargetsOnlyLiveSelection" methodname="PointerTargetsOnlyLiveSelection" classname="Starter.Tests.PauseMenuTests" runstate="Runnable" seed="243187585" result="Failed" start-time="2026-12-24 08:29:42Z" end-time="2026-12-24 08:29:42Z" duration="0.024397" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[  Expected: False
+  But was:  True
+]]></message>
+                <stack-trace><![CDATA[at Starter.Tests.PauseMenuTests.PointerTargetsOnlyLiveSelection () [0x001ba] in D:\やりたい放題\开放都市_clone_0\Assets\Game\Tests\PauseMenuTests.cs:288
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1005" name="PresetsButtonsAndHeldAdjustmentShareThePreview" fullname="Starter.Tests.PauseMenuTests.PresetsButtonsAndHeldAdjustmentShareThePreview" methodname="PresetsButtonsAndHeldAdjustmentShareThePreview" classname="Starter.Tests.PauseMenuTests" runstate="Runnable" seed="1015337369" result="Passed" start-time="2026-12-24 08:29:42Z" end-time="2026-12-24 08:29:42Z" duration="0.032203" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1009" name="RealTimeMotionContinuesAtZeroTimeScale" fullname="Starter.Tests.PauseMenuTests.RealTimeMotionContinuesAtZeroTimeScale" methodname="RealTimeMotionContinuesAtZeroTimeScale" classname="Starter.Tests.PauseMenuTests" runstate="Runnable" seed="401137918" result="Passed" start-time="2026-12-24 08:29:42Z" end-time="2026-12-24 08:29:43Z" duration="0.757861" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+            </test-case>
+            <test-case id="1012" name="StreetJumpSuspendsAndResumesWithFilteredInput" fullname="Starter.Tests.PauseMenuTests.StreetJumpSuspendsAndResumesWithFilteredInput" methodname="StreetJumpSuspendsAndResumesWithFilteredInput" classname="Starter.Tests.PauseMenuTests" runstate="Runnable" seed="810950154" result="Passed" start-time="2026-12-24 08:29:43Z" end-time="2026-12-24 08:29:43Z" duration="0.050613" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1013" name="PauseSequenceTests" fullname="Starter.Tests.PauseSequenceTests" classname="Starter.Tests.PauseSequenceTests" runstate="Runnable" testcasecount="3" result="Failed" site="Child" start-time="2026-12-24 08:29:43Z" end-time="2026-12-24 08:29:43Z" duration="0.057431" total="3" passed="2" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1015" name="InterruptedExpansionReturnsToDistrictAndSameActor" fullname="Starter.Tests.PauseSequenceTests.InterruptedExpansionReturnsToDistrictAndSameActor" methodname="InterruptedExpansionReturnsToDistrictAndSameActor" classname="Starter.Tests.PauseSequenceTests" runstate="Runnable" seed="2059763975" result="Passed" start-time="2026-12-24 08:29:43Z" end-time="2026-12-24 08:29:43Z" duration="0.020452" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1016" name="InterruptingAnInterruptPreservesRenderedPoseAndPosition" fullname="Starter.Tests.PauseSequenceTests.InterruptingAnInterruptPreservesRenderedPoseAndPosition" methodname="InterruptingAnInterruptPreservesRenderedPoseAndPosition" classname="Starter.Tests.PauseSequenceTests" runstate="Runnable" seed="12747156" result="Passed" start-time="2026-12-24 08:29:43Z" end-time="2026-12-24 08:29:43Z" duration="0.019211" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1014" name="SixDirectedClipsCommitFocusBeforeMovement" fullname="Starter.Tests.PauseSequenceTests.SixDirectedClipsCommitFocusBeforeMovement" methodname="SixDirectedClipsCommitFocusBeforeMovement" classname="Starter.Tests.PauseSequenceTests" runstate="Runnable" seed="303996992" result="Failed" start-time="2026-12-24 08:29:43Z" end-time="2026-12-24 08:29:43Z" duration="0.016538" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[  Expected: True
+  But was:  False
+]]></message>
+                <stack-trace><![CDATA[at Starter.Tests.PauseSequenceTests.SixDirectedClipsCommitFocusBeforeMovement () [0x001d8] in D:\やりたい放題\开放都市_clone_0\Assets\Game\Tests\PauseSequenceTests.cs:59
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[Roam -> District  hip travel 224.7  arm 51.9  leg 51.9
+District -> Controls  hip travel 224.8  arm 55.0  leg 48.9
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

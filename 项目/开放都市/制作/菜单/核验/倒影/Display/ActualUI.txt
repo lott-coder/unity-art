@@ -1,0 +1,13 @@
+full Roam -> District ticks 48 wash 5 settled True
+full District -> Controls ticks 48 wash 6 settled True
+full Controls -> Roam ticks 48 wash 5 settled True
+full Roam -> Controls ticks 48 wash 6 settled True
+full Controls -> District ticks 48 wash 6 settled True
+full District -> Roam ticks 48 wash 6 settled True
+redirect Roam -> District ticks 5 wash 0 settled False
+redirect District -> Controls ticks 10 wash 3 settled False
+redirect Controls -> Roam ticks 4 wash 0 settled False
+redirect Roam -> Controls ticks 15 wash 6 settled False
+redirect Controls -> District ticks 22 wash 6 settled True
+redirect District -> Roam ticks 48 wash 6 settled True
+Wrong selection/endpoint: 0; overlapping portraits: 0

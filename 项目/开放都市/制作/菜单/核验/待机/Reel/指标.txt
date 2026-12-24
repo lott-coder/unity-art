@@ -1,0 +1,16 @@
+440 608 legs mean abs delta, min 8.687514 max 15.887925
+outliers []
+646 749 legs mean abs delta, min 6.7343507 max 15.660521
+outliers []
+topY -7.622 7.858
+wind 0.091 0.952
+hair 0.055 0.945
+hood 0.054 0.946
+lid 0.08 0.91
+near 0.0 0.834
+far 0.24 0.965
+chest 0.105 0.976
+scale 0.44 1.0
+long 0.0914 0.9525
+short 0.0913 0.9525
+D:\やりたい放題\开放都市\Assets\StreamingAssets\yoo\DefaultPackage\DefaultPackage_20261224092704062.bytes

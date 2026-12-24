@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>岑野 · 站前倒影 | 开放都市</title>
+<style>*{box-sizing:border-box}body{background:#14143c;color:#fffdf7;font:16px/1.65 "Microsoft YaHei",sans-serif;margin:auto;padding:26px 4vw;max-width:1400px}header,nav{display:flex;align-items:center;flex-wrap:wrap;gap:10px}h1{font-size:clamp(24px,3vw,42px);font-style:italic;letter-spacing:-1px;margin:0 auto 8px 0}small{font-weight:bold;letter-spacing:.08em;color:#b5ceff}video{background:#110e1b;width:100%;display:block;max-height:74vh;object-fit:contain}nav{margin-top:18px}button,a{font:700 16px/1.6 inherit;color:inherit;text-decoration:none;cursor:pointer;border:none;background:#303078;padding:10px 18px;transform:skew(-8deg)}button:hover,button:focus-visible,a:hover,a:focus-visible{color:#171630;background:#b5ceff}button[aria-pressed=true]{background:#fffdf7;color:#171630}button{font:700 16px "Microsoft YaHei"}#focus{margin-left:auto;background:#e84420;color:white}p{color:#c3ccf4;margin:12px 0}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));gap:14px}section a{padding:0;background:none;transform:none}img{width:100%;display:block;margin-bottom:3px}h2{font-size:22px;margin-top:34px}span{color:#ff6139}</style>
+<header><h1>开放都市　<span>站前倒影</span></h1><small>UNITY　/　1280 × 720　/　48 FPS</small></header>
+<video playsinline controls preload="metadata" poster="预览/倒影/Roam.png" src="预览/倒影/站前倒影.mp4"></video>
+<nav><button data-f="0">夕阳入水</button><button data-f="48">漫游 → 街区</button><button data-f="138">街区 → 操作</button><button data-f="236">操作 → 漫游</button><button data-f="292">反向三连</button><button data-f="447">连续改选</button><button data-f="536">调整时间</button><button id="focus">半速复看</button></nav>
+<p>点击片段可跳看六个方向。9.40 秒起连续改选，11.25 秒展开调时。清晨、正午、黄昏和夜晚沿用同一机位。应用后收回导览，再返回街道。</p>
+<h2>停驻画面 <small>　点击看原图</small></h2><section>
+<a href="预览/倒影/Roam.png"><img src="预览/倒影/Roam.png" alt="岑野从站前高架的倒影中探出手">漫游</a>
+<a href="预览/倒影/District.png"><img src="预览/倒影/District.png" alt="蹬跃让出步行路线图">街区</a>
+<a href="预览/倒影/Controls.png"><img src="预览/倒影/Controls.png" alt="撑地落定与四组输入">操作</a>
+<a href="预览/倒影/Entry.png"><img src="预览/倒影/Entry.png" alt="漫游时钟与首次菜单提示">漫游入口</a>
+<a href="预览/倒影/Morning.png"><img src="预览/倒影/Morning.png" alt="晨光下的广场">清晨　06:00</a>
+<a href="预览/倒影/Noon.png"><img src="预览/倒影/Noon.png" alt="午后的街道">正午　12:00</a>
+<a href="预览/倒影/Dusk.png"><img src="预览/倒影/Dusk.png" alt="落日下的站前街道">黄昏　18:00</a>
+<a href="预览/倒影/Night.png"><img src="预览/倒影/Night.png" alt="街灯点亮商店街">夜晚　22:00</a>
+</section><p>主场景 PlayMode 以固定步长采样。原机位的街景先绘制，界面单独叠加。三张人物原画保持定格，动效由水面、线路和文字承担。</p>
+<p><a href="预览/倒影/站前倒影.mp4">下载原片</a> <a href="核验/倒影/Display/切页.png">切页逐帧</a> <a href="核验/倒影/Display/开场.png">开场逐帧</a></p><script>const v=document.querySelector('video'),b=[...document.querySelectorAll('[data-f]')],z=document.getElementById('focus');for(const t of b)t.onclick=()=>{v.currentTime=t.dataset.f/48;v.play()};z.onclick=()=>{v.playbackRate=v.playbackRate===1?.5:1;z.textContent=v.playbackRate===1?'半速复看':'恢复原速'};v.ontimeupdate=()=>{const c=b.filter(x=>+x.dataset.f<=v.currentTime*48).pop();for(const t of b)t.setAttribute('aria-pressed',t===c)}</script></html>

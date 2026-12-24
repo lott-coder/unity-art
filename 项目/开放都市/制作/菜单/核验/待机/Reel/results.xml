@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="13" result="Passed" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-24 09:27:16Z" end-time="2026-12-24 09:27:19Z" duration="3.5379047">
+  <test-suite type="TestSuite" id="1000" name="开放都市" fullname="开放都市" runstate="Runnable" testcasecount="77" result="Passed" start-time="2026-12-24 09:27:16Z" end-time="2026-12-24 09:27:19Z" duration="3.537905" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1092" name="Starter.PlayMode.dll" fullname="D:/やりたい放題/开放都市_clone_0/Library/ScriptAssemblies/Starter.PlayMode.dll" runstate="Runnable" testcasecount="77" result="Passed" start-time="2026-12-24 09:27:16Z" end-time="2026-12-24 09:27:19Z" duration="3.531899" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="14396" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1093" name="Starter" fullname="Starter" runstate="Runnable" testcasecount="77" result="Passed" start-time="2026-12-24 09:27:16Z" end-time="2026-12-24 09:27:19Z" duration="3.531211" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1094" name="Tests" fullname="Starter.Tests" runstate="Runnable" testcasecount="77" result="Passed" start-time="2026-12-24 09:27:16Z" end-time="2026-12-24 09:27:19Z" duration="3.530822" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="PauseCapture" fullname="Starter.Tests.PauseCapture" classname="Starter.Tests.PauseCapture" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-24 09:27:16Z" end-time="2026-12-24 09:27:18Z" duration="2.212608" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1002" name="RenderMenus" fullname="Starter.Tests.PauseCapture.RenderMenus" methodname="RenderMenus" classname="Starter.Tests.PauseCapture" runstate="Runnable" seed="1108941055" result="Passed" start-time="2026-12-24 09:27:16Z" end-time="2026-12-24 09:27:18Z" duration="2.203214" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[YooAssets initialize !
+Create resource package : DefaultPackage
+The package DefaultPackage create file system : YooAsset.DefaultBuildinFileSystem
+YooAsset use default settings.
+Search cache files elapsed time 0.0 seconds
+Work threads : 1600, IO threads : 200
+Verify max concurrency : 200
+Verify cache files elapsed time 0.0 seconds
+Package 'DefaultPackage' 'DefaultUnpackFileSystem' cached files count : 0
+Package 'DefaultPackage' buildin catalog files count : 10
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1003" name="PauseMenuTests" fullname="Starter.Tests.PauseMenuTests" classname="Starter.Tests.PauseMenuTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-24 09:27:18Z" end-time="2026-12-24 09:27:19Z" duration="1.241747" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1007" name="AllPagesEscapeImmediatelyAndOpenInRoam" fullname="Starter.Tests.PauseMenuTests.AllPagesEscapeImmediatelyAndOpenInRoam" methodname="AllPagesEscapeImmediatelyAndOpenInRoam" classname="Starter.Tests.PauseMenuTests" runstate="Runnable" seed="1076399551" result="Passed" start-time="2026-12-24 09:27:18Z" end-time="2026-12-24 09:27:18Z" duration="0.240923" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+            </test-case>
+            <test-case id="1004" name="ClockRollsOverAndCancellationPreservesFractionalTime" fullname="Starter.Tests.PauseMenuTests.ClockRollsOverAndCancellationPreservesFractionalTime" methodname="ClockRollsOverAndCancellationPreservesFractionalTime" classname="Starter.Tests.PauseMenuTests" runstate="Runnable" seed="109819563" result="Passed" start-time="2026-12-24 09:27:18Z" end-time="2026-12-24 09:27:18Z" duration="0.012746" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1011" name="FourPresetsReachStreetLightingWithoutMovingTheCamera" fullname="Starter.Tests.PauseMenuTests.FourPresetsReachStreetLightingWithoutMovingTheCamera" methodname="FourPresetsReachStreetLightingWithoutMovingTheCamera" classname="Starter.Tests.PauseMenuTests" runstate="Runnable" seed="1488146601" result="Passed" start-time="2026-12-24 09:27:18Z" end-time="2026-12-24 09:27:18Z" duration="0.082739" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+            </test-case>
+            <test-case id="1006" name="InterruptedAdjustmentCancelsOnRebindDisableAndLostFocus" fullname="Starter.Tests.PauseMenuTests.InterruptedAdjustmentCancelsOnRebindDisableAndLostFocus" methodname="InterruptedAdjustmentCancelsOnRebindDisableAndLostFocus" classname="Starter.Tests.PauseMenuTests" runstate="Runnable" seed="1199291386" result="Passed" start-time="2026-12-24 09:27:18Z" end-time="2026-12-24 09:27:18Z" duration="0.019956" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1008" name="OppositeInputsTakeOverWithoutReplayingOldPage" fullname="Starter.Tests.PauseMenuTests.OppositeInputsTakeOverWithoutReplayingOldPage" methodname="OppositeInputsTakeOverWithoutReplayingOldPage" classname="Starter.Tests.PauseMenuTests" runstate="Runnable" seed="882103804" result="Passed" start-time="2026-12-24 09:27:18Z" end-time="2026-12-24 09:27:18Z" duration="0.024082" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1010" name="PointerTargetsOnlyLiveSelection" fullname="Starter.Tests.PauseMenuTests.PointerTargetsOnlyLiveSelection" methodname="PointerTargetsOnlyLiveSelection" classname="Starter.Tests.PauseMenuTests" runstate="Runnable" seed="2119143642" result="Passed" start-time="2026-12-24 09:27:18Z" end-time="2026-12-24 09:27:18Z" duration="0.020956" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1005" name="PresetsButtonsAndHeldAdjustmentShareThePreview" fullname="Starter.Tests.PauseMenuTests.PresetsButtonsAndHeldAdjustmentShareThePreview" methodname="PresetsButtonsAndHeldAdjustmentShareThePreview" classname="Starter.Tests.PauseMenuTests" runstate="Runnable" seed="253844463" result="Passed" start-time="2026-12-24 09:27:18Z" end-time="2026-12-24 09:27:18Z" duration="0.035940" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1009" name="RealTimeMotionContinuesAtZeroTimeScale" fullname="Starter.Tests.PauseMenuTests.RealTimeMotionContinuesAtZeroTimeScale" methodname="RealTimeMotionContinuesAtZeroTimeScale" classname="Starter.Tests.PauseMenuTests" runstate="Runnable" seed="1167791631" result="Passed" start-time="2026-12-24 09:27:18Z" end-time="2026-12-24 09:27:19Z" duration="0.748597" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+            </test-case>
+            <test-case id="1012" name="StreetJumpSuspendsAndResumesWithFilteredInput" fullname="Starter.Tests.PauseMenuTests.StreetJumpSuspendsAndResumesWithFilteredInput" methodname="StreetJumpSuspendsAndResumesWithFilteredInput" classname="Starter.Tests.PauseMenuTests" runstate="Runnable" seed="729813935" result="Passed" start-time="2026-12-24 09:27:19Z" end-time="2026-12-24 09:27:19Z" duration="0.052892" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1013" name="PauseSequenceTests" fullname="Starter.Tests.PauseSequenceTests" classname="Starter.Tests.PauseSequenceTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-24 09:27:19Z" end-time="2026-12-24 09:27:19Z" duration="0.073617" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1015" name="InterruptedExpansionReturnsToDistrictAndSameActor" fullname="Starter.Tests.PauseSequenceTests.InterruptedExpansionReturnsToDistrictAndSameActor" methodname="InterruptedExpansionReturnsToDistrictAndSameActor" classname="Starter.Tests.PauseSequenceTests" runstate="Runnable" seed="408813645" result="Passed" start-time="2026-12-24 09:27:19Z" end-time="2026-12-24 09:27:19Z" duration="0.021426" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1016" name="InterruptingAnInterruptPreservesRenderedPoseAndPosition" fullname="Starter.Tests.PauseSequenceTests.InterruptingAnInterruptPreservesRenderedPoseAndPosition" methodname="InterruptingAnInterruptPreservesRenderedPoseAndPosition" classname="Starter.Tests.PauseSequenceTests" runstate="Runnable" seed="1691195161" result="Passed" start-time="2026-12-24 09:27:19Z" end-time="2026-12-24 09:27:19Z" duration="0.020438" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1014" name="SixDirectedClipsCommitFocusBeforeMovement" fullname="Starter.Tests.PauseSequenceTests.SixDirectedClipsCommitFocusBeforeMovement" methodname="SixDirectedClipsCommitFocusBeforeMovement" classname="Starter.Tests.PauseSequenceTests" runstate="Runnable" seed="856477094" result="Passed" start-time="2026-12-24 09:27:19Z" end-time="2026-12-24 09:27:19Z" duration="0.030547" asserts="0">
+              <properties />
+              <output><![CDATA[Roam -> District  hip travel 224.7  arm 51.9  leg 51.9
+District -> Controls  hip travel 224.8  arm 55.0  leg 48.9
+Controls -> Roam  hip travel 224.8  arm 55.2  leg 48.7
+Roam -> Controls  hip travel 224.9  arm 55.4  leg 48.5
+Controls -> District  hip travel 225.0  arm 55.8  leg 48.2
+District -> Roam  hip travel 224.9  arm 55.0  leg 49.0
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

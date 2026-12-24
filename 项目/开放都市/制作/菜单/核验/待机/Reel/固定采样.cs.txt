@@ -1,0 +1,60 @@
+var path=System.IO.Path.Combine(System.IO.Path.GetTempPath(),"cy-living-1224/Reel");
+System.IO.Directory.CreateDirectory(path);
+EditorApplication.delayCall+=delegate(){
+try{
+var menu=UnityEngine.Object.FindObjectOfType<Starter.PauseMenu>();
+var canvas=menu.transform.Find("StationPause").GetComponent<Canvas>();
+var board=canvas.transform.Find("Board");var anim=board.GetComponent<Animator>();var c=board.Find("Stage/CenYe");
+System.Func<string,UnityEngine.UI.Image> im=id=>c.Find(id).GetComponent<UnityEngine.UI.Image>();
+var shoe=im("Stroll/PortraitStroll/Crossing");var head=im("Dive/PortraitDive/Swim");
+var lid=im("Dive/PortraitDive/Swim/Lids");var shin=im("Rest/PortraitRest/Shins");
+var trunk=im("Stroll/PortraitStroll/Torso");
+var zip=im("Rest/PortraitRest/Pillow");var farShin=im("Rest/PortraitRest/FarShin");
+var world=menu.GetComponent<Starter.StationRoam>();
+var target=RenderTexture.GetTemporary(1280,720,24);
+var background=RenderTexture.GetTemporary(1280,720,24);
+var view=world.View;
+var camera=new GameObject("Portrait proof").AddComponent<Camera>();camera.enabled=false;
+camera.orthographic=true;camera.orthographicSize=450;camera.cullingMask=1<<5;camera.clearFlags=CameraClearFlags.Depth;
+camera.targetTexture=target;
+var prev=RenderTexture.active;
+var tex=new Texture2D(1280,720,TextureFormat.RGB24,false);
+var scaler=canvas.GetComponent<UnityEngine.UI.CanvasScaler>();
+var tick=menu.GetType().GetMethod("Tick",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance);
+var input=tick.GetParameters()[0].ParameterType;
+var prefix=path+"/";
+var log=new System.Text.StringBuilder("i,page,adjust,step,stepR,topY,wind,swimY,hair,lid,chest,near,far,scale,minute,mode,timescale,hood,long,short\n");
+try{
+menu.Close();Time.timeScale=0;menu.Open();anim.Update(0);
+scaler.enabled=false;
+canvas.renderMode=RenderMode.ScreenSpaceCamera;canvas.worldCamera=camera;canvas.planeDistance=1f;canvas.scaleFactor=1280f/1600;
+int last=-1;
+using(var file=System.IO.File.Create(prefix+"movie.rgb")){
+for(int i=0;i<1984;i++){
+ if(i==392||i==1780||i==1890||i==1910)menu.Select(Starter.PausePage.District);
+ if(i==976||i==1720||i==1900)menu.Select(Starter.PausePage.Controls);
+ if(i==1650||i==1834||i==1917)menu.Select(Starter.PausePage.Roam);
+ var evt=System.Activator.CreateInstance(input);
+ if(i==611||i==820||i==888) input.GetField("Confirm").SetValue(evt,true);
+ if(i==757)input.GetField("Escape").SetValue(evt,true);
+ if(i==690||i==859){input.GetField("ArrowDown").SetValue(evt,1);input.GetField("Shift").SetValue(evt,true);}
+ tick.Invoke(menu,new object[]{evt,1f/48});
+ anim.Update(1f/48);
+ Canvas.ForceUpdateCanvases();
+ if(world.Clock.DisplayMinute!=last){
+  last=world.Clock.DisplayMinute;view.targetTexture=background;view.Render();view.targetTexture=null;
+ }
+ Graphics.Blit(background,target);camera.Render();
+ RenderTexture.active=target;tex.ReadPixels(new Rect(0,0,1280,720),0,0,false);
+ var data=tex.GetRawTextureData();file.Write(data,0,data.Length);
+ log.AppendLine(string.Join(",",new string[]{i.ToString(),menu.Page.ToString(),menu.IsAdjusting.ToString(),anim.GetCurrentAnimatorStateInfo(1).normalizedTime.ToString("F6"),shoe.color.r.ToString("F5"),trunk.transform.localPosition.y.ToString("F3"),trunk.color.r.ToString("F3"),head.transform.localPosition.y.ToString("F3"),head.color.r.ToString("F3"),lid.color.r.ToString("F3"),zip.color.r.ToString("F3"),shin.color.r.ToString("F3"),farShin.color.r.ToString("F3"),shoe.transform.parent.parent.localScale.x.ToString("F4"),last.ToString(),anim.updateMode.ToString(),Time.timeScale.ToString(),head.color.g.ToString("F4"),im("Stroll/PortraitStroll/Lanyard").color.r.ToString("F4"),im("Stroll/PortraitStroll/Tag").color.r.ToString("F4")}));
+}
+}
+System.IO.File.WriteAllText(prefix+"frames.csv",log.ToString());
+}finally{
+ view.targetTexture=null;camera.targetTexture=null;canvas.renderMode=RenderMode.ScreenSpaceOverlay;canvas.worldCamera=null;scaler.enabled=true;RenderTexture.active=prev;RenderTexture.ReleaseTemporary(target);RenderTexture.ReleaseTemporary(background);
+ UnityEngine.Object.DestroyImmediate(camera.gameObject);UnityEngine.Object.DestroyImmediate(tex);menu.Close();Time.timeScale=1;
+}
+}catch(System.Exception e){System.IO.File.WriteAllText(path+"/err.txt",e.ToString());}
+};
+return path;

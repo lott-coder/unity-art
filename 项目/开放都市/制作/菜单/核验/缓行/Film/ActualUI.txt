@@ -1,0 +1,13 @@
+full Roam -> District ticks 48 focused 48 settled True
+full District -> Controls ticks 48 focused 48 settled True
+full Controls -> Roam ticks 48 focused 48 settled True
+full Roam -> Controls ticks 48 focused 48 settled True
+full Controls -> District ticks 48 focused 48 settled True
+full District -> Roam ticks 48 focused 48 settled True
+redirect Roam -> District ticks 5 focused 5 settled False
+redirect District -> Controls ticks 10 focused 10 settled False
+redirect Controls -> Roam ticks 4 focused 4 settled False
+redirect Roam -> Controls ticks 15 focused 15 settled False
+redirect Controls -> District ticks 22 focused 22 settled False
+redirect District -> Roam ticks 48 focused 48 settled True
+Wrong selection/endpoint: 0; overlapping portraits: 0

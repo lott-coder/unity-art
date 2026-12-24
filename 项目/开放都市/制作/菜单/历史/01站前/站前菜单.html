@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>岑野 · 站前菜单 | 开放都市</title>
+<style>*{box-sizing:border-box}body{background:#151329;color:#fff1cc;font:16px/1.65 "Microsoft YaHei",sans-serif;margin:auto;padding:26px 4vw;max-width:1400px}header,nav{display:flex;align-items:center;flex-wrap:wrap;gap:10px}h1{font-size:clamp(24px,3vw,42px);font-style:italic;letter-spacing:-1px;margin:0 auto 8px 0}small{font-weight:bold;letter-spacing:.08em;color:#87f0d4}video{background:#110e1b;width:100%;display:block;max-height:74vh;object-fit:contain}nav{margin-top:18px}button,a{font:700 16px/1.6 inherit;color:inherit;text-decoration:none;cursor:pointer;border:none;background:#332b4e;padding:10px 18px;transform:skew(-8deg)}button:hover,button:focus-visible,a:hover,a:focus-visible{color:#171630;background:#77f1d7}button[aria-pressed=true]{background:#ffbe47;color:#171630}button{font:700 16px "Microsoft YaHei"}#focus{margin-left:auto;background:#ea442e;color:white}p{color:#c8bcd0;margin:12px 0}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));gap:14px}section a{padding:0;background:none;transform:none}img{width:100%;display:block;margin-bottom:3px}h2{font-size:22px;margin-top:34px}span{color:#ffbb46}</style>
+<header><h1>开放都市　<span>站前菜单</span></h1><small>UNITY　/　1280 × 720　/　48 FPS</small></header>
+<video playsinline controls preload="metadata" poster="预览/Roam.png" src="预览/岑野与站前菜单.mp4"></video>
+<nav><button data-f="0">从头播放</button><button data-f="48">漫游 → 街区</button><button data-f="138">街区 → 操作</button><button data-f="236">操作 → 漫游</button><button data-f="292">反向三连</button><button data-f="447">连续改选</button><button data-f="536">调整时间</button><button id="focus">半速复看</button></nav>
+<p>点选片段可跳到相应动作。调时从 11.25 秒开始，依次预览清晨、正午、黄昏和夜晚，应用后收回导览，最后回到街道。</p>
+<h2>停驻画面 <small>　点击看原图</small></h2><section>
+<a href="预览/Roam.png"><img src="预览/Roam.png" alt="岑野回望站前街区">漫游</a>
+<a href="预览/District.png"><img src="预览/District.png" alt="蹬跃让出步行路线图">街区</a>
+<a href="预览/Controls.png"><img src="预览/Controls.png" alt="撑地落定与四组输入">操作</a>
+<a href="预览/Entry.png"><img src="预览/Entry.png" alt="漫游时钟与首次菜单提示">漫游入口</a>
+<a href="核验/UnityFinal/Morning.png"><img src="核验/UnityFinal/Morning.png" alt="晨光下的广场">清晨　06:00</a>
+<a href="核验/UnityFinal/Noon.png"><img src="核验/UnityFinal/Noon.png" alt="午后的街道">正午　12:00</a>
+<a href="预览/Time.png"><img src="预览/Time.png" alt="落日下的站前街道">黄昏　18:00</a>
+<a href="核验/UnityFinal/Night.png"><img src="核验/UnityFinal/Night.png" alt="街灯点亮商店街">夜晚　22:00</a>
+</section><p>主场景 PlayMode 固定步长采样，使用项目镜头与实际街景。页面用于回看，键鼠操作在游戏内进行。</p>
+<script>const v=document.querySelector('video'),b=[...document.querySelectorAll('[data-f]')],z=document.getElementById('focus');for(const t of b)t.onclick=()=>{v.currentTime=t.dataset.f/48;v.play()};z.onclick=()=>{v.playbackRate=v.playbackRate===1?.5:1;z.textContent=v.playbackRate===1?'半速复看':'恢复原速'};v.ontimeupdate=()=>{const c=b.filter(x=>+x.dataset.f<=v.currentTime*48).pop();for(const t of b)t.setAttribute('aria-pressed',t===c)}</script></html>
