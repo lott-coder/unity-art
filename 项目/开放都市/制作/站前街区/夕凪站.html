@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>夕凪站北口 · 开放都市</title>
+<style>
+*{box-sizing:border-box}
+body{background:#121d2d;color:#fdf2dc;font-family:'Microsoft YaHei',sans-serif;margin:0}
+main{width:min(1420px,94vw);margin:auto;padding:28px 0 60px}
+header,nav,footer,.time{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;padding-bottom:16px;border-bottom:1px solid #31445f}
+header small,.k{color:#fcad71;letter-spacing:.17em;font:bold 13px Arial;letter-spacing:.17em}h1{font-weight:600;font-size:clamp(22px,3vw,38px);margin:5px 0}h2{font-size:19px;margin:28px 0 10px}
+button,a{font:inherit;font-size:14px;text-decoration:none;color:#f9edde;border:1px solid #4b5e73;border-radius:4px;padding:9px 14px;background:#1c2a40;cursor:pointer}
+button:hover,a:hover{border-color:#ffc277}button[aria-pressed=true]{background:#ffc177;color:#172339;border-color:#ffc177;font-weight:bold}
+.time{padding:14px 0}.time button{font-size:16px}nav{margin:14px 0;gap:6px}
+#photo,video{width:100%;display:block;aspect-ratio:16/9;background:#101722;border-radius:4px;object-fit:cover}
+p,footer{font-size:14px;color:#bdc9d8;line-height:1.8;margin:8px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:760px){.grid{display:block}.time button,nav button{padding:7px 9px;font-size:13px}header a{display:none}}
+</style>
+<main>
+<header><div><small>开放都市　 /　 YUNAGI　 01</small><h1>夕凪站北口</h1></div><div><a href="核验/站前平面.png">路线与剖面</a> <a href="接入.md">接入记录</a></div></header>
+<div id="times" class="time"></div>
+<a id="full" style="padding:0;border:0;display:block" href="预览/时间/09_01.jpg" target="_blank"><img id="photo" alt="车站回望" src="预览/时间/09_01.jpg"></a>
+<nav id="views"></nav>
+<p id="caption"></p>
+<p>Unity 2021.3.53f1　/　同一街区与角色，固定镜头和动作采样。选时刻或按左右键对照，点击画面查看 1920 × 1080 原图。</p>
+<div class="grid"><section><h2>从花台到天桥</h2><video controls muted playsinline preload="metadata" poster="预览/时间/06_05.jpg" src="预览/两条路.mp4"></video><p>六段路线采样。沿斑马线直跑、上桥、俯瞰、下坡、出巷和夜间进街。角色按动作片段取样。</p></section>
+<section><h2>站前的一天</h2><video controls muted loop playsinline preload="metadata" poster="预览/时间/18_01.jpg" src="预览/一日.mp4"></video><p>从 09:00 开始，每帧推进三分钟。固定人物和机位，留意钟针、灯火、云层和脚边的影子。</p></section></div>
+<footer><a href="核验/Daylight.txt">光照与钟针检查</a><a href="核验/result.txt">双向通行记录</a><a href="预览/Unity总览.jpg">黄昏空景</a></footer></main>
+<script>
+const data=[['广场','花台左侧是钟塔，右边是上桥口，中间是斑马线。'],['车站回望','从路口看钟塔、站台和车站北口。'],['观景台','左前方的第二道斑马线通向背巷。'],['商店街','穿过红拱，从书店和拉面店之间前往日落剧场。'],['出巷','出巷看见四面钟，过街就能回到广场。'],['上桥','沿双黄边线登高，坡顶向左转。'],['背巷','跟着灯串，通过修理铺、自动贩卖机和停放的单车。'],['分岔','绕过花台右侧，向东上坡。'],['起跳前','花台后仍有一段平地，绕行也能到斑马线。'],['下坡','坡底接商店街入口。'],['桥北','回望高架站台和广场。'],['斑马线','穿过路口看对街海风商店街。']]
+let hour=1,view=1
+const times=['06','09','12','18','22']
+const find=id=>document.getElementById(id)
+function draw(){
+ const f='预览/时间/'+times[hour]+'_'+String(view).padStart(2,'0')+'.jpg'
+ find('photo').src=find('full').href=f
+ find('photo').alt=times[hour]+':00 · '+data[view][0]
+ find('caption').textContent=data[view][1]
+ for(const [id,pick] of [['times',hour],['views',view]])[...find(id).children].forEach((b,i)=>b.setAttribute('aria-pressed',i===pick))
+}
+function buttons(id,list,fn){list.forEach((s,i)=>{let b=document.createElement('button');b.textContent=s;b.onclick=()=>{fn(i);draw()};find(id).append(b)})}
+buttons('times',times.map((x,i)=>x+':00  '+['清晨','入场','正午','夕照','夜晚'][i]),i=>hour=i)
+buttons('views',data.map(x=>x[0]),i=>view=i)
+document.addEventListener('keydown',e=>{if(e.target.tagName==='VIDEO')return;if(e.key==='ArrowRight'||e.key==='ArrowLeft'){hour=(hour+(e.key==='ArrowRight'?1:4))%5;draw()}})
+draw()
+</script></html>

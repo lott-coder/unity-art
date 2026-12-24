@@ -1,0 +1,23 @@
+799 [Interior] Bookshop encounter at (-5.77, 0.02, 38.85), left through alley at (-16.31, 0.02, 38.85)
+845 [Interior] Ramp pass 0.80 m, actor (-13.69, 0.03, -24.00), walker (8.27, 7.13, -23.61)
+891 [Interior] Hotel walk/run at (18.00, 0.03, -2.98), depth 5.0
+932 [Interior] Local walk/run at (-19.00, 0.03, -5.14), depth 5.0
+973 [Interior] Cafe walk/run at (-19.00, 0.03, 4.30), depth 5.0
+1014 [Interior] Soda walk/run at (-9.35, 0.03, 28.00), depth 2.5
+1055 [Interior] Portrait walk/run at (14.00, 0.03, 32.80), depth 5.0
+1096 [Interior] Market walk/run at (19.50, 0.03, 32.80), depth 5.0
+1137 [Interior] Roast walk/run at (25.00, 0.03, 32.80), depth 5.0
+1178 [Interior] Bakery walk/run at (-5.70, 0.03, 34.50), depth 4.0
+1219 [Interior] Ramen walk/run at (5.70, 0.03, 35.10), depth 3.2
+1260 [Interior] Books walk/run at (-5.70, 0.03, 38.85), depth 4.0
+1301 [Interior] Flower walk/run at (5.70, 0.03, 39.70), depth 3.2
+1342 [Interior] Garage walk/run at (-16.00, 0.03, 49.00), depth 5.0
+1383 [Interior] Inn walk/run at (-9.00, 0.03, 49.00), depth 5.0
+1424 [Interior] Cinema walk/run at (-2.00, 0.03, 49.00), depth 5.0
+1465 [Interior] Vinyl walk/run at (5.00, 0.03, 49.00), depth 5.0
+1506 [Interior] Juice walk/run at (12.00, 0.03, 49.00), depth 5.0
+1547 [Interior] Film walk/run at (19.00, 0.03, 49.00), depth 5.0
+1733 [People] 56 visits to 17 places. Books 11.9s, clearance 0.569m. main True west True wait True bridge True platform True ramp True. Stalls 
+1865 [People] 58 visits to 20 places. Books 8.0s, clearance 0.577m. main True west True wait True bridge True platform True ramp True. Stalls 7 (11.60, 0.00, 45.49) from (12.00, 0.00, 47.00) to (19.00, 0.00, 47.00) at 135.7s / 7 (11.61, 0.00, 45.37) from (12.00, 0.00, 47.00) to (19.00, 0.00, 47.00) at 159.7s / 7 (11.61, 0.00, 45.44) from (12.00, 0.00, 47.00) to (19.00, 0.00, 47.00) at 183.7s / 7 (11.62, 0.00, 45.41) from (12.00, 0.00, 47.00) to (19.00, 0.00, 47.00) at 207.7s
+2800 [Traffic] Walked through x=0 to (0.00, 0.03, 25.43), green at t=7.02
+2840 [Traffic] Walked through x=-16.4 to (-16.40, 0.03, 10.59), green at t=7.08

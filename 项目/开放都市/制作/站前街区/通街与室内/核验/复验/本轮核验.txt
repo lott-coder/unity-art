@@ -1,0 +1,23 @@
+825 [Interior] Bookshop encounter at (-5.77, 0.02, 38.85), left through alley at (-16.31, 0.02, 38.85)
+871 [Interior] Ramp pass 0.80 m, actor (-13.69, 0.03, -24.00), walker (8.27, 7.13, -23.61)
+917 [Interior] Hotel walk/run at (18.00, 0.03, -2.98), depth 5.0
+958 [Interior] Local walk/run at (-19.00, 0.03, -5.14), depth 5.0
+999 [Interior] Cafe walk/run at (-19.00, 0.03, 4.30), depth 5.0
+1040 [Interior] Soda walk/run at (-9.35, 0.03, 28.00), depth 2.5
+1081 [Interior] Portrait walk/run at (14.00, 0.03, 32.80), depth 5.0
+1122 [Interior] Market walk/run at (19.50, 0.03, 32.80), depth 5.0
+1163 [Interior] Roast walk/run at (25.00, 0.03, 32.80), depth 5.0
+1204 [Interior] Bakery walk/run at (-5.70, 0.03, 34.50), depth 4.0
+1245 [Interior] Ramen walk/run at (5.70, 0.03, 35.10), depth 3.2
+1286 [Interior] Books walk/run at (-5.70, 0.03, 38.85), depth 4.0
+1327 [Interior] Flower walk/run at (5.70, 0.03, 39.70), depth 3.2
+1368 [Interior] Garage walk/run at (-16.00, 0.03, 49.00), depth 5.0
+1409 [Interior] Inn walk/run at (-9.00, 0.03, 49.00), depth 5.0
+1450 [Interior] Cinema walk/run at (-2.00, 0.03, 49.00), depth 5.0
+1491 [Interior] Vinyl walk/run at (5.00, 0.03, 49.00), depth 5.0
+1532 [Interior] Juice walk/run at (12.00, 0.03, 49.00), depth 5.0
+1573 [Interior] Film walk/run at (19.00, 0.03, 49.00), depth 5.0
+1805 [People] 59 visits to 18 places. Books 11.9s, clearance 0.699m. main True west True wait True bridge True platform True ramp True. Stalls 
+1937 [People] 57 visits to 17 places. Books 8.0s, clearance 0.561m. main True west True wait True bridge True platform True ramp True. Stalls 
+3364 [Traffic] Walked through x=0 to (0.00, 0.03, 25.43), green at t=7.02
+3445 [Traffic] Walked through x=-16.4 to (-16.40, 0.03, 10.59), green at t=7.08

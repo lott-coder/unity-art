@@ -1,0 +1,41 @@
+821 [Interior] Ramp pass 0.80 m, actor (-13.69, 0.03, -24.00), walker (8.27, 7.13, -23.61)
+867 [Interior] Hotel walk/run at (18.00, 0.03, -2.98), depth 5.0
+908 [Interior] Local walk/run at (-19.00, 0.03, -5.14), depth 5.0
+949 [Interior] Cafe walk/run at (-19.00, 0.03, 4.30), depth 5.0
+990 [Interior] Soda walk/run at (-9.35, 0.03, 28.00), depth 2.5
+1031 [Interior] Portrait walk/run at (14.00, 0.03, 32.80), depth 5.0
+1072 [Interior] Market walk/run at (19.50, 0.03, 32.80), depth 5.0
+1113 [Interior] Roast walk/run at (25.00, 0.03, 32.80), depth 5.0
+1154 [Interior] Bakery walk/run at (-5.70, 0.03, 34.50), depth 4.0
+1195 [Interior] Ramen walk/run at (5.70, 0.03, 35.10), depth 3.2
+1236 [Interior] Books walk/run at (-5.70, 0.03, 38.85), depth 4.0
+1277 [Interior] Flower walk/run at (5.70, 0.03, 39.70), depth 3.2
+1318 [Interior] Garage walk/run at (-16.00, 0.03, 49.00), depth 5.0
+1359 [Interior] Inn walk/run at (-9.00, 0.03, 49.00), depth 5.0
+1400 [Interior] Cinema walk/run at (-2.00, 0.03, 49.00), depth 5.0
+1441 [Interior] Vinyl walk/run at (5.00, 0.03, 49.00), depth 5.0
+1482 [Interior] Juice walk/run at (12.00, 0.03, 49.00), depth 5.0
+1523 [Interior] Film walk/run at (19.00, 0.03, 49.00), depth 5.0
+2375 [Roam] Walk body 0.233 m, sole 0.000 to 0.000 m, drift 0.0000 m
+2415 [Roam] Run body 0.300 m, sole 0.000 to 0.065 m, drift 0.0078 m
+2473 [Traffic] 300s walks=9, minimum gap=1.66, stops=4
+2513 [Traffic] 18:00 departures in 300s=124, remaining=8/9
+2554 [Traffic] 12:00 departures in 300s=97, remaining=5/4
+2595 [Traffic] 2:00 departures in 300s=49, remaining=2/2
+2642 [Traffic] Entry-1 at (16.40, 4.11, 18.00), visible car pixels=0
+2683 [Traffic] Exit-1 at (16.40, 4.11, 18.00), visible car pixels=0
+2724 [Traffic] Entry1 at (20.80, 4.11, 18.00), visible car pixels=0
+2765 [Traffic] Exit1 at (20.80, 4.11, 18.00), visible car pixels=0
+2836 [Traffic] 9.06m/s, stopped with 0.40m to player axis
+2882 [Traffic] 80s pedestrian starts plaza=6, alley=6, closest bumper=2.06m
+2928 [Traffic] Plaza at (0.00, 0.03, 10.00), visible car pixels=10340
+2969 [Traffic] Headlights at (0.00, 0.03, 10.00), visible car pixels=22059
+3010 [Traffic] BrakeLights at (11.35, 0.03, 11.43), visible car pixels=104179
+3051 [Traffic] TailLights at (11.35, 0.03, 11.43), visible car pixels=204479
+3092 [Traffic] BridgeWest at (16.40, 4.11, 18.00), visible car pixels=7951
+3133 [Traffic] BridgeEast at (20.80, 4.11, 18.00), visible car pixels=3877
+3174 [Traffic] SodaShop at (-7.60, 0.03, 29.20), visible car pixels=19723
+3215 [Traffic] ShopWindow at (-23.00, 0.03, 7.65), visible car pixels=24298
+3268 [Traffic] Walked through x=0 to (0.00, 0.03, 25.43), green at t=7.02
+3308 [Traffic] WestWalk at (-16.40, 0.03, 24.57), visible car pixels=42056
+3349 [Traffic] Walked through x=-16.4 to (-16.40, 0.03, 10.59), green at t=7.08

@@ -1,0 +1,20 @@
+D:/やりたい放題/开放都市_clone_0/Assets 2021.3.53f1 Gamma Intel(R) UHD Graphics 730
+codes 255,180,160,20,40,200,120,100,80
+WheelFL y 0.3 low 0 rot (0.00, 0.00, 0.00)
+WheelFR y 0.3 low 0 rot (0.00, 0.00, 0.00)
+WheelRL y 0.3 low 0 rot (0.00, 0.00, 0.00)
+WheelRR y 0.3 low 0 rot (0.00, 0.00, 0.00)
+Compact (1.9400, 1.5400, 3.8600) meshes 7 verts 23294 tris 13604 materials FleetCompact,FleetSpill,FleetGlass deps Assets/Game/Art/Vehicles/YunagiSpill.shader | Assets/Game/Art/Vehicles/FleetSpill.mat | Assets/Game/Art/Vehicles/YunagiCompactMesh.fbx | Assets/Game/Art/Vehicles/FleetCompact.mat | Assets/Game/Content/Vehicles/YunagiCompact.prefab | Assets/Game/Art/Vehicles/FleetGlass.mat | Assets/Game/Art/Vehicles/YunagiPrint.png | Assets/Game/Art/Vehicles/YunagiGlass.shader | Assets/Game/Art/Vehicles/YunagiCoach.shader
+codes 255,180,160,20,40,140,200,120,100,80
+WheelFL y 0.32 low 0 rot (0.00, 0.00, 0.00)
+WheelFR y 0.32 low 0 rot (0.00, 0.00, 0.00)
+WheelRL y 0.32 low 0 rot (0.00, 0.00, 0.00)
+WheelRR y 0.32 low 0 rot (0.00, 0.00, 0.00)
+Taxi (2.0000, 1.7600, 4.6000) meshes 7 verts 24840 tris 14268 materials FleetTaxi,FleetSpill,FleetGlass deps Assets/Game/Art/Vehicles/YunagiSpill.shader | Assets/Game/Art/Vehicles/FleetSpill.mat | Assets/Game/Content/Vehicles/YunagiTaxi.prefab | Assets/Game/Art/Vehicles/FleetTaxi.mat | Assets/Game/Art/Vehicles/FleetGlass.mat | Assets/Game/Art/Vehicles/YunagiPrint.png | Assets/Game/Art/Vehicles/YunagiGlass.shader | Assets/Game/Art/Vehicles/YunagiTaxiMesh.fbx | Assets/Game/Art/Vehicles/YunagiCoach.shader
+codes 255,180,160,20,40,220,200,120,100,80
+WheelFL y 0.32 low 0 rot (0.00, 0.00, 0.00)
+WheelFR y 0.32 low 0 rot (0.00, 0.00, 0.00)
+WheelRL y 0.32 low 0 rot (0.00, 0.00, 0.00)
+WheelRR y 0.32 low 0 rot (0.00, 0.00, 0.00)
+Van (2.0400, 2.2600, 4.4000) meshes 7 verts 25436 tris 14550 materials FleetVan,FleetSpill,FleetGlass deps Assets/Game/Art/Vehicles/YunagiSpill.shader | Assets/Game/Art/Vehicles/FleetSpill.mat | Assets/Game/Content/Vehicles/YunagiVan.prefab | Assets/Game/Art/Vehicles/FleetVan.mat | Assets/Game/Art/Vehicles/FleetGlass.mat | Assets/Game/Art/Vehicles/YunagiPrint.png | Assets/Game/Art/Vehicles/YunagiVanMesh.fbx | Assets/Game/Art/Vehicles/YunagiGlass.shader | Assets/Game/Art/Vehicles/YunagiCoach.shader
+BC7 1024x1024 2796848

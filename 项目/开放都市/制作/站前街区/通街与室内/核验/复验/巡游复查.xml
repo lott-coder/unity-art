@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="52" result="Failed(Child)" total="52" passed="51" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-24 06:15:29Z" end-time="2026-12-24 06:16:13Z" duration="43.9776283">
+  <test-suite type="TestSuite" id="1000" name="开放都市" fullname="开放都市" runstate="Runnable" testcasecount="68" result="Failed" site="Child" start-time="2026-12-24 06:15:29Z" end-time="2026-12-24 06:16:13Z" duration="43.977628" total="52" passed="51" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1082" name="Starter.PlayMode.dll" fullname="D:/やりたい放題/开放都市_clone_2/Library/ScriptAssemblies/Starter.PlayMode.dll" runstate="Runnable" testcasecount="68" result="Failed" site="Child" start-time="2026-12-24 06:15:29Z" end-time="2026-12-24 06:16:13Z" duration="43.970187" total="52" passed="51" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="13308" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1083" name="Starter" fullname="Starter" runstate="Runnable" testcasecount="68" result="Failed" site="Child" start-time="2026-12-24 06:15:29Z" end-time="2026-12-24 06:16:13Z" duration="43.968947" total="52" passed="51" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1084" name="Tests" fullname="Starter.Tests" runstate="Runnable" testcasecount="68" result="Failed" site="Child" start-time="2026-12-24 06:15:29Z" end-time="2026-12-24 06:16:13Z" duration="43.967967" total="52" passed="51" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestFixture" id="1021" name="StationClockTests" fullname="Starter.Tests.StationClockTests" classname="Starter.Tests.StationClockTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-24 06:15:29Z" end-time="2026-12-24 06:15:29Z" duration="0.078931" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1025" name="ClockFacesLightsAndShaderRestoreWhenUnbound" fullname="Starter.Tests.StationClockTests.ClockFacesLightsAndShaderRestoreWhenUnbound" methodname="ClockFacesLightsAndShaderRestoreWhenUnbound" classname="Starter.Tests.StationClockTests" runstate="Runnable" seed="1183031878" result="Passed" start-time="2026-12-24 06:15:29Z" end-time="2026-12-24 06:15:29Z" duration="0.027607" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1022" name="NewSessionRunsOneGameMinutePerSecondAndWrapsAtMidnight" fullname="Starter.Tests.StationClockTests.NewSessionRunsOneGameMinutePerSecondAndWrapsAtMidnight" methodname="NewSessionRunsOneGameMinutePerSecondAndWrapsAtMidnight" classname="Starter.Tests.StationClockTests" runstate="Runnable" seed="1828371590" result="Passed" start-time="2026-12-24 06:15:29Z" end-time="2026-12-24 06:15:29Z" duration="0.001178" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1023" name="PreviewPreservesFractionsAndOnlyPublishesChangedMinutes" fullname="Starter.Tests.StationClockTests.PreviewPreservesFractionsAndOnlyPublishesChangedMinutes" methodname="PreviewPreservesFractionsAndOnlyPublishesChangedMinutes" classname="Starter.Tests.StationClockTests" runstate="Runnable" seed="283963405" result="Passed" start-time="2026-12-24 06:15:29Z" end-time="2026-12-24 06:15:29Z" duration="0.001703" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1024" name="SunPaletteAndLampPowerAreContinuousThroughAll1440Minutes" fullname="Starter.Tests.StationClockTests.SunPaletteAndLampPowerAreContinuousThroughAll1440Minutes" methodname="SunPaletteAndLampPowerAreContinuousThroughAll1440Minutes" classname="Starter.Tests.StationClockTests" runstate="Runnable" seed="397615158" result="Passed" start-time="2026-12-24 06:15:29Z" end-time="2026-12-24 06:15:29Z" duration="0.036173" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1026" name="StationRoamTests" fullname="Starter.Tests.StationRoamTests" classname="Starter.Tests.StationRoamTests" runstate="Runnable" testcasecount="31" result="Failed" site="Child" start-time="2026-12-24 06:15:29Z" end-time="2026-12-24 06:16:09Z" duration="40.139336" total="31" passed="30" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1031" name="BridgeRoundTripAndUnderpass" fullname="Starter.Tests.StationRoamTests.BridgeRoundTripAndUnderpass" methodname="BridgeRoundTripAndUnderpass" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="903882197" result="Passed" start-time="2026-12-24 06:15:29Z" end-time="2026-12-24 06:15:30Z" duration="1.654921" asserts="0">
+              <properties />
+              <output><![CDATA[YooAssets initialize !
+Create resource package : DefaultPackage
+The package DefaultPackage create file system : YooAsset.DefaultBuildinFileSystem
+YooAsset use default settings.
+Search cache files elapsed time 0.0 seconds
+Work threads : 1600, IO threads : 200
+Verify max concurrency : 200
+Verify cache files elapsed time 0.0 seconds
+Package 'DefaultPackage' 'DefaultUnpackFileSystem' cached files count : 0
+Package 'DefaultPackage' buildin catalog files count : 9
+]]></output>
+            </test-case>
+            <test-case id="1027" name="CameraRelativeWalkRunTurnAndStop" fullname="Starter.Tests.StationRoamTests.CameraRelativeWalkRunTurnAndStop" methodname="CameraRelativeWalkRunTurnAndStop" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="189726389" result="Passed" start-time="2026-12-24 06:15:30Z" end-time="2026-12-24 06:15:31Z" duration="0.176458" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1036" name="DeliveredCharacterUsesGroundAndAirClips" fullname="Starter.Tests.StationRoamTests.DeliveredCharacterUsesGroundAndAirClips" methodname="DeliveredCharacterUsesGroundAndAirClips" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="576197606" result="Passed" start-time="2026-12-24 06:15:31Z" end-time="2026-12-24 06:15:31Z" duration="0.151226" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1035" name="DistrictPreviewDoesNotAdvanceTheSuspendedJump" fullname="Starter.Tests.StationRoamTests.DistrictPreviewDoesNotAdvanceTheSuspendedJump" methodname="DistrictPreviewDoesNotAdvanceTheSuspendedJump" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="1191393447" result="Passed" start-time="2026-12-24 06:15:31Z" end-time="2026-12-24 06:15:31Z" duration="0.067820" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1039" name="InteriorBookshopLinksMarketToAlleyAndBack" fullname="Starter.Tests.StationRoamTests.InteriorBookshopLinksMarketToAlleyAndBack" methodname="InteriorBookshopLinksMarketToAlleyAndBack" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="568428189" result="Passed" start-time="2026-12-24 06:15:31Z" end-time="2026-12-24 06:15:32Z" duration="1.100779" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1041" name="InteriorMeetAWalkerInTheBookshopDoorway" fullname="Starter.Tests.StationRoamTests.InteriorMeetAWalkerInTheBookshopDoorway" methodname="InteriorMeetAWalkerInTheBookshopDoorway" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="372492257" result="Passed" start-time="2026-12-24 06:15:32Z" end-time="2026-12-24 06:15:33Z" duration="1.240641" asserts="0">
+              <properties />
+              <output><![CDATA[[Interior] Bookshop encounter at (-5.77, 0.02, 38.85), left through alley at (-16.31, 0.02, 38.85)
+]]></output>
+            </test-case>
+            <test-case id="1042" name="InteriorPassAnOncomingWalkerOnTheStationRamp" fullname="Starter.Tests.StationRoamTests.InteriorPassAnOncomingWalkerOnTheStationRamp" methodname="InteriorPassAnOncomingWalkerOnTheStationRamp" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="1005003540" result="Passed" start-time="2026-12-24 06:15:33Z" end-time="2026-12-24 06:15:34Z" duration="0.332895" asserts="0">
+              <properties />
+              <output><![CDATA[[Interior] Ramp pass 0.80 m, actor (-13.69, 0.03, -24.00), walker (8.27, 7.13, -23.61)
+]]></output>
+            </test-case>
+            <test-case id="1044" name="InteriorShopThresholdsInBothDirections" fullname="Starter.Tests.StationRoamTests.InteriorShopThresholdsInBothDirections" methodname="InteriorShopThresholdsInBothDirections" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="4857586" result="Passed" start-time="2026-12-24 06:15:34Z" end-time="2026-12-24 06:15:44Z" duration="10.860670" asserts="0">
+              <properties />
+              <output><![CDATA[[Interior] Hotel walk/run at (18.00, 0.03, -2.98), depth 5.0
+[Interior] Local walk/run at (-19.00, 0.03, -5.14), depth 5.0
+[Interior] Cafe walk/run at (-19.00, 0.03, 4.30), depth 5.0
+[Interior] Soda walk/run at (-9.35, 0.03, 28.00), depth 2.5
+[Interior] Portrait walk/run at (14.00, 0.03, 32.80), depth 5.0
+[Interior] Market walk/run at (19.50, 0.03, 32.80), depth 5.0
+[Interior] Roast walk/run at (25.00, 0.03, 32.80), depth 5.0
+[Interior] Bakery walk/run at (-5.70, 0.03, 34.50), depth 4.0
+[Interior] Ramen walk/run at (5.70, 0.03, 35.10), depth 3.2
+[Interior] Books walk/run at (-5.70, 0.03, 38.85), depth 4.0
+[Interior] Flower walk/run at (5.70, 0.03, 39.70), depth 3.2
+[Interior] Garage walk/run at (-16.00, 0.03, 49.00), depth 5.0
+[Interior] Inn walk/run at (-9.00, 0.03, 49.00), depth 5.0
+[Interior] Cinema walk/run at (-2.00, 0.03, 49.00), depth 5.0
+[Interior] Vinyl walk/run at (5.00, 0.03, 49.00), depth 5.0
+[Interior] Juice walk/run at (12.00, 0.03, 49.00), depth 5.0
+[Interior] Film walk/run at (19.00, 0.03, 49.00), depth 5.0
+]]></output>
+            </test-case>
+            <test-case id="1043" name="InteriorStationAndClockGalleryReturnToPlaza" fullname="Starter.Tests.StationRoamTests.InteriorStationAndClockGalleryReturnToPlaza" methodname="InteriorStationAndClockGalleryReturnToPlaza" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="1036179928" result="Passed" start-time="2026-12-24 06:15:44Z" end-time="2026-12-24 06:15:47Z" duration="2.315735" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1040" name="InteriorWindowTrafficAndTimePreviewRemainInOneScene" fullname="Starter.Tests.StationRoamTests.InteriorWindowTrafficAndTimePreviewRemainInOneScene" methodname="InteriorWindowTrafficAndTimePreviewRemainInOneScene" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="1180617565" result="Passed" start-time="2026-12-24 06:15:47Z" end-time="2026-12-24 06:15:48Z" duration="1.193692" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+            </test-case>
+            <test-case id="1029" name="LaunchMomentumAndLandingsAtDifferentHeights" fullname="Starter.Tests.StationRoamTests.LaunchMomentumAndLandingsAtDifferentHeights" methodname="LaunchMomentumAndLandingsAtDifferentHeights" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="2132269980" result="Passed" start-time="2026-12-24 06:15:48Z" end-time="2026-12-24 06:15:48Z" duration="0.281546" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1037" name="LeftAndRightTurnsPreserveTheMovingStride" fullname="Starter.Tests.StationRoamTests.LeftAndRightTurnsPreserveTheMovingStride" methodname="LeftAndRightTurnsPreserveTheMovingStride" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="932953857" result="Passed" start-time="2026-12-24 06:15:48Z" end-time="2026-12-24 06:15:49Z" duration="0.345427" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1034" name="PauseWhileAirborneBlocksLookMovementAndLatchedMenuKeys" fullname="Starter.Tests.StationRoamTests.PauseWhileAirborneBlocksLookMovementAndLatchedMenuKeys" methodname="PauseWhileAirborneBlocksLookMovementAndLatchedMenuKeys" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="1538994914" result="Passed" start-time="2026-12-24 06:15:49Z" end-time="2026-12-24 06:15:49Z" duration="0.133103" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+            </test-case>
+            <test-case id="1057" name="PedestrianFreezeAndGradualNightChange" fullname="Starter.Tests.StationRoamTests.PedestrianFreezeAndGradualNightChange" methodname="PedestrianFreezeAndGradualNightChange" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="540445256" result="Passed" start-time="2026-12-24 06:15:49Z" end-time="2026-12-24 06:15:51Z" duration="2.172696" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[[People] density 20 -> 7
+]]></output>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1060" name="PedestrianJourneysThroughTheDistrict" fullname="Starter.Tests.StationRoamTests.PedestrianJourneysThroughTheDistrict" classname="Starter.Tests.StationRoamTests" runstate="Runnable" testcasecount="2" result="Failed" site="Child" start-time="2026-12-24 06:15:51Z" end-time="2026-12-24 06:15:57Z" duration="5.668577" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-case id="1058" name="PedestrianJourneysThroughTheDistrict(0.1f)" fullname="Starter.Tests.StationRoamTests.PedestrianJourneysThroughTheDistrict(0.1f)" methodname="PedestrianJourneysThroughTheDistrict" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="937713312" result="Passed" start-time="2026-12-24 06:15:51Z" end-time="2026-12-24 06:15:52Z" duration="1.463005" asserts="0">
+                <properties />
+                <output><![CDATA[[People] 20 in scene at start, CenYe(Clone)
+[People] clerk 0.0 (0.00, 0.00, -12.50) -> 3.6 (0.27, 0.00, -6.18) -> 5.3 (0.40, 0.00, -3.14) -> 8.1 (3.54, 0.00, 0.82) -> 12.0 (3.63, 0.00, 7.82) -> 14.2 (0.43, 0.00, 10.09) -> 15.0 (0.40, 0.00, 11.36) -> 51.5 (0.38, 0.00, 24.22) -> 52.4 (0.31, 0.00, 25.86) -> 57.1 (0.29, 0.00, 34.39) -> 59.5 (0.11, 0.00, 38.59) -> 62.0 (-4.40, 0.00, 39.11) -> 63.3 (-6.76, 0.00, 39.14) -> 64.8 (-9.30, 0.00, 39.01) -> 78.9 (-11.77, 0.00, 39.17) -> 80.2 (-14.12, 0.00, 39.21) -> 81.4 (-15.94, 0.00, 39.00) -> 88.5 (-16.68, 0.00, 26.13) -> 89.4 (-16.77, 0.00, 24.68) -> 119.6 (-16.76, 0.00, 11.64) -> 121.0 (-16.38, 0.00, 9.12) -> 123.6 (-16.57, 0.00, 4.58) -> 124.2 (-17.66, 0.00, 4.59) -> 125.5 (-20.02, 0.00, 4.60) -> 127.5 (-23.47, 0.00, 4.46)
+[People] 56 visits to 17 places. Books 11.9s, clearance 0.569m. main True west True wait True bridge True platform True ramp True. Stalls 
+]]></output>
+              </test-case>
+              <test-case id="1059" name="PedestrianJourneysThroughTheDistrict(0.03333334f)" fullname="Starter.Tests.StationRoamTests.PedestrianJourneysThroughTheDistrict(0.03333334f)" methodname="PedestrianJourneysThroughTheDistrict" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="1130789612" result="Failed" start-time="2026-12-24 06:15:52Z" end-time="2026-12-24 06:15:57Z" duration="4.204061" asserts="0">
+                <properties />
+                <failure>
+                  <message><![CDATA[  Expected: <empty>
+  But was:  < "7 (11.60, 0.00, 45.49) from (12.00, 0.00, 47.00) to (19.00, 0.00, 47.00) at 135.7s", "7 (11.61, 0.00, 45.37) from (12.00, 0.00, 47.00) to (19.00, 0.00, 47.00) at 159.7s", "7 (11.61, 0.00, 45.44) from (12.00, 0.00, 47.00) to (19.00, 0.00, 47.00) at 183.7s", "7 (11.62, 0.00, 45.41) from (12.00, 0.00, 47.00) to (19.00, 0.00, 47.00) at 207.7s" >
+]]></message>
+                  <stack-trace><![CDATA[at Starter.Tests.StationRoamTests.PedestrianJourneysThroughTheDistrict (System.Single step) [0x0063f] in D:\やりたい放題\开放都市_clone_2\Assets\Game\Tests\StationRoamTests.Pedestrians.cs:358
+]]></stack-trace>
+                </failure>
+                <output><![CDATA[[People] 20 in scene at start, CenYe(Clone)
+[People] clerk 0.0 (0.00, 0.00, -12.50) -> 3.6 (0.27, 0.00, -6.30) -> 5.3 (0.33, 0.00, -3.28) -> 8.1 (3.47, 0.00, 0.62) -> 12.0 (3.72, 0.00, 7.67) -> 14.2 (0.42, 0.00, 9.98) -> 14.9 (0.40, 0.00, 11.25) -> 51.6 (0.39, 0.00, 24.12) -> 52.5 (0.31, 0.00, 25.69) -> 57.2 (0.29, 0.00, 34.22) -> 59.6 (0.23, 0.00, 38.53) -> 62.1 (-4.27, 0.00, 39.10) -> 63.4 (-6.57, 0.00, 39.15) -> 64.8 (-9.17, 0.00, 39.02) -> 74.9 (-11.57, 0.00, 39.18) -> 76.2 (-13.87, 0.00, 39.16) -> 77.1 (-15.23, 0.00, 39.48) -> 84.4 (-16.66, 0.00, 26.30) -> 85.3 (-16.77, 0.00, 24.73) -> 119.6 (-16.78, 0.00, 11.86) -> 121.0 (-16.39, 0.00, 9.35) -> 123.7 (-16.45, 0.00, 4.62) -> 124.3 (-17.54, 0.00, 4.60) -> 125.5 (-19.84, 0.00, 4.61) -> 127.5 (-23.41, 0.00, 4.47) -> 136.1 (-20.44, 0.00, 4.06) -> 137.4 (-18.14, 0.00, 4.00) -> 138.3 (-16.44, 0.00, 3.95) -> 143.2 (-16.45, 0.00, -4.77) -> 143.8 (-17.54, 0.00, -4.83) -> 145.0 (-19.84, 0.00, -4.83) -> 147.1 (-23.53, 0.00, -4.97) -> 156.5 (-20.44, 0.00, -5.38) -> 157.7 (-18.14, 0.00, -5.44) -> 158.7 (-16.38, 0.00, -5.43) -> 161.7 (-10.89, 0.00, -5.39) -> 163.4 (-8.65, 0.00, -3.37) -> 165.1 (-8.35, 0.00, -0.30) -> 170.0 (-8.24, 0.00, 8.47) -> 172.2 (-4.40, 0.00, 8.10) -> 174.8 (-0.21, 0.00, 9.51) -> 175.8 (0.30, 0.00, 11.31) -> 187.6 (0.38, 0.00, 24.12) -> 188.5 (0.33, 0.00, 25.69) -> 191.2 (1.84, 0.00, 30.44) -> 197.7 (12.61, 0.00, 30.59) -> 201.3 (19.18, 0.00, 30.61) -> 201.8 (19.62, 0.00, 31.41) -> 203.0 (19.78, 0.00, 33.64) -> 205.8 (19.66, 0.00, 38.54) -> 215.1 (19.24, 0.00, 34.23) -> 216.4 (19.20, 0.00, 31.93) -> 216.8 (19.15, 0.00, 31.20)
+[People] 58 visits to 20 places. Books 8.0s, clearance 0.577m. main True west True wait True bridge True platform True ramp True. Stalls 7 (11.60, 0.00, 45.49) from (12.00, 0.00, 47.00) to (19.00, 0.00, 47.00) at 135.7s / 7 (11.61, 0.00, 45.37) from (12.00, 0.00, 47.00) to (19.00, 0.00, 47.00) at 159.7s / 7 (11.61, 0.00, 45.44) from (12.00, 0.00, 47.00) to (19.00, 0.00, 47.00) at 183.7s / 7 (11.62, 0.00, 45.41) from (12.00, 0.00, 47.00) to (19.00, 0.00, 47.00) at 207.7s
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-case id="1050" name="PedestriansGiveWayToARunnerAndNeverBlockTheCamera" fullname="Starter.Tests.StationRoamTests.PedestriansGiveWayToARunnerAndNeverBlockTheCamera" methodname="PedestriansGiveWayToARunnerAndNeverBlockTheCamera" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="833904015" result="Passed" start-time="2026-12-24 06:15:57Z" end-time="2026-12-24 06:15:57Z" duration="0.960774" asserts="0">
+              <properties />
+              <output><![CDATA[[People] head-on run clearance 0.806m, speed 6.00
+]]></output>
+            </test-case>
+            <test-case id="1049" name="PedestriansKeepCrossingAfterAnOverrun" fullname="Starter.Tests.StationRoamTests.PedestriansKeepCrossingAfterAnOverrun" methodname="PedestriansKeepCrossingAfterAnOverrun" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="2130427166" result="Passed" start-time="2026-12-24 06:15:57Z" end-time="2026-12-24 06:15:58Z" duration="0.452247" asserts="0">
+              <properties />
+              <output><![CDATA[[People] green margin 3.78s, cleared to (0.39, 0.00, 24.04), lane released 3.84m
+]]></output>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1056" name="PedestriansPassParkedPlayerOrFindAnotherWay" fullname="Starter.Tests.StationRoamTests.PedestriansPassParkedPlayerOrFindAnotherWay" classname="Starter.Tests.StationRoamTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-24 06:15:58Z" end-time="2026-12-24 06:16:04Z" duration="6.300909" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1051" name="PedestriansPassParkedPlayerOrFindAnotherWay(0.39f,11.65f)" fullname="Starter.Tests.StationRoamTests.PedestriansPassParkedPlayerOrFindAnotherWay(0.39f,11.65f)" methodname="PedestriansPassParkedPlayerOrFindAnotherWay" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="2044382468" result="Passed" start-time="2026-12-24 06:15:58Z" end-time="2026-12-24 06:15:59Z" duration="1.249379" asserts="0">
+                <properties />
+                <output><![CDATA[[People] parked (0.39, 0.03, 11.65), clearance 0.609, 43 arrivals, clerk (-8.33, 0.00, -0.08)
+]]></output>
+              </test-case>
+              <test-case id="1052" name="PedestriansPassParkedPlayerOrFindAnotherWay(-5.7f,38.85f)" fullname="Starter.Tests.StationRoamTests.PedestriansPassParkedPlayerOrFindAnotherWay(-5.7f,38.85f)" methodname="PedestriansPassParkedPlayerOrFindAnotherWay" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="205575505" result="Passed" start-time="2026-12-24 06:15:59Z" end-time="2026-12-24 06:16:00Z" duration="1.249736" asserts="0">
+                <properties />
+                <output><![CDATA[[People] parked (-5.70, 0.03, 38.85), clearance 0.586, 42 arrivals, clerk (21.71, 0.00, -3.17)
+]]></output>
+              </test-case>
+              <test-case id="1053" name="PedestriansPassParkedPlayerOrFindAnotherWay(-11.7f,-19.1f)" fullname="Starter.Tests.StationRoamTests.PedestriansPassParkedPlayerOrFindAnotherWay(-11.7f,-19.1f)" methodname="PedestriansPassParkedPlayerOrFindAnotherWay" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="2024361245" result="Passed" start-time="2026-12-24 06:16:00Z" end-time="2026-12-24 06:16:02Z" duration="1.346218" asserts="0">
+                <properties />
+                <output><![CDATA[[People] parked (-11.70, 0.03, -19.10), clearance 0.581, 52 arrivals, clerk (21.77, 0.00, -3.57)
+]]></output>
+              </test-case>
+              <test-case id="1054" name="PedestriansPassParkedPlayerOrFindAnotherWay(-12.2f,26.48f)" fullname="Starter.Tests.StationRoamTests.PedestriansPassParkedPlayerOrFindAnotherWay(-12.2f,26.48f)" methodname="PedestriansPassParkedPlayerOrFindAnotherWay" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="1596840876" result="Passed" start-time="2026-12-24 06:16:02Z" end-time="2026-12-24 06:16:03Z" duration="1.195364" asserts="0">
+                <properties />
+                <output><![CDATA[[People] parked (-12.20, 0.03, 26.48), clearance 0.584, 45 arrivals, clerk (-8.31, 0.00, 7.91)
+]]></output>
+              </test-case>
+              <test-case id="1055" name="PedestriansPassParkedPlayerOrFindAnotherWay(-16.79f,24.4f)" fullname="Starter.Tests.StationRoamTests.PedestriansPassParkedPlayerOrFindAnotherWay(-16.79f,24.4f)" methodname="PedestriansPassParkedPlayerOrFindAnotherWay" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="1158603367" result="Passed" start-time="2026-12-24 06:16:03Z" end-time="2026-12-24 06:16:04Z" duration="1.257982" asserts="0">
+                <properties />
+                <output><![CDATA[[People] parked (-16.79, 0.03, 24.40), clearance 0.769, 43 arrivals, clerk (-4.68, 2.07, -23.59)
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-case id="1045" name="PedestriansUseEveryShopDoorBothWays" fullname="Starter.Tests.StationRoamTests.PedestriansUseEveryShopDoorBothWays" methodname="PedestriansUseEveryShopDoorBothWays" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="1260247308" result="Passed" start-time="2026-12-24 06:16:04Z" end-time="2026-12-24 06:16:04Z" duration="0.092331" asserts="0">
+              <properties />
+              <output><![CDATA[[People] 18 shop entrances, opposing traffic, blocked 
+]]></output>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1048" name="PedestriansYieldThenClearTheNorthRamp" fullname="Starter.Tests.StationRoamTests.PedestriansYieldThenClearTheNorthRamp" classname="Starter.Tests.StationRoamTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-24 06:16:04Z" end-time="2026-12-24 06:16:05Z" duration="0.988686" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1046" name="PedestriansYieldThenClearTheNorthRamp(True)" fullname="Starter.Tests.StationRoamTests.PedestriansYieldThenClearTheNorthRamp(True)" methodname="PedestriansYieldThenClearTheNorthRamp" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="2123880034" result="Passed" start-time="2026-12-24 06:16:04Z" end-time="2026-12-24 06:16:05Z" duration="0.613975" asserts="0">
+                <properties />
+                <output><![CDATA[[People] north ramp (9.78, 1.61, 27.54) -> (19.67, 4.08, 27.50), yielded 7 steps
+]]></output>
+              </test-case>
+              <test-case id="1047" name="PedestriansYieldThenClearTheNorthRamp(False)" fullname="Starter.Tests.StationRoamTests.PedestriansYieldThenClearTheNorthRamp(False)" methodname="PedestriansYieldThenClearTheNorthRamp" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="1043263864" result="Passed" start-time="2026-12-24 06:16:05Z" end-time="2026-12-24 06:16:05Z" duration="0.373140" asserts="0">
+                <properties />
+                <output><![CDATA[[People] north ramp (12.59, 2.46, 27.98) -> (3.77, 0.00, 28.32), yielded 7 steps
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-case id="1032" name="PlanterBlocksWalkingButAllowsJumpAndDetour" fullname="Starter.Tests.StationRoamTests.PlanterBlocksWalkingButAllowsJumpAndDetour" methodname="PlanterBlocksWalkingButAllowsJumpAndDetour" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="800739285" result="Passed" start-time="2026-12-24 06:16:05Z" end-time="2026-12-24 06:16:06Z" duration="0.566585" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1030" name="PlazaCrossingShoppingStreetAndWestAlleyBothWays" fullname="Starter.Tests.StationRoamTests.PlazaCrossingShoppingStreetAndWestAlleyBothWays" methodname="PlazaCrossingShoppingStreetAndWestAlleyBothWays" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="59865924" result="Passed" start-time="2026-12-24 06:16:06Z" end-time="2026-12-24 06:16:08Z" duration="2.549417" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1038" name="ShoesStayPlantedDuringStraightWalkAndRun" fullname="Starter.Tests.StationRoamTests.ShoesStayPlantedDuringStraightWalkAndRun" methodname="ShoesStayPlantedDuringStraightWalkAndRun" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="1616135175" result="Passed" start-time="2026-12-24 06:16:08Z" end-time="2026-12-24 06:16:09Z" duration="0.271016" asserts="0">
+              <properties />
+              <output><![CDATA[[Roam] Walk body 0.233 m, sole 0.000 to 0.000 m, drift 0.0000 m
+[Roam] Run body 0.300 m, sole 0.000 to 0.065 m, drift 0.0078 m
+]]></output>
+            </test-case>
+            <test-case id="1028" name="StandingJumpSingleApexAndImmediateSecondLaunchAfterLanding" fullname="Starter.Tests.StationRoamTests.StandingJumpSingleApexAndImmediateSecondLaunchAfterLanding" methodname="StandingJumpSingleApexAndImmediateSecondLaunchAfterLanding" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="1825233723" result="Passed" start-time="2026-12-24 06:16:09Z" end-time="2026-12-24 06:16:09Z" duration="0.063093" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1033" name="WallDoesNotFlipOrbitAndLeavingBoundsRecoversOnPlaza" fullname="Starter.Tests.StationRoamTests.WallDoesNotFlipOrbitAndLeavingBoundsRecoversOnPlaza" methodname="WallDoesNotFlipOrbitAndLeavingBoundsRecoversOnPlaza" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="1361891795" result="Passed" start-time="2026-12-24 06:16:09Z" end-time="2026-12-24 06:16:09Z" duration="0.190153" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1061" name="StationTimeSceneTests" fullname="Starter.Tests.StationTimeSceneTests" classname="Starter.Tests.StationTimeSceneTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-24 06:16:09Z" end-time="2026-12-24 06:16:09Z" duration="0.051763" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1062" name="DistrictClockFacesAndStreetLightsFollowPreviewAndNaturalMidnight" fullname="Starter.Tests.StationTimeSceneTests.DistrictClockFacesAndStreetLightsFollowPreviewAndNaturalMidnight" methodname="DistrictClockFacesAndStreetLightsFollowPreviewAndNaturalMidnight" classname="Starter.Tests.StationTimeSceneTests" runstate="Runnable" seed="1456369475" result="Passed" start-time="2026-12-24 06:16:09Z" end-time="2026-12-24 06:16:09Z" duration="0.050069" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1063" name="TrafficFlowTests" fullname="Starter.Tests.TrafficFlowTests" classname="Starter.Tests.TrafficFlowTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-24 06:16:09Z" end-time="2026-12-24 06:16:09Z" duration="0.456292" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1064" name="BothLanesKeepMovingAndEveryWalkClearsBothCrossings" fullname="Starter.Tests.TrafficFlowTests.BothLanesKeepMovingAndEveryWalkClearsBothCrossings" methodname="BothLanesKeepMovingAndEveryWalkClearsBothCrossings" classname="Starter.Tests.TrafficFlowTests" runstate="Runnable" seed="2066113253" result="Passed" start-time="2026-12-24 06:16:09Z" end-time="2026-12-24 06:16:09Z" duration="0.091697" asserts="0">
+              <properties />
+              <output><![CDATA[[Traffic] 300s walks=9, minimum gap=1.66, stops=4
+]]></output>
+            </test-case>
+            <test-case id="1066" name="BridgePavementAndInteriorsHaveNoEffectOnCars" fullname="Starter.Tests.TrafficFlowTests.BridgePavementAndInteriorsHaveNoEffectOnCars" methodname="BridgePavementAndInteriorsHaveNoEffectOnCars" classname="Starter.Tests.TrafficFlowTests" runstate="Runnable" seed="1942339603" result="Passed" start-time="2026-12-24 06:16:09Z" end-time="2026-12-24 06:16:09Z" duration="0.047435" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1070" name="CarInsideCrossingDelaysWalkUntilRearClears" fullname="Starter.Tests.TrafficFlowTests.CarInsideCrossingDelaysWalkUntilRearClears" methodname="CarInsideCrossingDelaysWalkUntilRearClears" classname="Starter.Tests.TrafficFlowTests" runstate="Runnable" seed="1700659169" result="Passed" start-time="2026-12-24 06:16:09Z" end-time="2026-12-24 06:16:09Z" duration="0.005769" asserts="0">
+              <properties />
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1069" name="LastInstantIntrusionQueueAndRelease" fullname="Starter.Tests.TrafficFlowTests.LastInstantIntrusionQueueAndRelease" classname="Starter.Tests.TrafficFlowTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-24 06:16:09Z" end-time="2026-12-24 06:16:09Z" duration="0.142466" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1067" name="LastInstantIntrusionQueueAndRelease(0)" fullname="Starter.Tests.TrafficFlowTests.LastInstantIntrusionQueueAndRelease(0)" methodname="LastInstantIntrusionQueueAndRelease" classname="Starter.Tests.TrafficFlowTests" runstate="Runnable" seed="396852193" result="Passed" start-time="2026-12-24 06:16:09Z" end-time="2026-12-24 06:16:09Z" duration="0.062318" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1068" name="LastInstantIntrusionQueueAndRelease(1)" fullname="Starter.Tests.TrafficFlowTests.LastInstantIntrusionQueueAndRelease(1)" methodname="LastInstantIntrusionQueueAndRelease" classname="Starter.Tests.TrafficFlowTests" runstate="Runnable" seed="1098183788" result="Passed" start-time="2026-12-24 06:16:09Z" end-time="2026-12-24 06:16:09Z" duration="0.078049" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-case id="1065" name="RushHourDayAndMidnightChangeSubsequentArrivals" fullname="Starter.Tests.TrafficFlowTests.RushHourDayAndMidnightChangeSubsequentArrivals" methodname="RushHourDayAndMidnightChangeSubsequentArrivals" classname="Starter.Tests.TrafficFlowTests" runstate="Runnable" seed="1443673494" result="Passed" start-time="2026-12-24 06:16:09Z" end-time="2026-12-24 06:16:09Z" duration="0.164773" asserts="0">
+              <properties />
+              <output><![CDATA[[Traffic] 18:00 departures in 300s=124, remaining=8/9
+[Traffic] 12:00 departures in 300s=97, remaining=5/4
+[Traffic] 2:00 departures in 300s=49, remaining=2/2
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1071" name="TrafficSceneTests" fullname="Starter.Tests.TrafficSceneTests" classname="Starter.Tests.TrafficSceneTests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-12-24 06:16:09Z" end-time="2026-12-24 06:16:13Z" duration="3.231369" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1073" name="BothTunnelGatesHideIncomingAndOutgoingCarsAtNight" fullname="Starter.Tests.TrafficSceneTests.BothTunnelGatesHideIncomingAndOutgoingCarsAtNight" methodname="BothTunnelGatesHideIncomingAndOutgoingCarsAtNight" classname="Starter.Tests.TrafficSceneTests" runstate="Runnable" seed="45987142" result="Passed" start-time="2026-12-24 06:16:09Z" end-time="2026-12-24 06:16:10Z" duration="0.201363" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1078" name="PersonStillInLaneAtGreenHasPriorityThenVehiclesRestart" fullname="Starter.Tests.TrafficSceneTests.PersonStillInLaneAtGreenHasPriorityThenVehiclesRestart" methodname="PersonStillInLaneAtGreenHasPriorityThenVehiclesRestart" classname="Starter.Tests.TrafficSceneTests" runstate="Runnable" seed="785087900" result="Passed" start-time="2026-12-24 06:16:10Z" end-time="2026-12-24 06:16:10Z" duration="0.305535" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1081" name="PreviewCancelAndApplyKeepFleetWheelsAndSignalsFrozenThroughCloseFrame" fullname="Starter.Tests.TrafficSceneTests.PreviewCancelAndApplyKeepFleetWheelsAndSignalsFrozenThroughCloseFrame" methodname="PreviewCancelAndApplyKeepFleetWheelsAndSignalsFrozenThroughCloseFrame" classname="Starter.Tests.TrafficSceneTests" runstate="Runnable" seed="1641600223" result="Passed" start-time="2026-12-24 06:16:10Z" end-time="2026-12-24 06:16:10Z" duration="0.056146" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+            </test-case>
+            <test-case id="1080" name="RunningIntoAndBackingAwayFromStoppedVehicleDoesNotPenetrateOrDisplacePlayer" fullname="Starter.Tests.TrafficSceneTests.RunningIntoAndBackingAwayFromStoppedVehicleDoesNotPenetrateOrDisplacePlayer" methodname="RunningIntoAndBackingAwayFromStoppedVehicleDoesNotPenetrateOrDisplacePlayer" classname="Starter.Tests.TrafficSceneTests" runstate="Runnable" seed="1780619194" result="Passed" start-time="2026-12-24 06:16:10Z" end-time="2026-12-24 06:16:10Z" duration="0.204371" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1077" name="SharedWalkRejectsLateStartsAndWaitsForEachOccupiedLaneSeparately" fullname="Starter.Tests.TrafficSceneTests.SharedWalkRejectsLateStartsAndWaitsForEachOccupiedLaneSeparately" methodname="SharedWalkRejectsLateStartsAndWaitsForEachOccupiedLaneSeparately" classname="Starter.Tests.TrafficSceneTests" runstate="Runnable" seed="1890680054" result="Passed" start-time="2026-12-24 06:16:10Z" end-time="2026-12-24 06:16:11Z" duration="0.263558" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1079" name="SprintFromCurbWithinOneFrameOfMovingBumper" fullname="Starter.Tests.TrafficSceneTests.SprintFromCurbWithinOneFrameOfMovingBumper" methodname="SprintFromCurbWithinOneFrameOfMovingBumper" classname="Starter.Tests.TrafficSceneTests" runstate="Runnable" seed="406064498" result="Passed" start-time="2026-12-24 06:16:11Z" end-time="2026-12-24 06:16:11Z" duration="0.071842" asserts="0">
+              <properties />
+              <output><![CDATA[[Traffic] 9.06m/s, stopped with 0.40m to player axis
+]]></output>
+            </test-case>
+            <test-case id="1076" name="StreetPedestriansEnterOnSteadyGreenAndStayClearOfBumpers" fullname="Starter.Tests.TrafficSceneTests.StreetPedestriansEnterOnSteadyGreenAndStayClearOfBumpers" methodname="StreetPedestriansEnterOnSteadyGreenAndStayClearOfBumpers" classname="Starter.Tests.TrafficSceneTests" runstate="Runnable" seed="568458335" result="Passed" start-time="2026-12-24 06:16:11Z" end-time="2026-12-24 06:16:11Z" duration="0.560042" asserts="0">
+              <properties />
+              <output><![CDATA[[Traffic] 80s pedestrian starts plaza=6, alley=6, closest bumper=2.06m
+]]></output>
+            </test-case>
+            <test-case id="1072" name="ViewsOfTheRoadAndTrafficUnderTheBridge" fullname="Starter.Tests.TrafficSceneTests.ViewsOfTheRoadAndTrafficUnderTheBridge" methodname="ViewsOfTheRoadAndTrafficUnderTheBridge" classname="Starter.Tests.TrafficSceneTests" runstate="Runnable" seed="1255705846" result="Passed" start-time="2026-12-24 06:16:11Z" end-time="2026-12-24 06:16:11Z" duration="0.310486" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1074" name="VisibleCarUsesBodyPaintHeadingAndFourWheelsFromDistance" fullname="Starter.Tests.TrafficSceneTests.VisibleCarUsesBodyPaintHeadingAndFourWheelsFromDistance" methodname="VisibleCarUsesBodyPaintHeadingAndFourWheelsFromDistance" classname="Starter.Tests.TrafficSceneTests" runstate="Runnable" seed="2109890244" result="Passed" start-time="2026-12-24 06:16:11Z" end-time="2026-12-24 06:16:12Z" duration="0.648980" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1075" name="WalkFromPlazaAndBackFromAlley" fullname="Starter.Tests.TrafficSceneTests.WalkFromPlazaAndBackFromAlley" methodname="WalkFromPlazaAndBackFromAlley" classname="Starter.Tests.TrafficSceneTests" runstate="Runnable" seed="1211827473" result="Passed" start-time="2026-12-24 06:16:12Z" end-time="2026-12-24 06:16:13Z" duration="0.601955" asserts="0">
+              <properties />
+              <output><![CDATA[[Traffic] Walked through x=0 to (0.00, 0.03, 25.43), green at t=7.02
+[Traffic] Walked through x=-16.4 to (-16.40, 0.03, 10.59), green at t=7.08
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,16 @@
+15 road conflicts 
+21 road conflicts 
+(0.00, 0.00, -10.00) overlap 
+(-12.00, 0.00, -17.00) overlap 
+(-12.00, 0.00, -24.00) overlap 
+(12.00, 7.80, -23.30) overlap 
+(12.00, 7.80, -17.00) overlap 
+(0.00, 7.80, -17.00) overlap 
+(-8.00, 0.00, 4.00) overlap 
+DuskSurface OpenCity/Yunagi Evening
+SignalLens OpenCity/Traffic Lens
+CoveredRooms OpenCity/Yunagi Evening
+EveningPanorama OpenCity/Yunagi Evening
+PortalShade OpenCity/Lower Road Mist
+StreetlightGlass OpenCity/Opaline
+lights 71 hands 8

@@ -1,0 +1,2 @@
+TrafficFlow.Advance & TrafficVehicle.Bind/Show | Void Advance(Single, Int32, UnityEngine.Vector3, System.Collections.Generic.IReadOnlyList`1[UnityEngine.Vector3])
+1140 frames at 30 fps | peak near road 10 | total 16 | still 1561 | moving 4620 | max Quaternion.Angle difference 0 deg | samples by model L/R 135,2489,2219,449,852,37

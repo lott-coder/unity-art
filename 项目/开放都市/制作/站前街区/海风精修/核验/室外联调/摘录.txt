@@ -1,0 +1,66 @@
+591 System.IO.FileNotFoundException: Could not find file "C:\Users\Administrator\AppData\Local\Temp\OpenTownEnv_a61d\SeaLightCheck\Packages\com.unity.pipeline\Editor\Testing\TestResultCollector.cs.ldtmp"
+1497 [Interior] Bookshop encounter at (-5.77, 0.02, 38.85), left through alley at (-16.31, 0.02, 38.85)
+1543 [Interior] Ramp pass 0.80 m, actor (-13.69, 0.03, -24.00), walker (8.27, 7.13, -23.61)
+1589 [Interior] 20261224073023655 uses 6 packaged models for 20 pedestrians
+1635 [Interior] Hotel walk/run at (18.00, 0.03, -2.98), depth 5.0
+1676 [Interior] Local walk/run at (-19.00, 0.03, -5.14), depth 5.0
+1717 [Interior] Cafe walk/run at (-19.00, 0.03, 4.30), depth 5.0
+1758 [Interior] Soda walk/run at (-9.35, 0.03, 28.00), depth 2.5
+1799 [Interior] Portrait walk/run at (14.00, 0.03, 32.80), depth 5.0
+1840 [Interior] Market walk/run at (19.50, 0.03, 32.80), depth 5.0
+1881 [Interior] Roast walk/run at (25.00, 0.03, 32.80), depth 5.0
+1922 [Interior] Bakery walk/run at (-5.70, 0.03, 34.50), depth 4.0
+1963 [Interior] Ramen walk/run at (5.70, 0.03, 35.10), depth 3.2
+2004 [Interior] Books walk/run at (-5.70, 0.03, 38.85), depth 4.0
+2045 [Interior] Flower walk/run at (5.70, 0.03, 39.70), depth 3.2
+2086 [Interior] Garage walk/run at (-16.00, 0.03, 49.00), depth 5.0
+2127 [Interior] Inn walk/run at (-9.00, 0.03, 49.00), depth 5.0
+2168 [Interior] Cinema walk/run at (-2.00, 0.03, 49.00), depth 5.0
+2209 [Interior] Vinyl walk/run at (5.00, 0.03, 49.00), depth 5.0
+2250 [Interior] Juice walk/run at (12.00, 0.03, 49.00), depth 5.0
+2291 [Interior] Film walk/run at (19.00, 0.03, 49.00), depth 5.0
+2386 [People] followed on foot to (-15.98, 0.03, 36.46), clerk (-16.12, 0.00, 34.43)
+2432 [People] density 20 -> 7
+2457 [People] 20 in scene at start, YunagiClerk(Clone)
+2541 [People] 59 visits to 18 places. Books 11.9s, clearance 0.699m. main True west True wait True bridge True platform True ramp True. Stalls 
+2589 [People] 20 in scene at start, YunagiClerk(Clone)
+2673 [People] 57 visits to 17 places. Books 8.0s, clearance 0.561m. main True west True wait True bridge True platform True ramp True. Stalls 
+2721 [People] head-on run clearance 0.806m, speed 6.00
+2767 [People] green margin 3.78s, cleared to (0.39, 0.00, 24.04), lane released 3.84m
+2813 [People] parked (0.39, 0.03, 11.65), clearance 0.754, 41 arrivals, clerk (0.65, 0.00, 10.89)
+2861 [People] parked (-5.70, 0.03, 38.85), clearance 0.587, 42 arrivals, clerk (0.34, 0.00, 11.43)
+2909 [People] parked (-11.70, 0.03, -19.10), clearance 0.581, 51 arrivals, clerk (0.34, 0.00, 11.43)
+2957 [People] parked (-12.20, 0.03, 26.48), clearance 0.584, 44 arrivals, clerk (-7.23, 1.08, -23.29)
+3005 [People] parked (-16.79, 0.03, 24.40), clearance 0.778, 44 arrivals, clerk (22.43, 0.00, -3.14)
+3053 [People] YunagiEditor(Clone) moved 0.146m, stride 1.316m, sole 0.000m, drift 0.0044m
+3093 [People] YunagiCadet(Clone) moved 0.140m, stride 1.243m, sole 0.000m, drift 0.0112m
+3133 [People] YunagiReader(Clone) moved 0.121m, stride 1.331m, sole 0.000m, drift 0.0032m
+3173 [People] YunagiClerk(Clone) moved 0.182m, stride 1.410m, sole 0.000m, drift 0.0072m
+3213 [People] YunagiShopper(Clone) moved 0.107m, stride 1.248m, sole 0.000m, drift 0.0087m
+3253 [People] YunagiScholar(Clone) moved 0.155m, stride 1.349m, sole 0.000m, drift 0.0011m
+3299 [People] 18 shop entrances, opposing traffic, blocked 
+3345 [People] north ramp (9.79, 1.62, 27.57) -> (19.68, 4.08, 27.50), yielded 7 steps
+3393 [People] north ramp (12.59, 2.46, 27.98) -> (3.77, 0.00, 28.32), yielded 7 steps
+3453 [Roam] Walk body 0.233 m, sole 0.000 to 0.000 m, drift 0.0000 m
+3493 [Roam] Run body 0.300 m, sole 0.000 to 0.065 m, drift 0.0078 m
+3647 [Traffic] 300s walks=9, minimum gap=1.66, stops=4
+3687 [Traffic] 18:00 departures in 300s=124, remaining=8/9
+3728 [Traffic] 12:00 departures in 300s=97, remaining=5/4
+3769 [Traffic] 2:00 departures in 300s=49, remaining=2/2
+3816 [Traffic] Entry-1 at (16.40, 4.11, 18.00), visible car pixels=0
+3857 [Traffic] Exit-1 at (16.40, 4.11, 18.00), visible car pixels=0
+3898 [Traffic] Entry1 at (20.80, 4.11, 18.00), visible car pixels=0
+3939 [Traffic] Exit1 at (20.80, 4.11, 18.00), visible car pixels=0
+4010 [Traffic] 9.06m/s, stopped with 0.40m to player axis
+4056 [Traffic] 80s pedestrian starts plaza=6, alley=6, closest bumper=2.06m
+4102 [Traffic] Plaza at (0.00, 0.03, 10.00), visible car pixels=10417
+4143 [Traffic] Headlights at (0.00, 0.03, 10.00), visible car pixels=21859
+4184 [Traffic] BrakeLights at (11.35, 0.03, 11.43), visible car pixels=90440
+4225 [Traffic] TailLights at (11.35, 0.03, 11.43), visible car pixels=205273
+4266 [Traffic] BridgeWest at (16.40, 4.11, 18.00), visible car pixels=8311
+4307 [Traffic] BridgeEast at (20.80, 4.11, 18.00), visible car pixels=4078
+4348 [Traffic] SodaShop at (-7.60, 0.03, 29.20), visible car pixels=19666
+4389 [Traffic] ShopWindow at (-23.00, 0.03, 7.65), visible car pixels=24238
+4442 [Traffic] Walked through x=0 to (0.00, 0.03, 25.43), green at t=7.02
+4482 [Traffic] WestWalk at (-16.40, 0.03, 24.57), visible car pixels=42719
+4523 [Traffic] Walked through x=-16.4 to (-16.40, 0.03, 10.59), green at t=7.08

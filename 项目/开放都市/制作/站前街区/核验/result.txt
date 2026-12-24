@@ -1,0 +1,11 @@
+0_1 True steps 1355 range 0.02499991..0.02499997 air 0
+0_-1 True steps 1355 range 0.02499991..0.02499997 air 0
+1_1 True steps 787 range 0.02499991..4.105 air 0
+1_-1 True steps 786 range 0.02499991..4.105 air 0
+2_1 True steps 202 range 0.02499991..0.02499997 air 0
+2_-1 True steps 202 range 0.02499991..0.02499997 air 0
+3_1 True steps 102 range 0.02499991..1.221736 air 38 takeoff (0.00, 0.02, 4.12) land (0.00, 0.02, 8.02)
+4_1 True steps 102 range 0.02499991..1.221736 air 38 takeoff (0.00, 0.02, 7.88) land (0.00, 0.02, 3.98)
+5_1 True steps 210 range 0.02499991..0.02499997 air 0 stop (0.00, 0.02, 5.28)
+6_1 True steps 609 range 0.02499991..0.02499997 air 0
+7_1 True steps 168 range 0.02499991..0.02499997 air 0

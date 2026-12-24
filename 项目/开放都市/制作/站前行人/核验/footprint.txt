@@ -1,0 +1,7 @@
+YunagiClerk pace=0.96432 cycle=0.8296 plantedMax_mm=1.56 ground_mm=[-2.00,0.25] tris=10370
+YunagiEditor pace=0.94191 cycle=0.8493 plantedMax_mm=1.46 ground_mm=[-1.74,0.22] tris=10506
+YunagiShopper pace=0.70486 cycle=1.1350 plantedMax_mm=1.38 ground_mm=[-1.57,0.20] tris=11196
+YunagiReader pace=0.70901 cycle=1.1283 plantedMax_mm=1.48 ground_mm=[-1.78,0.22] tris=8172
+YunagiScholar pace=0.87761 cycle=0.9116 plantedMax_mm=1.50 ground_mm=[-1.83,0.23] tris=13412
+YunagiCadet pace=0.87527 cycle=0.9140 plantedMax_mm=1.38 ground_mm=[-1.55,0.20] tris=12612
+unique clips 9 shared PlatformInk 1024px 9787299B

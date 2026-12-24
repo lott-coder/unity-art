@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>岑野　/　开放都市</title>
+<style>*{box-sizing:border-box}body{margin:auto;background:#fbf6ed;color:#232237;font-family:"Microsoft YaHei UI","Noto Sans SC",sans-serif}main{max-width:1280px;width:92%;margin:0 auto 70px}header,section,nav{display:flex;justify-content:space-between;align-items:center;gap:14px}header{padding:24px 0 14px;border-bottom:2px solid}header strong{font-size:19px}span,small,b{font-size:13px;letter-spacing:2px}b{color:#c33612}section{margin-top:22px;align-items:flex-end}h1{font-size:clamp(54px,8vw,94px);letter-spacing:4px;margin:0;line-height:1.2}h2{font-size:28px;letter-spacing:1px;margin:0}p{line-height:1.75;margin:5px 0 10px;font-size:15px}a,button{color:inherit;font:inherit}button{cursor:pointer;background:transparent;border:0;padding:10px 15px}button.on,button:hover{background:#f05a21;color:white}nav{flex-wrap:wrap;justify-content:flex-start;gap:3px;margin:10px 0}video,img{display:block;width:100%;height:auto}video{background:#242135}figure{margin:0}figcaption{display:flex;justify-content:space-between;margin:10px 0 28px;font-size:14px}article{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}hr{margin:40px 0 20px;border:0;border-top:1px solid #9d9892}footer{display:flex;gap:24px;flex-wrap:wrap}details{margin:20px 0}summary{cursor:pointer;padding-bottom:14px}em{font:bold 14px monospace;color:#ad360e}#mark{font:13px monospace} @media(max-width:680px){section,article{display:block}section p{margin-top:14px}button{font-size:13px;padding:8px}header small{font-size:10px}h2{margin:12px 0}figcaption{font-size:12px}}</style>
+<main><header><strong>开放都市　／　角色与动作</strong><small>夕凪站北口　　01</small></header>
+<section><h1>岑野</h1><p>短束发，双带斜包，橙色防风衣。<br>从车站前的广场出发，越过花台跑进夕阳。</p></section>
+<figure><img src="预览/岑野.jpg" alt="夕阳斑马线上的岑野"><figcaption><b>01　街区侧跑</b>Unity Play　·　展示机位</figcaption></figure>
+<section><h2>跟随视角</h2><span id="mark">0.00 / 9.00 s</span></section>
+<nav id="chapters"></nav>
+<video id="movie" preload="metadata" poster="预览/跨花台.jpg" controls playsinline loop src="预览/岑野漫游.mp4"></video>
+<figcaption><span>PC　·　54°　·　4.25 m</span><a href="预览/复验采样.txt">逐帧坐标</a></figcaption>
+<article><img src="预览/夕凪站.jpg"><img src="预览/背跑.jpg"></article>
+<figcaption><b>02　侧脸与背影</b>同一角色和街区，改变取景位置</figcaption>
+<hr><section><h2>认轮廓</h2><small>站立　／　跨步　／　腾空</small></section>
+<p>从后侧看，发束与风帽之间留出颈侧空间。甩带从左腰出发，长带越过手肘外缘。</p>
+<img src="预览/轮廓.png" alt="三种姿势与无色剪影">
+<details><summary>步态与落地关键帧</summary><img src="预览/步态.png"><img src="预览/空中.png"></details>
+<details><summary>造型设定和实模对照</summary><img src="设定/岑野.png"><img src="预览/成模三视.png"><article><img src="预览/近景.png"><img src="预览/侧面.png"></article></details>
+<hr><footer><a href="接入.md">接入与片段</a><a href="源件/CenYe.blend">Blender 源件</a><a href="设定/岑野.png">正交设计</a><a href="预览/岑野漫游.mp4">实机录像</a></footer></main>
+<script>
+const v=document.getElementById('movie'),states=[[0,'站稳'],[25,'原地起跳'],[96,'步行'],[176,'加速'],[190,'跨花台'],[228,'落地接跑'],[303,'连续转弯'],[374,'跑转走'],[470,'收步']];
+const list=states.map(([f,name])=>{const btn=document.createElement('button');btn.textContent=name;btn.onclick=()=>{v.currentTime=Math.floor(f/2)/30;v.play()};document.getElementById('chapters').append(btn);return btn});
+v.ontimeupdate=()=>{let t=v.currentTime;document.getElementById('mark').textContent=t.toFixed(2)+' / 9.00 s';list.forEach((btn,i)=>btn.classList.toggle('on',Math.floor(states[i][0]/2)<=t*30&&(!states[i+1]||Math.floor(states[i+1][0]/2)>t*30)))}
+</script></html>

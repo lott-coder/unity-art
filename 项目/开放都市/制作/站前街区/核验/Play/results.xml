@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="17" result="Passed" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-24 04:17:31Z" end-time="2026-12-24 04:17:33Z" duration="1.7324427">
+  <test-suite type="TestSuite" id="1000" name="开放都市" fullname="开放都市" runstate="Runnable" testcasecount="33" result="Passed" start-time="2026-12-24 04:17:31Z" end-time="2026-12-24 04:17:33Z" duration="1.732443" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1041" name="Starter.PlayMode.dll" fullname="D:/やりたい放題/开放都市_clone_0/Library/ScriptAssemblies/Starter.PlayMode.dll" runstate="Runnable" testcasecount="33" result="Passed" start-time="2026-12-24 04:17:31Z" end-time="2026-12-24 04:17:33Z" duration="1.718044" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="26024" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1042" name="Starter" fullname="Starter" runstate="Runnable" testcasecount="33" result="Passed" start-time="2026-12-24 04:17:31Z" end-time="2026-12-24 04:17:33Z" duration="1.716135" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1043" name="Tests" fullname="Starter.Tests" runstate="Runnable" testcasecount="33" result="Passed" start-time="2026-12-24 04:17:31Z" end-time="2026-12-24 04:17:33Z" duration="1.714778" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1021" name="StationClockTests" fullname="Starter.Tests.StationClockTests" classname="Starter.Tests.StationClockTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-24 04:17:31Z" end-time="2026-12-24 04:17:31Z" duration="0.075867" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1025" name="ClockFacesLightsAndShaderRestoreWhenUnbound" fullname="Starter.Tests.StationClockTests.ClockFacesLightsAndShaderRestoreWhenUnbound" methodname="ClockFacesLightsAndShaderRestoreWhenUnbound" classname="Starter.Tests.StationClockTests" runstate="Runnable" seed="1062999672" result="Passed" start-time="2026-12-24 04:17:31Z" end-time="2026-12-24 04:17:31Z" duration="0.025190" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1022" name="NewSessionRunsOneGameMinutePerSecondAndWrapsAtMidnight" fullname="Starter.Tests.StationClockTests.NewSessionRunsOneGameMinutePerSecondAndWrapsAtMidnight" methodname="NewSessionRunsOneGameMinutePerSecondAndWrapsAtMidnight" classname="Starter.Tests.StationClockTests" runstate="Runnable" seed="1931510159" result="Passed" start-time="2026-12-24 04:17:31Z" end-time="2026-12-24 04:17:31Z" duration="0.001260" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1023" name="PreviewPreservesFractionsAndOnlyPublishesChangedMinutes" fullname="Starter.Tests.StationClockTests.PreviewPreservesFractionsAndOnlyPublishesChangedMinutes" methodname="PreviewPreservesFractionsAndOnlyPublishesChangedMinutes" classname="Starter.Tests.StationClockTests" runstate="Runnable" seed="616696114" result="Passed" start-time="2026-12-24 04:17:31Z" end-time="2026-12-24 04:17:31Z" duration="0.001655" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1024" name="SunPaletteAndLampPowerAreContinuousThroughAll1440Minutes" fullname="Starter.Tests.StationClockTests.SunPaletteAndLampPowerAreContinuousThroughAll1440Minutes" methodname="SunPaletteAndLampPowerAreContinuousThroughAll1440Minutes" classname="Starter.Tests.StationClockTests" runstate="Runnable" seed="607743683" result="Passed" start-time="2026-12-24 04:17:31Z" end-time="2026-12-24 04:17:31Z" duration="0.034871" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1026" name="StationRoamTests" fullname="Starter.Tests.StationRoamTests" classname="Starter.Tests.StationRoamTests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-24 04:17:31Z" end-time="2026-12-24 04:17:33Z" duration="1.606736" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1031" name="BridgeRoundTripAndUnderpass" fullname="Starter.Tests.StationRoamTests.BridgeRoundTripAndUnderpass" methodname="BridgeRoundTripAndUnderpass" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="1054315258" result="Passed" start-time="2026-12-24 04:17:31Z" end-time="2026-12-24 04:17:32Z" duration="0.564847" asserts="0">
+              <properties />
+              <output><![CDATA[YooAssets initialize !
+Create resource package : DefaultPackage
+The package DefaultPackage create file system : YooAsset.DefaultBuildinFileSystem
+YooAsset use default settings.
+Search cache files elapsed time 0.0 seconds
+Work threads : 1600, IO threads : 200
+Verify max concurrency : 200
+Verify cache files elapsed time 0.0 seconds
+Package 'DefaultPackage' 'DefaultUnpackFileSystem' cached files count : 0
+Package 'DefaultPackage' buildin catalog files count : 8
+]]></output>
+            </test-case>
+            <test-case id="1027" name="CameraRelativeWalkRunTurnAndStop" fullname="Starter.Tests.StationRoamTests.CameraRelativeWalkRunTurnAndStop" methodname="CameraRelativeWalkRunTurnAndStop" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="1515399905" result="Passed" start-time="2026-12-24 04:17:32Z" end-time="2026-12-24 04:17:32Z" duration="0.095286" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1036" name="DeliveredCharacterUsesGroundAndAirClips" fullname="Starter.Tests.StationRoamTests.DeliveredCharacterUsesGroundAndAirClips" methodname="DeliveredCharacterUsesGroundAndAirClips" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="583681259" result="Passed" start-time="2026-12-24 04:17:32Z" end-time="2026-12-24 04:17:32Z" duration="0.031795" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1035" name="DistrictPreviewDoesNotAdvanceTheSuspendedJump" fullname="Starter.Tests.StationRoamTests.DistrictPreviewDoesNotAdvanceTheSuspendedJump" methodname="DistrictPreviewDoesNotAdvanceTheSuspendedJump" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="615495681" result="Passed" start-time="2026-12-24 04:17:32Z" end-time="2026-12-24 04:17:32Z" duration="0.300196" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1029" name="LaunchMomentumAndLandingsAtDifferentHeights" fullname="Starter.Tests.StationRoamTests.LaunchMomentumAndLandingsAtDifferentHeights" methodname="LaunchMomentumAndLandingsAtDifferentHeights" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="1852571640" result="Passed" start-time="2026-12-24 04:17:32Z" end-time="2026-12-24 04:17:32Z" duration="0.025831" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1037" name="LeftAndRightTurnsPreserveTheMovingStride" fullname="Starter.Tests.StationRoamTests.LeftAndRightTurnsPreserveTheMovingStride" methodname="LeftAndRightTurnsPreserveTheMovingStride" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="1010718400" result="Passed" start-time="2026-12-24 04:17:32Z" end-time="2026-12-24 04:17:32Z" duration="0.032071" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1034" name="PauseWhileAirborneBlocksLookMovementAndLatchedMenuKeys" fullname="Starter.Tests.StationRoamTests.PauseWhileAirborneBlocksLookMovementAndLatchedMenuKeys" methodname="PauseWhileAirborneBlocksLookMovementAndLatchedMenuKeys" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="95503290" result="Passed" start-time="2026-12-24 04:17:32Z" end-time="2026-12-24 04:17:32Z" duration="0.043385" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+            </test-case>
+            <test-case id="1032" name="PlanterBlocksWalkingButAllowsJumpAndDetour" fullname="Starter.Tests.StationRoamTests.PlanterBlocksWalkingButAllowsJumpAndDetour" methodname="PlanterBlocksWalkingButAllowsJumpAndDetour" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="1084607780" result="Passed" start-time="2026-12-24 04:17:32Z" end-time="2026-12-24 04:17:32Z" duration="0.187455" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1030" name="PlazaCrossingShoppingStreetAndWestAlleyBothWays" fullname="Starter.Tests.StationRoamTests.PlazaCrossingShoppingStreetAndWestAlleyBothWays" methodname="PlazaCrossingShoppingStreetAndWestAlleyBothWays" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="1707601008" result="Passed" start-time="2026-12-24 04:17:32Z" end-time="2026-12-24 04:17:33Z" duration="0.236978" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1038" name="ShoesStayPlantedDuringStraightWalkAndRun" fullname="Starter.Tests.StationRoamTests.ShoesStayPlantedDuringStraightWalkAndRun" methodname="ShoesStayPlantedDuringStraightWalkAndRun" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="803580036" result="Passed" start-time="2026-12-24 04:17:33Z" end-time="2026-12-24 04:17:33Z" duration="0.038191" asserts="0">
+              <properties />
+              <output><![CDATA[[Roam] Walk body 0.233 m, sole 0.000 to 0.000 m, drift 0.0000 m
+[Roam] Run body 0.300 m, sole 0.000 to 0.065 m, drift 0.0078 m
+]]></output>
+            </test-case>
+            <test-case id="1028" name="StandingJumpSingleApexAndImmediateSecondLaunchAfterLanding" fullname="Starter.Tests.StationRoamTests.StandingJumpSingleApexAndImmediateSecondLaunchAfterLanding" methodname="StandingJumpSingleApexAndImmediateSecondLaunchAfterLanding" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="1131795205" result="Passed" start-time="2026-12-24 04:17:33Z" end-time="2026-12-24 04:17:33Z" duration="0.017835" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1033" name="WallDoesNotFlipOrbitAndLeavingBoundsRecoversOnPlaza" fullname="Starter.Tests.StationRoamTests.WallDoesNotFlipOrbitAndLeavingBoundsRecoversOnPlaza" methodname="WallDoesNotFlipOrbitAndLeavingBoundsRecoversOnPlaza" classname="Starter.Tests.StationRoamTests" runstate="Runnable" seed="1397181846" result="Passed" start-time="2026-12-24 04:17:33Z" end-time="2026-12-24 04:17:33Z" duration="0.028109" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1039" name="StationTimeSceneTests" fullname="Starter.Tests.StationTimeSceneTests" classname="Starter.Tests.StationTimeSceneTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-24 04:17:33Z" end-time="2026-12-24 04:17:33Z" duration="0.026386" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1040" name="DistrictClockFacesAndStreetLightsFollowPreviewAndNaturalMidnight" fullname="Starter.Tests.StationTimeSceneTests.DistrictClockFacesAndStreetLightsFollowPreviewAndNaturalMidnight" methodname="DistrictClockFacesAndStreetLightsFollowPreviewAndNaturalMidnight" classname="Starter.Tests.StationTimeSceneTests" runstate="Runnable" seed="304391990" result="Passed" start-time="2026-12-24 04:17:33Z" end-time="2026-12-24 04:17:33Z" duration="0.025180" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

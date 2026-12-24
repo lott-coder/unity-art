@@ -1,0 +1,32 @@
+[
+  {
+    "Address": "YunagiCompact",
+    "AssetPath": "Assets/Game/Content/Vehicles/YunagiCompact.prefab",
+    "AssetGUID": "",
+    "AssetTags": [],
+    "BundleID": 7,
+    "DependBundleIDs": [
+      8
+    ]
+  },
+  {
+    "Address": "YunagiTaxi",
+    "AssetPath": "Assets/Game/Content/Vehicles/YunagiTaxi.prefab",
+    "AssetGUID": "",
+    "AssetTags": [],
+    "BundleID": 7,
+    "DependBundleIDs": [
+      8
+    ]
+  },
+  {
+    "Address": "YunagiVan",
+    "AssetPath": "Assets/Game/Content/Vehicles/YunagiVan.prefab",
+    "AssetGUID": "",
+    "AssetTags": [],
+    "BundleID": 7,
+    "DependBundleIDs": [
+      8
+    ]
+  }
+]

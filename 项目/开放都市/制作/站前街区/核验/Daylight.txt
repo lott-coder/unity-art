@@ -1,0 +1,30 @@
+Renderers 60 total tris 113326 verts 255528 materials 3 missing 0
+Assets/Game/Content/Environment/Apricot.png 4096x2048 BC7
+Assets/Game/Content/Environment/EveningPanorama.mat
+Assets/Game/Content/Environment/StationDistrict.prefab
+Assets/Game/Content/Environment/Yunagi.fbx
+Assets/Game/Content/Environment/DuskSurface.mat
+Assets/Game/Content/Environment/NorthDial.fbx
+Assets/Game/Content/Environment/OpalineLight.shader
+Assets/Game/Content/Environment/Lamplight.png 256x256 RGB24
+Assets/Game/Content/Environment/Pavers.png 1024x1024 BC7
+Assets/Game/Content/Environment/EveningDepth.png 4096x4096 RG16
+Assets/Game/Content/Environment/LampPools.png 1024x1024 RGB24
+Assets/Game/Content/Environment/YunagiEvening.shader
+Assets/Game/Content/Environment/DiscProfile.png 1024x8 RGBA32
+Assets/Game/Content/Environment/Shopprint.png 2048x2048 BC7
+Assets/Game/Content/Environment/Opaline.fbx
+Assets/Game/Content/Environment/StreetlightGlass.mat
+Texture editor bytes 113927734
+Box 232 scripts 0 colliders 232
+Hands 8 lamps 24 boot 540
+360 min | (6.00000, 0.39359, 0.50000, 1.00000) w (1.00000, 0.00000, 0.00000, 0.00000) key (0.79105, 0.26539, 0.55119) lamp0 0.8462099 dial error deg 0
+540 min | (9.00000, 0.00000, 1.00000, 1.00000) w (0.25926, 0.74074, 0.00000, 0.00000) key (0.71276, 0.65664, 0.24658) lamp0 0 dial error deg 0
+720 min | (12.00000, 0.00000, 1.00000, 1.00000) w (0.00000, 1.00000, 0.00000, 0.00000) key (0.14912, 0.96433, -0.21871) lamp0 0 dial error deg 0
+1080 min | (18.00000, 0.15625, 1.00000, 1.00000) w (0.00000, 0.00000, 1.00000, 0.00000) key (-0.76119, 0.37323, -0.53037) lamp0 0.3359375 dial error deg 0
+1320 min | (22.00000, 1.00000, 0.00000, 1.00000) w (0.00000, 0.00000, 0.00000, 1.00000) key (-0.52388, 0.84798, -0.08047) lamp0 2.15 dial error deg 0
+1439 min | (23.98333, 1.00000, 0.00000, 1.00000) w (0.00000, 0.00000, 0.00000, 1.00000) key (-0.15245, 0.96435, 0.21632) lamp0 2.15 dial error deg 0
+0 min | (0.00000, 1.00000, 0.00000, 1.00000) w (0.00000, 0.00000, 0.00000, 1.00000) key (-0.14912, 0.96433, 0.21871) lamp0 2.15 dial error deg 0
+1 min | (0.01667, 1.00000, 0.00000, 1.00000) w (0.00000, 0.00000, 0.00000, 1.00000) key (-0.14580, 0.96429, 0.22111) lamp0 2.15 dial error deg 0
+607 min | (10.11667, 0.00000, 1.00000, 1.00000) w (0.02053, 0.97947, 0.00000, 0.00000) key (0.52998, 0.84547, 0.06564) lamp0 0 dial error deg 0
+full cycle returns 540 largest 1m pointer step deg 6.000054

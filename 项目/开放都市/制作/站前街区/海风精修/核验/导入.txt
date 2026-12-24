@@ -1,0 +1,22 @@
+YunagiEvening support True
+TunnelShade support True
+No UV1 Movement_0
+No UV1 Movement_1
+No UV1 Movement_2
+No UV1 Movement_3
+434680 tris 909400 vertices 0 missing
+StoneShade 1024x2048 BC7
+Apricot 4096x2048 BC7
+InteriorPrint 2048x4096 BC7
+Ginkgo 1024x1024 BC7
+Lamplight 256x256 RGB24
+InteriorField 1024x1024 BC7
+Pavers 1024x1024 BC7
+EveningDepth 4096x4096 RG16
+LampPools 1024x1024 RGB24
+GlassArc 4096x2048 BC7
+Breakwater 2048x2048 BC7
+DiscProfile 1024x8 RGBA32
+Shopprint 2048x2048 BC7
+Workshop 2048x2048 BC7
+prefab 94 renderers 672 boxes 71 lights 192227190 texture bytes

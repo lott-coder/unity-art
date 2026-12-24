@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>夕凪站 · 站前行人</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;color:#212636;background:#f6f3eb;font-family:"Microsoft YaHei UI",sans-serif}main{width:92%;max-width:1280px;margin:auto;padding:22px 0 75px}header,nav,article,footer{display:flex;gap:12px;align-items:center;flex-wrap:wrap}header,article{justify-content:space-between}header{border-bottom:2px solid;padding-bottom:16px}h1{font-size:clamp(38px,7vw,83px);margin:.24em 0 .17em}h2{font-size:30px;margin:40px 0 15px}h3{font-size:19px;margin:12px 0 4px}span,b,small{font-size:14px;letter-spacing:2px}b{color:#086d67}p{line-height:1.65;font-size:15px;margin:10px 0}img,video{display:block;width:100%;height:auto}button{font:inherit;background:none;color:inherit;border:0;cursor:pointer;padding:9px 13px}button:hover,.selected{color:white;background:#186357}nav{margin:10px 0;gap:3px}section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 10px}a{color:inherit}footer{margin:40px 0 10px;border-top:2px solid;padding-top:15px;gap:24px}#person{display:grid;grid-template-columns:repeat(6,1fr);margin-top:14px;text-align:center}#person b{display:block;font-size:16px}#person p{margin:0 0 20px;font-size:14px;font-variant-numeric:tabular-nums}details{margin:24px 0}summary{padding-bottom:12px;cursor:pointer}@media(max-width:740px){section{display:block}#person{grid-template-columns:repeat(3,1fr)}img{margin:12px 0}nav{font-size:14px}button{padding:7px}}
+</style>
+<main><header><strong>开放都市　／　夕凪站</strong><b>人物设定　02</b></header>
+<article><h1>站前行人</h1><span>六个人物　·　九个动作　·　同一条街</span></article>
+<video id="film" src="预览/夕凪站行人.mp4" controls playsinline preload="metadata" poster="预览/夕照过街.jpg"></video>
+<nav id="segment"></nav>
+<h2>从站台到商店街</h2>
+<nav id="views"></nav><img id="cast" src="预览/六人.png" alt="站前六人">
+<div id="person"><p><b>职员</b>1.70 m/s</p><p><b>编辑</b>1.55 m/s</p><p><b>顾客</b>1.10 m/s</p><p><b>大叔</b>1.18 m/s</p><p><b>耳机学生</b>1.48 m/s</p><p><b>背包学生</b>1.36 m/s</p></div>
+<p>六人共用一段走路动画。实际播放节奏跟随移动速度和腿长变化，停下时换重、看向来车或浏览橱窗。</p>
+<section><div><img src="预览/岑野与编辑.jpg"><h3>广场　/　青绿丝巾和岑野的橙衣</h3></div><div><img src="预览/商店.jpg"><h3>商店街　/　宽檐帽和购物袋</h3></div><div><img src="预览/站台.jpg"><h3>站台　/　公文包与酒红书包</h3></div><div><img src="预览/观景台.jpg"><h3>天桥　/　路灯下的耳机和背包</h3></div></section>
+<h2>同一帧，换个时间</h2><nav id="time"></nav><img id="light" src="预览/夕照过街.jpg" alt="同帧昼夜切换">
+<details><summary>造型与正交设定</summary><img src="设定/站前六人.png"></details>
+<footer><a href="接入.md">工程接入与核验</a><a href="源件/YunagiPeople.blend">Blender 母版</a><a href="预览/夕凪站行人.mp4">原速录像</a><a href="核验/footprint.txt">脚底实测</a></footer></main>
+<script>
+function choose(area,options,callback){let nav=document.getElementById(area);options.forEach(([text,value],i)=>{let button=document.createElement('button');button.textContent=text;if(!i&&area!=='segment')button.className='selected';button.onclick=()=>{if(area!=='segment'){nav.querySelectorAll('button').forEach(b=>b.className='');button.className='selected'}callback(value)};nav.append(button)})}
+choose('segment',[['北口出站',0],['广场交会',78],['绿灯',179],['夕照',314],['等灯',396],['夜班',489],['西巷过街',577],['天桥',798]],frame=>{let film=document.getElementById('film');film.currentTime=frame/30;film.play()})
+choose('views',[['全身','六人'],['走路','步态'],['背面','背面'],['近看','近景'],['日常动作','日常']],name=>document.getElementById('cast').src='预览/'+name+'.png')
+choose('time',[['18:00　夕照','夕照过街'],['22:00　夜间','同帧夜间']],name=>document.getElementById('light').src='预览/'+name+'.jpg')
+</script></html>

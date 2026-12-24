@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>夕凪海风 · 开放都市</title>
+<style>
+:root{--dark:#122839;--rim:#315068;--soft:#b6d1d2;--paper:#fff6df;--gold:#ffcb78;--sea:#267f80}*{box-sizing:border-box}
+body{margin:0;color:var(--paper);background:var(--dark);font:15px/1.6 "Microsoft YaHei UI","Microsoft YaHei",sans-serif}
+header,footer{border-bottom:1px solid var(--rim)}header>div,nav,.line,footer>div,.switches{display:flex;align-items:center;justify-content:space-between;gap:16px}
+nav{gap:26px}a,button{color:inherit;cursor:pointer;font:inherit;text-decoration:none;line-height:1.4}button{border:none;background:none;padding:0}a:hover,button:hover{color:var(--gold)}button:focus-visible,a:focus-visible{outline:3px solid #d6170b;outline-offset:3px}
+.wrap{width:93%;max-width:1500px;margin:auto}header>div,footer>div{padding:16px 0;font-size:14px}.brand{font-size:16px;letter-spacing:.13em}.brand svg{vertical-align:middle;margin-right:13px}
+h1,h2,h3,p{margin:0}h1,h2{font-family:"Noto Serif SC","Songti SC","SimSun",serif;font-size:clamp(30px,3.5vw,57px);font-weight:600;letter-spacing:.09em;line-height:1.28}h2{font-size:clamp(26px,2.55vw,41px)}
+small{letter-spacing:.19em;font:bold 12px/2 "Segoe UI",sans-serif;color:var(--gold)}.lead{padding:22px 0}.lead p,.sub{color:var(--soft);font-size:14px}
+.timeline{display:flex;gap:2px;flex-wrap:wrap}.timeline button,.modes button{padding:9px 15px;border-radius:3px;background:#213e51;white-space:nowrap}.timeline button[aria-pressed=true],.modes button[aria-pressed=true]{color:var(--dark);background:var(--gold)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 248px;gap:23px;align-items:start}
+.screen{overflow:hidden;position:relative;aspect-ratio:16/9;background:#0e1923}
+img,video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain}img{background:#0d1a23}
+#before{position:absolute;inset:0;clip-path:inset(0 50% 0 0)}
+#bar{position:absolute;top:0;bottom:0;width:2px;background:white;pointer-events:none}
+#bar:after{content:"↔";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--paper);color:#133551;border:1px solid white;border-radius:50%;width:33px;height:33px;text-align:center;line-height:33px;font:bold 22px/32px Arial}
+#slider{position:absolute;inset:0;opacity:0;cursor:ew-resize;width:100%;height:100%;margin:0}#label{position:absolute;bottom:13px;left:15px;padding:4px 9px;border-radius:2px;background:#102839d9;color:white;font-size:13px;pointer-events:none}
+.switches{margin-top:13px;align-items:flex-start}.modes{display:flex;flex-wrap:wrap;gap:5px}.modes button{font-size:14px;padding:7px 12px}.switches p{font-size:13px;color:#d6dfd7;padding-top:6px}
+#where{display:grid;grid-template-columns:1fr 1fr;gap:8px}#where button{text-align:left;position:relative}#where b{font-weight:400;font-size:13px}#where img{border:2px solid transparent;opacity:.77}#where button[aria-pressed=true] img{border-color:var(--gold);opacity:1}#where button[aria-pressed=true]{color:var(--gold)}.travel{padding-bottom:37px}aside>div:first-child{margin-bottom:9px}#info{margin-top:18px}#info b{color:var(--gold);font-size:18px}#info span{font-size:14px;margin-left:10px}
+#shops{background:var(--paper);color:var(--dark);padding:32px 0}#shops small,#shops .lead p{color:var(--sea)}
+.shops{display:grid;grid-template-columns:26% 1fr;gap:21px;align-items:start}
+#names{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:8px}#names button{display:flex;gap:8px;padding:9px 8px;text-align:left;background:#ede5ce;color:var(--dark);font-size:14px;align-items:center;border-radius:2px}
+#names span{color:#7f684f;font:13px Consolas}#names button[aria-pressed=true],#names button:hover{background:var(--sea);color:white}#names button[aria-pressed=true] span,#names button:hover span{color:#ffd891}
+#storename{margin:16px 0 4px;font-size:22px}#desc{color:#3e5d65;font-size:15px}.shops .modes button{color:white}.shops .modes button[aria-pressed=true]{background:var(--sea)}#route{padding:28px 0}#route .grid{display:grid;grid-template-columns:1fr 29%;align-items:center;gap:28px}#chapter button{display:block;width:100%;border-top:1px solid var(--rim);text-align:left;padding:12px 0}#chapter button[aria-pressed=true]{color:var(--gold)}#chapter button span{font:14px Consolas;margin-right:19px;color:#a1c9ca}footer{border-top:1px solid var(--rim);font-size:13px;color:var(--soft)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0 12px}.cards a{font-size:14px}.cards img{margin-bottom:7px}.small{font-size:13px}
+@media(max-width:1100px){.hero{grid-template-columns:minmax(0,1fr) 192px;gap:12px}.shops{grid-template-columns:34% 1fr}#where{gap:4px}#names button{font-size:13px;padding:7px 6px}#chapter button{padding:8px 0}#info span{display:block;margin-left:0}}
+@media(max-width:850px){.line,.switches{align-items:flex-start;flex-direction:column;gap:11px}.hero,.shops,#route .grid{display:block}aside{margin-top:22px}#where{grid-template-columns:repeat(4,1fr)}#names{grid-template-columns:repeat(4,1fr)}#desc{margin-bottom:14px}#chapter button{padding:9px 0}.timeline button{padding:7px 12px}}
+@media(max-width:610px){header>div,footer>div{flex-wrap:wrap;font-size:13px}nav{gap:16px}.wrap{width:94%}#where{grid-template-columns:repeat(3,1fr)}#names{grid-template-columns:repeat(3,1fr)}#names button{font-size:12px;padding:7px 2px;gap:3px}#names span{font-size:10px}.timeline button,.modes button{font-size:12px;padding:7px 9px}.lead{padding:17px 0}.cards{grid-template-columns:1fr 1fr}.brand{font-size:14px}}
+</style></head>
+<body>
+<header id="top"><div class="wrap"><b class="brand"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="#ffcb78" stroke-width="1.6"/><path d="M4 22Q13 16 18 22T32 22M6 25Q13 19 18 25T30 25" fill="none" stroke="#8dd0c6" stroke-width="1.6"/><path d="M11 17Q12 6 22 10Q26 12 26 18Q19 20 17 17T11 17" fill="#ffca76"/></svg>开放都市　/　夕凪站北口</b><nav><a href="#top">街景</a><a href="#shops">十七家店</a><a href="#route">步行短片</a><a href="接入.md">制作记录 ↗</a></nav></div></header>
+<section class="travel wrap">
+<div class="line lead"><div><small>YUNAGI　/　A WALK FROM THE STATION</small><h1>夕凪海风</h1></div><div><div class="timeline" id="times"></div></div></div>
+<div class="hero"><div>
+<div class="screen"><img id="now" alt=""><img id="before" alt="修改前"><div id="bar"></div><span id="label"></span><input id="slider" type="range" min="0" max="100" value="42" aria-label="拖动比较原版和精修版"></div>
+<div class="switches"><div class="modes" id="mode"></div><p><span id="tip"></span>　<a id="full" target="_blank" rel="noopener">看原图 ↗</a></p></div>
+<div id="info"><b id="caption"></b><span id="notes"></span></div>
+</div><aside><div class="line"><small>沿街取景</small><span class="sub">← → 切换机位</span></div><div id="where"></div></aside></div></section>
+<section id="shops"><div class="wrap"><div class="line lead"><div><small>UMIKAZE　/　17 SHOPS</small><h2>从店外走到窗前</h2></div><p>每家店都可切换门内、门外和跟随镜头。</p></div>
+<div class="shops"><div><div id="names"></div><h3 id="storename"></h3><p id="desc"></p></div><div><a id="shopfull" target="_blank" rel="noopener"><img id="store" alt=""></a><div class="switches"><div class="modes" id="shopmode"></div></div></div></div>
+</div></section>
+<section id="route" class="wrap">
+<div class="line lead"><div><small>ON FOOT　/　00:24</small><h2>走出檐下，穿过西巷</h2></div><p>八段街区副本取样，点击章节跳转。下方是整局运行时的街景。</p></div>
+<div class="grid"><video controls muted playsinline preload="metadata" src="预览/夕凪海风.mp4" poster="预览/海风/18_03.jpg"></video><div id="chapter"></div></div><div class="cards" id="cards"></div>
+</section>
+<footer><div class="wrap"><span>Unity 2021.3.53f1　 ·　实机取自隔离包 20261224073023655</span><a href="核验/室外联调/严格复跑.xml">复验记录 ↗</a><a href="#top">回到广场 ↑</a></div></footer>
+<script>const $=x=>document.querySelector(x), n=i=>String(i).padStart(2,'0'),play='核验/室外联调/Play/',traffic='核验/室外联调/Traffic/'
+const scenes=[
+ [0,'钟塔广场','Plaza','罗盘嵌在铺地里，沿着花台看向对面的拱门和观景轮。'],
+ [1,'北口出檐','Threshold-12','在檐下转头，钟塔先从左侧露出来。'],
+ [2,'过街等灯','Crossing-1080','站在斑马线前，留意叶影、车道和行人灯。'],
+ [3,'天桥回望','Skyline-18','越过桥栏，可以看见钟塔、索塔和沿街屋顶。'],
+ [9,'猫町街角','Day-Books','遮阳布下的书房橱窗，正门与背后的西巷相通。'],
+ [5,'书架之间','Shop-Books','按系列分组的彩色书脊，留出对面的出口。'],
+ [10,'汽水店前','Day-Soda','右侧的窗台放着汽水瓶，玻璃上有周围街景的反光。'],
+ [6,'临窗看车','WindowMovingCar','汽水店窗前能看见主路。暂停调时后人和车留在原地。'],
+ [4,'西巷','Alley','从售货机和外机之间回到路口，抬头就能找到钟塔。'],
+ [7,'候车站台','Platform','灯带、车门和一排吊环在站台侧可见。'],
+ [8,'钟下会客厅','ClockGallery','面朝街口，齿轮在一侧，长椅在另一侧。'],
+ [11,'候车大厅','Lobby','沿地线绕过柱子，继续向上就能到站台。']]
+const titles=[["汽水俱乐部","路口","柜台旁的汽水瓶朝向斑马线。靠右侧窗站定，能看见车从桥下驶来。"],["山野面包店","西街","两排木架摆着吐司和圆面包，沿中间的暖色通道走到收银台。"],["猫町书房","西街","沿着绿色地毯穿过两排书脊，另一头就是西巷。转身沿原路可以直接回到商店街。"],["一番拉面","东街","红凳顺着吧台排开，侧窗正对天桥的北坡。"],["橙花屋","东街","从垂下来的绿叶走到包装台，脚边是几排高低错开的花桶。"],["青空照相馆","桥北","三脚架、两盏柔光灯和夕凪海岸的摄影布景，正中留出人像拍摄的位置。"],["LOOP 24","桥北","饮料与便当在两排货架上，走到底可以看见收银台和便利店灯箱。"],["FIKA","桥北","暖色咖啡海报下是两排小桌，浓缩咖啡机摆在深处的吧台上。"],["汽修工房","北街","两条黄色地线通向工作台，备胎、工具和储物箱沿两侧摆放。"],["白鸥旅店","北街","候客椅面对钥匙柜，行李箱沿地毯两侧排开。"],["日落剧场","北街","从红色座席中间走向海岸银幕，回头看通往街面的出口。"],["暮色唱片","北街","两侧的唱片封套、试听转盘和尽头的音箱围出一条试听通道。"],["汽水俱乐部","北街","堂食分店摆了圆桌和矮凳。瓶架和柑橘海报围住吧台。"],["青空照相馆","北街","电影海报、摄影灯和深绿色的市集布景组成另一处小影棚。"],["FIKA","广场西","沿酒红色地毯走向咖啡机，右边的转角窗能看到主路上的车和行人信号。"],["LOOP 24","广场西","大排货架延伸到后墙，收银台两侧留着转身的空间。"],["白鸥旅店","广场东","木格栅把行李区和接待处分开，沿地毯可以从前台看回广场。"]],keys=["Soda","Bakery","Books","Ramen","Flower","Portrait","Market","Roast","Garage","Inn","Cinema","Vinyl","Juice","Film","Cafe","Local","Hotel"]
+function add(sel,label,f){let b=document.createElement('button');b.innerHTML=label;b.onclick=f;$(sel).appendChild(b);return b}
+function sel(q,i){[...$(q).children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j))}
+let c=0,h=9,m=0,idx=2,p=0
+function slide(){
+ let x=$('#slider').value;$('#before').style.clipPath='inset(0 '+(100-x)+'% 0 0)';$('#bar').style.left=x+'%'
+}
+const times=[6,9,12,18,22]
+function go(){
+ const [id,label,image,copy]=scenes[c],part=n(h)+'_'+n(id)+'.jpg'
+ let file=m===2?play+image+'.png':'预览/海风/'+part
+ $('#now').src=$('#full').href=file;$('#now').alt=label
+ $('#label').textContent=m===2?'PlayMode　/　'+label:m===1?'改前　←　→　精修后':n(h)+':00　/　'+label
+ if(m===1)$('#before').src='预览/改前/'+part
+ ;['#before','#bar','#slider'].forEach(k=>$(k).style.display=m===1?'block':'none')
+ $('#caption').textContent=label;$('#notes').textContent=copy
+ $('#tip').textContent=['固定机位 · 街区单件','拖动分界线 · 同机位同时间','游戏入口 · 独立实机机位'][m]
+ sel('#times',m===2?-1:times.indexOf(h));sel('#where',c);sel('#mode',m)
+ $('#mode').children[1].style.display=(h===6||h===12)&&m!==2?'none':'block';slide()
+}
+$('#slider').oninput=slide
+times.forEach(x=>add('#times',n(x)+':00',()=>{h=x;if(m===2||m===1&&[6,12].includes(h))m=0;go()}))
+scenes.forEach(([id,label],i)=>add('#where','<img src="预览/海风/09_'+n(id)+'.jpg" alt=""><b>'+label+'</b>',()=>{c=i;go()}))
+;['时段取景','改前与现在','角色与街景实机'].forEach((s,i)=>add('#mode',s,()=>{m=i;if(m===1&&[6,12].includes(h))h=9;go()}))
+document.addEventListener('keydown',e=>{if(['INPUT','VIDEO'].includes(e.target.tagName)||e.metaKey||e.ctrlKey||e.altKey||$('#shops').getBoundingClientRect().top<150)return
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){c=(c+(e.key==='ArrowRight'?1:scenes.length-1))%scenes.length;go()}})
+go()
+function shop(){
+ let [name,area,body]=titles[idx],key=keys[idx]
+ let path=p===4?play+'Shop-'+key+'.png':'预览/沿街/'+(p>=2?'22':'09')+'_'+n(idx+(p%2?29:12))+'.jpg'
+ $('#store').src=$('#shopfull').href=path;$('#store').alt=name
+ $('#storename').textContent=area+'　'+name;$('#desc').textContent=body;sel('#shopmode',p);sel('#names',idx)
+}
+titles.forEach(([name,area],i)=>add('#names','<span>'+n(i+1)+'</span>'+name,()=>{idx=i;shop()}).title=area+name)
+;['白天店内','白天门外','夜间店内','夜间门外','游戏实机'].forEach((label,i)=>add('#shopmode',label,()=>{p=i;shop()}))
+shop()
+const chapters=[0,118,190,281,371,475,548,636].map(x=>x/30),video=$('video')
+;['从站厅跑出北口','钟塔广场与花台','商店街和遮阳布','借道猫町书房','从西巷回到路口','天桥上的晚霞','汽水店的玻璃倒影','夜间站台'].forEach((s,i)=>add('#chapter','<span>00:'+n(Math.floor(chapters[i]))+'</span>'+s,()=>{video.currentTime=chapters[i];video.play()}))
+video.ontimeupdate=()=>sel('#chapter',chapters.filter(t=>t<=video.currentTime+.01).length-1);sel('#chapter',0)
+;[['Exit-18','出站 · 夕照'],['BooksEncounter','书房 · 相遇'],['WindowNight','汽水店 · 入夜'],[':ShopWindow','FIKA · 临街'],[':WestWalk','西巷 · 放行'],['Shops-22','桥北 · 晚市']].forEach(([k,label])=>{const url=(k.startsWith(':')?traffic+k.slice(1):play+k)+'.png'
+ $('#cards').insertAdjacentHTML('beforeend','<a href="'+url+'" target="_blank" rel="noopener"><img src="'+url+'" alt="">'+label+' ↗</a>')})
+</script></body></html>

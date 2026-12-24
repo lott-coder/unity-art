@@ -1,0 +1,69 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>夕凪站北口 · 车流</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf4e7;color:#1c3749;font-family:"Microsoft YaHei",sans-serif}main,header,footer{width:min(1160px,92%);margin:auto}header,footer,.row,.nav{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}header{padding:24px 0;border-bottom:2px solid}a{color:inherit;font-weight:bold;text-underline-offset:5px;text-decoration-thickness:1px}header a{text-decoration:none;font-size:14px}.stamp{display:inline-flex;align-items:center;gap:13px;font-size:16px;font-weight:800;letter-spacing:2px}.stamp:before{content:'';width:36px;height:22px;background:repeating-linear-gradient(#dc5c37 0 5px,transparent 5px 8px);transform:skewX(-24deg)}h1{font-size:clamp(34px,5.6vw,74px);letter-spacing:-2px;line-height:1.18;margin:7px 0 18px}h2{margin:0 0 14px;font-size:clamp(24px,3vw,35px)}small,b,.note{font-size:12px;letter-spacing:2px;font-weight:bold}b{color:#b6462a}p{margin:8px 0 20px;line-height:1.8;font-size:15px}.mast{padding-top:44px;align-items:end;margin-bottom:15px}.mast p{max-width:440px}section{padding:45px 0 42px;border-bottom:1px solid #9bafa9}video,img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#1c3749}video{border-bottom:6px solid #dd653a}.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px}.lab{display:grid;grid-template-columns:2.05fr 1fr;gap:30px;align-items:center}button{appearance:none;cursor:pointer;padding:10px 16px;background:none;font:inherit;font-size:14px;color:inherit;border:1px solid #1c37495a;border-radius:5px}button:hover{border-color:#1c3749}button[aria-pressed=true]{background:#19384a;color:white;border-color:#19384a}button:focus-visible{outline:3px solid #e1683a;outline-offset:3px}#colors button{background:var(--c);width:42px;height:32px;border:0;border-radius:50px}#colors button[aria-pressed=true]{outline:2px solid #234458;outline-offset:4px}.tools{display:flex;gap:10px;flex-wrap:wrap}.tab{margin-bottom:20px}.label{display:block;margin:12px 0 0;font-size:14px;font-weight:600}figure{margin:0}.line{height:1px;background:#c9c6b6;margin:24px 0}.desc{font-size:14px;color:#51616a}.tiny{font-size:12px;color:#506474;margin:12px 0 0}.nav{justify-content:flex-start;gap:22px}footer{padding:30px 0 55px;font-size:13px}#live{background:#182f44;color:#fff4de;padding:22px}#live img{margin-bottom:11px}#live div{margin-bottom:16px}#live button{border-color:#fff7}#live button[aria-pressed=true]{background:#ffe7ae;color:#182f44}#live h2{margin:0}.livepanel{padding-bottom:0}#colors{gap:17px;margin:22px 5px}#tag{font-size:15px}.film{font-size:13px;letter-spacing:1px;margin-top:13px}.info{font-size:13px;line-height:1.9}.table{border-left:4px solid #de613d;padding-left:14px}#detail{min-height:55px}
+@media(max-width:850px){.lab,.duo{grid-template-columns:1fr}.mast{padding-top:28px;gap:2px}section{padding:28px 0}.lab{gap:15px}.nav{gap:14px}.tab{margin-top:10px}.tools{gap:6px}button{padding:9px 11px}#live{padding:13px}#live .tools{gap:7px}header{gap:10px}}
+</style>
+<header><span class="stamp">夕凪站　北口</span><div class="nav"><a href="#fleet">车型</a><a href="#braking">制动</a><a href="#light">昼夜</a><a href="#live">实机</a></div></header>
+<main>
+<div class="row mast"><div><b>YUNAGI　/　NORTH EXIT</b><h1>站前的双向车流</h1></div><p>从斑马线看车灯，登上天桥看车顶。再到汽水店窗边，看看两条车道上的车怎样交错经过。</p></div>
+<video controls muted playsinline preload="metadata" poster="预览/Street.jpg" src="预览/北口车流.mp4"></video>
+<div class="row film"><strong>路边来车　/　厢车刹停　/　天桥俯看　/　店窗回望　/　夜行</strong><span>14.9 秒　·　Unity 副本原速采样剪辑　·　封面为静态摆车</span></div>
+<section id="fleet"><div class="row tab"><h2>01　车身与涂装</h2><div class="tools" id="models"></div></div>
+<div class="lab"><img id="body" src="预览/Compact0.jpg" alt="车型与配色预览"><div>
+<b id="tag"></b><h2 id="name"></h2><p id="detail" class="desc"></p>
+<div class="tools" id="colors"></div><p id="tone" aria-live="polite"></p>
+<div class="line"></div><div class="table info" id="size"></div><p class="tiny">每款四种配色，车牌随车型和漆色变化。</p></div></div></section>
+<section id="braking"><div class="row tab"><h2>02　从车后过街</h2><div id="rear" class="tools"></div></div>
+<div class="duo"><figure><img id="tail" src="预览/CompactTail.jpg" alt="正常尾灯"><figcaption class="label">22:00　正常尾灯</figcaption></figure>
+<figure><img id="brake" src="预览/CompactBrake.jpg" alt="制动灯"><figcaption class="label">22:00　制动与高位灯</figcaption></figure></div>
+<p class="desc">制动时，圆环内侧或并排灯组的内灯亮起，车窗上方或货厢门的红条同时点亮。</p></section>
+<section id="light"><div class="row tab"><h2>03　同一时刻，桥里桥外</h2><div id="hours" class="tools"></div></div>
+<div class="duo"><figure><img id="sun" src="预览/Shade6_12.jpg" alt="桥外"><figcaption class="label">桥外　x = 6 m</figcaption></figure>
+<figure><img id="under" src="预览/Shade20_12.jpg" alt="桥下"><figcaption class="label">桥下　x = 20 m</figcaption></figure></div>
+<p class="desc">保持车漆、镜头和朝向一致。车身接受街区主光和地面反射光，桥下压低天光。近光灯的光斑沿平路随车移动。</p></section>
+<section class="livepanel"><div id="live"><div class="row"><h2>04　岑野的视角</h2><div class="tools" id="places"></div></div>
+<img id="play" src="核验/Play/ShopWindow.png" alt="正式入口游戏主相机"><p class="film">Start.unity　 /　PlayMode　 /　1280 × 720　 /　离线包 20261224055807456</p></div></section>
+</main><footer><span>开放都市　·　夕凪站车辆美术　 /　2026.12.24</span><div class="nav"><a href="核验/车型设定.png">车型设定</a><a href="核验/涂装.jpg">十二种涂装</a><a href="源件/YunagiFleet.blend">Blender 源件</a><a href="接入.md">交接记录</a></div></footer>
+<script>
+const by=id=>document.getElementById(id)
+function tabs(id,labels,click,first=0,swatches=[]){
+ const node=by(id)
+ node.replaceChildren()
+ labels.forEach((label,index)=>{
+ const b=document.createElement('button')
+ b.innerText=swatches.length?'':label
+ b.setAttribute('aria-label',label)
+ b.title=label
+ if(swatches.length)b.style.setProperty('--c','#'+swatches[index])
+ b.onclick=()=>{
+ Array.from(node.children).forEach(q=>q.setAttribute('aria-pressed',String(q===b)))
+ click(index)
+ }
+ node.append(b)
+ })
+ node.children[first].click()
+}
+const names=['Compact','Taxi','Van'], kinds=['紧凑轿车','出租车','配送厢车']
+const notes=[
+ ['潮　SHIO','短尾掀背，圆形环灯，六辐轮毂。右侧驾驶位留出视线，透过前窗能看到方向盘和握持的双手。','3.86 × 1.94 × 1.54','0.30',['珊瑚红','薄荷青','奶油黄','雨空蓝'],['df594d','76c9bc','f3cc6c','738eb9']],
+ ['夕凪交通','三厢长尾、窄腰线和方形双灯。双色顶棚上有独立的出租顶灯，傍晚随街灯一起点亮。','4.60 × 2.00 × 1.76','0.32',['琥珀黄','夜海蓝','松石绿','葡萄紫'],['e9ae41','305769','538b7a','843f51']],
+ ['翼　TSUBASA','短前舱接高顶货厢。翼形包裹印在侧板和双开后门，六道压筋从天桥上也能看见。','4.40 × 2.04 × 2.26','0.32',['海湾绿','群青蓝','柿子橙','藤紫'],['4eada7','416994','d56449','947cad']]
+]
+tabs('models',kinds,i=>{
+ let [title,desc,size,r,labels,colors]=notes[i]
+ by('tag').innerText='Yunagi'+names[i]
+ by('name').innerText=title
+ by('detail').innerText=desc
+ by('size').innerHTML='长 × 宽 × 高　'+size+' m<br>轮胎半径　'+r+' m'
+ tabs('colors',labels,k=>{by('body').src='预览/'+names[i]+k+'.jpg';by('tone').innerText='0'+(k+1)+'　'+labels[k]},0,colors)
+})
+tabs('rear',kinds,i=>{by('tail').src='预览/'+names[i]+'Tail.jpg';by('brake').src='预览/'+names[i]+'Brake.jpg'})
+tabs('hours',['06:00','09:00','12:00','18:00','22:00'],i=>{
+ const h=[6,9,12,18,22][i]
+ by('sun').src='预览/Shade6_'+h+'.jpg'
+ by('under').src='预览/Shade20_'+h+'.jpg'
+},2)
+tabs('places',['店窗','天桥','刹停','松刹','夜间来车','广场'],i=>{by('play').src='核验/Play/'+['ShopWindow','BridgeWest','Stopped','Released','Headlights','Plaza'][i]+'.png'})
+</script></html>
+

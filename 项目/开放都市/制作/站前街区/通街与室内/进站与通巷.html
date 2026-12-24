@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>夕凪站 · 进站与通巷 | 开放都市</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{--ink:#152d43;--teal:#006966;--rose:#ba3c2c;--paper:#fff9ec;--gold:#ffcb58;color:var(--ink);background:var(--paper);font:16px/1.6 "Microsoft YaHei",sans-serif;margin:0}
+a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}button{cursor:pointer;border:none;font:inherit;color:inherit;background:transparent;padding:0}button:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:3px solid #fc7836;outline-offset:2px}
+header,.rail{background:var(--ink);color:var(--paper)}header{border-bottom:6px solid var(--gold)}.wrap{max-width:1460px;width:92%;margin:auto}header .wrap,nav,.title,.split,footer,.mediahead{display:flex;align-items:center;justify-content:space-between;gap:20px}header .wrap{min-height:70px}header b{letter-spacing:.13em}header span{background:var(--gold);padding:.2em .45em;color:var(--ink);margin-right:14px;border-radius:3px}
+nav{font-size:14px;gap:28px}main{padding:28px 0 50px}h1,h2,h3,p{margin:0}h1,h2{font-size:clamp(28px,3vw,50px);letter-spacing:.06em;line-height:1.3}h2{font-size:clamp(24px,2.3vw,38px)}
+small,.tag{font:bold 12px/1.6 "Segoe UI",sans-serif;letter-spacing:.2em;color:var(--teal)}.title{margin-bottom:22px}.title p{font-size:15px;max-width:31em;color:#43606c}
+.layout{display:grid;grid-template-columns:minmax(270px,26%) 1fr;gap:26px;align-items:start}
+aside{position:relative;background:#efeada;border-top:5px solid var(--teal);padding:9px 12px 12px}
+.split{font-size:13px;color:var(--teal)}aside svg{display:block;width:100%;max-height:410px;min-height:225px;font-weight:bold}svg [role=button]{cursor:pointer}svg [role=button]:hover{opacity:.8}svg text{user-select:none}#list{display:grid;grid-template-columns:1fr 1fr;gap:3px}
+#list button{display:flex;align-items:center;font-size:clamp(12px,1vw,15px);background:#fffaf0;text-align:left;border-radius:2px;padding:4px 2px;white-space:nowrap}#list span{color:var(--teal);font:bold 12px Consolas;margin:0 7px}
+#list [aria-pressed=true],#list [aria-pressed=true] span,.pills [aria-pressed=true]{background:var(--teal);color:white}#list button:hover,.pills button:hover{box-shadow:inset 0 0 0 2px var(--gold)}
+.mediahead{gap:6px;margin-bottom:12px;flex-wrap:wrap}h3{font-size:clamp(21px,1.85vw,29px);letter-spacing:.02em}
+#where{font-size:14px;color:var(--rose);font-weight:700;margin-right:12px}.pills{display:flex;flex-wrap:wrap;gap:4px}.pills button{font-size:14px;background:#ece4cf;padding:7px 12px;border-radius:3px}
+.shot{display:block;background:var(--ink);overflow:hidden;border-radius:3px}img,video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain}
+.caption{padding:14px 0 12px;min-height:80px}.caption p{font-size:15px}#origin,.fine{font-size:13px;color:#526774;margin-top:4px}.arrows{display:flex;gap:6px;flex-shrink:0}.arrows button{font:bold 24px Arial;border:1px solid var(--teal);width:39px;height:39px;border-radius:50%}.arrows button:hover{background:var(--gold)}
+.ruler{margin:10px 0 0;padding:14px 0 0;border-top:1px solid #c6c4af;display:grid;grid-template-columns:repeat(5,1fr);gap:9px}.ruler img{border:3px solid transparent}.ruler button[aria-pressed=true] img{border-color:var(--rose)}.ruler button{font-size:13px;text-align:center}
+.rail,.road{padding:48px 0}.rail small,.rail .fine{color:#8bd3cb}.rail .title p{color:#fff9ec}.ride{display:grid;grid-template-columns:1fr 28%;gap:32px;align-items:center}video{background:#081522}#chapters button{width:100%;display:block;text-align:left;padding:11px 4px;border-top:1px solid #486272}#chapters button[aria-pressed=true]{color:var(--gold)}#chapters span{margin-right:17px;color:#85cfc5;font:15px Consolas}.line{width:100%;height:auto;display:block;margin:18px 0}
+#street{display:grid;grid-template-columns:1fr 1fr;gap:20px 26px}figure{margin:0}figcaption{padding-top:8px;font-size:14px}figcaption b{color:var(--teal);margin-right:10px}.road .pills{margin-bottom:18px}footer{font-size:14px;border-top:2px solid var(--teal);padding:20px 0 36px}footer a{color:var(--teal);font-weight:bold}
+@media(max-width:1050px){.layout{grid-template-columns:260px 1fr;gap:18px}#list span{margin:0 4px}#chapters button{padding:7px 2px;font-size:14px}}
+@media(max-width:820px){header .wrap,.title{align-items:flex-start;flex-direction:column;gap:8px}header .wrap{padding:14px 0}nav{gap:16px}.layout,.ride,#street{display:block}.layout article{margin-top:22px}aside{display:grid;grid-template-columns:40% 1fr;gap:10px}aside .split{grid-column:1/-1}aside svg{align-self:center}#list button{font-size:13px}figure{margin-top:18px}.pills button{font-size:13px;padding:7px 9px}.ruler{gap:2px}.ruler button{font-size:12px}.caption{align-items:flex-start}.caption p{font-size:14px}.rail,.road{padding:30px 0}}
+@media(max-width:550px){aside{display:block}aside svg{max-height:270px}#list{grid-template-columns:repeat(3,1fr)}#list button{font-size:11px}#list span{margin:0 3px;font-size:10px}footer{flex-wrap:wrap}nav{font-size:13px}.arrows button{width:33px;height:33px}.title p{font-size:14px}.ruler button{font-size:11px}}
+</style></head>
+<body>
+<header><div class="wrap"><b><span>01</span>夕凪站 · 北口</b><nav><a href="#shops">商店街</a><a href="#rail">站厅与钟塔</a><a href="#road">临窗看车</a><a href="../夕凪站.html">初版昼夜 ↗</a></nav></div></header>
+<main class="wrap" id="shops">
+<div class="title"><div><small>YUNAGI　 /　 STREET GUIDE</small><h1>穿过书房，去西巷</h1></div><p>沿街有 17 家店。点地图上的编号或店名切换店铺，<br>用方向键左右换店、上下换视角。点击大图查看原图。</p></div>
+<div class="layout"><aside><div class="split"><b>海风商店街</b><span>北 ↑　平面示意</span></div>
+<svg id="map" viewBox="0 0 310 398" aria-label="夕凪站街区平面图" xmlns="http://www.w3.org/2000/svg">
+<path d="M3 3H307V392H3Z" fill="#f8f3e6"/>
+<path d="M0 153H310V207H0Z" fill="#b3c8c8"/>
+<path d="M0 180H310" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="9 7"/>
+<path d="M155 152V208M81 152V208" fill="none" stroke="white" stroke-width="21" stroke-dasharray="4 4"/>
+<path d="M155 303V54H81V243H155" fill="none" stroke="#d5c5a4" stroke-width="12" stroke-linejoin="round"/>
+<path d="M175 225H245V135H175" fill="none" stroke="#92afbd" stroke-width="17" stroke-linejoin="round"/>
+<g text-anchor="middle" fill="#304b5a" font-size="11">
+<text x="38" y="175">主路</text><text x="274" y="185">天桥</text><text x="107" y="149">西巷</text>
+<text x="165" y="275">广场</text><text x="145" y="256">钟塔</text>
+<path d="M78 304H232V390H78Z" fill="#c5dbd6"/>
+<path d="M155 300V334H101V366H209V334" stroke="#c34632" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<text x="180" y="317">北口</text><text x="129" y="347">站厅</text><text x="229" y="338">站台</text><text x="155" y="383">上行坡道 →</text></g>
+<circle cx="128" cy="243" r="6" fill="#bc4734"/><circle cx="155" cy="261" r="4" fill="#bc4734"/>
+<path d="M81 86.175H155" stroke="#c34632" stroke-width="2.5" stroke-dasharray="4 2"/><g id="marks"></g><circle cx="96.5" cy="86.175" r="2.8" fill="#ffc242" pointer-events="none"/></svg>
+<div id="list"></div></aside>
+<article>
+<div class="mediahead"><h3><span id="where"></span><span id="name"></span></h3><div class="pills" id="modes"></div></div>
+<a class="shot" id="full" target="_blank" rel="noopener"><img id="large" alt=""></a>
+<div class="split caption"><div aria-live="polite"><p id="desc"></p><p id="origin"></p></div><div class="arrows"><button id="prev" aria-label="上一家">←</button><button id="next" aria-label="下一家">→</button></div></div>
+<div class="ruler" id="mini"></div>
+</article></div></main><section class="rail" id="rail"><div class="wrap">
+<div class="title"><div><small>YUNAGI　 /　 PLATFORM 01</small><h2>从北口跑到站台</h2></div><p>穿过站厅后向右，沿黄色地线绕到坡底。跑上坡，照着转角的「站台 01」左转，列车就在眼前。</p></div>
+<div class="ride"><video controls muted playsinline preload="metadata" poster="预览/Noon19.jpg" src="预览/进站与通巷.mp4"></video>
+<div><div id="chapters"></div>
+<svg class="line" viewBox="0 0 300 90" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="站内坡道侧面，水平长20米，上升7.8米">
+<path d="M6 63H64L220 4H290V63Z" fill="#224359"/><path d="M6 63H64L220 4H290" stroke="#ffcb58" fill="none" stroke-width="4"/><path d="M220 10V64H64" fill="none" stroke="#89caca" stroke-dasharray="3 4"/>
+<g fill="#fff9ec" font-size="12"><text x="8" y="51">站厅</text><text x="105" y="81">水平 20 m</text><text x="232" y="25">站台</text><text x="232" y="46">+7.8 m</text></g></svg>
+<p class="fine">七段独立取样 · 29.3 秒 · 无声<br>工程副本使用岑野动作、漫游控制器和跟随镜头，按每秒 30 帧合成。</p></div></div>
+</div></section>
+<section class="road wrap" id="road"><div class="title"><div><small>YUNAGI　 /　 STREET LEVEL</small><h2>窗外的主路</h2></div><p>从西侧咖啡馆看对面的车，到汽水店窗边对照昼夜。两道斑马线分别接回广场和西巷。</p></div>
+<div class="pills" id="groups"></div><div id="street"></div><p class="fine" id="version"></p></section>
+<footer class="wrap"><span>开放都市　 /　 夕凪站北口　 ·　 PC</span><a href="接入.md">源件与核验记录 ↗</a><a href="#shops">回到商店街 ↑</a></footer>
+<script>
+const $=selector=>document.querySelector(selector), n=i=>String(i).padStart(2,'0')
+const shops=[["汽水俱乐部","路口","柜台旁的汽水瓶朝向斑马线。靠右侧窗站定，能看见车从桥下驶来。"],["山野面包店","西街","两排木架摆着吐司和圆面包，沿中间的暖色通道走到收银台。"],["猫町书房","西街","沿着绿色地毯穿过两排书脊，另一头就是西巷。转身沿原路可以直接回到商店街。"],["一番拉面","东街","红凳顺着吧台排开，侧窗正对天桥的北坡。"],["橙花屋","东街","从垂下来的绿叶走到包装台，脚边是几排高低错开的花桶。"],["青空照相馆","桥北","三脚架、两盏柔光灯和夕凪海岸的摄影布景，正中留出人像拍摄的位置。"],["LOOP 24","桥北","饮料与便当在两排货架上，走到底可以看见收银台和便利店灯箱。"],["FIKA","桥北","暖色咖啡海报下是两排小桌，浓缩咖啡机摆在深处的吧台上。"],["汽修工房","北街","两条黄色地线通向工作台，备胎、工具和储物箱沿两侧摆放。"],["白鸥旅店","北街","候客椅面对钥匙柜，行李箱沿地毯两侧排开。"],["日落剧场","北街","从红色座席中间走向海岸银幕，回头看通往街面的出口。"],["暮色唱片","北街","两侧的唱片封套、试听转盘和尽头的音箱围出一条试听通道。"],["汽水俱乐部","北街","堂食分店摆了圆桌和矮凳。瓶架和柑橘海报围住吧台。"],["青空照相馆","北街","电影海报、摄影灯和深绿色的市集布景组成另一处小影棚。"],["FIKA","广场西","沿酒红色地毯走向咖啡机，右边的转角窗能看到主路上的车和行人信号。"],["LOOP 24","广场西","大排货架延伸到后墙，收银台两侧留着转身的空间。"],["白鸥旅店","广场东","木格栅把行李区和接待处分开，沿地毯可以从前台看回广场。"]], rooms=[["Soda",-9.35,28,0,7.3,4.3,2],["Bakery",-5.7,34.5,90,4.4,7.3,4],["Books",-5.7,38.85,90,4.3,7.3,3],["Ramen",5.7,35.1,-90,4.6,5.55,5],["Flower",5.7,39.7,-90,4.6,5.55,6],["Portrait",14,32.8,0,5.5,9.2,7],["Market",19.5,32.8,0,5.5,9.2,8],["Roast",25,32.8,0,5.5,9.2,12],["Garage",-16,49,0,7,8.8,13],["Inn",-9,49,0,7,8.8,10],["Cinema",-2,49,0,7,8.8,9],["Vinyl",5,49,0,7,8.8,15],["Juice",12,49,0,7,8.8,2],["Film",19,49,0,7,8.8,7],["Cafe",-19,4.3,90,9.4,9,12],["Local",-19,-5.14,90,9.48,9,8],["Hotel",18,-2.98,-90,13.96,10,10]]
+const views=['日间店内','日间门外','夜间店内','夜间门外','角色实机']
+const editions=['Noon','Entry','Dark','Evening']
+const source='核验/终验/', play=source+'Play/', car=source+'Traffic/'
+const pic=(i,m)=>m===4?play+'Shop-'+rooms[i][0]+'.png':'预览/'+editions[m]+n(i)+'.jpg'
+const modes=['12:00','12:00','22:00','22:00','']
+function button(id,label,cb){
+ const b=document.createElement('button');b.innerHTML=label;b.onclick=cb;$(id).append(b);return b
+}
+function selected(id,index){[...$(id).children].forEach((x,i)=>x.setAttribute('aria-pressed',String(i===index)))}
+let current=2,mode=0
+function show(i=current,m=mode) {
+ current=i=(i+shops.length)%shops.length;mode=m=(m+views.length)%views.length
+ let [name,district,desc]=shops[i], [key,x,z,r,w,d]=rooms[i]
+ $('#where').textContent=n(i+1)+'　'+district
+ $('#name').textContent=name
+ $('#desc').textContent=desc
+ $('#origin').textContent=(m===4?'PlayMode 实机 · 跟随镜头':'街区单件 · '+modes[m])+'　/　进深 '+d.toFixed(1)+' m　/　门口 ('+x+', '+z+')'
+ $('#large').src=$('#full').href=pic(i,m);$('#large').alt=name+' · '+views[m]
+ selected('#list',i);selected('#modes',m);selected('#mini',m)
+ ;[...$('#mini').children].forEach((el,j)=>el.firstChild.src=pic(i,j))
+ ;[...$('#marks').children].forEach((el,j)=>{el.firstChild.setAttribute('fill',i===j?'#bd3c28':'#096964');el.setAttribute('aria-pressed',String(i===j))})
+}
+rooms.forEach(([key,x,z,a,w,d],i)=>{
+ const [name,district]=shops[i],label=district+' · '+name
+ const b=button('#list','<span>'+n(i+1)+'</span>'+name,()=>show(i));b.title=label;b.setAttribute('aria-label',label)
+ const angle=a*Math.PI/180, cx=155+x*4.5,cy=261-z*4.5,hw=w*2.25,dp=d*4.5
+ const points=[[-hw,0],[hw,0],[hw,dp],[-hw,dp]].map(([u,v])=>[cx+u*Math.cos(angle)-v*Math.sin(angle),cy-u*Math.sin(angle)-v*Math.cos(angle)].join(',')).join(' ')
+ const g=document.createElementNS('http://www.w3.org/2000/svg','g');g.innerHTML='<polygon stroke="#fff9ec" stroke-width="1.5" points="'+points+'"/><text text-anchor="middle" fill="white" font-size="12" x="'+(cx-dp*.5*Math.sin(angle))+'" y="'+(cy-dp*.5*Math.cos(angle)+4)+'">'+n(i+1)+'</text><circle cx="'+cx+'" cy="'+cy+'" r="2.8" fill="#ffc242"/><title>'+label+'</title>'
+ g.setAttribute('role','button');g.setAttribute('tabindex','0');g.setAttribute('aria-label',label);g.onclick=()=>show(i);g.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();show(i)}};$('#marks').append(g)
+})
+views.forEach((v,i)=>{button('#modes',v,()=>show(current,i));button('#mini','<img alt="">'+v,()=>show(current,i))})
+$('#prev').onclick=()=>show(current-1);$('#next').onclick=()=>show(current+1)
+document.addEventListener('keydown',e=>{
+ if(e.target.tagName==='VIDEO'||e.metaKey||e.ctrlKey||e.altKey||$('#shops').getBoundingClientRect().bottom<0)return
+ const d={ArrowRight:[1,0],ArrowLeft:[-1,0],ArrowDown:[0,1],ArrowUp:[0,-1]}[e.key]
+ if(d){e.preventDefault();show(current+d[0],mode+d[1])}
+})
+show()
+const v=$('video'), chapters=[0,183,310,415,524,690,765].map(f=>f/30)
+;['进北口，穿过站厅','沿坡去站台','候车区与列车','钟下会客厅','穿过猫町书房去西巷','夜间从西巷折返','走进暮色唱片'].forEach((title,i)=>button('#chapters','<span>00:'+n(Math.floor(chapters[i]))+'</span>'+title,()=>{v.currentTime=chapters[i];v.play()}))
+v.ontimeupdate=()=>selected('#chapters',chapters.filter(a=>a<=v.currentTime+.01).length-1);selected('#chapters',0)
+const groups=[
+ ['窗边的白天与夜晚',[['WindowMovingCar','汽水俱乐部','玻璃挡住脚步，车辆从窗外开过。'],['WindowNight','同一位置 · 22:00','暂停调时，车和镜头停在原位。'],[':ShopWindow','广场西 · FIKA','临窗位置看得见主路、桥和行人信号。'],[':SodaShop','商店街 · 汽水俱乐部','从另一侧窗回望广场。']]],
+ ['站厅到站台',[['Night-NorthGate','夜间北口','亮起的入口灯带延伸到进站口。'],['Lobby','候车室','时刻表和长椅沿着通道排开。'],['RampEncounter','站内上行坡道','和迎面的行人错身。'],['Platform','站台 01','沿黄线内侧看车。']]],
+ ['钟下与书房',[['Night-Clock','钟塔下方','夜里仍能找到会客厅。'],['ClockGallery','钟下会客厅','穿过齿轮与长椅之间的走廊。'],['BooksEncounter','猫町书房','从商店街进入，在门口与行人相遇。'],['BooksToMarket','反向穿巷','从西巷回到商店街。']]],
+ ['斑马线与桥下',[[':Plaza','广场','主路双向通行。'],[':WestWalk','西巷','行人绿灯亮起，车辆停在过街处外。'],[':BridgeWest','天桥向西','俯看沿主路驶来的车辆。'],[':BridgeEast','天桥向东','车辆进入隧道深处后离场。']]]
+]
+function group(i){
+ selected('#groups',i)
+ $('#street').innerHTML=groups[i][1].map(([id,title,text])=>{
+ const path=(id.startsWith(':')?car+id.slice(1):play+id)+'.png'
+ return '<figure><a class="shot" target="_blank" rel="noopener" href="'+path+'"><img alt="'+title+'" src="'+path+'"></a><figcaption><b>'+title+'</b>'+text+'</figcaption></figure>'
+ }).join('')
+}
+groups.forEach(([name],i)=>button('#groups',name,()=>group(i)));group(0)
+$('#version').textContent='实机画面来自 Start.unity 与离线包 20261224061956295。门店昼夜对照使用街区单件，固定机位便于观察灯光。'
+</script></body></html>
