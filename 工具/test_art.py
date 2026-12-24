@@ -79,13 +79,26 @@ class NewDrafts(LocalFixture):
 
     def test_motion_draft_links_to_workflow_and_playable_example(self):
         references = {self.write(name, "reference") for name in
-                      ("规范/角色动作设计与验收.md", "示例/同速跑步对照.html")}
+                      ("规范/角色动作设计与验收.md", "规范/制作与验收.md", "示例/同速跑步对照.html")}
         folder = art.new(self.root, "远山", "信使跑步", ["动作", "核对"])
         page = folder / "动作与绑定.md"
         issues = []
         links = set(art.local_links(self.root, page, page.read_text(encoding="utf-8"), issues))
         self.assertFalse(issues, issues)
         self.assertTrue(references.issubset(links))
+
+    def test_pair_and_solo_strike_drafts_share_the_workbench_review(self):
+        guide = self.write("规范/制作与验收.md", "### 动作与特效按同一招制作")
+        self.write("规范/角色动作设计与验收.md", "reference")
+        self.write("示例/同速跑步对照.html", "example")
+        for kinds in (["特效"], ["动作", "特效"]):
+            folder = art.new(self.root, "远山", "与".join(kinds), kinds)
+            for page in folder.glob("*.md"):
+                body = page.read_text(encoding="utf-8")
+                issues = []
+                self.assertIn(guide, set(art.local_links(self.root, page, body, issues)))
+                self.assertFalse(issues, issues)
+                self.assertIn("制作与验收.md#动作与特效按同一招制作", body)
 
     def test_previous_project_name_reuses_current_card(self):
         self.write("项目/README.md", "| [远山](远山/项目卡.md) | 原 `Old`、`Hill` | 说明 |")
@@ -426,10 +439,21 @@ class SearchCommands(unittest.TestCase):
         cases = {
             "静态 UI 图标": {"ui"}, "按钮动画": {"ui"}, "动态立绘": {"2d", "animation"},
             "静态 2D 角色立绘": {"2d"}, "静态立绘和 Spine 分件": {"2d", "animation"},
+            "SVG 精细矢量绘制＋Spine": {"2d", "animation"}, "静态 SVG 角色": {"2d"},
+            "静态 SVG 图标": {"ui"}, "静态位图角色": {"2d"},
+            "原画拆件做立绘待机": {"2d", "animation"},
+            "分层位图＋Spine": {"2d", "animation"},
+            "动态立绘图集重帧": {"2d", "animation"},
             "修复 2D 关卡的横移接缝": {"2d"}, "3D角色绑定": {"3d", "animation"},
             "灰模光照": {"environment"}, "只做受击音效": {"audio"},
             "卡肉弱": {"animation", "vfx"}, "技能不流畅": {"vfx"},
             "UI VFX": {"ui", "vfx"}, "GUID 引用": set(),
+            "三渲二角色": {"3d"}, "脸部 SDF": {"3d"}, "三渲二场景": {"environment"},
+            "电影级布光": {"environment"}, "电影级写实": {"3d", "environment"},
+            "三渲二风格和电影级写实风格": {"3d", "environment"},
+            "静态日式街景": {"environment"}, "场景动画": {"environment"},
+            "街道场景建模": {"environment", "3d"}, "角色动画化": {"animation"},
+            "形态键回导": {"animation", "3d"}, "布旗动画": {"animation", "3d"},
         }
         for task, expected in cases.items():
             with self.subTest(task=task):
@@ -442,6 +466,51 @@ class SearchCommands(unittest.TestCase):
                     self.assertNotIn("UI动效与转场.md", out)
                 if "2D 关卡" in task:
                     self.assertNotIn("3D关卡空间设计与验收.md", out)
+
+    def test_render_style_guides(self):
+        for task in ("深入研究一下PBR和NPR", "pbr 材质", "NPR", "卡通分色", "混合渲染"):
+            with self.subTest(task=task):
+                out = self.cli("context", "--task", task)
+                self.assertEqual(out.count("· 分开检查影形、底材与表层反射"), 1)
+                self.assertNotIn("青釉", out)
+        self.assertNotIn("底材与表层反射", self.cli("context", "--task", "UI 按钮动画"))
+        both = self.cli("context", "--task", "三渲二风格和电影级写实风格")
+        self.assertEqual(both.count("· 换光看脸影，拉远查内外线"), 1)
+        self.assertEqual(both.count("· 分查材质、灯面和显示变换"), 1)
+        self.assertIn("knowledge/工作台/三渲二与电影级写实.md", both)
+        for task in ("3渲2", "赛璐璐渲染", "脸影", "Unity Toon Shader", "ToonShader"):
+            with self.subTest(task=task):
+                self.assertIn("换光看脸影", self.cli("context", "--task", task))
+        for task in ("静态2D立绘", "UI 描边", "角色挥手动画"):
+            with self.subTest(task=task):
+                out = self.cli("context", "--task", task)
+                self.assertNotIn("换光看脸影", out)
+                self.assertNotIn("分查材质、灯面", out)
+
+    def test_street_visibility_and_animation_round_trip(self):
+        out = self.cli("context", "--task", "完成一个动画化日式街道场景建模（不需要大规模，这只是测试）")
+        for label in ("区分美术风格和实际运动", "街景视线与分时遮挡", "拼接与光照", "网格与材质"):
+            self.assertEqual(out.count("· " + label), 1)
+        self.assertIn("日式三渲二街景的色块与投影", out)
+        self.assertNotIn("角色动作设计与验收.md", out)
+        self.assertNotIn("汐见坂", out)
+        for task in ("街景", "道口动画", "信号灯被挡", "场景循环"):
+            self.assertIn("街景视线与分时遮挡", self.cli("context", "--task", task))
+        for task in ("GLB 回导后只向一侧摆", "GLB 动画", "形态键回导", "布旗动画", "帧间串亮"):
+            out = self.cli("context", "--task", task)
+            self.assertEqual(out.count("帧间复查") + out.count("回导看极值与帧间切换"), 1)
+        for task in ("三渲二场景", "角色挥手动画", "UI 按钮动画", "横版场景", "静态 2D 立绘"):
+            self.assertNotIn("街景视线与分时遮挡", self.cli("context", "--task", task))
+
+    def test_environment_style_scope(self):
+        fog = "固定曝光对照雾内远景和雾外近景"
+        garden = self.cli("context", "--task", "中式写实竹林庭院场景建模")
+        self.assertIn(fog, garden)
+        self.assertNotIn("日式三渲二街景", garden)
+        self.assertNotIn("道口交替信号", garden)
+        toon = self.cli("context", "--task", "三渲二场景")
+        self.assertIn("合看场景投影、线条与角色分离", toon)
+        self.assertNotIn(fog, toon)
 
     def test_model_review_for_new_assets_and_repairs(self):
         for task in ("后续的建模", "做一个静态三维人物", "用 Blender 做一把匕首",
@@ -476,6 +545,178 @@ class SearchCommands(unittest.TestCase):
                 self.assertEqual(out.count(fidelity), 1)
                 self.assertNotIn(cost, out)
                 self.assertNotIn("unity-art-3d/", out)
+
+    def test_model_feedback_pose_and_surface_checks(self):
+        for task in ("模型质感还是和设定图查很多，你反思一下问题在哪里", "发束像硬块，镜框遮眼", "兜帽像圆管"):
+            with self.subTest(task=task):
+                out = self.cli("context", "--task", task)
+                self.assertEqual(out.count("· 成品是否忠实于设计稿"), 1)
+                self.assertEqual(out.count("· 建模取舍与复查"), 1)
+                self.assertNotIn("星野凛", out)
+        for task in ("检查掌指连接", "虎口网格自交", "拇指根部扭折"):
+            with self.subTest(task=task):
+                out = self.cli("context", "--task", task)
+                self.assertIn("unity-art-3d/SKILL.md", out)
+                self.assertEqual(out.count("· 建模取舍与复查"), 1)
+                self.assertNotIn("unity-art-animation/", out)
+        for task in ("画一张戴眼镜的角色立绘", "挥手动画的手指姿势", "背包界面的质感"):
+            with self.subTest(task=task):
+                self.assertNotIn("unity-art-3d/", self.cli("context", "--task", task))
+
+    def test_gait_and_weapon_feedback_select_different_checks(self):
+        general = self.cli("context", "--task", "还是缺少力量感")
+        self.assertIn("按动作选检查点", general)
+        self.assertNotIn("持械动作的握点", general)
+        gait = "走跑时分开看身体和地面"
+        weapon = "持械动作的握点、刃向和重量感"
+        cases = {
+            "摆臂和手部动作有点奇怪，你有整体查看协调性吗？": [gait],
+            "再做一个走路动画": [gait],
+            "持剑跑时后手脱柄": [gait, weapon],
+            "再做一个大幅度劈砍的动作": [weapon],
+            "剑的刃口没有对着砍下去的方向，当前更像拍击": [weapon],
+            "还是缺少力量感，没有势大力沉的感觉，你可以参考一下怪物猎人的大剑攻击模组": [weapon],
+        }
+        for task, expected in cases.items():
+            with self.subTest(task=task):
+                out = self.cli("context", "--task", task)
+                self.assertEqual(out.count("unity-art-animation/SKILL.md"), 1)
+                for section in (gait, weapon):
+                    self.assertEqual(out.count("· " + section), int(section in expected))
+                self.assertNotIn("冬季校服模型复查", out)
+
+    def test_single_hand_and_combo_feedback_reaches_the_right_checks(self):
+        cases = {
+            "动作不符合直觉，姿势单看都对": "先判视觉直觉",
+            "关于直觉上的连贯感和流畅感你有明确吗？": "先判视觉直觉",
+            "不拿剑的那只手很奇怪": "单手持械与挥幅",
+            "你可能挥的幅度和身体摆动的幅度不够大？": "单手持械与挥幅",
+            "当前最大的问题是你的动作并没有直觉上的连贯感和流畅感，说白了就是手感不好。": "连击衔接",
+            "两段连招动作之间会回站姿": "连击衔接",
+            "原画分件做动态立绘": "2D 角色动作选型",
+            "Spine 连击动作转身时换错图": "Spine 分件与播放",
+        }
+        for task, section in cases.items():
+            with self.subTest(task=task):
+                out = self.cli("context", "--task", task)
+                self.assertEqual(out.count("unity-art-animation/SKILL.md"), 1)
+                self.assertEqual(out.count("· " + section), 1)
+                self.assertNotIn("左乐", out)
+        for task, specialty in (("一张 2D 角色三视图", "2d"), ("斜俯视八方向站姿", "2d"),
+                                ("用 Blender 建模一把单手剑", "3d"),
+                                ("单手剑挥砍音效", "audio"), ("连续挥剑拖尾", "vfx")):
+            with self.subTest(task=task):
+                out = self.cli("context", "--task", task)
+                self.assertIn(f"unity-art-{specialty}/", out)
+                self.assertNotIn("unity-art-animation/", out)
+        both = self.cli("context", "--task", "斜俯视八方向站姿加挥剑动作")
+        self.assertIn("unity-art-2d/", both)
+        self.assertIn("unity-art-animation/", both)
+
+    def test_weapon_prop_sound_and_effect_do_not_imply_an_animation(self):
+        for task, skill in (("用 Blender 做一把双手剑", "3d"), ("只做挥砍音效", "audio"),
+                            ("走路音效", "audio"), ("只做重劈特效", "vfx"), ("挥剑拖尾", "vfx")):
+            with self.subTest(task=task):
+                out = self.cli("context", "--task", task)
+                self.assertIn(f"unity-art-{skill}/", out)
+                self.assertNotIn("unity-art-animation/", out)
+        both = self.cli("context", "--task", "重劈动作和命中音效")
+        self.assertIn("unity-art-animation/", both)
+        self.assertIn("unity-art-audio/", both)
+
+    def test_grip_and_ground_contact_feedback(self):
+        for task in ("你的握剑手没有正握（手不对），剑的握持也不对（反手了）",
+                     "另做一个重挥，重挥完全可以砸进地里，体现力量感",
+                     "剑刃入地后拔剑动作有点滑"):
+            with self.subTest(task=task):
+                out = self.cli("context", "--task", task)
+                self.assertEqual(out.count("· 持械动作的握点、刃向和重量感"), 1)
+                self.assertNotIn("走跑时分开看身体和地面", out)
+                self.assertNotIn("江行舟持剑动作复盘", out)
+        mixed = self.cli("context", "--task", "握剑手没有正握，跑步动作整体还行")
+        self.assertIn("走跑时分开看身体和地面", mixed)
+        self.assertIn("持械动作的握点、刃向和重量感", mixed)
+
+    def test_blade_effects_selection_and_adjacent_tasks(self):
+        section = "· 武器附魔与挥砍拖尾"
+        for task in ("剑火焰附魔", "刀光没跟上剑", "挥砍拖尾", "剑火焰附魔特效和一个挥砍特效",
+                     "挥砍特效要顺着剑的挥砍出现，特效并没有正确触发"):
+            with self.subTest(task=task):
+                out = self.cli("context", "--task", task)
+                self.assertEqual(out.count("unity-art-vfx/SKILL.md"), 1)
+                self.assertEqual(out.count(section), 1)
+                self.assertEqual(out.count("· 分层选型与实景复验"), 1)
+                self.assertNotIn("焰锋", out)
+        for task in ("只做挥砍音效", "武器附魔音效", "武器附魔图标", "只做挥剑动作", "火星粒子拖尾"):
+            with self.subTest(task=task):
+                self.assertNotIn(section, self.cli("context", "--task", task))
+        mixed = self.cli("context", "--task", "挥砍动作和挥砍拖尾")
+        self.assertIn(section, mixed)
+        self.assertIn("持械动作的握点、刃向和重量感", mixed)
+
+    def test_strike_motion_and_effect_share_one_review(self):
+        review = "· 动作与特效按同一招制作"
+        task = "2D游戏特效练习，先尝试一下拳风和刀光特效（刀光特效要跟随刀尖的方向）"
+        out = self.cli("context", "--task", task)
+        self.assertEqual(out.count(review), 1)
+        self.assertEqual(out.count("· 武器附魔与挥砍拖尾"), 1)
+        self.assertNotIn("unity-art-animation/", out)
+        for task in ("特效都和动作不太匹配，是因为动作和特效分开制作的原因吗？",
+                     "特效跟不上动作", "动作特效不同步", "挥砍动作和挥砍拖尾"):
+            with self.subTest(task=task):
+                out = self.cli("context", "--task", task)
+                self.assertIn("unity-art-animation/", out)
+                self.assertIn("unity-art-vfx/", out)
+                self.assertEqual(out.count(review), 1)
+
+    def test_strike_effect_only_and_neighbours(self):
+        review = "· 动作与特效按同一招制作"
+        out = self.cli("context", "--task", "只做拳风")
+        self.assertIn(review, out)
+        self.assertNotIn("unity-art-animation/", out)
+        self.assertNotIn("· 武器附魔与挥砍拖尾", out)
+        for task, skill in (("只做拳风音效", "audio"), ("刀光图标", "ui"), ("剑光音效", "audio"),
+                            ("只做挥砍动作", "animation"), ("环境特效", "vfx"), ("武器附魔特效", "vfx")):
+            with self.subTest(task=task):
+                out = self.cli("context", "--task", task)
+                self.assertNotIn(review, out)
+                self.assertEqual([s for s in out.splitlines() if s.startswith("技能 · ")],
+                                 [f"技能 · .agents/skills/unity-art-{skill}/SKILL.md"])
+
+    def test_heavy_swing_effect_or_sound_only(self):
+        for task, skill in (("只做重挥音效", "audio"), ("剑刃入地音效", "audio"),
+                            ("只做重挥特效", "vfx"), ("重挥拖尾", "vfx"), ("剑刃入地特效", "vfx")):
+            with self.subTest(task=task):
+                out = self.cli("context", "--task", task)
+                self.assertIn(f"unity-art-{skill}/", out)
+                self.assertNotIn("unity-art-animation/", out)
+        out = self.cli("context", "--task", "重挥动作和剑刃入地音效")
+        self.assertIn("unity-art-animation/", out)
+        self.assertIn("unity-art-audio/", out)
+
+    def test_2d_hybrid_animation_routes_follow_the_artwork_and_playback(self):
+        guide = "· 2D 混合动画与 Unity 原生播放"
+        for task in ("我现在让你做2D动作，你会怎么做？",
+                     "原画分件＋局部形变＋离线骨骼动画烘焙＋Unity 原生动画",
+                     "立绘用离线骨骼烘焙", "原画拆件用 Unity 原生动画", "2D 骨骼烘焙",
+                     "2D 混合动作", "原画分件＋局部形变",
+                     "2D 角色动作", "原画拆件局部形变做待机", "2D 角色的走跑和持剑连击",
+                     "2D 战斗动作要接上下一击", "动态立绘图集重帧"):
+            with self.subTest(task=task):
+                out = self.cli("context", "--task", task)
+                self.assertEqual(out.count("unity-art-animation/SKILL.md"), 1)
+                self.assertEqual(out.count("unity-art-2d/SKILL.md"), 1)
+                self.assertEqual(out.count("· 2D 角色动作选型"), 1)
+                self.assertEqual(out.count(guide), 1)
+                self.assertNotIn("Spine 分件与播放", out)
+        menu = self.cli("context", "--project", "开放都市", "--task", "菜单人物待机，切换时继续走")
+        self.assertIn("UI 往返与中断", menu)
+        self.assertIn(guide, menu)
+        self.assertIn("原件入口 · 项目/开放都市/制作/菜单/接入.md", menu)
+        for task in ("静态 2D 角色立绘", "只做原画分件", "静态立绘局部形变修正", "3D 角色离线骨骼动画烘焙",
+                     "2D 游戏的按钮用 Unity 原生动画", "Spine 换装", "2D 关卡横移"):
+            with self.subTest(task=task):
+                self.assertNotIn(guide, self.cli("context", "--task", task))
 
     def test_smear_frames_and_spine_can_share_one_action(self):
         for task in ("手绘逐帧和速度变形帧", "Spine 挥刀加拖影帧", "局部逐帧 Smear Frames"):

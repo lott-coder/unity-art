@@ -161,7 +161,17 @@ def matched_words(table, task):
     common = [n for key, names, _ in table if key == SKILL for n in names]
     labels = [n for key, names, _ in table if key != SKILL for n in names]
     # A specific topic like 地图返工 must still pick up the common 返工 workflow.
-    return task_words(task, common) | task_words(task, labels)
+    words = task_words(task, common) | task_words(task, labels)
+    # Combine separate character and motion cues. "2D 游戏" alone also covers UI or scenery.
+    artwork = words & {"原画分件", "原画拆件", "分层位图", "立绘", "2d角色", "2d人物",
+                       "位图角色", "svg角色", "2d骨骼"}
+    motion = words & {"动作", "动画", "待机", "走跑", "跑步", "连击动作"}
+    compact = folded(task)
+    bake = re.search(r"骨骼(?:动画)?烘焙|局部烘焙", compact)
+    deform = "静态" not in compact and re.search(r"局部形变|局部变形", compact)
+    if (artwork and (motion or deform)) or (bake and (artwork or "2d" in words)):
+        words.add("2d混合动画")
+    return words
 
 
 def select_routes(table, words, limited=False):
@@ -174,7 +184,7 @@ def select_routes(table, words, limited=False):
                      if not ref.startswith("../../../规范/UI动效与转场.md")]
             # A static character alone doesn't imply a request for skeletal animation.
             if hits <= {"2d角色", "2d人物"}:
-                links = [(label, ref) for label, ref in links if not ref.endswith("#spine-分件与播放")]
+                links = [(label, ref) for label, ref in links if not ref.endswith("#2d-角色动作选型")]
         if links:
             yield key, names, links
 

@@ -6,7 +6,7 @@
 
 ## 按交付物选专项
 
-直接描述需求即可。`$unity-art` 保留统一入口，负责范围、对标、合景复查和归档。也可点名[原画与精灵](.agents/skills/unity-art-2d/SKILL.md)、[模型与材质](.agents/skills/unity-art-3d/SKILL.md)、[场景与灯光](.agents/skills/unity-art-environment/SKILL.md)、[界面与动效](.agents/skills/unity-art-ui/SKILL.md)、[角色动作与 Spine](.agents/skills/unity-art-animation/SKILL.md)、[特效](.agents/skills/unity-art-vfx/SKILL.md)或[声音](.agents/skills/unity-art-audio/SKILL.md)。宿主未显示专项时，可沿链接直接读取。
+直接描述需求即可。`$unity-art` 保留统一入口，负责范围、对标、合景复查和归档。也可点名[原画与精灵](.agents/skills/unity-art-2d/SKILL.md)、[模型与材质](.agents/skills/unity-art-3d/SKILL.md)、[场景与灯光](.agents/skills/unity-art-environment/SKILL.md)、[界面与动效](.agents/skills/unity-art-ui/SKILL.md)、[角色动作、2D 混合动画与 Spine](.agents/skills/unity-art-animation/SKILL.md)、[特效](.agents/skills/unity-art-vfx/SKILL.md)或[声音](.agents/skills/unity-art-audio/SKILL.md)。宿主未显示专项时，可沿链接直接读取。
 
 例如“只修跑步脚滑”以动作专项为主。“多人同拍时来不及读招”要在同一决策时刻核对动作、预警、HUD 和声音。只盘点或只要静态稿时，交付范围不变。
 
@@ -29,7 +29,7 @@
 
 ## 本地工具
 
-Spine 动画默认用公司已授权的 Spine Studio C# 与 SpineCLI，保存 `.spineproj`。[Spine 环境要求与启动方法](工具/README.md#spine-环境要求) · [何时结合手绘或保留逐帧](规范/角色动作设计与验收.md#spine-分件与播放)
+先按画风选[2D 原画与分层](规范/制作与验收.md#2d-原画精灵和地图)，再按表演和接入条件选[动画做法](规范/角色动作设计与验收.md#2d-角色动作选型)。精细动态立绘优先看[分件、局部烘焙与 Unity 原生播放](规范/角色动作设计与验收.md#2d-混合动画与-unity-原生播放)。选用 Spine 时使用公司已授权的 Spine Studio C# 与 SpineCLI，保存 `.spineproj`。[Spine 环境要求与启动方法](工具/README.md#spine-环境要求) · [何时结合手绘或保留逐帧](规范/角色动作设计与验收.md#用逐帧表现速度和冲击)
 
 [按任务检索](工具/README.md#按任务检索)支持 `find` 查问题、`context` 列阅读顺序、`recent` 查最近变更。用 `check` 检查文档，用 `new` 建在制资料。可直接按上表查阅，无需运行工具。
 
