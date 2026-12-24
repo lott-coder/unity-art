@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>汐见坂 · 道口的两盏灯</title>
+<style>
+:root{color-scheme:dark;--accent:#ffbd82;--line:#344655;--dim:#b3c9d2}
+*{box-sizing:border-box}body{margin:0;background:#121d27;color:#fff8ec;font:15px/1.7 "Microsoft YaHei UI",sans-serif}
+main{max-width:1180px;margin:auto;padding:clamp(16px,4vw,54px)}
+header,nav,footer,.control{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+p,figure,h1,h2{margin:0}small{font:600 12px/2 Consolas,monospace;color:var(--accent);letter-spacing:.12em}
+h1{font-size:clamp(25px,4vw,40px)}h2{font-size:clamp(17px,2vw,23px);margin-bottom:6px}
+button{background:#203341;color:white;border:1px solid var(--line);border-radius:7px;font:inherit;padding:7px 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#232023}button:hover{border-color:var(--accent)}
+nav{justify-content:flex-start;margin:24px 0 18px;border-bottom:1px solid var(--line);padding-bottom:20px}
+p,footer,label{color:var(--dim)}input{accent-color:var(--accent)}.control{margin:6px 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}
+figure{overflow:hidden;background:#1c2b39;border-radius:9px}
+.view{position:relative;overflow:hidden;aspect-ratio:16/9}
+img{display:block;position:absolute;width:100%;height:auto}
+.zoom img{width:640%;left:-365%;top:-301%}
+figcaption{padding:12px 16px;font-size:14px}b{display:block;font-size:16px;color:var(--accent)}
+aside{border-left:3px solid var(--accent);margin:16px 0 26px;padding-left:14px}
+a{color:#bde6f6;text-underline-offset:4px}footer{border-top:1px solid var(--line);padding-top:16px}
+details{margin-bottom:20px}summary{cursor:pointer;color:#bde6f6}video{display:block;width:min(100%,850px);margin:12px auto}
+@media(max-width:680px){.grid{grid-template-columns:1fr;gap:10px}button{font-size:14px;padding:6px 9px}nav{gap:6px}body{font-size:14px}figcaption{padding:8px 12px}}
+</style>
+<main>
+<header><div><small>SHIOMIZAKA　/　STUDY 02</small><h1>道口的两盏灯</h1></div><p>汐见坂　·　固定镜头复盘<br>1280 × 720　/　24 fps</p></header>
+<nav aria-label="试验"></nav>
+<div class="control"><h2></h2><label><input type="checkbox" checked> 放大右侧道口</label></div>
+<p id="intro"></p>
+<section class="grid zoom" aria-live="polite"></section>
+<aside></aside>
+<details><summary>观看原片，检查电车驶过与循环接缝</summary><video controls muted loop playsinline preload="metadata" src="../../预览/汐见坂.mp4"></video></details>
+<footer><span>只在副本改动单个条件，练习结果不作为项目质量标杆。</span><a href="时序.tsv">逐帧数据</a><a href="../../README.md">原交付说明</a></footer>
+</main>
+<script>
+const cases=[
+['第 65 帧','外灯亮起时，镜面挡住了什么？','保持相机、车位与灯态不变。把反光镜连杆沿下坡方向移远，其他物件不动。',
+ ['F65_base','交付位置','灯芯在镜面左侧。取样区里有 103 个亮红像素。'],
+ ['F65_shift','移远后','外灯中心被镜面遮住。原取样区的亮红像素降至 0。'],
+ '装饰物投影到画面上的位置可能比它的实际体积更重要。先挪镜子再看，调亮被遮挡的灯没有作用。'],
+['第 73 帧','车身居中就能代表最差情况吗？','沿用上一个对照的两个镜位。现在右侧灯组切到内灯，电车正好居中。',
+ ['F73_base','交付位置','内灯可以看见。取样区里有 102 个亮红像素。'],
+ ['F73_shift','移远后','内灯仍然清楚，同一区域也有 102 个亮红像素。'],
+ '只看这一帧会漏掉第 65 帧的问题。轮流显示的内容要分别检查，车身占画面最多的时刻未必是信号最难辨认的时刻。'],
+['两帧之间','为什么两盏灯会同时变小？','这里两图都来自 GLB 回导，取源第 11.5 帧对应的时刻。仅改变四个灯芯缩放通道的插值方式。',
+ ['Linear','交付 GLB · 线性插值','内外两灯的缩放都约为 0.5005，同时露出两个较小的红点。'],
+ ['Step','诊断副本 · 阶梯插值','内灯保持 1，外灯保持 0.001。到下一关键帧才切换。'],
+ '整帧数据一致仍可能出现帧间差异。开关量在切换前后和中间各看一次。车位、栏杆和布旗保留连续变化。']]
+const $=s=>document.querySelector(s)
+function show(i){
+ const [,title,intro,l,r,tip]=cases[i]
+ document.querySelectorAll('nav button').forEach((b,k)=>b.setAttribute('aria-pressed',i===k))
+ $('h2').textContent=title;$('#intro').textContent=intro;$('aside').textContent=tip
+ $('section').replaceChildren(...[l,r].map(([src,head,desc])=>{
+  const f=document.createElement('figure')
+  f.innerHTML='<div class="view"><img></div><figcaption><b></b></figcaption>'
+  const img=f.querySelector('img');img.src=src+'.png';img.alt=head+'。'+desc
+  f.querySelector('b').textContent=head;f.querySelector('figcaption').append(desc)
+  return f
+ }))
+}
+cases.forEach(([label],i)=>{const b=document.createElement('button');b.textContent=label;b.onclick=()=>show(i);$('nav').append(b)})
+$('input').onchange=e=>$('section').classList.toggle('zoom',e.target.checked)
+$('details').ontoggle=()=>{if(!$('details').open)$('video').pause()}
+show(0)
+</script></html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>焰锋 · 剑路复查</title>
+<style>
+*{box-sizing:border-box}body{background:#0e1014;color:#edeae4;margin:0;font:14px/1.55 "Microsoft YaHei",sans-serif;--a:#ffb666;--sub:#a6adbc;--rule:#30333b}main{max-width:1120px;margin:auto;padding:18px 24px 54px}header,nav,footer,.row,.keys,.stat{display:flex;align-items:center;flex-wrap:wrap;gap:8px}header,footer,.stat{justify-content:space-between}header{margin:4px 0 17px}h1{font:600 32px/1.3 "Microsoft YaHei";margin:0;letter-spacing:.11em}h1 i{display:inline-block;transform:skew(-24deg);width:6px;height:24px;background:var(--a);margin-right:15px}small{font-size:12px;letter-spacing:1px;color:var(--sub)}b{font-weight:600}button,a{font:inherit;color:inherit;cursor:pointer;text-decoration:none;touch-action:manipulation}button{background:none;border:1px solid var(--rule);padding:6px 12px;border-radius:5px}a,.lit,button:hover{color:var(--a)}button[aria-pressed=true]{border-color:#9b693a;color:#ffd09a;background:#2f2117}button:disabled{opacity:.35;cursor:default}nav{gap:5px}nav button{border-color:transparent}article{background:#07090e;border:1px solid var(--rule);border-radius:8px;overflow:hidden}#stage{aspect-ratio:16/9;position:relative;overflow:hidden}video,#stage svg{position:absolute;width:100%;height:100%;inset:0;display:block}svg{pointer-events:none}#stage .hud{position:absolute;left:3%;top:5%;color:#e1e6ef;font-size:13px}#stage em{position:absolute;bottom:4%;right:3%;font:12px monospace;letter-spacing:2px;color:#a8acb7}#phase{border-left:2px solid var(--a);padding:0 10px;letter-spacing:2px}#count{font:22px monospace;color:var(--a)}.desk{padding:13px 20px 16px;background:#171a20}input[type=range]{margin:0;width:100%;height:20px;cursor:ew-resize;accent-color:var(--a)}.bar{height:3px;background:linear-gradient(90deg,#59606b 0 37.89%,var(--a) 37.89% 54.74%,#a4573d 54.74% 64.2%,#59606b 64.2%);margin:0 7px 14px}.row{justify-content:space-between}.keys{gap:4px}#play{background:var(--a);color:#241606;border-color:var(--a);min-width:80px}#mark{margin-left:5px}.stat{margin:12px 0 24px;color:var(--sub);font-size:13px}.stat button{border:none;padding:5px}footer{border-top:1px solid var(--rule);padding-top:15px;color:var(--sub);gap:16px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}img{width:100%;display:block;margin-bottom:6px}details{padding:16px 0;border-top:1px solid var(--rule)}summary{cursor:pointer;color:var(--a)}details p{max-width:78ch;color:#c4c9d3}#stage [hidden],[hidden]{display:none!important}a:hover{text-decoration:underline}@media(max-width:700px){main{padding:10px}h1{font-size:23px}.desk{padding:10px}button{padding:5px 7px;font-size:12px}#count{font-size:14px}.pair{grid-template-columns:1fr}#stage .hud{font-size:10px}.stat{margin-bottom:12px}}
+</style>
+<main>
+<header><div><h1><i></i>焰锋</h1><small>武器特效练习　 /　UNITY URP</small></div>
+<nav id="modes"><button data-id="P">完整斜劈</button><button data-id="S">斜上方</button><button data-id="D">仅挥砍</button><button data-id="F">仅附魔</button><button data-id="Glow">附魔近景</button></nav></header>
+<article>
+<div id="stage">
+<video id="v" preload="auto" muted playsinline loop poster="验证/Key45.png"></video>
+<svg viewBox="0 0 1920 1080" id="overlay" hidden><g fill="none" stroke="#8ce4ec" stroke-width="2.5"><path id="axis" stroke-dasharray="9 8"/><circle id="heel" r="12"/><circle id="tip" r="12"/></g></svg>
+<div class="hud"><span id="count">045</span>　<span id="phase"></span></div><em id="tag">60 FPS</em>
+</div>
+<div class="desk">
+<input aria-label="当前帧" id="scrub" type="range" min="0" max="95" step="1" value="45">
+<div class="bar" id="bar"></div>
+<div class="row">
+<div class="keys"><button id="play">播放</button><button id="prev" aria-label="上一帧">←</button><button id="next" aria-label="下一帧">→</button><button id="mark" aria-pressed="false">标出剑根和剑尖</button></div>
+<div class="keys" id="rates"><button>0.25×</button><button>0.5×</button><button aria-pressed="true">1×</button></div>
+</div></div></article>
+<div class="stat"><div class="keys" id="spots"><button data-frame="36">36 起点</button>·<button data-frame="37">37 初现</button>·<button data-frame="45">45 展开</button>·<button data-frame="52">52 停发</button>·<button data-frame="61">61 散尽</button></div><span>空格播放或暂停　← → 逐帧</span></div>
+<details><summary>第 45 帧为什么会错位？</summary>
+<p>两图使用同一版剑和动作，在一次编辑器回调里连续换姿势。左图的顶点读数已经更新，渲染仍沿用旧姿势。开启每次渲染重算蒙皮矩阵后，右图亮边接回剑尖。下图保留的是第一版火焰。正式样片另在 Play 模式复查了两轮。</p>
+<div class="pair"><div><img src="验证/Stale45.png" alt="火痕与剑分离">复现 · 拖尾停在上方</div><div><img src="验证/Recalc45.png" alt="火痕回到剑刃">单项修正 · 重算蒙皮矩阵</div></div></details>
+<footer><span id="explain">投影标记来自 Unity 的剑根与剑尖挂点。</span><div class="keys"><a href="焰锋.mp4">10 秒样片</a>　<a href="验证/Play.mp4">Play 两轮</a>　<a href="Cinder.unitypackage">Unity 包 ↗</a></div></footer>
+</main>
+<script>
+const pts=[[943.761,607.042,1184.670,333.923],[944.309,610.166,1191.027,342.293],[944.932,613.550,1197.376,351.032],[945.446,616.841,1202.870,359.109],[945.678,619.688,1206.696,365.446],[945.442,621.737,1208.007,368.923],[944.518,622.619,1205.836,368.396],[942.703,622.026,1199.221,362.984],[940.010,619.924,1187.916,352.859],[936.475,616.339,1171.778,338.512],[932.102,611.281,1150.633,320.525],[926.884,604.756,1124.393,299.577],[920.822,596.772,1093.163,276.449],[913.943,587.345,1057.337,252.000],[906.298,576.541,1017.575,227.149],[897.913,564.589,974.601,202.918],[888.855,551.782,929.350,180.314],[879.250,538.436,882.960,160.235],[869.280,524.883,836.671,143.422],[859.174,511.461,791.734,130.428],[849.190,498.504,749.316,121.617],[839.600,486.298,710.423,117.131],[830.655,474.974,675.727,116.731],[822.552,464.593,645.429,119.956],[815.422,455.182,619.345,126.313],[809.386,446.699,597.288,134.965],[804.429,439.093,578.296,145.141],[800.378,432.336,560.439,156.215],[797.060,426.508,541.120,168.120],[794.958,421.825,519.199,181.495],[795.052,418.554,496.380,197.177],[798.675,416.866,477.414,215.475],[806.900,416.850,467.776,235.202],[819.473,418.869,470.476,252.484],[835.616,423.355,485.224,262.993],[855.062,430.411,509.316,262.407],[878.079,438.942,544.194,249.333],[904.934,448.761,594.395,225.362],[935.797,460.507,666.483,194.316],[969.625,475.567,767.507,164.625],[1004.843,496.195,902.351,151.003],[1038.869,524.439,1065.438,172.783],[1066.405,559.533,1222.608,241.481],[1081.803,598.032,1333.881,342.955],[1082.623,634.978,1385.365,448.107],[1072.282,667.977,1394.440,541.733],[1055.232,695.653,1380.294,620.283],[1035.115,717.297,1355.553,683.963],[1014.114,733.126,1326.753,734.915],[993.779,744.076,1297.635,775.211],[975.289,751.244,1270.150,806.604],[959.492,755.686,1245.968,830.863],[946.604,758.292,1225.682,848.656],[936.728,759.743,1210.427,860.812],[929.741,760.455,1199.852,867.981],[925.525,760.691,1194.452,870.905],[923.509,760.207,1192.456,870.687],[922.814,758.388,1191.131,867.560],[923.130,755.511,1191.630,862.530],[924.011,752.094,1192.908,856.702],[925.064,748.639,1193.941,851.353],[926.044,745.522,1194.269,847.634],[927.037,742.806,1194.095,844.884],[928.199,740.464,1193.764,842.280],[929.638,738.491,1193.480,840.032],[931.405,736.776,1193.260,837.908],[933.488,735.004,1193.106,835.173],[935.872,732.877,1193.085,831.013],[938.614,730.361,1194.356,825.023],[941.885,727.445,1198.841,816.958],[945.769,724.039,1207.501,806.507],[950.177,720.014,1219.913,793.277],[954.878,715.254,1234.769,776.798],[959.589,709.710,1250.621,756.632],[964.029,703.415,1266.268,732.458],[967.931,696.486,1280.675,704.228],[971.117,689.072,1292.922,672.683],[973.463,681.318,1302.335,638.969],[974.888,673.375,1308.454,604.405],[975.366,665.393,1311.072,570.372],[974.845,657.419,1309.126,536.692],[973.354,649.504,1301.975,503.111],[971.075,641.815,1290.579,470.809],[968.217,634.502,1276.181,440.776],[964.988,627.692,1260.025,413.596],[961.575,621.495,1243.211,389.607],[958.150,616.000,1226.705,368.991],[954.862,611.283,1211.332,351.813],[951.845,607.402,1197.794,338.064],[949.214,604.402,1186.687,327.700],[947.069,602.315,1178.514,320.681],[945.472,601.150,1173.574,316.910],[944.381,600.849,1171.604,316.000],[943.723,601.345,1172.166,317.554],[943.432,602.574,1174.813,321.245],[943.455,604.486,1179.114,326.787]];
+const $=id=>document.getElementById(id),v=$('v'),s=$('scrub');
+let key='P',frame=45,speed=1,marks=false,pending=45;
+const supported=()=>['P','D','F'].includes(key);
+function draw(i){
+ frame=Math.min(+s.max,Math.max(0,i));s.value=frame;
+ $('count').textContent=String(frame).padStart(3,'0');
+ $('phase').textContent=key==='Glow'?'附魔近景':frame<36?'蓄势':frame===36?'剑路起点':frame<=52?'出刀':frame<61?'余迹消散':'回收';
+ $('tag').textContent=(frame/60).toFixed(3)+' S   /   60 FPS';
+ $('overlay').toggleAttribute('hidden',!(marks&&supported()));
+ if(marks&&supported()){const [x,y,u,z]=pts[frame];for(const [id,a,b] of [['heel',x,y],['tip',u,z]]){$(id).setAttribute('cx',a);$(id).setAttribute('cy',b)}$('axis').setAttribute('d','M'+x+' '+y+'L'+u+' '+z)}
+}
+function seek(i){v.pause();const n=+s.max+1;draw((i+n)%n);if(v.readyState>=1){v.currentTime=(frame+.16)/60;pending=null}else pending=frame}
+function mode(k){
+ const was=key;key=k;v.pause();s.max=k==='Glow'?143:95;
+ pending=k==='Glow'?71:was==='Glow'?45:frame;
+ $('mark').disabled=!supported();$('spots').hidden=$('bar').hidden=k==='Glow';
+ $('explain').textContent=k==='Glow'?'近景单独展示火焰流动，剑保持初始姿势。':k==='S'?'换一个镜头检查拖尾的纵深。':'投影标记来自 Unity 的剑根与剑尖挂点。';
+ for(const b of $('modes').children)b.setAttribute('aria-pressed',b.dataset.id===key);
+ v.poster=k==='Glow'?'验证/Jewel.png':k==='S'?'验证/Angle.png':'验证/Key45.png';
+ v.src='回放/'+k+'.mp4';v.load();draw(pending);
+}
+v.onloadedmetadata=()=>{v.playbackRate=speed;if(pending!==null)seek(pending)};
+v.onplay=()=>{$('play').textContent='暂停'};v.onpause=()=>{$('play').textContent='播放'};
+v.onerror=()=>{$('explain').textContent='请保留同目录的回放文件夹，使用支持 H.264 的浏览器打开。'};
+function tick(){if(!v.paused)draw(Math.floor(v.currentTime*60+.001));requestAnimationFrame(tick)}
+$('play').onclick=()=>{if(v.paused){v.playbackRate=speed;v.play().catch(()=>{})}else v.pause()};
+$('prev').onclick=()=>seek(frame-1);$('next').onclick=()=>seek(frame+1);
+$('mark').onclick=()=>{marks=!marks;$('mark').setAttribute('aria-pressed',marks);draw(frame)};
+s.oninput=()=>seek(+s.value);
+for(const b of $('modes').children)b.onclick=()=>mode(b.dataset.id);
+for(const b of $('rates').children)b.onclick=()=>{speed=parseFloat(b.textContent);v.playbackRate=speed;for(const a of $('rates').children)a.setAttribute('aria-pressed',a===b)};
+for(const b of $('spots').children)b.onclick=()=>seek(+b.dataset.frame);
+document.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight',' '].includes(e.key)){e.preventDefault();if(e.key===' ')$('play').click();else seek(frame+(e.key==='ArrowLeft'?-1:1))}});
+mode('P');tick();
+</script></html>

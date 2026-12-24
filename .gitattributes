@@ -9,3 +9,4 @@
 *.mp4 binary
 *.wav binary
 *.mid binary
+项目/独立练习/篁影小庭/导出/HuangyingGarden.glb filter=lfs diff=lfs merge=lfs -text

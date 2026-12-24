@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>篁影小庭　·　入庭看竹</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#e8e6d8;background:#141c19;font:15px/1.75 "Microsoft YaHei",sans-serif}
+main{width:min(1200px,94vw,calc(139vh - 247px));min-width:min(94vw,770px);margin:4vh auto}
+header,nav,.bar,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h1{font:500 clamp(25px,3.2vw,40px)/1.35 "STKaiti","KaiTi",serif;letter-spacing:.15em;margin:0}
+header{border-bottom:1px solid #485349;padding-bottom:15px}
+header small{font-size:12px;letter-spacing:.15em;color:#cec6aa}
+nav{margin:14px 0;justify-content:flex-start;gap:5px}
+button,a{color:#d1d8c8;text-decoration:none;font:inherit}
+button{cursor:pointer;border:0;background:transparent;padding:5px 13px;border-radius:2px}
+button:hover,a:hover{color:#ffcd9a}
+button[aria-pressed=true]{background:#b45434;color:#fff4dc}
+nav button:nth-child(5){margin-left:auto}
+#stage{position:relative;aspect-ratio:16/9;background:#1a231f;isolation:isolate;overflow:hidden}
+img{width:100%;height:100%;position:absolute;inset:0;display:block}
+#front{clip-path:inset(0 calc(100% - var(--pct)) 0 0)}
+#cut{position:absolute;inset:0 auto 0 var(--pct);border-left:2px solid #fff9e8;filter:drop-shadow(0 1px 4px #1119)}
+#cut:after{content:"‹  ›";display:grid;place-items:center;position:absolute;top:50%;transform:translate(-52%,-50%);width:36px;height:36px;background:#fff9e8;color:#283124;border-radius:50%;font:22px Georgia}
+#range{position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y}
+#stage:focus-within{outline:2px solid #f3cf8c;outline-offset:4px}
+.bar{margin-top:9px;color:#cacdbd;font-size:13px}
+.bar span:nth-child(2){color:#a4b1a6}
+[hidden]{display:none!important}
+article{display:grid;grid-template-columns:1fr 3fr;gap:16px;margin:18px 0 24px}
+h2{font:500 21px/1.6 "STSong","SimSun",serif;letter-spacing:.08em;margin:0}
+p{margin:0;color:#c4cabb}
+footer{padding-top:12px;border-top:1px solid #485349;font-size:13px;color:#8fa295}
+footer a+a{margin-left:18px}
+@media(max-width:740px){
+main{width:92vw;min-width:0}header{display:block}header small{letter-spacing:.07em}
+nav{display:grid;grid-template-columns:repeat(4,1fr)}nav button:nth-child(5){margin:0}
+button{font-size:14px;padding:6px 0}article{display:block}h2{margin-bottom:6px}p{font-size:14px}
+.bar{font-size:11px}.bar span:nth-child(2){display:none}footer{display:block}footer div{margin-top:8px}
+}
+</style>
+<main>
+<header><h1>篁影小庭</h1><small>江南庭院　/　BLENDER　·　CYCLES</small></header>
+<nav aria-label="画面与对照"></nav>
+<div id="stage"><img id="back" alt=""><div id="pair" hidden><img id="front" alt=""><div id="cut"></div><input aria-label="左右拖动对照分界" type="range" id="range" min="0" max="100" value="46"></div></div>
+<div class="bar" hidden><span id="left"></span><span>拖动分界线或用方向键比较</span><span id="right"></span></div>
+<article aria-live="polite"><h2></h2><p></p></article>
+<footer><span>静帧研究　/　2026.12</span><div><a id="full" href="预览/入庭.png" target="_blank">查看原图 ↗</a><a href="设定/竹庭构造.svg" target="_blank">构造示意 ↗</a><a href="源件/HuangyingGarden.blend" download>Blender 源件 ↓</a></div></footer>
+</main>
+<script>
+const shots=[
+ ['入庭','沿着石径看进去','预览/入庭','石径绕过池岸，穿过月洞门后向左转。门右的湖石挡住一段去路，石孔里仍能看到后面的竹竿。'],
+ ['檐下','从水边回望','预览/檐下','移到池边，湖石退到门框外，门后的路和更深一层竹林显露出来。右边的漏窗仍透着同一片竹林。'],
+ ['檐灯','檐下的一点暖色','预览/檐灯','日光照亮左侧的粉墙，屋檐把花窗和木栏压在暗处。近看灯体上的细篾、铜箍与下垂的流苏。'],
+ ['鸟瞰','池、廊与竹径','预览/鸟瞰','从上方看弯曲的瓦垄、临水柱脚和接到廊下的石梁。画面边缘露出搭景范围，庭院外仅为门窗补足远景。'],
+ ['竹林雾气','竹竿怎样分出远近','核验/局部雾','只开关门后的局部体积。看月洞门内，远处竹竿的暗部抬亮，湖石轮廓更突出。再看左侧的近竹，它们的深浅几乎没变。','核验/无雾','无雾','局部薄雾',42],
+ ['檐口收边','灯笼后面露白了','预览/檐灯','看灯笼右侧和上方。补齐廊尾的木格扇和山面封板后，能看出木廊在哪里结束。右图使用修订后的场景。','核验/封板前','修订前','补齐后',73],
+ ['模型回导','交换时保留了什么','预览/入庭','左图是 GLB 回导后另加日光和环境光的检查画面。右图是源件渲染。对照门套、瓦檐和木色。两边光照与材质都不同，水面、石上苔色和薄雾应以源件为准。','核验/GLB回导','GLB 回导','Cycles 源件',51]
+]
+const one=s=>document.querySelector(s),range=one('#range'),buttons=[]
+function split(){one('#stage').style.setProperty('--pct',range.value+'%')}
+function show(i){
+ const [label,title,img,caption,compare,l,r,percentage]=shots[i]
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+ one('h2').textContent=title;one('p').textContent=caption
+ const base=one('#back'),topImage=one('#front')
+ base.src=one('#full').href=img+'.png';base.alt=r||label
+ one('#pair').hidden=one('.bar').hidden=!compare
+ if(compare){
+  topImage.src=compare+'.png';topImage.alt=l
+  one('#left').textContent=l;one('#right').textContent=r
+  range.value=percentage;split()
+ }else{topImage.removeAttribute('src')}
+}
+shots.forEach((v,i)=>{const b=document.createElement('button');b.textContent=v[0];b.onclick=()=>show(i);buttons.push(b);one('nav').append(b)})
+range.oninput=split
+one('#stage').addEventListener('pointermove',e=>{if(e.pointerType==='mouse' && e.buttons===1&&!one('#pair').hidden){const z=one('#stage').getBoundingClientRect();range.value=Math.round((e.clientX-z.x)*100/z.width);split()}})
+show(0)
+</script>
+</html>

@@ -1,0 +1,72 @@
+{
+  "verification": "2021.3.53f1 Built-in Editor, Windows, RenderTexture",
+  "log_sha256": "6ed4e2b6955495399f09c073f22a14f4bdbbd28148fb969325b04bb283eda990",
+  "line_numbers": {
+    "274": "TQRESULT Intel(R) UHD Graphics 730 Direct3D11 Gamma nodes=25 tris=158746 verts=356166 slots=46 bounds=Center: (0.787, 2.757, -0.742), Extents: (7.377, 3.477, 6.282) west=(6.230, 0.000, 2.400) step=(-0.600, 0.000, -1.750) axis=-1,-1 atlas=2048 BC7",
+    "303": "TQRESULT Intel(R) UHD Graphics 730 Direct3D11 Gamma nodes=25 tris=158746 verts=356166 slots=46 bounds=Center: (0.787, 2.757, -0.742), Extents: (7.377, 3.477, 6.282) west=(6.230, 0.000, 2.400) step=(-0.600, 0.000, -1.750) axis=-1,-1 atlas=2048 BC7",
+    "314": "TQDEPS Assets/TingQiu/TingQiu.prefab Assets/TingQiu/Art/TQ_Bronze.mat Assets/TingQiu/Art/TQ_Pool.mat Assets/TingQiu/Art/TingQiu.fbx Assets/TingQiu/Art/TQ_Silk.mat Assets/TingQiu/Art/TQ_ClayWood.mat Assets/TingQiu/Courtyard.unity Assets/TingQiu/Art/TingQiu.png Assets/TingQiu/Art/TQ_Glaze.mat",
+    "331": "TQWALK 408",
+    "342": "TQDONE"
+  },
+  "glb": {
+    "nodes": 25,
+    "meshes": 25,
+    "materials": [
+      "TQ_ClayWood",
+      "TQ_Glaze",
+      "TQ_Silk",
+      "TQ_Pool",
+      "TQ_Bronze"
+    ],
+    "images": 1,
+    "vertices": 338638,
+    "tris": 158746
+  },
+  "unitypackage": {
+    "Assets/TingQiu/TingQiu.prefab": {
+      "guid": "181a57f2cdbab8b4cabe4451cf077bf5",
+      "bytes": 2516,
+      "sha256": "2b323a2e7722ef53f5e7a2a481d97a7b6b4dcc8bba944e16a33bd0339307438d"
+    },
+    "Assets/TingQiu/Courtyard.unity": {
+      "guid": "19a034b07b070fc4ebca27a4641ba72e",
+      "bytes": 10247,
+      "sha256": "312bdc54bd66b10881fcb915ff0198ed0e98d367dad548b54e4b6cbcb4e6d931"
+    },
+    "Assets/TingQiu/Art/TQ_Pool.mat": {
+      "guid": "28efa036a78ff8a40bb9be59c874accf",
+      "bytes": 2154,
+      "sha256": "2196ebc61825f733695794f28ab84f01a280b160899e0995955a81b109d752a7"
+    },
+    "Assets/TingQiu/Art/TingQiu.png": {
+      "guid": "50049ae8e9f38234dbfd5e0138448065",
+      "bytes": 4092424,
+      "sha256": "c07015fe7a0d95e1bcb917f8a113d51793ebba9d88d8d5c2a8b6c9fb3434a742"
+    },
+    "Assets/TingQiu/Art/TingQiu.fbx": {
+      "guid": "64341401a45c9d5439a2cd081dd8c278",
+      "bytes": 5854796,
+      "sha256": "d7e3393b1f06da2882994cc7cf40b37f59e3ae9c4c2878f7f64d6a2a5a2066fa"
+    },
+    "Assets/TingQiu/Art/TQ_ClayWood.mat": {
+      "guid": "9e967c9e2889a6147ad482d6d69ecb7b",
+      "bytes": 2158,
+      "sha256": "3fd5fdaed9db0b57a3aca8b2d6400f22fa4b36a53d24091e909cd0e5c243d4f3"
+    },
+    "Assets/TingQiu/Art/TQ_Bronze.mat": {
+      "guid": "b17b7a28d8b5258429f8bb5ec3c6a4d6",
+      "bytes": 2158,
+      "sha256": "6b10f46b9487be52b7f27e39c8395e32a3d2bbb8b38c6f0bd55b7302789978c7"
+    },
+    "Assets/TingQiu/Art/TQ_Silk.mat": {
+      "guid": "c337a921e78af8640984c5b962957e9a",
+      "bytes": 2228,
+      "sha256": "58bd3e7b3e33c40658421513c9cfaf2ee33df283c80690638bbf4ed0fbbbf18b"
+    },
+    "Assets/TingQiu/Art/TQ_Glaze.mat": {
+      "guid": "f50b7b97c4c115545bb6539c277e6515",
+      "bytes": 2155,
+      "sha256": "69910c06fd1b6c92aa8ea74752043a80f32c1ef603a3d587b328cebd0bc6aa14"
+    }
+  }
+}

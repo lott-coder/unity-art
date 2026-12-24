@@ -1,0 +1,8 @@
+Seek  samples=120  maxTipPx=0.000218  maxHeelPx=0.000157  wrongFrame=0
+Play  samples=244  maxTipPx=0.000218  maxHeelPx=0.000157  wrongFrame=0
+Tip  samples=244  emissionSamples=64  maxNearestPxWhileEmitting=0.0
+back/hold/again 25c2f9637e0349f464b5235a6a257ccb86235a8467d93cf3dc1ed74b1458f04c
+skip/empty bb28a81dbb926f17091f5906d9fb068773ddc4f14e88d9e442efe48634ebb5de
+visible>12 [20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94]
+near>35 [20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88]
+min in 14px while swinging: 159

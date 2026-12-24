@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="144" viewBox="0 0 512 144">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff6b6"/><stop offset=".28" stop-color="#edb54f"/><stop offset=".5" stop-color="#fff9cd"/><stop offset=".7" stop-color="#b46224"/><stop offset="1" stop-color="#653635"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="1" y2=".07"><stop stop-color="#486591"/><stop offset=".25" stop-color="#bde1f3"/><stop offset=".48" stop-color="#7da3c8"/><stop offset=".76" stop-color="#e6ffff"/><stop offset="1" stop-color="#82eaf6"/></linearGradient>
+</defs>
+<g transform="translate(146 72)">
+<!-- blue silk knot -->
+<path fill="#052239" stroke="#070f24" stroke-width="3" d="M-82 8 Q-106 3 -122 34 L-140 41 L-117 39 L-125 48 Q-92 38 -82 8"/>
+<path fill="#068e9e" d="M-81 8 Q-109 7 -115 30 L-136 41 L-113 34 Q-104 16 -81 8"/>
+<path fill="#43ebdd" d="M-87 8 Q-104 11 -111 27 Q-101 16 -87 13"/>
+<!-- sharkskin and gold ferrules -->
+<path d="M-94 -12 L48 -14 L46 15 L-95 10Z" fill="#122239" stroke="#060d21" stroke-width="5"/>
+<path d="M-82 -8 H41 V9 H-82Z" fill="#147587"/>
+<path fill="#62e6cf" d="M-74 0 l6 -5 7 5 -7 5 Z M-54 0 l6 -5 7 5 -7 5 Z M-34 0 l6 -5 7 5 -7 5 Z M-14 0 l6 -5 7 5 -7 5 Z M6 0 l6 -5 7 5 -7 5 Z M26 0 l6 -5 7 5 -7 5 Z"/>
+<path stroke="#14172e" stroke-width="6" fill="none" d="M-80 -10 L-59 10 -38 -10 -18 11 2 -10 22 11 40 -9 M-80 10 L-59 -10 -38 10 -18 -10 2 10 22 -10 40 9"/>
+<path stroke="#7086a4" stroke-width="2" fill="none" d="M-79 -10 L-68 -1 M-59 -10 L-48 -1 M-39 -10 L-28 -1 M-19 -10 L-8 -1 M1 -10 L12 -1 M21 -10 L32 -1"/>
+<path fill="url(#g)" stroke="#201429" stroke-width="3" d="M-91 -15 L-78 -12 -78 11 -93 16 -106 0 Z M28 -13 H43 V14 H28Z"/>
+<path fill="#512e30" d="M-91 -11 L-84 0 -91 11 -99 0Z"/><path fill="#99fdee" d="M-92 -5 L-89 0 -92 5 -96 0Z"/>
+<!-- spine, fuller, temper and cutting edge -->
+<path fill="url(#s)" stroke="#0c1933" stroke-width="4" stroke-linejoin="round" d="M48 -14 Q207 -10 338 -24 Q312 14 262 18 Q168 25 48 16Z"/>
+<path fill="#26355a" d="M49 -12 Q200 -7 335 -23 Q231 0 53 0Z"/>
+<path fill="#528aa5" d="M58 -10 Q168 -9 268 -15 Q190 -3 58 -4Z"/>
+<path fill="#ebfcff" d="M53 -15 Q205 -10 338 -24 Q273 -11 54 -12Z"/>
+<path fill="#4e82ab" d="M71 4 Q169 6 258 -6 Q211 5 162 5 L172 3 Q120 10 71 6Z"/>
+<path fill="#e6ffff" d="M49 9 Q91 15 124 12 Q145 9 182 12 Q237 8 274 7 L254 5 Q305 3 338 -24 Q312 15 262 18 Q157 25 49 16Z"/>
+<path fill="#78dfef" d="M62 18 Q242 25 300 7 Q278 30 62 18Z"/>
+<path fill="#ffffff" d="M177 19 Q303 20 338 -24 Q319 13 269 19Z M84 15 L126 -12 143 -12 105 15Z" opacity=".7"/>
+<path fill="url(#g)" d="M47 -17 L74 -15 67 -9 81 0 66 7 73 17 50 19Z" stroke-width="2" stroke="#513124"/>
+<path fill="#722f27" d="M52 -14 L61 -13 56 -9 68 0 56 9 60 15 53 16Z"/>
+<!-- asymmetric cloud guard -->
+<path fill="url(#g)" stroke="#17152b" stroke-width="4" d="M30 -13 Q18 -28 31 -44 Q38 -53 64 -57 L53 -45 Q37 -24 62 -10 L66 5 Q45 29 71 43 Q50 46 38 37 Q24 26 32 11 L25 0 Z"/>
+<path fill="#68332a" d="M56 -53 Q23 -37 45 -17 Q34 -21 31 -29 Q29 -46 56 -53 M40 15 Q33 29 60 41 Q42 39 37 30Z"/>
+<path fill="#1e2d42" d="M44 -19 L63 0 44 20 27 0Z" stroke="#ffe59a" stroke-width="2"/>
+<path fill="#168899" d="M44 -13 L55 0 44 14 33 0Z"/>
+<path fill="#87fff1" d="M44 -13 L48 -1 44 6 34 0Z"/>
+<path fill="#fffada" d="M44 -11 L44 0 36 0Z"/>
+</g></svg>

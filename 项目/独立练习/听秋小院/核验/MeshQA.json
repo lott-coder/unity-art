@@ -1,0 +1,157 @@
+{
+  "meshes": {
+    "Terrace": {
+      "triangles": 2068,
+      "slots": 1,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "Hall_Frame": {
+      "triangles": 9480,
+      "slots": 3,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "Lattice_Doors": {
+      "triangles": 9132,
+      "slots": 3,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "TingQiu_Plaque": {
+      "triangles": 526,
+      "slots": 2,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "Silk_Lanterns": {
+      "triangles": 3952,
+      "slots": 3,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "Tiled_Roof": {
+      "triangles": 32628,
+      "slots": 2,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "Stone_Foundation": {
+      "triangles": 2464,
+      "slots": 2,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "Stone_Paving": {
+      "triangles": 4576,
+      "slots": 2,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "West_Moon_Gate": {
+      "triangles": 6572,
+      "slots": 1,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "Garden_Walls": {
+      "triangles": 13708,
+      "slots": 2,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "South_Rail": {
+      "triangles": 3256,
+      "slots": 1,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "Ginkgo_Trunk": {
+      "triangles": 3876,
+      "slots": 1,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "Ginkgo_Gold": {
+      "triangles": 23100,
+      "slots": 1,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "Ginkgo_Fall": {
+      "triangles": 184,
+      "slots": 1,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "Tea_Table": {
+      "triangles": 1728,
+      "slots": 1,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "Celadon_Tea_Service": {
+      "triangles": 2374,
+      "slots": 3,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "Stone_Garden_Lights": {
+      "triangles": 2052,
+      "slots": 2,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "Porch_Crocks": {
+      "triangles": 1392,
+      "slots": 3,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "Jade_Pond": {
+      "triangles": 380,
+      "slots": 1,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "Pond_Bank": {
+      "triangles": 5348,
+      "slots": 1,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "Lotus": {
+      "triangles": 1226,
+      "slots": 2,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "Carp_and_Ripples": {
+      "triangles": 726,
+      "slots": 4,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "Bamboo": {
+      "triangles": 9660,
+      "slots": 1,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "Wall_Gardens": {
+      "triangles": 17678,
+      "slots": 1,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    },
+    "Wish_Ribbons": {
+      "triangles": 660,
+      "slots": 2,
+      "zero_area": 0,
+      "collapsed_uv": 0
+    }
+  },
+  "radius": 0.3,
+  "probeHits": 0,
+  "probeCenters": 229
+}

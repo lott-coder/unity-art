@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>青釉 · PBR 与 NPR 的材质对照</title>
+<style>
+*{box-sizing:border-box}
+:root{--p:#163f40;--accent:#a55834;--line:#cccabc;--paper:#f7f5ed;--pct:51%}
+body{margin:0;background:var(--paper);color:#173837;font:15px/1.65 "Microsoft YaHei","PingFang SC",sans-serif}
+main{margin:3.4vh auto;width:min(94%,1460px)}
+header,footer,.ctrl,.line,.tags,.nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header{padding:0 0 18px;border-bottom:1px solid #7d9388;margin-bottom:22px}
+h1{font:600 clamp(23px,2.35vw,38px)/1.25 "STSong","Songti SC","SimSun",serif;margin:4px 0;letter-spacing:.05em}
+small,.code{font:12px/1.5 Consolas,monospace;color:#53706c;letter-spacing:.09em}
+a{color:var(--p);text-decoration:none;border-bottom:1px solid #9eaaa2}
+a:hover{color:#aa502e}a+a{margin-left:16px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(336px,29vw,425px);gap:3vw}
+figure{margin:0;min-width:0}
+#stage{position:relative;overflow:hidden;isolation:isolate;aspect-ratio:4/3;background:#304548}
+#base,#mask,#leftPic,#bar,#range,#marks{position:absolute;inset:0;height:100%;width:100%}
+#mask{clip-path:inset(0 calc(100% - var(--pct)) 0 0)}
+img{display:block;transform-origin:var(--cx,45%) var(--cy,62%);user-select:none}
+.close img,.close #marks{transform-origin:var(--cx) var(--cy);transform:scale(2.35)}
+#bar{inset:0 auto 0 var(--pct);width:1.5px;background:#fdfaed;box-shadow:0 0 3px #0007}
+#bar:after{position:absolute;top:50%;transform:translate(-50%,-50%);content:'‹  ›';color:#143a3c;background:#faf9f1;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font:25px Georgia}
+#range{margin:0;cursor:ew-resize;opacity:0;touch-action:pan-y}
+#stage:focus-within{outline:2px solid #b4713d;outline-offset:3px}
+.tags{position:absolute;inset:3% 2.5% auto;color:white;pointer-events:none;font-size:13px}
+.tags b{font-weight:400;padding:4px 10px;background:#122829b5}
+#marks{pointer-events:none} #marks rect,#marks path{stroke:#ffdda0;stroke-width:2;fill:none}
+[hidden]{display:none!important}
+button,select{font:inherit;cursor:pointer;color:inherit}
+button{border:1px solid #9eaca3;background:transparent;padding:5px 12px;border-radius:3px}
+button:hover,button[aria-pressed=true]{color:var(--paper);background:var(--p);border-color:var(--p)}
+.ctrl{font-size:13px;margin-top:12px}
+.ctrl div{display:flex;gap:6px;flex-wrap:wrap}
+.ctrl small{font-family:inherit;letter-spacing:0}
+.nav{gap:6px;justify-content:flex-start}
+.nav button{font-size:14px;flex:1 0 22%;padding:7px 4px}
+h2{font-size:clamp(21px,1.6vw,28px);line-height:1.42;margin:.45em 0}
+#info{margin:22px 0 16px}
+#info p{margin:0 0 14px;color:#36534f} #code{color:#9b542f}
+.line{font-size:13px;padding:.52em 0;border-bottom:1px solid var(--line)}
+.line span{flex:1;text-align:right;font:16px Consolas,monospace}
+.line span:first-of-type{color:#805336}
+.line em{font-style:normal;width:47%}
+#note{font-size:13px;color:#53706c;line-height:1.7;margin:9px 0}
+#formula{font:14px/1.65 Consolas,monospace;border-left:3px solid #bc865d;padding:10px 12px;background:#ebece2;overflow-wrap:anywhere}
+footer{font-size:13px;margin-top:25px;border-top:1px solid #7d9388;padding-top:12px;color:#53706c}
+@media(max-width:960px){.layout{grid-template-columns:1fr;gap:20px}main{width:92%;margin:18px auto}.nav button{font-size:13px}#info{margin-top:14px}header{margin-bottom:14px}header div:last-child{font-size:13px}.tags{font-size:11px}#bar:after{width:28px;height:28px;font-size:20px}.ctrl small{display:none}}
+</style>
+<main>
+<header><div><small>MATERIAL STUDY &nbsp; / &nbsp; 01 &nbsp; · &nbsp; CYCLES</small><h1>青釉　材质与影形</h1></div>
+<div><a href="TeaStudy.blend" download>Blender 源件 ↓</a><a href="研究笔记.html">研究笔记 ↗</a><a href="核验/出处.tsv">原始资料 ↗</a></div></header>
+<div class="layout">
+<figure>
+<div id="stage">
+<img id="base" alt=""><div id="mask"><img id="leftPic" alt=""></div>
+<svg id="marks" hidden viewBox="0 0 1280 960">
+<g id="patches"><rect x="566" y="536" width="19" height="19"/><rect x="504" y="509" width="29" height="20"/><rect x="522" y="605" width="22" height="20"/></g>
+<path id="scan" d="M605 610h7v137h-7Z"/></svg>
+<div id="bar"></div><div class="tags"><b id="a"></b><b id="b"></b></div>
+<input type="range" id="range" aria-label="左右分界，方向键微调" value="51" min="0" max="100" step=".1">
+</div>
+<div class="ctrl"><div><button id="fullA">全看左图</button><button id="both">对半</button><button id="fullB">全看右图</button></div>
+<small>拖动分界线或使用左右键</small><div><button id="probe" aria-pressed="false">测量位置</button><button id="zoom" aria-pressed="false">放大</button></div></div>
+</figure>
+<section><nav class="nav" aria-label="对照项目"></nav>
+<div id="info" aria-live="polite"><small id="code"></small><h2></h2><p id="text"></p><div id="formula"></div></div>
+<div id="metric"></div><p id="note"></p>
+</section></div>
+<footer><span>同一几何、机位、灯组与显示变换　·　只切换壶身、壶嘴及壶盖的着色</span><span>1280 × 960　/　AgX　/　32 samples</span></footer>
+</main>
+<script>
+const keys=['Porcelain','Satin','Conductor','Varnish','Cut','Shift','Feather','Hybrid','Haze']
+const names=['光面','缎面','金属','缎面加涂层','硬分界','偏移分界','软分界','分色加反射','粗糙反射']
+const probes=[[203.1,127.2,101.5],[154.7,142.9,110.2],[233.6,42.1,24.3],[212.7,141.9,109.5],[139,139,139],[139,139,139],[139,139,139],[199.9,139.3,137.7],[163,152.6,142.1]]
+const scans={4:[714,716,718],5:[743,744,745],6:[690,722,734]}
+const sets=[
+['总览',0,4,'PBR  /  NPR','同一把壶，两种受光方式','左侧的釉面能映出柔光箱。右侧把法线与固定光向的点积映射成明暗两色，壶上的白色反射随之消失。金属圈、花枝和底座仍按原材质渲染。这一组同时改变多项，只用来看整体效果。','Principled BSDF  →  two-tone ramp'],
+['粗糙度',0,1,'PBR  /  ROUGHNESS','亮斑变暗，旁边却变亮','只提高壶身的粗糙度。看壶肩左侧，光源的倒影向周边摊开。高光中心的读数下降，旁边取样区的读数上升。','roughness   0.22  →  0.56'],
+['金属度',0,2,'PBR  /  METALLIC','保留底色数值，改变反射方式','只改变金属度。壶腹远离高光的区域明显变暗，映入光源的位置仍然明亮。本例的青色金属用于检验参数作用，未采用实测金属光学常数。','metallic   0  →  1'],
+['涂层',1,3,'PBR  /  COAT','粗糙底材上再出现窄亮斑','两边的底层粗糙度都是 0.56。右边启用粗糙度为 0.095 的透明涂层，壶肩重新出现光源形状。','coat weight   0  →  1'],
+['分界位置',4,5,'NPR  /  SHIFT','明暗边界向下移了 28 像素','两色和过渡半宽不变。增大偏移后，更多朝向进入亮色。壶腹选定测线上，明度第一次低于 92 的位置由第 716 行移到 744 行。','shift   −0.28  →  +0.09'],
+['过渡宽度',4,6,'NPR  /  FEATHER','同一条测线，过渡从 4 到 44 像素','只增加颜色混合区间。法线空间中的分界中心不变，显示图上的中间亮度位置仍会偏移。两者受曲率和显示变换影响。','half-width   0.018  →  0.220'],
+['混合',4,7,'HYBRID  /  FRESNEL','让色阶留住灯的倒影','两边使用同一套两色分区。右边按菲涅耳权重混入 GGX 反射，保留了壶腹的分界，同时重新映出柔光箱。这是风格化近似。','mix(ramp, glossy, Fresnel)'],
+['混合粗糙度',7,8,'HYBRID  /  ROUGHNESS','柔化反射，保留影形','两边保持分界位置和过渡宽度不变，只放宽反射。两个高光读数不同，壶腹测线首次低于 92 的位置都在第 717 行。','roughness   0.22  →  0.56']
+]
+const q=t=>document.querySelector(t),buttons=[],stage=q('#stage'),rng=q('#range')
+let active=0
+function split(x){rng.value=x;stage.style.setProperty('--pct',rng.value+'%')}
+function onOff(s,y){q(s).setAttribute('aria-pressed',String(y))}
+function marks(){
+ const on=q('#probe').getAttribute('aria-pressed')==='true'
+ q('#marks').style.display=on?'block':'none'
+ const scan=[4,5].includes(active)
+ q('#patches').style.display=scan?'none':'block';q('#scan').style.display=scan||active===7?'block':'none'
+}
+function show(i){
+ active=i
+ const [label,a,b,code,title,text,formula]=sets[i],scan=(i===4||i===5)
+ buttons.forEach((bt,j)=>bt.setAttribute('aria-pressed',String(j===i)))
+ for(let [f,l,k] of [['#leftPic','#a',a],['#base','#b',b]]){
+  q(f).src='图/'+keys[k]+'.png';q(f).alt=names[k];q(l).textContent='0'+(k+1)+'　'+names[k]
+ }
+ q('#code').textContent=code;q('h2').textContent=title;q('#text').textContent=text;q('#formula').textContent=formula
+ const labels=scan?['首次低于 129','首次低于 92','首次低于 55']:['高光中心','高光邻区','壶腹亮面']
+ const values=scan?scans:probes
+ q('#metric').innerHTML=labels.map((v,k)=>'<div class="line"><em>'+v+'</em><span>'+values[a][k].toFixed(scan?0:1)+'</span><span>'+values[b][k].toFixed(scan?0:1)+'</span></div>').join('')
+ q('#note').textContent=scan?'左、右图分别取 x = 605–611 的横向均值。表中为自上而下越过各阈值的行号，从 0 开始。':'两列依次为左图和右图的区域平均明度，范围 0–255。来自显示后的 PNG，仅用于同条件比较。'
+ stage.style.setProperty('--cx',scan?'47%':'45%');stage.style.setProperty('--cy',scan?'84%':i===7?'70%':'58%')
+ split(51);marks()
+}
+sets.forEach((e,i)=>{const b=document.createElement('button');b.textContent=e[0];b.onclick=()=>show(i);buttons.push(b);q('nav').append(b)})
+q('#marks').removeAttribute('hidden')
+rng.oninput=()=>split(rng.value)
+q('#fullA').onclick=()=>split(100);q('#fullB').onclick=()=>split(0);q('#both').onclick=()=>split(50)
+q('#zoom').onclick=()=>onOff('#zoom',stage.classList.toggle('close'))
+q('#probe').onclick=()=>{onOff('#probe',q('#probe').getAttribute('aria-pressed')!=='true');marks()}
+show(0)
+</script></html>

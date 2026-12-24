@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>看光与形 · 三渲二与写实对照</title>
+<style>
+:root{color-scheme:dark;--dim:#b1bbb9;--accent:#f6bf77;--bd:#344141}
+*{box-sizing:border-box}
+body{margin:0;padding:clamp(16px,4vw,52px);background:#101819;color:#f1f0e8;font:15px/1.7 "Microsoft YaHei UI",sans-serif}
+main{margin:auto;max-width:1200px}header,nav,.controls,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1,h2,p,figure{margin:0}h1{font:600 clamp(25px,4vw,42px)/1.4 "Microsoft YaHei UI",sans-serif;letter-spacing:.05em}
+small{color:var(--accent);font:600 12px/2 Consolas,monospace;letter-spacing:.14em}
+h2{font-size:clamp(17px,2vw,22px);margin-bottom:4px}
+p,footer{color:var(--dim)}a{color:#c1ddd7;text-decoration-style:dotted;text-underline-offset:5px}
+nav{justify-content:flex-start;gap:8px;margin:22px 0 20px;padding-bottom:16px;border-bottom:1px solid var(--bd)}
+button,select{font:inherit;padding:6px 13px;border:1px solid var(--bd);color:inherit;background:#192425;border-radius:7px;cursor:pointer}
+button[aria-pressed=true]{color:#1c211f;background:var(--accent);border-color:var(--accent)}
+button:hover,select:hover{border-color:var(--accent)}:focus-visible{outline:2px solid #b9ffed;outline-offset:3px}
+.controls{margin:18px 0 12px}label{display:flex;gap:9px;align-items:center;color:var(--dim)}
+select{max-width:100%;color:#fff}#pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+figure{position:relative;aspect-ratio:640/540;overflow:hidden;border-radius:8px}
+img{display:block;width:100%;height:100%;object-fit:contain}
+figcaption{position:absolute;left:12px;top:12px;background:#101819db;color:white;border-radius:5px;font-size:13px;padding:3px 11px}
+#pair.slide{display:block;position:relative;max-width:720px;margin:auto;--x:50%}
+.slide figure:first-child{z-index:2;clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.slide figure:nth-child(2){position:absolute;inset:0}
+.slide figure:nth-child(2) figcaption{right:12px;left:auto}
+.slide:after{content:"";position:absolute;inset:0 auto 0 var(--x);height:100%;width:2px;background:white;box-shadow:0 0 4px #000;z-index:3;pointer-events:none}
+input{width:100%;accent-color:var(--accent);cursor:ew-resize}
+#slider{max-width:720px;margin:12px auto 0}#notes{margin:16px 0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#notes p{color:#d8dedb;padding:0 7px;border-left:2px solid var(--accent)}
+footer{padding:16px 0;border-top:1px solid var(--bd);font-size:13px}footer a{margin-right:12px}
+@media(max-width:740px){body{font-size:14px}nav{display:grid;grid-template-columns:1fr 1fr}#pair,#notes{grid-template-columns:1fr}.controls label{width:100%}select{flex:1;min-width:0}.controls button{width:100%}figcaption{font-size:12px;top:6px;left:6px}}
+</style>
+<main>
+<header><div><small>RENDER STUDIES　/　01—04</small><h1>看光与形</h1></div><p>Blender 5.2.5 · Cycles　/　640 × 540<br>同一模型，单项对照</p></header>
+<nav aria-label="对照主题"></nav>
+<h2 id="question"></h2><p id="intro"></p>
+<div class="controls">
+<label>A <select aria-label="左图" id="left"></select></label>
+<button id="mode" aria-pressed="false">拖动分界线</button>
+<label>B <select aria-label="右图" id="right"></select></label>
+</div>
+<div id="pair">
+<figure><img alt=""><figcaption></figcaption></figure>
+<figure><img alt=""><figcaption></figcaption></figure>
+</div>
+<div id="slider" hidden><input type="range" min="0" max="100" value="50" aria-label="左右图分界线"></div>
+<div id="notes" aria-live="polite"><p></p><p></p></div>
+<footer><span>离线诊断练习 · 未在 Unity 实测 · 不作风格标杆</span><div><a href="README.md">复现条件</a><a href="LookStudy.blend">Blender 源件</a><a href="polishS.exr">线性 EXR</a><a href="出处.tsv">出处</a></div></footer>
+</main>
+<script>
+const front=[
+['0','原法线','眼窝、鼻梁和耳廓都有明暗转折，眉间也出现了零碎的暗带。'],
+['55','全局混合 55%','眉间变简洁，近侧耳廓和嘴部也被合并。'],
+['100','完全简化','大色块很干净，口鼻与耳内的体积线索最少。'],
+['Local','局部混合','只在眉额附近加大简化权重，保留耳内和口鼻的暗部。']
+]
+const cel=[['side','左前光'],['rake','右后光']].flatMap(([p,l])=>front.map(([id,t,s])=>[p+id,l+' · '+t,p=='side'?s:({
+0:'眉弓下有深色细带，眼窝和脸颊被切成数块。',55:'眉弓下还留一段细带，近侧耳内的结构已减弱。',100:'脸几乎只剩一道分界，耳内和嘴周明暗也跟着消失。',Local:'额头合为大块，嘴和耳廓仍有暗部。眉根还留有尖角，转头时需复看。'
+})[id]]))
+const groups=[
+['01　脸部色块','眉间的暗带要留多少？','先固定光向比较受光法线，再把两边都换成右后光。眼球和外轮廓没有改。',cel,0,3],
+['02　轮廓线','拉远以后，哪里该留线？','相机后移至两倍距离。先看头顶外缘，再看眼角和口鼻。用并排模式比较远近。',[
+['sideLocal','原距 · 0.019','头顶中间 40 列，深色像素平均每列 2.55 个。'],
+['distance','双倍距离 · 0.019','平均每列 0.70 个。外缘变细，内部短线也开始断开。'],
+['distanceInk','双倍距离 · 0.038','平均每列 2.15 个。外缘回来了，眉下、嘴边也变重。']],1,2],
+['03　高光与投影','是灯变大了，还是表面变粗了？','所有灯位、功率和曝光固定。横向比较灯面时保持粗糙度一致，比较材质时保持灯面一致。',[
+['polishS','灯径 0.55 m · 粗糙度 0.19','右眉亮线窄，耳内有紧凑亮点，眉下遮光清晰。'],
+['polishL','灯径 3.40 m · 粗糙度 0.19','耳内反射的大灯面更宽，边界还可辨。地面和下颌的投影变软。'],
+['satinS','灯径 0.55 m · 粗糙度 0.51','眉部的亮线散开，头顶冷边也扩散。金属眼圈和底座仍反射小灯。'],
+['satinL','灯径 3.40 m · 粗糙度 0.51','额头与耳内的高光趋于平缓。可切到小灯同材质看地面投影。']],0,1],
+['04　显示变换','高光的细节在哪一步消失？','同一个 Render Result，曝光为 0 EV。观察画面右耳、左侧头顶与眼白。两张图都输出为 sRGB。',[
+['standard','Standard','733 个像素三个通道都为 255。右耳取样点为 (255, 255, 255)。'],
+['polishS','AgX','没有三个通道同时为 255 的像素。相同位置为 (249, 245, 241)，亮部保留了色差。']],0,1]]
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s))
+let group=0;const opts=[$('#left'),$('#right')],bar=$('input')
+function split(){ $('#pair').style.setProperty('--x',bar.value+'%') }
+function display(){
+ opts.forEach((s,i)=>{
+  const [file,title,tip]=groups[group][3][Number(s.value)],im=all('img')[i]
+  im.src='图/'+file+'.png';im.alt=title;all('figcaption')[i].textContent=title
+  all('#notes p')[i].textContent=tip
+ })
+}
+function selectGroup(g){
+ group=g
+ const [title,q,txt,list,l,r]=groups[g]
+ all('nav button').forEach((b,i)=>b.setAttribute('aria-pressed',i===g))
+ $('#question').textContent=q;$('#intro').textContent=txt
+ opts.forEach((s,i)=>{s.replaceChildren(...list.map((v,j)=>new Option(v[1],j)));s.value=i?r:l})
+ bar.value=50;split();display()
+}
+groups.forEach(([title],i)=>{const b=document.createElement('button');b.textContent=title;b.onclick=()=>selectGroup(i);$('nav').append(b)})
+opts.forEach(s=>s.onchange=display)
+$('#mode').onclick=()=>{const on=$('#pair').classList.toggle('slide');$('#slider').hidden=!on;$('#mode').textContent=on?'恢复并排':'拖动分界线';$('#mode').setAttribute('aria-pressed',on)}
+bar.oninput=split
+selectGroup(0)
+</script>
+</html>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="320" viewBox="0 0 840 320">
+<defs>
+<linearGradient id="g" x2="0" y2="1"><stop stop-color="#fff7b5"/><stop offset=".17" stop-color="#ffcd64"/><stop offset=".35" stop-color="#dd7826"/><stop offset=".48" stop-color="#ffd16a"/><stop offset=".82" stop-color="#9f4625"/><stop offset="1" stop-color="#491f28"/></linearGradient>
+<linearGradient id="r" x2=".2" y2="1"><stop stop-color="#ffab5a"/><stop offset=".2" stop-color="#ff552b"/><stop offset=".5" stop-color="#c11f21"/><stop offset="1" stop-color="#4c1627"/></linearGradient>
+<linearGradient id="l" x2=".08" y2="1"><stop stop-color="#fff3b2"/><stop offset=".34" stop-color="#ffa762"/><stop offset=".72" stop-color="#e48148"/><stop offset="1" stop-color="#84352b"/></linearGradient>
+</defs>
+<g transform="translate(805 160)" stroke-linejoin="round">
+<!-- sleeve, folded linen and brass bracer -->
+<path fill="#14182b" d="M-805 -128 L-457 -91 -407 -113 -320 -79 -252 -82 -160 -58 -155 55 -274 87 -325 84 -370 108 -434 82 -805 132 Z" stroke="#0b1020" stroke-width="8"/>
+<path fill="#434461" d="M-805 -124 L-460 -85 -411 -108 -367 -83 -438 -77 -528 -50 -474 -69 -728 -79 -805 -41Z M-411 -87 L-370 -75 -417 -58 -526 -15 -480 -48 -531 -37Z"/>
+<path fill="#756878" d="M-805 -127 L-456 -87 -414 -109 -392 -99 -453 -81Z M-503 -50 L-440 -74 -471 -57Z"/>
+<path fill="#282942" d="M-805 0 L-523 -19 -592 0 -427 -37 -361 -9 -521 22 -458 -2 -805 54Z M-805 113 L-572 53 -408 56 -387 90 -491 57Z"/>
+<path fill="#090e21" d="M-730 52 L-519 34 -415 0 -368 5 -440 45 -395 74 -534 44 Z M-382 -68 L-322 -76 -311 78 -367 102 -414 60Z"/>
+<path fill="#e8c796" stroke="#1d1624" stroke-width="5" d="M-385 -83 Q-329 -57 -350 93 L-230 76 -216 -64Z"/>
+<path fill="#86504b" d="M-364 -35 L-338 -5 -293 -46 -307 -72 -279 -68 -283 -53 -245 -30 -291 -42 -333 4 -257 -25 -326 25 -255 10 -256 73 -346 88 -349 71 -305 43 -352 52Z"/>
+<path fill="#fff0c1" d="M-376 -81 L-321 -75 -357 -37Z M-355 -27 L-318 -70 -293 -53Z M-335 11 L-290 -36 -264 -32Z"/>
+<path fill="url(#r)" stroke="#170f20" stroke-width="6" d="M-301 -85 L-190 -72 Q-158 4 -187 74 L-287 86 Q-254 -1 -301 -85Z"/>
+<path fill="url(#g)" stroke="#421922" stroke-width="3" d="M-308 -89 L-282 -86 Q-240 -5 -269 89 L-294 91 Q-261 -2 -308 -89Z M-213 -77 L-189 -78 Q-147 -4 -176 76 L-204 80 Q-169 -5 -213 -77Z"/>
+<path fill="#6e1620" d="M-271 -74 L-214 -62 -261 -57Z M-248 47 L-202 34 -212 69 -259 74Z"/>
+<path fill="#381331" stroke="url(#g)" stroke-width="6" d="M-260 -10 L-234 -53 -190 -8 -222 43Z"/>
+<path fill="url(#g)" d="M-245 -11 L-231 -35 -206 -10 -224 23Z"/>
+<path fill="#ff6026" d="M-237 -11 L-230 -24 -218 -10 -224 9Z"/>
+<path fill="#fffabb" d="M-237 -11 L-230 -24 -227 -9Z"/>
+<!-- fingerless red glove, fist curled right -->
+<path fill="url(#r)" stroke="#190f20" stroke-width="7" d="M-195 -60 Q-129 -64 -99 -94 L-42 -98 -19 -77 -4 -42 -12 -16 -4 3 -18 29 -14 43 -38 72 -69 79 -115 72 -152 59 -184 60 Q-157 4 -195 -60Z"/>
+<path fill="#681626" d="M-165 11 Q-131 31 -113 2 L-90 -39 -54 -69 -50 -13 -79 38 -42 42 -36 58 -99 68 -146 48 -173 50Z"/>
+<path fill="#ff6530" d="M-177 -48 L-112 -78 -68 -80 -80 -58 -107 -48 -98 -27 -135 -2 -128 -19 -162 -3Z"/>
+<path fill="#ffc164" d="M-185 -57 L-121 -72 -149 -58Z M-135 -52 L-107 -68 -119 -53Z"/>
+<path fill="#401229" d="M-158 -8 L-114 -32 -119 -15 -148 9 -135 -12Z M-158 44 L-125 43 -98 55Z"/>
+<path fill="url(#g)" d="M-175 -55 Q-145 -1 -166 52 L-155 46 Q-133 -25 -175 -55Z"/>
+<path fill="#311026" stroke="#190e1d" stroke-width="5" d="M-96 -83 L-57 -103 -20 -91 -3 -61 1 -32 -9 -15 -4 6 -13 24 -11 41 -31 61 -56 59 -77 33 -81 -1 -94 -23Z"/>
+<!-- four knuckles -->
+<g stroke="#4a1720" stroke-width="4">
+<path fill="url(#l)" d="M-90 -83 Q-85 -99 -51 -103 L-22 -92 -7 -74 -13 -54 -52 -57 -76 -52Z"/>
+<path fill="url(#l)" d="M-74 -51 L-48 -61 -13 -58 0 -45 0 -22 -12 -12 -49 -12 -71 -22Z"/>
+<path fill="url(#l)" d="M-68 -17 L-47 -23 -9 -15 -3 -3 -7 15 -25 21 -52 13 -76 1Z"/>
+<path fill="url(#l)" d="M-68 11 L-56 5 -22 16 -10 26 -15 43 -29 55 -55 45 -78 26Z"/>
+</g>
+<path fill="#fff2b9" d="M-74 -95 L-49 -99 -27 -89 -21 -80 -46 -90Z M-38 -55 L-15 -54 -4 -43 -10 -37Z M-11 -12 L-7 -1 -23 -12Z M-25 20 L-14 27 -17 32Z"/>
+<path fill="#ab4832" d="M-57 -83 L-47 -65 -63 -58Z M-45 -48 L-34 -31 -48 -28Z M-23 -31 L-18 -24 -30 -29Z M-38 -7 L-35 5 -49 0Z M-33 33 L-29 46 -45 37Z"/>
+<!-- thumb crossing bent fingers -->
+<path fill="url(#r)" stroke="#311225" stroke-width="6" d="M-138 25 Q-112 52 -93 23 L-77 -8 Q-67 -29 -39 -26 Q-26 -26 -25 -11 Q-29 21 -49 51 Q-74 88 -112 62 L-139 45"/>
+<path fill="url(#l)" stroke="#501c25" stroke-width="4" d="M-79 -2 Q-67 -32 -41 -31 Q-23 -28 -24 -14 L-37 13 -54 27Z"/>
+<path fill="#ffcf86" d="M-61 -14 L-48 -23 -31 -21 -44 1Z"/>
+<path fill="#ff8136" d="M-122 39 Q-92 51 -80 1 L-73 16 -87 40Z"/>
+<path fill="#fe5426" d="M-110 49 L-83 46 -64 27 -52 32 -80 60Z"/>
+<path stroke="#fff3b3" stroke-width="3" fill="none" d="M-285 -71 Q-235 8 -270 81 M-207 -71 Q-167 -14 -195 62 M-180 -62 L-129 -74 M-77 -96 L-54 -102 -27 -95"/>
+</g></svg>
