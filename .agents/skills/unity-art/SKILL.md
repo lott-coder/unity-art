@@ -16,9 +16,9 @@ description: Unity 美术工作区的统一入口。接手项目、跨专业制�
 按交付物选主项。组合任务只需核对相邻表现时，可从 [context](../../../工具/README.md#按任务检索) 直达对应规范，涉及制作再读该专项。共用流程执行一次，直接指定专项也适用。已读且未变的内容无需重读。检索结果不扩大权限或委托。
 
 - [原画、精灵与横移](../unity-art-2d/SKILL.md) · [模型与材质](../unity-art-3d/SKILL.md) · [空间与灯光](../unity-art-environment/SKILL.md)
-- [界面与转场](../unity-art-ui/SKILL.md) · [角色动作与 Spine](../unity-art-animation/SKILL.md) · [特效](../unity-art-vfx/SKILL.md) · [声音](../unity-art-audio/SKILL.md)
+- [界面与转场](../unity-art-ui/SKILL.md) · [角色动作、2D 混合动画与 Spine](../unity-art-animation/SKILL.md) · [特效](../unity-art-vfx/SKILL.md) · [声音](../unity-art-audio/SKILL.md)
 
-命中轻先对齐双方动作和特效，读招困难对齐敌我动作、地面预警、声音和 HUD。分层定位后恢复正常合景。只查相关层，按原分工交接。
+随动作出招的特效从[同一招的关键姿势粗稿](../../../规范/制作与验收.md#动作与特效按同一招制作)开始合看。命中轻先对齐双方动作和特效，读招困难对齐敌我动作、地面预警、声音和 HUD。分层定位后恢复正常合景。只查相关层，按原分工交接。
 
 | 任务 | 共用规范 |
 | --- | --- |

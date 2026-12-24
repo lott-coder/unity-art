@@ -1,4 +1,4 @@
 interface:
-  display_name: "Unity 角色动作与 Spine"
-  short_description: "制作与复查 Unity 角色动作、绑定、Spine 分件与手绘逐帧，定位步态与衔接问题"
+  display_name: "Unity 角色动作与绑定"
+  short_description: "制作与复查 2D 混合动画、Unity 原生播放、Spine 和逐帧动作，定位步态与衔接问题"
   default_prompt: "使用 $unity-art-animation 定位角色跑步脚滑最早出现在哪个播放环节。"
