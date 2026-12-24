@@ -1,0 +1,30 @@
+D:\DevelopTools\Unity资深美术\.vector-index\forge_01a29c98\compressed.log
+D6D1D6806F7E4BDB68B535DA2A73721C83948525638D20E1F0259A7F9EA5ECCC
+78 Initialize engine version: 2021.3.53f1 (5c710799360e)
+490 ARENA_PASS 50191 tris 103749 vertices
+500 HUD_PASS 25 texts 38 images
+512 PROOFS_SAVED
+697 Exiting without the bug reporter. Application will terminate with return code 0
+D:\DevelopTools\Unity资深美术\.vector-index\forge_01a29c98\compressedRead.log
+25F39B5491C8955449FEDA02EF61B2676B1357E5EE74BCF8DD3DFC70B4D9E5A2
+78 Initialize engine version: 2021.3.53f1 (5c710799360e)
+228 HUD_PASS 25 texts 38 images
+238 ASSET_MEMORY 21 pngs 33873147 bytes
+247 BELLOWS Loop 3.166667 0.92..1.065
+256 READBACK_PASS 50191 triangles
+416 Exiting without the bug reporter. Application will terminate with return code 0
+D:\DevelopTools\Unity资深美术\.vector-index\forge_01a29c98\readback.log
+2EA47BAA2285DFF3BCC6080175BEA623B9214AB6EE0CFE265492C7C8F335EE0B
+78 Initialize engine version: 2021.3.53f1 (5c710799360e)
+253 HUD_PASS 25 texts 38 images
+263 ASSET_MEMORY 21 pngs 95039799 bytes
+272 BELLOWS Loop 3.166667 0.92..1.065
+281 READBACK_PASS 50191 triangles
+459 Exiting without the bug reporter. Application will terminate with return code 0
+D:\DevelopTools\Unity资深美术\.vector-index\forge_01a29c98\arena01.log
+03B6706994B5EB5189F32281E42C84A6F9AA55F81CB53DB8BCD20DDE4D4FEDE4
+78 Initialize engine version: 2021.3.53f1 (5c710799360e)
+509 ARENA_PASS 78124 tris 159715 vertices
+519 HUD_PASS 24 texts 34 images
+531 PROOFS_SAVED
+720 Exiting without the bug reporter. Application will terminate with return code 0

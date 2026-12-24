@@ -1,0 +1,4 @@
+Independent film sample, 1280x720, avg absolute difference on 0-255 RGB
+000 vs 288 0.06219075520833333 287 vs 000 0.287236328125
+consecutive p10 p50 p90 p95 max [0.12749439 0.24109447 0.34653125 0.36314657 0.39425564]
+max delta frame 110

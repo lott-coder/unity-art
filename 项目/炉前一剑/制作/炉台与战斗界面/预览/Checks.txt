@@ -1,0 +1,21 @@
+Standalone BC7 Entry MAE 0.1803 peak 15
+Standalone BC7 Cross MAE 0.1737 peak 19
+Standalone BC7 Outer05 MAE 0.1780 peak 7
+Standalone BC7 Ready MAE 0.1599 peak 15
+Loop 96 samples, changed pixels max 309 seam pixels 0
+Static yaw aspect 1.778 lift 0 max camera radius 13.360 m at 12.62 gap
+Static yaw aspect 1.778 lift 1 max camera radius 13.981 m at 12.74 gap
+Static yaw aspect 1.333 lift 0 max camera radius 14.115 m at 13.14 gap
+Static yaw aspect 1.333 lift 1 max camera radius 14.789 m at 13.24 gap
+Coals 129 tris, min projected edge above 0.85 m at 17.629
+Crane 1996 tris, min projected edge above 0.85 m at 17.250
+ForgeBanners 1572 tris, min projected edge above 0.85 m at 16.451
+Foundry 11662 tris, min projected edge above 0.85 m at 15.710
+Hearth 56 tris, min projected edge above 0.85 m at 17.846
+Highlands 8238 tris, min projected edge above 0.85 m at 16.868
+Mists 382 tris, min projected edge above 0.85 m at 64.980
+OldPines 6912 tris, min projected edge above 0.85 m at 18.521
+Portal 10584 tris, min projected edge above 0.85 m at 17.512
+ReflectedHeat 22 tris, min projected edge above 0.85 m at 16.390
+ForgeArena 48 files checked
+ForgeHud 42 files checked

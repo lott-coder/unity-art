@@ -1,0 +1,128 @@
+{
+  "Light0": {
+    "local": [
+      200.0,
+      152.0
+    ],
+    "display": [
+      316,
+      289
+    ],
+    "center_offset": [
+      0,
+      0
+    ]
+  },
+  "Light1": {
+    "local": [
+      200.0,
+      152.0
+    ],
+    "display": [
+      708,
+      289
+    ],
+    "center_offset": [
+      0,
+      0
+    ]
+  },
+  "Light2": {
+    "local": [
+      126.39,
+      124.205
+    ],
+    "display": [
+      1280,
+      289
+    ],
+    "center_offset": [
+      0,
+      0
+    ]
+  },
+  "Heavy0": {
+    "local": [
+      334.0,
+      134.0
+    ],
+    "display": [
+      316,
+      589
+    ],
+    "center_offset": [
+      0,
+      0
+    ]
+  },
+  "Heavy1": {
+    "local": [
+      334.0,
+      134.0
+    ],
+    "display": [
+      708,
+      589
+    ],
+    "center_offset": [
+      0,
+      0
+    ]
+  },
+  "Heavy2": {
+    "local": [
+      221.5,
+      123.875
+    ],
+    "display": [
+      1280,
+      589
+    ],
+    "center_offset": [
+      0,
+      0
+    ]
+  },
+  "Air0": {
+    "local": [
+      223.0,
+      5.0
+    ],
+    "display": [
+      316,
+      927
+    ],
+    "center_offset": [
+      0,
+      0
+    ]
+  },
+  "Air1": {
+    "local": [
+      223.0,
+      5.0
+    ],
+    "display": [
+      708,
+      927
+    ],
+    "center_offset": [
+      0,
+      0
+    ]
+  },
+  "Air2": {
+    "local": [
+      134.705,
+      73.165
+    ],
+    "display": [
+      1280,
+      889
+    ],
+    "center_offset": [
+      0,
+      0
+    ]
+  }
+}

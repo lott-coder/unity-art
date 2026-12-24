@@ -1,0 +1,53 @@
+Shijian support checks 24 worst travel mm 3.869 worst height mm 3.856
+Shijian 28 samples 3269
+rightMaxMm 0.0
+leftMaxMm 0.0
+bladeErrorMm 0.0
+loopErrorMm 0.0
+tipMinY 0.0654
+Xuanzhen support checks 24 worst travel mm 3.251 worst height mm 2.953
+Xuanzhen 26 samples 3941
+rightMaxMm 0.0
+leftMaxMm 0.0
+bladeErrorMm 0.0
+loopErrorMm 0.0
+tipMinY 0.0284
+Total contact samples 1493
+Slash 212 active 5ms samples 30 gripMax 0.0 tipMax before floor 0.001
+axisSeparationMm p95/max/mm 312.653 316.42 max starting <=6.10 316.42
+catchAxisMm p95/max/mm 0.009 5.29 max starting <=6.10 5.29
+Return 206 active 5ms samples 33 gripMax 0.0 tipMax before floor 0.001
+axisSeparationMm p95/max/mm 139.205 197.98 max starting <=6.10 197.98
+catchAxisMm p95/max/mm 0.0 22.24 max starting <=6.10 22.24
+PairOne 181 active 5ms samples 38 gripMax 0.338 tipMax before floor 0.338
+axisSeparationMm p95/max/mm 120.74 124.59 max starting <=6.10 124.59
+catchAxisMm p95/max/mm 6.39 6.39 max starting <=6.10 6.39
+PairTwo 178 active 5ms samples 39 gripMax 0.0 tipMax before floor 0.001
+axisSeparationMm p95/max/mm 326.668 339.48 max starting <=6.10 339.48
+catchAxisMm p95/max/mm 0.0 0.0 max starting <=6.10 0.0
+Crush 216 active 5ms samples 46 gripMax 0.001 tipMax before floor 0.004
+axisSeparationMm p95/max/mm 612.985 634.8 max starting <=6.10 634.8
+catchAxisMm p95/max/mm 0.0 0.0 max starting <=6.10 0.0
+Pursuit 500 active 5ms samples 38 gripMax 0.187 tipMax before floor 0.187
+axisSeparationMm p95/max/mm 111.604 124.36 max starting <=6.10 124.36
+catchAxisMm p95/max/mm 0.52 36.74 max starting <=6.10 2.84
+Initialize engine version: 2021.3.53f1 (5c710799360e)
+CHECK play=True
+CHECK frame 0
+CHECK frame 120
+CHECK frame 240
+CHECK frame 360
+CHECK frame 480
+CHECK frame 600
+CHECK frame 720
+Initialize engine version: 2021.3.53f1 (5c710799360e)
+CHECK clips 28 missing scripts 0
+CHECK clips 26 missing scripts 0
+Exiting batchmode successfully now!
+Initialize engine version: 2021.3.53f1 (5c710799360e)
+BUDGET ShijianDao vertices 3984 tris 5496 zero normals 0
+BUDGET Shijian vertices 20169 tris 27766 zero normals 0
+BUDGET XuanzhenDao vertices 2236 tris 2664 zero normals 0
+BUDGET Xuanzhen vertices 39800 tris 43472 zero normals 0
+CHECK serialization done
+Exiting batchmode successfully now!

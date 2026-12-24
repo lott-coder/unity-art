@@ -1,0 +1,51 @@
+Review.Roll.log L76  Initialize engine version: 2021.3.53f1 (5c710799360e)
+Review.Roll.log L315  CHECK play=True
+Review.Roll.log L326  CHECK frame 0
+Review.Roll.log L336  CHECK frame 120
+Review.Roll.log L346  CHECK frame 240
+Review.Roll.log L356  CHECK frame 360
+Review.Roll.log L366  CHECK frame 480
+Review.Roll.log L376  CHECK frame 600
+Review.Roll.log L386  CHECK frame 720
+Review.Roll.log L396  CHECK frame 840
+Review.Roll.log L406  CHECK saved 858 frames
+Review.Roll.log L620  Checking for leaked weakptr:
+Review.Baseline.log L76  Initialize engine version: 2021.3.53f1 (5c710799360e)
+Review.Baseline.log L315  CHECK play=True
+Review.Baseline.log L326  CHECK frame 0
+Review.Baseline.log L336  CHECK frame 120
+Review.Baseline.log L346  CHECK frame 240
+Review.Baseline.log L356  CHECK frame 360
+Review.Baseline.log L366  CHECK frame 480
+Review.Baseline.log L376  CHECK frame 600
+Review.Baseline.log L386  CHECK frame 720
+Review.Baseline.log L396  CHECK frame 840
+Review.Baseline.log L406  CHECK saved 858 frames
+Review.Baseline.log L620  Checking for leaked weakptr:
+Review.Losing.log L76  Initialize engine version: 2021.3.53f1 (5c710799360e)
+Review.Losing.log L315  CHECK play=True
+Review.Losing.log L326  CHECK frame 0
+Review.Losing.log L336  CHECK frame 120
+Review.Losing.log L346  CHECK frame 240
+Review.Losing.log L356  CHECK frame 360
+Review.Losing.log L366  CHECK frame 480
+Review.Losing.log L376  CHECK frame 600
+Review.Losing.log L386  CHECK frame 720
+Review.Losing.log L396  CHECK frame 840
+Review.Losing.log L406  CHECK frame 960
+Review.Losing.log L416  CHECK frame 1080
+Review.Losing.log L426  CHECK saved 1099 frames
+Review.Losing.log L640  Checking for leaked weakptr:
+Review.Check.log L77  Initialize engine version: 2021.3.53f1 (5c710799360e)
+Review.Check.log L229  CHECK clips 28 missing scripts 0
+Review.Check.log L239  CHECK clips 26 missing scripts 0
+Export.Build.log L77  Initialize engine version: 2021.3.53f1 (5c710799360e)
+Export.Build.log L251  BUDGET ShijianDao vertices 3984 tris 5496 zero normals 0
+Export.Build.log L262  BUDGET Shijian vertices 51518 tris 77154 zero normals 0
+Export.Build.log L279  BUDGET XuanzhenDao vertices 2236 tris 2664 zero normals 0
+Export.Build.log L290  BUDGET Xuanzhen vertices 59058 tris 71976 zero normals 0
+Export.Build.log L366  CHECK serialization done
+Pack.Publish.log L77  Initialize engine version: 2021.3.53f1 (5c710799360e)
+Pack.Publish.log L256  CHECK isolated Assets/Game/Art/ForgeFightersR2/Shijian.prefab slots 28 dependencies 35
+Pack.Publish.log L265  CHECK isolated Assets/Game/Art/ForgeFightersR2/Xuanzhen.prefab slots 26 dependencies 33
+Pack.Publish.log L479  CHECK package ready

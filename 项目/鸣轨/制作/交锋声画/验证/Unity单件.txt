@@ -1,0 +1,25 @@
+2021.3.53f1
+RailHitGuard 1ch 12720
+RailHitJinAir 1ch 14880
+RailHitJinHeavy 1ch 20400
+RailHitJinLight 1ch 11280
+RailHitXiAir 1ch 14880
+RailHitXiHeavy 1ch 20400
+RailHitXiLight 1ch 11280
+RailKO 1ch 28272
+RailPlatform 2ch 768000
+RailResult 1ch 43680
+RailStart 1ch 33120
+RailSwingJinAir 1ch 9936
+RailSwingJinHeavy 1ch 10128
+RailSwingJinLight 1ch 7200
+RailSwingXiAir 1ch 9936
+RailSwingXiHeavy 1ch 10128
+RailSwingXiLight 1ch 7200
+RailFxGuard RailHitGuard 0,1,2,3,4,5,off,off,off
+RailFxJinAir RailHitJinAir 0,1,2,2,3,4,4,5,off,off,off
+RailFxJinHeavy RailHitJinHeavy 0,1,1,2,2,3,3,4,4,5,5,off,off,off
+RailFxJinLight RailHitJinLight 0,1,2,3,4,5,off,off,off
+RailFxXiAir RailHitXiAir 0,1,2,2,3,4,4,5,off,off,off
+RailFxXiHeavy RailHitXiHeavy 0,1,1,2,2,3,3,4,4,5,5,off,off,off
+RailFxXiLight RailHitXiLight 0,1,2,3,4,5,off,off,off

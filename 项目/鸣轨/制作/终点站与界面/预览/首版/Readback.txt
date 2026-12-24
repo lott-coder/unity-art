@@ -1,0 +1,5 @@
+STATION_READY
+STATION_READBACK 62 text 60 sprites 29843456 bytes
+STATION_PROOFS_OK
+Exiting batchmode successfully now!
+Exiting without the bug reporter. Application will terminate with return code 0

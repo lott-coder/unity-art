@@ -1,0 +1,89 @@
+{
+ "JinLight": {
+  "area": [
+   330,
+   1595,
+   3979,
+   4481,
+   2015,
+   701,
+   156,
+   26
+  ],
+  "lastPercent": 0.58,
+  "clearTick": 8
+ },
+ "JinHeavy": {
+  "area": [
+   1024,
+   4906,
+   12213,
+   13347,
+   5962,
+   2056,
+   502,
+   97
+  ],
+  "lastPercent": 0.73,
+  "clearTick": 12
+ },
+ "JinAir": {
+  "area": [
+   682,
+   3239,
+   7902,
+   8890,
+   3905,
+   1330,
+   319,
+   56
+  ],
+  "lastPercent": 0.63,
+  "clearTick": 10
+ },
+ "XiLight": {
+  "area": [
+   376,
+   2047,
+   5531,
+   5727,
+   2460,
+   741,
+   158,
+   20
+  ],
+  "lastPercent": 0.35,
+  "clearTick": 8
+ },
+ "XiHeavy": {
+  "area": [
+   753,
+   6426,
+   16615,
+   16565,
+   6853,
+   2208,
+   503,
+   68
+  ],
+  "lastPercent": 0.41,
+  "clearTick": 12
+ },
+ "XiAir": {
+  "area": [
+   768,
+   6582,
+   19112,
+   19603,
+   7891,
+   2373,
+   521,
+   69
+  ],
+  "lastPercent": 0.35,
+  "clearTick": 10
+ },
+ "textureBytes": 63555264,
+ "sweepFiles": 231,
+ "unchangedImpactFiles": 164
+}

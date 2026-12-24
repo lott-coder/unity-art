@@ -1,0 +1,303 @@
+{
+  "area_px_and_center_alpha": {
+    "RailGuard": [
+      [
+        5797,
+        255
+      ],
+      [
+        8806,
+        255
+      ],
+      [
+        8366,
+        255
+      ],
+      [
+        5103,
+        0
+      ],
+      [
+        2371,
+        0
+      ],
+      [
+        799,
+        0
+      ]
+    ],
+    "RailJinAir": [
+      [
+        12383,
+        255
+      ],
+      [
+        17102,
+        255
+      ],
+      [
+        15164,
+        255
+      ],
+      [
+        10138,
+        0
+      ],
+      [
+        3861,
+        0
+      ],
+      [
+        668,
+        0
+      ]
+    ],
+    "RailJinHeavy": [
+      [
+        17840,
+        255
+      ],
+      [
+        24741,
+        255
+      ],
+      [
+        21536,
+        255
+      ],
+      [
+        14132,
+        0
+      ],
+      [
+        5365,
+        0
+      ],
+      [
+        876,
+        0
+      ]
+    ],
+    "RailJinLight": [
+      [
+        4347,
+        255
+      ],
+      [
+        7373,
+        255
+      ],
+      [
+        6775,
+        255
+      ],
+      [
+        4665,
+        0
+      ],
+      [
+        1778,
+        0
+      ],
+      [
+        376,
+        0
+      ]
+    ],
+    "RailXiAir": [
+      [
+        13279,
+        255
+      ],
+      [
+        18087,
+        255
+      ],
+      [
+        15364,
+        255
+      ],
+      [
+        10184,
+        0
+      ],
+      [
+        3768,
+        0
+      ],
+      [
+        560,
+        0
+      ]
+    ],
+    "RailXiHeavy": [
+      [
+        18201,
+        255
+      ],
+      [
+        25285,
+        255
+      ],
+      [
+        21064,
+        255
+      ],
+      [
+        13754,
+        0
+      ],
+      [
+        4912,
+        0
+      ],
+      [
+        799,
+        0
+      ]
+    ],
+    "RailXiLight": [
+      [
+        4452,
+        255
+      ],
+      [
+        7060,
+        255
+      ],
+      [
+        6252,
+        255
+      ],
+      [
+        4181,
+        0
+      ],
+      [
+        1477,
+        0
+      ],
+      [
+        310,
+        0
+      ]
+    ]
+  },
+  "audio": {
+    "HitGuard": {
+      "95pct_ms": 72.7,
+      "dBpk": -7.64,
+      "RMS_80ms": -16.94,
+      "first_over_40dB_ms": 0.04
+    },
+    "HitJinAir": {
+      "95pct_ms": 103.5,
+      "dBpk": -5.51,
+      "RMS_80ms": -13.43,
+      "first_over_40dB_ms": 0.04
+    },
+    "HitJinHeavy": {
+      "95pct_ms": 120.8,
+      "dBpk": -4.64,
+      "RMS_80ms": -12.72,
+      "first_over_40dB_ms": 0.06
+    },
+    "HitJinLight": {
+      "95pct_ms": 53.4,
+      "dBpk": -6.65,
+      "RMS_80ms": -16.02,
+      "first_over_40dB_ms": 0.04
+    },
+    "HitXiAir": {
+      "95pct_ms": 108.4,
+      "dBpk": -5.51,
+      "RMS_80ms": -12.36,
+      "first_over_40dB_ms": 0.04
+    },
+    "HitXiHeavy": {
+      "95pct_ms": 126.6,
+      "dBpk": -4.64,
+      "RMS_80ms": -13.27,
+      "first_over_40dB_ms": 0.06
+    },
+    "HitXiLight": {
+      "95pct_ms": 58.9,
+      "dBpk": -6.65,
+      "RMS_80ms": -15.99,
+      "first_over_40dB_ms": 0.04
+    },
+    "KO": {
+      "95pct_ms": 184.5,
+      "dBpk": -9.37,
+      "RMS_80ms": -21.35,
+      "first_over_40dB_ms": 33.79
+    },
+    "Result": {
+      "95pct_ms": 393.3,
+      "dBpk": -8.25,
+      "RMS_80ms": -20.55,
+      "first_over_40dB_ms": 0.12
+    },
+    "Start": {
+      "95pct_ms": 249.4,
+      "dBpk": -7.79,
+      "RMS_80ms": -27.93,
+      "first_over_40dB_ms": 0.21
+    },
+    "SwingJinAir": {
+      "95pct_ms": 134.0,
+      "dBpk": -12.62,
+      "RMS_80ms": -23.56,
+      "first_over_40dB_ms": 4.31
+    },
+    "SwingJinHeavy": {
+      "95pct_ms": 226.1,
+      "dBpk": -12.62,
+      "RMS_80ms": -30.84,
+      "first_over_40dB_ms": 12.44
+    },
+    "SwingJinLight": {
+      "95pct_ms": 109.0,
+      "dBpk": -14.42,
+      "RMS_80ms": -23.48,
+      "first_over_40dB_ms": 5.79
+    },
+    "SwingXiAir": {
+      "95pct_ms": 131.9,
+      "dBpk": -12.62,
+      "RMS_80ms": -22.01,
+      "first_over_40dB_ms": 3.48
+    },
+    "SwingXiHeavy": {
+      "95pct_ms": 338.4,
+      "dBpk": -12.62,
+      "RMS_80ms": -33.42,
+      "first_over_40dB_ms": 4.46
+    },
+    "SwingXiLight": {
+      "95pct_ms": 155.0,
+      "dBpk": -14.43,
+      "RMS_80ms": -27.33,
+      "first_over_40dB_ms": 4.46
+    }
+  },
+  "loop_seam_dB": -54.89,
+  "loop_p99_step_dB": -46.45,
+  "demo_4x_dBTP": 1.2,
+  "mono_peak_dB": 1.18,
+  "solo_order": [
+    "SwingJinLight",
+    "SwingXiLight",
+    "SwingJinHeavy",
+    "SwingXiHeavy",
+    "SwingJinAir",
+    "SwingXiAir",
+    "HitJinLight",
+    "HitXiLight",
+    "HitGuard",
+    "HitJinHeavy",
+    "HitXiHeavy",
+    "HitJinAir",
+    "HitXiAir"
+  ]
+}

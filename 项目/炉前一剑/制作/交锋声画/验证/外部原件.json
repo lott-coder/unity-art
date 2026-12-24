@@ -1,0 +1,95 @@
+{
+  "alpha": {
+    "sha256": "9df099fed89bbf84bb5ae246febcfd22ffa01e389f8a372b60ec4d7603ff9d32",
+    "URL": "https://raw.githubusercontent.com/veloren/veloren/31062c3761a0f37c4501abf998b8d86f9097acf9/voxygen/anim/src/character/alpha.rs"
+  },
+  "fig": {
+    "sha256": "b7c7a022164589ecef86f104799f65d86f24b64733f240bacd5818a2563a16c9",
+    "URL": "https://raw.githubusercontent.com/veloren/veloren/31062c3761a0f37c4501abf998b8d86f9097acf9/voxygen/src/scene/figure/mod.rs"
+  },
+  "trail": {
+    "sha256": "bed048fef43fd2b31da5efa7374222ce04308e53118788f2b9c2cc3335bf1750",
+    "URL": "https://raw.githubusercontent.com/veloren/veloren/31062c3761a0f37c4501abf998b8d86f9097acf9/voxygen/src/scene/trail.rs"
+  },
+  "depth": {
+    "sha256": "58e3fbe245ae9e73b16d968450bb44252a3371528c5dd35573fbfe54bfb8919c",
+    "URL": "https://raw.githubusercontent.com/veloren/veloren/31062c3761a0f37c4501abf998b8d86f9097acf9/voxygen/src/render/pipelines/trail.rs"
+  },
+  "gr": {
+    "sha256": "7266bf2ab992c9eac44a36b49f2ffeed5b994be84f76f9afa6722333e25a8020",
+    "URL": "https://gitlab.com/api/graphql?query=%7Bproject%28fullPath%3A%22veloren%2Fveloren%22%29%7BmergeRequest%28iid%3A%223143%22%29%7Btitle+discussions%28first%3A100%29%7Bnodes%7Bnotes%7Bnodes%7Bauthor%7Busername%7D+body+url%7D%7D%7D%7D%7D%7D%7D"
+  },
+  "2153": {
+    "sha256": "bf0a8ffef40928e10d491d3293687737813698c297d30457f085c4b6edf795a4"
+  },
+  "ron": {
+    "sha256": "84042528cddf7b7db5d980310419f2f7adfaccddf33142d3db78222ef0357de2",
+    "URL": "https://raw.githubusercontent.com/veloren/veloren/35a75d57375aec29b6c34d02d9a8793feb3d8754/assets/voxygen/audio/sfx.ron"
+  },
+  "sfx2": {
+    "sha256": "33dcad2fcaa35c82e86e1ea19895cea6ea2ed1077e0d98a912877e1602841867",
+    "URL": "https://raw.githubusercontent.com/veloren/veloren/35a75d57375aec29b6c34d02d9a8793feb3d8754/voxygen/src/audio/sfx/mod.rs"
+  },
+  "particles": {
+    "sha256": "22ef32a11e35b570b5eaacc03ce5c2ddb1807936d6de441509794e74c9b5d6cf",
+    "URL": "https://raw.githubusercontent.com/veloren/veloren/35a75d57375aec29b6c34d02d9a8793feb3d8754/voxygen/src/scene/particle.rs"
+  },
+  "partsh": {
+    "sha256": "fefe78db1ba527249820a6ccbd59f16f454f66be2f31bb4cff2e50a94026e827"
+  },
+  "block_1": {
+    "sha256": "02b8f554bd7b0a4c86ef4dcf40933edc0f5548a39db9caf40c71f8f659d4e424",
+    "URL": "https://raw.githubusercontent.com/veloren/veloren/35a75d57375aec29b6c34d02d9a8793feb3d8754/assets/voxygen/audio/sfx/character/block_1.ogg",
+    "rate": 48000,
+    "ms": 946,
+    "energy95ms": 81.25
+  },
+  "parry_1": {
+    "sha256": "ac86cad1abdb40449c299bebc63c36bc1b2adfce7addc636bf6585d7d2f455da",
+    "URL": "https://raw.githubusercontent.com/veloren/veloren/35a75d57375aec29b6c34d02d9a8793feb3d8754/assets/voxygen/audio/sfx/character/parry_1.ogg",
+    "rate": 48000,
+    "ms": 898,
+    "energy95ms": 220.25
+  },
+  "block_2": {
+    "sha256": "8ac1d38cf8aeec45834c57309596fe7d0d16bcc55d06a1a7fcb44e825e2aa563",
+    "rate": 48000,
+    "ms": 598,
+    "energy95ms": 90.23
+  },
+  "parry_2": {
+    "sha256": "bcfb69de908bf63041e0ff54e76dace3107cb9161c83f461e99863f2ce157f24",
+    "rate": 48000,
+    "ms": 1274,
+    "energy95ms": 345.94
+  },
+  "swing_sword": {
+    "sha256": "9d5ac97f4b2fb65e482adef90074f7895719bf0fbc69ba152122ce13402cfc17",
+    "URL": "https://raw.githubusercontent.com/veloren/veloren/35a75d57375aec29b6c34d02d9a8793feb3d8754/assets/voxygen/audio/sfx/abilities/swing_sword.ogg",
+    "rate": 48000,
+    "ms": 644,
+    "energy95ms": 108.25
+  },
+  "oldsfx2": {
+    "sha256": "306217f9eedf6c7a842de2b5050c2b08aca49f1f7eb7d235afb8f39ecab708eb"
+  },
+  "oldparticles": {
+    "sha256": "e354607806ea90e9af29703577959a74d2fa93c190f50917b32fa0196eec96e9"
+  },
+  "oldblock_1": {
+    "sha256": "18d8eca95e82881e3fce0410452f9dc72d7bbd8c19531cda93bc8823c6e1803e",
+    "LFS": "oid sha256:02b8f554bd7b0a4c86ef4dcf40933edc0f5548a39db9caf40c71f8f659d4e424"
+  },
+  "oldblock_2": {
+    "sha256": "703a384988bfc0680b2c4babf577662f4fd5b7bfbfda571cccb5ef18963ba17a",
+    "LFS": "oid sha256:8ac1d38cf8aeec45834c57309596fe7d0d16bcc55d06a1a7fcb44e825e2aa563"
+  },
+  "oldparry_1": {
+    "sha256": "fd4736daedd7dedb417d590e2513631ecb2615fdbe2ef76616f4de6d2a3e6c98",
+    "LFS": "oid sha256:23f15dcad6a34c473fe623278a31153acc938d65ce2990cc7f69e1cd4e03fb29"
+  },
+  "oldparry_2": {
+    "sha256": "b467c24fbf3340b152a4deecf84ac9fb7963a3306fd61f2f41815496cad221f7",
+    "LFS": "oid sha256:f2f7cf45b1fd57c4941e7b699dca41ea7d6f85b5f4a122f8b96bf413ebef8896"
+  }
+}

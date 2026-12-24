@@ -1,0 +1,7 @@
+2021.3.53f1 60Hz 2x mirror/restart, 2 planes
+JinLight 0,1,2,3,4,5,6,7,off,off,off
+JinHeavy 0,1,2,3,4,4,5,5,6,6,7,7,off,off,off
+JinAir 0,1,2,3,4,5,5,6,6,7,off,off,off
+XiLight 0,1,2,3,4,5,6,7,off,off,off
+XiHeavy 0,1,2,3,4,4,5,5,6,6,7,7,off,off,off
+XiAir 0,1,2,3,4,5,5,6,6,7,off,off,off

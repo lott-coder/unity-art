@@ -1,0 +1,72 @@
+Shijian Ready max forearm tip to grip centre mm R/L 43.84 43.89
+Shijian Guard max forearm tip to grip centre mm R/L 43.67 43.94
+Shijian Block max forearm tip to grip centre mm R/L 43.67 43.94
+Shijian Hit max forearm tip to grip centre mm R/L 43.88 43.91
+Shijian Broken max forearm tip to grip centre mm R/L 43.96 48.93
+Shijian Dead max forearm tip to grip centre mm R/L 46.97 44.0
+Shijian GuardIn max forearm tip to grip centre mm R/L 43.84 43.92
+Shijian GuardOut max forearm tip to grip centre mm R/L 43.91 43.94
+Shijian Cancel max forearm tip to grip centre mm R/L 43.95 43.92
+Shijian Parry max forearm tip to grip centre mm R/L 47.11 43.92
+Shijian Slash max forearm tip to grip centre mm R/L 43.88 43.9
+  edge at 0.5300000000000001 max degrees 9.433
+  edge at 0.8300000000000002 max degrees 9.382
+  edge at 1.0700000000000003 max degrees 9.366
+Shijian Return max forearm tip to grip centre mm R/L 43.88 43.9
+  edge at 0.5300000000000001 max degrees 8.961
+  edge at 0.8300000000000002 max degrees 8.913
+  edge at 1.0700000000000003 max degrees 8.898
+Shijian WalkF max forearm tip to grip centre mm R/L 43.85 43.94
+Shijian RunF max forearm tip to grip centre mm R/L 43.79 43.94
+Shijian BraceF max forearm tip to grip centre mm R/L 43.63 43.88
+Shijian WalkB max forearm tip to grip centre mm R/L 43.88 43.94
+Shijian RunB max forearm tip to grip centre mm R/L 43.86 43.94
+Shijian BraceB max forearm tip to grip centre mm R/L 43.76 43.95
+Shijian WalkL max forearm tip to grip centre mm R/L 43.9 43.94
+Shijian RunL max forearm tip to grip centre mm R/L 43.86 43.94
+Shijian BraceL max forearm tip to grip centre mm R/L 43.68 43.94
+Shijian WalkR max forearm tip to grip centre mm R/L 43.8 43.94
+Shijian RunR max forearm tip to grip centre mm R/L 43.76 43.94
+Shijian BraceR max forearm tip to grip centre mm R/L 43.69 43.88
+Shijian CatchPairOne max forearm tip to grip centre mm R/L 43.57 43.9
+Shijian CatchPairTwo max forearm tip to grip centre mm R/L 43.79 43.96
+Shijian CatchCrush max forearm tip to grip centre mm R/L 43.82 48.55
+Shijian CatchPursuit max forearm tip to grip centre mm R/L 43.57 43.9
+Xuanzhen Ready max forearm tip to grip centre mm R/L 51.6 51.78
+Xuanzhen Guard max forearm tip to grip centre mm R/L 51.6 51.78
+Xuanzhen Block max forearm tip to grip centre mm R/L 51.59 51.76
+Xuanzhen Hit max forearm tip to grip centre mm R/L 51.77 51.92
+Xuanzhen Broken max forearm tip to grip centre mm R/L 54.51 51.92
+Xuanzhen Dead max forearm tip to grip centre mm R/L 54.9 51.9
+Xuanzhen Recover max forearm tip to grip centre mm R/L 51.87 51.88
+Xuanzhen Finish max forearm tip to grip centre mm R/L 54.9 51.9
+Xuanzhen PairOne max forearm tip to grip centre mm R/L 55.75 51.84
+  edge at 0.3800000000000001 max degrees 9.763
+  edge at 0.8900000000000002 max degrees 9.659
+  edge at 1.2700000000000002 max degrees 9.555
+Xuanzhen PairTwo max forearm tip to grip centre mm R/L 51.8 55.61
+  edge at 0.3800000000000001 max degrees 9.761
+  edge at 0.8900000000000002 max degrees 9.657
+  edge at 1.2700000000000002 max degrees 9.554
+Xuanzhen Crush max forearm tip to grip centre mm R/L 51.91 51.84
+  edge at 0.3800000000000001 max degrees 0.0
+  edge at 0.8900000000000002 max degrees 0.0
+  edge at 1.2700000000000002 max degrees 0.0
+Xuanzhen Pursuit max forearm tip to grip centre mm R/L 55.86 51.75
+  edge at 0.3800000000000001 max degrees 13.025
+  edge at 0.8900000000000002 max degrees 12.926
+  edge at 1.2700000000000002 max degrees 12.825
+Xuanzhen WalkF max forearm tip to grip centre mm R/L 51.57 51.73
+Xuanzhen RunF max forearm tip to grip centre mm R/L 51.48 51.67
+Xuanzhen BraceF max forearm tip to grip centre mm R/L 51.55 51.72
+Xuanzhen WalkB max forearm tip to grip centre mm R/L 51.69 51.83
+Xuanzhen RunB max forearm tip to grip centre mm R/L 51.71 51.84
+Xuanzhen BraceB max forearm tip to grip centre mm R/L 51.69 51.81
+Xuanzhen WalkL max forearm tip to grip centre mm R/L 51.61 51.83
+Xuanzhen RunL max forearm tip to grip centre mm R/L 51.58 51.81
+Xuanzhen BraceL max forearm tip to grip centre mm R/L 51.6 51.82
+Xuanzhen WalkR max forearm tip to grip centre mm R/L 51.64 51.73
+Xuanzhen RunR max forearm tip to grip centre mm R/L 51.61 51.7
+Xuanzhen BraceR max forearm tip to grip centre mm R/L 51.63 51.73
+Xuanzhen CatchSlash max forearm tip to grip centre mm R/L 51.56 51.85
+Xuanzhen CatchReturn max forearm tip to grip centre mm R/L 51.8 51.9

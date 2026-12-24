@@ -1,0 +1,75 @@
+{
+ "RailXiLight_0": [
+  255,
+  255
+ ],
+ "RailXiLight_1": [
+  255,
+  255
+ ],
+ "RailXiLight_2": [
+  255,
+  255
+ ],
+ "RailXiLight_3": [
+  0,
+  0
+ ],
+ "RailXiLight_4": [
+  0,
+  0
+ ],
+ "RailXiLight_5": [
+  0,
+  0
+ ],
+ "RailXiHeavy_0": [
+  255,
+  255
+ ],
+ "RailXiHeavy_1": [
+  255,
+  255
+ ],
+ "RailXiHeavy_2": [
+  255,
+  255
+ ],
+ "RailXiHeavy_3": [
+  0,
+  0
+ ],
+ "RailXiHeavy_4": [
+  0,
+  0
+ ],
+ "RailXiHeavy_5": [
+  0,
+  0
+ ],
+ "RailXiAir_0": [
+  255,
+  255
+ ],
+ "RailXiAir_1": [
+  255,
+  255
+ ],
+ "RailXiAir_2": [
+  255,
+  255
+ ],
+ "RailXiAir_3": [
+  0,
+  0
+ ],
+ "RailXiAir_4": [
+  0,
+  0
+ ],
+ "RailXiAir_5": [
+  0,
+  0
+ ],
+ "unchanged": 140
+}

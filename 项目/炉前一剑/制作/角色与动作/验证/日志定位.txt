@@ -1,0 +1,20 @@
+Review.Check.log L77  Initialize engine version: 2021.3.53f1 (5c710799360e)
+Review.Check.log L229  CHECK clips 28 missing scripts 0
+Review.Check.log L239  CHECK clips 26 missing scripts 0
+Review.Roll.log L76  Initialize engine version: 2021.3.53f1 (5c710799360e)
+Review.Roll.log L315  CHECK play=True
+Review.Roll.log L326  CHECK frame 0
+Review.Roll.log L336  CHECK frame 120
+Review.Roll.log L346  CHECK frame 240
+Review.Roll.log L356  CHECK frame 360
+Review.Roll.log L366  CHECK frame 480
+Review.Roll.log L376  CHECK frame 600
+Review.Roll.log L386  CHECK frame 720
+Review.Roll.log L600  Checking for leaked weakptr:
+Export.Build.log L77  Initialize engine version: 2021.3.53f1 (5c710799360e)
+Export.Build.log L251  BUDGET ShijianDao vertices 3984 tris 5496 zero normals 0
+Export.Build.log L262  BUDGET Shijian vertices 20169 tris 27766 zero normals 0
+Export.Build.log L279  BUDGET XuanzhenDao vertices 2236 tris 2664 zero normals 0
+Export.Build.log L290  BUDGET Xuanzhen vertices 39800 tris 43472 zero normals 0
+Export.Build.log L366  CHECK serialization done
+Export.Refine.log L77  Initialize engine version: 2021.3.53f1 (5c710799360e)

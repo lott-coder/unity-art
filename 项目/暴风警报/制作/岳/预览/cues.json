@@ -1,0 +1,542 @@
+{
+  "Intro": {
+    "key": "Intro",
+    "frames": 76,
+    "loop": false
+  },
+  "Idle": {
+    "key": "Idle",
+    "frames": 64,
+    "loop": true
+  },
+  "Crouch": {
+    "key": "Crouch",
+    "frames": 32,
+    "loop": true
+  },
+  "Guard": {
+    "key": "Guard",
+    "frames": 32,
+    "loop": true
+  },
+  "GuardLow": {
+    "key": "GuardLow",
+    "frames": 32,
+    "loop": true
+  },
+  "WalkF": {
+    "key": "WalkF",
+    "frames": 24,
+    "loop": true
+  },
+  "WalkB": {
+    "key": "WalkB",
+    "frames": 24,
+    "loop": true
+  },
+  "CrouchIn": {
+    "key": "CrouchIn",
+    "frames": 6,
+    "loop": false
+  },
+  "JumpStart": {
+    "key": "JumpStart",
+    "frames": 6,
+    "loop": false
+  },
+  "DashF": {
+    "key": "DashF",
+    "frames": 13,
+    "loop": false
+  },
+  "DashB": {
+    "key": "DashB",
+    "frames": 15,
+    "loop": false
+  },
+  "Jump": {
+    "key": "Jump",
+    "frames": 46,
+    "loop": false
+  },
+  "Land": {
+    "key": "Land",
+    "frames": 12,
+    "loop": false
+  },
+  "HitLight": {
+    "key": "HitLight",
+    "frames": 14,
+    "loop": false
+  },
+  "HitHeavy": {
+    "key": "HitHeavy",
+    "frames": 24,
+    "loop": false
+  },
+  "Caught": {
+    "key": "Caught",
+    "frames": 10,
+    "loop": false
+  },
+  "Tech": {
+    "key": "Tech",
+    "frames": 13,
+    "loop": false
+  },
+  "Fallen": {
+    "key": "Fallen",
+    "frames": 34,
+    "loop": false
+  },
+  "Rise": {
+    "key": "Rise",
+    "frames": 12,
+    "loop": false
+  },
+  "Lose": {
+    "key": "Lose",
+    "frames": 128,
+    "loop": false
+  },
+  "Win": {
+    "key": "Win",
+    "frames": 128,
+    "loop": false
+  },
+  "LP": {
+    "key": "LP",
+    "frames": 14,
+    "loop": false,
+    "peak": 4,
+    "tip": "FistTipL",
+    "pos": [
+      0.5773,
+      0.7695,
+      0.015
+    ],
+    "reach": 640,
+    "start": 4,
+    "active": 3
+  },
+  "MP": {
+    "key": "MP",
+    "frames": 23,
+    "loop": false,
+    "peak": 7,
+    "tip": "FistTipR",
+    "pos": [
+      0.6202,
+      0.7021,
+      -0.0725
+    ],
+    "reach": 785,
+    "start": 7,
+    "active": 4
+  },
+  "HP": {
+    "key": "HP",
+    "frames": 38,
+    "loop": false,
+    "peak": 13,
+    "tip": "FistTipR",
+    "pos": [
+      0.713,
+      0.6706,
+      -0.0608
+    ],
+    "reach": 870,
+    "start": 13,
+    "active": 4
+  },
+  "LK": {
+    "key": "LK",
+    "frames": 17,
+    "loop": false,
+    "peak": 5,
+    "tip": "ToeL",
+    "pos": [
+      0.6059,
+      0.3567,
+      0.0819
+    ],
+    "reach": 670,
+    "start": 5,
+    "active": 3
+  },
+  "MK": {
+    "key": "MK",
+    "frames": 29,
+    "loop": false,
+    "peak": 10,
+    "tip": "ToeL",
+    "pos": [
+      0.7733,
+      0.5757,
+      0.0887
+    ],
+    "reach": 880,
+    "start": 10,
+    "active": 4
+  },
+  "HK": {
+    "key": "HK",
+    "frames": 47,
+    "loop": false,
+    "peak": 22,
+    "tip": "ToeL",
+    "pos": [
+      0.7612,
+      0.7937,
+      0.0932
+    ],
+    "reach": 880,
+    "start": 22,
+    "active": 4
+  },
+  "CLP": {
+    "key": "CLP",
+    "frames": 15,
+    "loop": false,
+    "peak": 4,
+    "tip": "FistTipL",
+    "pos": [
+      0.563,
+      0.4504,
+      0.0038
+    ],
+    "reach": 600,
+    "start": 4,
+    "active": 3
+  },
+  "CMP": {
+    "key": "CMP",
+    "frames": 23,
+    "loop": false,
+    "peak": 7,
+    "tip": "FistTipL",
+    "pos": [
+      0.6467,
+      0.465,
+      0.0111
+    ],
+    "reach": 740,
+    "start": 7,
+    "active": 4
+  },
+  "CHP": {
+    "key": "CHP",
+    "frames": 34,
+    "loop": false,
+    "peak": 10,
+    "tip": "FistTipL",
+    "pos": [
+      0.7282,
+      0.4839,
+      0.016
+    ],
+    "reach": 830,
+    "start": 10,
+    "active": 5
+  },
+  "CLK": {
+    "key": "CLK",
+    "frames": 18,
+    "loop": false,
+    "peak": 5,
+    "tip": "ToeL",
+    "pos": [
+      0.5207,
+      0.0936,
+      0.1064
+    ],
+    "reach": 605,
+    "start": 5,
+    "active": 3
+  },
+  "CMK": {
+    "key": "CMK",
+    "frames": 27,
+    "loop": false,
+    "peak": 8,
+    "tip": "ToeL",
+    "pos": [
+      0.6607,
+      0.0936,
+      0.1064
+    ],
+    "reach": 810,
+    "start": 8,
+    "active": 4
+  },
+  "CHK": {
+    "key": "CHK",
+    "frames": 40,
+    "loop": false,
+    "peak": 12,
+    "tip": "ToeL",
+    "pos": [
+      0.8007,
+      0.0936,
+      0.1064
+    ],
+    "reach": 970,
+    "start": 12,
+    "active": 5
+  },
+  "JLP": {
+    "key": "JLP",
+    "frames": 19,
+    "loop": false,
+    "peak": 4,
+    "tip": "FistTipR",
+    "pos": [
+      0.5408,
+      0.4496,
+      -0.0415
+    ],
+    "reach": 700,
+    "start": 4,
+    "active": 6
+  },
+  "JMP": {
+    "key": "JMP",
+    "frames": 24,
+    "loop": false,
+    "peak": 7,
+    "tip": "FistTipR",
+    "pos": [
+      0.6378,
+      0.4395,
+      -0.0331
+    ],
+    "reach": 795,
+    "start": 7,
+    "active": 6
+  },
+  "JHP": {
+    "key": "JHP",
+    "frames": 31,
+    "loop": false,
+    "peak": 11,
+    "tip": "FistTipR",
+    "pos": [
+      0.7352,
+      0.4282,
+      -0.025
+    ],
+    "reach": 895,
+    "start": 11,
+    "active": 6
+  },
+  "JLK": {
+    "key": "JLK",
+    "frames": 22,
+    "loop": false,
+    "peak": 5,
+    "tip": "ToeL",
+    "pos": [
+      0.5834,
+      0.0898,
+      0.0864
+    ],
+    "reach": 675,
+    "start": 5,
+    "active": 7
+  },
+  "JMK": {
+    "key": "JMK",
+    "frames": 26,
+    "loop": false,
+    "peak": 8,
+    "tip": "ToeL",
+    "pos": [
+      0.6934,
+      0.0898,
+      0.0864
+    ],
+    "reach": 850,
+    "start": 8,
+    "active": 7
+  },
+  "JHK": {
+    "key": "JHK",
+    "frames": 31,
+    "loop": false,
+    "peak": 12,
+    "tip": "ToeL",
+    "pos": [
+      0.8034,
+      0.0898,
+      0.0864
+    ],
+    "reach": 975,
+    "start": 12,
+    "active": 6
+  },
+  "QL": {
+    "key": "QL",
+    "frames": 28,
+    "loop": false,
+    "peak": 8,
+    "tip": "FistTipR",
+    "pos": [
+      0.6359,
+      0.6163,
+      -0.0441
+    ],
+    "reach": 760,
+    "start": 8,
+    "active": 3
+  },
+  "QM": {
+    "key": "QM",
+    "frames": 41,
+    "loop": false,
+    "peak": 14,
+    "tip": "FistTipR",
+    "pos": [
+      0.6676,
+      0.6182,
+      -0.0391
+    ],
+    "reach": 800,
+    "start": 14,
+    "active": 4
+  },
+  "QH": {
+    "key": "QH",
+    "frames": 56,
+    "loop": false,
+    "peak": 21,
+    "tip": "FistTipR",
+    "pos": [
+      0.6992,
+      0.6199,
+      -0.0343
+    ],
+    "reach": 865,
+    "start": 21,
+    "active": 5
+  },
+  "Follow": {
+    "key": "Follow",
+    "frames": 32,
+    "loop": false,
+    "peak": 5,
+    "tip": "FistTipR",
+    "pos": [
+      0.8649,
+      0.6474,
+      -0.0659
+    ],
+    "reach": 1010,
+    "start": 5,
+    "active": 4
+  },
+  "DL": {
+    "key": "DL",
+    "frames": 33,
+    "loop": false,
+    "peak": 5,
+    "tip": "FistTipR",
+    "pos": [
+      0.5493,
+      0.843,
+      -0.0731
+    ],
+    "reach": 690,
+    "start": 5,
+    "active": 5
+  },
+  "DM": {
+    "key": "DM",
+    "frames": 41,
+    "loop": false,
+    "peak": 7,
+    "tip": "FistTipR",
+    "pos": [
+      0.602,
+      0.8689,
+      -0.0849
+    ],
+    "reach": 750,
+    "start": 7,
+    "active": 6
+  },
+  "DH": {
+    "key": "DH",
+    "frames": 51,
+    "loop": false,
+    "peak": 10,
+    "tip": "FistTipR",
+    "pos": [
+      0.6505,
+      0.8979,
+      -0.0973
+    ],
+    "reach": 830,
+    "start": 10,
+    "active": 7
+  },
+  "BL": {
+    "key": "BL",
+    "frames": 30,
+    "loop": false,
+    "peak": 10,
+    "tip": "ToeL",
+    "pos": [
+      0.6709,
+      0.0997,
+      0.0909
+    ],
+    "reach": 720,
+    "start": 10,
+    "active": 4
+  },
+  "BM": {
+    "key": "BM",
+    "frames": 42,
+    "loop": false,
+    "peak": 15,
+    "tip": "ToeL",
+    "pos": [
+      0.7109,
+      0.0997,
+      0.0909
+    ],
+    "reach": 800,
+    "start": 15,
+    "active": 5
+  },
+  "BH": {
+    "key": "BH",
+    "frames": 54,
+    "loop": false,
+    "peak": 20,
+    "tip": "ToeL",
+    "pos": [
+      0.7509,
+      0.0997,
+      0.0909
+    ],
+    "reach": 875,
+    "start": 20,
+    "active": 6
+  },
+  "Throw": {
+    "key": "Throw",
+    "frames": 33,
+    "loop": false,
+    "peak": 8,
+    "tip": "FistTipR",
+    "pos": [
+      0.5495,
+      0.7793,
+      -0.077
+    ],
+    "reach": 505,
+    "start": 5,
+    "active": 2
+  }
+}

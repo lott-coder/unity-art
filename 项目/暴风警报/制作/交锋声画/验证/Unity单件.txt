@@ -1,0 +1,98 @@
+2021.3.53f1 batch import / standalone, animation sampling. Real-time playback and full game not tested.
+LanTap frames=6 ticks=7 width=0.49 BC7 576x384 sampled right/left, end=null
+LanCut frames=8 ticks=12 width=0.93 BC7 1280x640 sampled right/left, end=null
+LanCleave frames=10 ticks=18 width=1.22 BC7 1792x1344 sampled right/left, end=null
+LanRain frames=12 ticks=22 width=1.71 BC7 2048x1536 sampled right/left, end=null
+YueJab frames=6 ticks=7 width=0.51 BC7 576x384 sampled right/left, end=null
+YueCross frames=8 ticks=12 width=0.72 BC7 1024x512 sampled right/left, end=null
+YueHammer frames=10 ticks=18 width=1.05 BC7 1536x1152 sampled right/left, end=null
+YueDrive frames=10 ticks=18 width=1.13 BC7 1536x1152 sampled right/left, end=null
+YueSecond frames=12 ticks=22 width=1.39 BC7 1792x1344 sampled right/left, end=null
+Kick frames=6 ticks=7 width=0.52 BC7 576x384 sampled right/left, end=null
+HeavyKick frames=8 ticks=12 width=0.87 BC7 1280x640 sampled right/left, end=null
+Guard frames=8 ticks=12 width=0.75 BC7 1024x512 sampled right/left, end=null
+Armor frames=8 ticks=12 width=0.82 BC7 1280x640 sampled right/left, end=null
+Break frames=8 ticks=12 width=0.9 BC7 1280x640 sampled right/left, end=null
+Throw frames=8 ticks=12 width=0.69 BC7 1024x512 sampled right/left, end=null
+Tech frames=8 ticks=12 width=0.86 BC7 1280x640 sampled right/left, end=null
+Down frames=10 ticks=18 width=1 BC7 1280x960 sampled right/left, end=null
+FinishLan frames=12 ticks=31 width=2.33 BC7 2048x1536 sampled right/left, end=null
+FinishYue frames=12 ticks=31 width=2.33 BC7 2048x1536 sampled right/left, end=null
+SS_AirCleave 48000 Hz / 1 ch / 16560 samples, DecompressOnLoad
+SS_AirCross 48000 Hz / 1 ch / 13680 samples, DecompressOnLoad
+SS_AirCut 48000 Hz / 1 ch / 13200 samples, DecompressOnLoad
+SS_AirHammer 48000 Hz / 1 ch / 16368 samples, DecompressOnLoad
+SS_AirHeel 48000 Hz / 1 ch / 18048 samples, DecompressOnLoad
+SS_AirHilt 48000 Hz / 1 ch / 10704 samples, DecompressOnLoad
+SS_AirJab 48000 Hz / 1 ch / 11184 samples, DecompressOnLoad
+SS_AirKickH 48000 Hz / 1 ch / 15984 samples, DecompressOnLoad
+SS_AirKickL 48000 Hz / 1 ch / 12096 samples, DecompressOnLoad
+SS_AirKickM 48000 Hz / 1 ch / 13344 samples, DecompressOnLoad
+SS_AirQuick 48000 Hz / 1 ch / 12768 samples, DecompressOnLoad
+SS_AirRain 48000 Hz / 1 ch / 17232 samples, DecompressOnLoad
+SS_AirReach 48000 Hz / 1 ch / 11376 samples, DecompressOnLoad
+SS_AirRiseCut 48000 Hz / 1 ch / 14592 samples, DecompressOnLoad
+SS_AirRush 48000 Hz / 1 ch / 15264 samples, DecompressOnLoad
+SS_AirSecond 48000 Hz / 1 ch / 12816 samples, DecompressOnLoad
+SS_AirSlide 48000 Hz / 1 ch / 17376 samples, DecompressOnLoad
+SS_AirSweep 48000 Hz / 1 ch / 13200 samples, DecompressOnLoad
+SS_AirTide 48000 Hz / 1 ch / 16176 samples, DecompressOnLoad
+SS_AirUpper 48000 Hz / 1 ch / 16128 samples, DecompressOnLoad
+SS_Armor 48000 Hz / 1 ch / 14640 samples, DecompressOnLoad
+SS_Break 48000 Hz / 1 ch / 12720 samples, DecompressOnLoad
+SS_Down 48000 Hz / 1 ch / 23232 samples, DecompressOnLoad
+SS_Draw 48000 Hz / 1 ch / 10080 samples, DecompressOnLoad
+SS_Feint 48000 Hz / 1 ch / 9888 samples, DecompressOnLoad
+SS_FinishRan 48000 Hz / 1 ch / 77760 samples, DecompressOnLoad
+SS_FinishYue 48000 Hz / 1 ch / 77760 samples, DecompressOnLoad
+SS_Full 48000 Hz / 1 ch / 18864 samples, DecompressOnLoad
+SS_Grab 48000 Hz / 1 ch / 7872 samples, DecompressOnLoad
+SS_Guard 48000 Hz / 1 ch / 13632 samples, DecompressOnLoad
+SS_HitCleave 48000 Hz / 1 ch / 22368 samples, DecompressOnLoad
+SS_HitCross 48000 Hz / 1 ch / 14592 samples, DecompressOnLoad
+SS_HitCut 48000 Hz / 1 ch / 14592 samples, DecompressOnLoad
+SS_HitDrive 48000 Hz / 1 ch / 22368 samples, DecompressOnLoad
+SS_HitHammer 48000 Hz / 1 ch / 22368 samples, DecompressOnLoad
+SS_HitJab 48000 Hz / 1 ch / 10368 samples, DecompressOnLoad
+SS_HitKickH 48000 Hz / 1 ch / 22368 samples, DecompressOnLoad
+SS_HitKickL 48000 Hz / 1 ch / 10368 samples, DecompressOnLoad
+SS_HitKickM 48000 Hz / 1 ch / 14592 samples, DecompressOnLoad
+SS_HitRain 48000 Hz / 1 ch / 32640 samples, DecompressOnLoad
+SS_HitSecond 48000 Hz / 1 ch / 32640 samples, DecompressOnLoad
+SS_HitTap 48000 Hz / 1 ch / 10368 samples, DecompressOnLoad
+SS_Prime 48000 Hz / 1 ch / 16032 samples, DecompressOnLoad
+SS_RanDash 48000 Hz / 1 ch / 16800 samples, DecompressOnLoad
+SS_RanJump 48000 Hz / 1 ch / 11712 samples, DecompressOnLoad
+SS_RanLand 48000 Hz / 1 ch / 13440 samples, DecompressOnLoad
+SS_RanRise 48000 Hz / 1 ch / 14016 samples, DecompressOnLoad
+SS_RanStep 48000 Hz / 1 ch / 8832 samples, DecompressOnLoad
+SS_Relatch 48000 Hz / 1 ch / 7776 samples, DecompressOnLoad
+SS_Sheathe 48000 Hz / 1 ch / 21600 samples, DecompressOnLoad
+SS_Tech 48000 Hz / 1 ch / 15408 samples, DecompressOnLoad
+SS_Throw 48000 Hz / 1 ch / 18336 samples, DecompressOnLoad
+SS_YueDash 48000 Hz / 1 ch / 16800 samples, DecompressOnLoad
+SS_YueJump 48000 Hz / 1 ch / 11712 samples, DecompressOnLoad
+SS_YueLand 48000 Hz / 1 ch / 13440 samples, DecompressOnLoad
+SS_YueRise 48000 Hz / 1 ch / 14016 samples, DecompressOnLoad
+SS_YueStep 48000 Hz / 1 ch / 8832 samples, DecompressOnLoad
+SS_Battle 48000 Hz / 2 ch / 5184000 samples, CompressedInMemory
+SS_Harbor 48000 Hz / 2 ch / 1512000 samples, CompressedInMemory
+SS_Pause 48000 Hz / 2 ch / 1024000 samples, CompressedInMemory
+SS_Result 48000 Hz / 2 ch / 1536000 samples, CompressedInMemory
+SS_Select 48000 Hz / 2 ch / 1536000 samples, CompressedInMemory
+SS_Back 48000 Hz / 1 ch / 11616 samples, DecompressOnLoad
+SS_Confirm 48000 Hz / 1 ch / 13248 samples, DecompressOnLoad
+SS_DrawGame 48000 Hz / 1 ch / 61920 samples, DecompressOnLoad
+SS_Fight 48000 Hz / 1 ch / 29280 samples, DecompressOnLoad
+SS_Navigate 48000 Hz / 1 ch / 5712 samples, DecompressOnLoad
+SS_PauseOn 48000 Hz / 1 ch / 23520 samples, DecompressOnLoad
+SS_PickRan 48000 Hz / 1 ch / 22704 samples, DecompressOnLoad
+SS_PickYue 48000 Hz / 1 ch / 22704 samples, DecompressOnLoad
+SS_Rematch 48000 Hz / 1 ch / 27600 samples, DecompressOnLoad
+SS_Resume 48000 Hz / 1 ch / 21600 samples, DecompressOnLoad
+SS_Round 48000 Hz / 1 ch / 57120 samples, DecompressOnLoad
+SS_RoundWin 48000 Hz / 1 ch / 68640 samples, DecompressOnLoad
+SS_Timeout 48000 Hz / 1 ch / 54720 samples, DecompressOnLoad
+SS_WinRan 48000 Hz / 1 ch / 68160 samples, DecompressOnLoad
+SS_WinYue 48000 Hz / 1 ch / 68160 samples, DecompressOnLoad
+Storm verified: 19 FX, 170 sprites, 25354240 bytes (texture data), 77 audio

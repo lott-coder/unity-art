@@ -1,0 +1,3 @@
+Ran resaved 63
+RAN QA clips=59 frames=1995 maxError=1.192093E-07 triangles=36790 deps=65
+Exiting batchmode successfully now!

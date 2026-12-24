@@ -1,0 +1,28 @@
+2021.3.53f1 UGUI Image + Animator | bilateral sample test
+RailJin rect (413.33, 293.33) pivot (0.44, 0.05) clips 12
+J Idle 72 ticks x 2 directions OK
+J Forward 24 ticks x 2 directions OK
+J Back 36 ticks x 2 directions OK
+J Jump 45 ticks x 2 directions OK
+J Land 8 ticks x 2 directions OK
+J Light 31 ticks x 2 directions OK
+J Heavy 45 ticks x 2 directions OK
+J Air 34 ticks x 2 directions OK
+J Guard 13 ticks x 2 directions OK
+J Hit 24 ticks x 2 directions OK
+J Defeat 50 ticks x 2 directions OK
+J Victory 72 ticks x 2 directions OK
+RailXi rect (520.00, 360.00) pivot (0.40, 0.09) clips 12
+X Idle 72 ticks x 2 directions OK
+X Forward 24 ticks x 2 directions OK
+X Back 36 ticks x 2 directions OK
+X Jump 45 ticks x 2 directions OK
+X Land 8 ticks x 2 directions OK
+X Light 37 ticks x 2 directions OK
+X Heavy 62 ticks x 2 directions OK
+X Air 34 ticks x 2 directions OK
+X Guard 13 ticks x 2 directions OK
+X Hit 24 ticks x 2 directions OK
+X Defeat 50 ticks x 2 directions OK
+X Victory 72 ticks x 2 directions OK
+Unique sprites: 48

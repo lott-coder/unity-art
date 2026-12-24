@@ -1,0 +1,231 @@
+{
+  "Slash": {
+    "duration_ms": 259,
+    "peak_dB": -14.45,
+    "energy95_ms": 115.81,
+    "sha256": "54d304f7045a6e18a6b319b9af3d89a603b47c5fc7ac1234c4058415a2785b21"
+  },
+  "Return": {
+    "duration_ms": 282,
+    "peak_dB": -14.05,
+    "energy95_ms": 132.29,
+    "sha256": "33a730785b38882fede96fe9b1dc3b56ee44c71ad7b28dc8eef60e1ce5a5cba7"
+  },
+  "PairOne": {
+    "duration_ms": 296,
+    "peak_dB": -13.45,
+    "energy95_ms": 141.58,
+    "sha256": "06a916e561b9c7b01da8dea57963bfe08ba39f148023f009e2af49850e5d1720"
+  },
+  "PairTwo": {
+    "duration_ms": 288,
+    "peak_dB": -13.25,
+    "energy95_ms": 138.29,
+    "sha256": "e918a50105a80befe54ef5caa1bf685919f71c73f2ca34258ade24918afa59aa"
+  },
+  "Crush": {
+    "duration_ms": 344,
+    "peak_dB": -11.85,
+    "energy95_ms": 176.27,
+    "sha256": "0482b0963b703f1158760e9419c80a881c1c79b7a8eab70507bc30efc45fe325"
+  },
+  "Pursuit": {
+    "duration_ms": 308,
+    "peak_dB": -12.95,
+    "energy95_ms": 157.52,
+    "sha256": "49eb5fa1b6b0d78e67150b3fe39a0ba99e6209f990e900ea573d75050fd016be"
+  },
+  "Lift": {
+    "duration_ms": 290,
+    "peak_dB": -16.0,
+    "energy95_ms": 131.54,
+    "sha256": "d3cd40f9e90efddfaf19f2f04f3458387da6911dec25e7fc57a5313251d995cb"
+  },
+  "Step": {
+    "duration_ms": 290,
+    "peak_dB": -13.7,
+    "energy95_ms": 84.88,
+    "sha256": "a73f3076b8ff43a889c8286d813d004012e8df3eb4d35e9577ca1f7b0721b4dc"
+  },
+  "Cut": {
+    "duration_ms": 300,
+    "peak_dB": -8.4,
+    "energy95_ms": 58.21,
+    "sha256": "9479b4987ba8e180c4e089981216fd2a6f9f8ac7d3f7433a76b6bb5642afb1b4"
+  },
+  "Block": {
+    "duration_ms": 264,
+    "peak_dB": -9.2,
+    "energy95_ms": 67.48,
+    "sha256": "0b154899a51ba813190f553cdc234ff9a6008b15e89ce8917eb722ca7b17d645"
+  },
+  "Parry": {
+    "duration_ms": 228,
+    "peak_dB": -6.8,
+    "energy95_ms": 66.69,
+    "sha256": "8af879aaf6219f7eaaebeacff6b2f21312ebef27a2c6d620e4bbcd6cf30c7206"
+  },
+  "Break": {
+    "duration_ms": 610,
+    "peak_dB": -10.9,
+    "energy95_ms": 191.38,
+    "sha256": "9c7d7614233162902d8cd757007676a210f077c28a43685cdc1ea7dca8aaecc1"
+  },
+  "Ignite": {
+    "duration_ms": 446,
+    "peak_dB": -11.8,
+    "energy95_ms": 246.1,
+    "sha256": "fde1921bc740d5afb71075a2752d8edfd0d776dfef45b04c43861aec65a75fe8"
+  },
+  "FireHit": {
+    "duration_ms": 235,
+    "peak_dB": -16.7,
+    "energy95_ms": 71.38,
+    "sha256": "4dc4be82a0f7a5a94a7576f2ad0c02a454c0b1c6f91b9ba2be73330b2d2dc41c"
+  },
+  "CrushGround": {
+    "duration_ms": 540,
+    "peak_dB": -9.8,
+    "energy95_ms": 117.81,
+    "sha256": "65f286dde4060b53b0b19211e82db72aac7e389ebfbe7b315804a4d76de6f5a8"
+  },
+  "Finish": {
+    "duration_ms": 1114,
+    "peak_dB": -5.7,
+    "energy95_ms": 200.23,
+    "sha256": "5b69bff6dc809dc84eae29cc68b35c9249243f5e197c047dc03dca5d4f0e41dc"
+  },
+  "引火反攻": {
+    "peak_dB": -2.297,
+    "events": [
+      [
+        0.085,
+        "PairOne"
+      ],
+      [
+        0.1775,
+        "Parry"
+      ],
+      [
+        0.68,
+        "PairTwo"
+      ],
+      [
+        0.775,
+        "Parry"
+      ],
+      [
+        1.0,
+        "Ignite"
+      ],
+      [
+        1.34,
+        "Slash"
+      ],
+      [
+        1.41,
+        "Block"
+      ],
+      [
+        1.41,
+        "FireHit"
+      ],
+      [
+        1.89,
+        "Return"
+      ],
+      [
+        1.97,
+        "Cut"
+      ],
+      [
+        1.97,
+        "FireHit"
+      ],
+      [
+        1.97,
+        "Break"
+      ],
+      [
+        2.96,
+        "Slash"
+      ],
+      [
+        3.03,
+        "Finish"
+      ]
+    ]
+  },
+  "下劈追斩": {
+    "peak_dB": -6.065,
+    "events": [
+      [
+        0.12,
+        "Lift"
+      ],
+      [
+        1.2,
+        "Crush"
+      ],
+      [
+        1.336,
+        "CrushGround"
+      ],
+      [
+        2.11,
+        "Step"
+      ],
+      [
+        2.68,
+        "Pursuit"
+      ],
+      [
+        2.78,
+        "Block"
+      ],
+      [
+        3.32,
+        "Slash"
+      ],
+      [
+        3.86,
+        "Return"
+      ],
+      [
+        3.93,
+        "Cut"
+      ]
+    ]
+  },
+  "弹刀长短尾": {
+    "peak_dB": -6.801,
+    "events": [
+      [
+        0.1,
+        "ParryLong"
+      ],
+      [
+        0.33,
+        "Ignite"
+      ],
+      [
+        1.12,
+        "Parry"
+      ],
+      [
+        1.35,
+        "Ignite"
+      ]
+    ]
+  },
+  "max_stack": [
+    0.865875244140625,
+    "Crush",
+    "Parry",
+    0.124
+  ],
+  "tail130_185ms_dBr": {
+    "ParryLong": -16.3,
+    "Parry": -25.94
+  }
+}

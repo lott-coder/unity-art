@@ -1,0 +1,52 @@
+FORGE 2021.3.53f1 Intel(R) UHD Graphics 730 Gamma
+FORGE Cut 4 meshes; 14400 samples
+FORGE Block 4 meshes; 12672 samples
+FORGE Parry 5 meshes; 10944 samples
+FORGE Break 6 meshes; 29280 samples
+FORGE Ignite 4 meshes; 21408 samples
+FORGE FireHit 3 meshes; 11280 samples
+FORGE Finish 6 meshes; 53472 samples
+FORGE Step 2 meshes; 13920 samples
+FORGE CrushGround 4 meshes; 25920 samples
+FORGE BladeFire 3 meshes; 0 samples
+FORGE proof ready
+FORGE arena loaded
+FORGE fov 40.57407 pos (4.49, 2.54, -2.80)
+FORGE nearest mm 19.11233
+FORGE Parry t=11 SfxParry Loaded awake True
+FORGE nearest mm 44.72195
+FORGE Parry t=47 SfxParry Loaded awake True
+FORGE Ignite t=60 SfxIgnite Loaded awake True
+FORGE nearest mm 281.8711
+FORGE Block t=85 SfxBlock Loaded awake True
+FORGE FireHit t=85 SfxFireHit Loaded awake True
+FORGE Cut t=118 SfxCut Loaded awake True
+FORGE FireHit t=118 SfxFireHit Loaded awake True
+FORGE Break t=118 SfxBreak Loaded awake True
+FORGE Finish t=182 SfxFinish Loaded awake True
+FORGE Ignite t=262 SfxIgnite Loaded awake True
+FORGE Block t=273 SfxBlock Loaded awake True
+FORGE Step t=315 SfxStep Loaded awake True
+FORGE tip370 (0.00, 1.58, -1.03)
+FORGE tip371 (0.00, 1.10, -1.05)
+FORGE tip372 (0.00, 0.60, -0.96)
+FORGE tip373 (0.00, 0.13, -0.77)
+FORGE tip374 (0.00, -0.27, -0.51)
+FORGE CrushGround t=374 SfxCrushGround Loaded awake True
+FORGE tip375 (0.00, -0.63, -0.15)
+FORGE ground 375 Edge sparks 19 (-0.03, 0.06, -0.23) (-1.53, 1.65, -2.37) minY 0.04493252 maxY 0.09806431
+FORGE ground 375 Debris 14 (0.02, 0.05, -0.22) (0.85, 0.68, -1.75) minY 0.04039375 maxY 0.06128143
+FORGE ground 375 Stone powder 10 (-0.02, 0.04, -0.18) (-0.54, 0.28, 0.05) minY 0.03739094 maxY 0.04834907
+FORGE ground 375 Scrape 1 (0.00, 0.08, -0.18) (0.00, 0.00, 0.00) minY 0.083 maxY 0.083
+FORGE tip376 (0.00, -0.71, -0.03)
+FORGE tip377 (0.00, -0.71, -0.03)
+FORGE tip378 (0.00, -0.70, -0.04)
+FORGE tip379 (0.00, -0.69, -0.05)
+FORGE ground 379 Edge sparks 19 (-0.13, 0.13, -0.38) (-1.53, 0.72, -2.37) minY 0.04996753 maxY 0.3156263
+FORGE ground 379 Debris 14 (0.08, 0.05, -0.34) (0.85, -0.21, -1.75) minY 0.02890871 maxY 0.133347
+FORGE ground 379 Stone powder 10 (-0.05, 0.06, -0.17) (-0.54, 0.26, 0.05) minY 0.05013719 maxY 0.1049278
+FORGE ground 379 Scrape 1 (0.00, 0.08, -0.18) (0.00, 0.00, 0.00) minY 0.083 maxY 0.083
+FORGE ground 386 Edge sparks 17 (-0.31, 0.11, -0.66) (-1.53, -0.91, -2.37) minY -0.09019697 maxY 0.547384
+FORGE ground 386 Debris 14 (0.18, -0.07, -0.54) (0.85, -1.77, -1.75) minY -0.1338711 maxY 0.1167808
+FORGE ground 386 Stone powder 10 (-0.12, 0.08, -0.17) (-0.54, 0.22, 0.05) minY 0.06929576 maxY 0.2007932
+FORGE play complete

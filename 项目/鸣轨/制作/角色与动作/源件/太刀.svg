@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="90" viewBox="-20 -40 430 90">
+<g id="blade" stroke-linejoin="round">
+<path d="M3 -9 Q195 22 390 0 Q374 12 342 16 Q201 34 3 9Z" fill="#9ec6dd" stroke="#0c1021" stroke-width="4"/>
+<path d="M5 -7 Q190 22 388 1 Q195 29 4 -1Z" fill="#28304e"/>
+<path d="M6 -7 Q204 24 385 0 Q203 19 6 -9Z" fill="#f5ffff"/>
+<path d="M5 0 Q192 30 382 3 Q368 11 341 14 Q184 33 5 7Z" fill="#edffff"/>
+<path d="M10 3 L21 6 53 8 68 12 88 12 98 14 124 15 150 18 177 17 183 19 205 18 218 20 237 18 254 19 265 17 278 18 295 16 313 15 341 12 371 7 Q347 18 197 22 Q94 19 10 7Z" fill="#2cbfdc"/>
+<path d="M13 7 Q206 34 350 13 Q216 35 13 9Z" fill="white"/>
+<path d="M53 0 L79 2 66 9 42 7ZM89 4 L94 4 84 10 79 10ZM292 9 L335 6 304 13 272 15Z" fill="#b6f7ff"/>
+<path d="M340 10 L345 6 380 2 363 9 352 12Z" fill="white"/>
+<path d="M4 -10 L19 -8 20 10 5 10Z" fill="#c17a2f" stroke="#161324" stroke-width="2"/>
+<path d="M5 -7 L17 -6 17 -2 6 0Z M7 6 L17 5 17 8 7 8Z" fill="#ffeb91"/>
+</g></svg>
