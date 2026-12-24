@@ -1,0 +1,13 @@
+{
+  "fps": 60,
+  "projectRevision": "8b9e94cee6a4ee0f2ad0dce856a84bc23b801be8f7f0ef026272f311c91db0ff",
+  "keyCount": 39003,
+  "animationsChecked": 32,
+  "bones": 20,
+  "slots": 28,
+  "samples": 288,
+  "boneSamples": 5760,
+  "peakPivotErrorPx": 0.0000649999999993156,
+  "attachmentsSampled": 4152,
+  "bad": 0
+}

@@ -1,0 +1,9 @@
+{
+  "single": true,
+  "double": true,
+  "hold": true,
+  "pause": true,
+  "directions": 8,
+  "light": true,
+  "errors": []
+}

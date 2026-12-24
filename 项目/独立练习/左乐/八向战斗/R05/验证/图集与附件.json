@@ -1,0 +1,17 @@
+{
+  "samples": 1304,
+  "visible": 18656,
+  "regions": 10688,
+  "pageWidth": 4096,
+  "pageHeights": [
+    4052,
+    4096,
+    4080,
+    3976,
+    4008,
+    4064,
+    1188
+  ],
+  "minEdge": 24,
+  "missing": 0
+}
