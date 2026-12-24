@@ -1,0 +1,15 @@
+Original.log  GUID df16af794d374834facd6014cd9ab587
+Original.log  RUNQA 2021.3.53f1 | 1 s, 60 fps | curves 241 | loop True | max deviation 8.43233238E-07 m | Intel(R) UHD Graphics 730
+Original.log  Exiting without the bug reporter. Application will terminate with return code 0
+Film.log  GUID df16af794d374834facd6014cd9ab587
+Film.log  RUNQA 2021.3.53f1 | 1 s, 60 fps | curves 241 | loop True | max deviation 9.03949172E-07 m | Intel(R) UHD Graphics 730
+Film.log  Exiting without the bug reporter. Application will terminate with return code 0
+Independent.log  GUID df16af794d374834facd6014cd9ab587
+Independent.log  RUNQA 2021.3.53f1 | 1 s, 60 fps | curves 241 | loop True | max deviation 9.03949172E-07 m | Null Device
+Independent.log  CONTROLLER 2.999998 loops, max deviation 7.239401E-06 m
+Independent.log  Exiting without the bug reporter. Application will terminate with return code 0
+Upgrade.log  GUID df16af794d374834facd6014cd9ab587
+Upgrade.log  RUNQA 2021.3.53f1 | 1 s, 60 fps | curves 241 | loop True | max deviation 9.03949172E-07 m | Null Device
+Upgrade.log  CONTROLLER 2.999998 loops, max deviation 7.239401E-06 m
+Upgrade.log  RUNNER Missing bindings 0 maxBoneError 8.479128E-07 peakHem_R 37.1
+Upgrade.log  Exiting without the bug reporter. Application will terminate with return code 0

@@ -1,0 +1,42 @@
+{
+  "Blender": {
+    "frames": 361,
+    "bones": 58,
+    "maxBoneError_m": 0.0,
+    "maxWeightError": 0.0,
+    "maxTipError_m": 0.0,
+    "maxEdgeOrientationError_deg": 0.0
+  },
+  "GLB": {
+    "frames": 361,
+    "bones": 58,
+    "maxBoneError_m": 8.106747844846957e-07,
+    "maxWeightError": 0.0,
+    "maxTipError_m": 9.572408343957827e-07,
+    "maxEdgeOrientationError_deg": 3.547526791276459e-05
+  },
+  "Unity": {
+    "unique": [
+      "Assets/RenChargedCut/ChargedCut.controller",
+      "Assets/RenChargedCut/Ren_ChargedCut.anim",
+      "Assets/RenChargedCut/Ren_ChargedCut.prefab"
+    ],
+    "sharedSameGUIDAndContents": [
+      "Assets/RenSlash/Glass.mat",
+      "Assets/RenSlash/Ink.mat",
+      "Assets/RenSlash/Nightthorn.asset",
+      "Assets/RenSlash/Nightthorn.mat",
+      "Assets/RenSlash/RenClear.shader",
+      "Assets/RenSlash/RenInk.shader",
+      "Assets/RenSlash/Ren_Atlas.png",
+      "Assets/RenSlash/Ren_Body.asset",
+      "Assets/RenSlash/Ren_FaceSDF.png",
+      "Assets/RenSlash/Ren_Frames.asset",
+      "Assets/RenSlash/Ren_Lenses.asset",
+      "Assets/RenSlash/Ren_Palm.png",
+      "Assets/RenSlash/Ren_Tartan.png",
+      "Assets/RenSlash/Steel.shader",
+      "Assets/RenSlash/Tartan.mat"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "fps": 60,
+  "frames": 100,
+  "substeps": 16,
+  "samples": 1601,
+  "gripError": 0,
+  "leftWristError": 0.07170143752275952,
+  "elbowError": 0.0883269328978014,
+  "rearToeError": 0.012525183924863929,
+  "frontSupportError": 0.03206478805191627,
+  "tipClearance": 14.299655079716914,
+  "tipHeight": 712.1498660971099,
+  "tipTravelPerFrame": 212.29834776179558,
+  "bladeLengthError": 0.000020725100057461532,
+  "maxTipTrajectoryError": 0.7655171476684745,
+  "frontHeelOrToe": -0.026833190037788057,
+  "frameOriginError": 0.00045285806746517005,
+  "angleErrorDeg": 0.00022042603154659446,
+  "syError": 0.00009451643938707122,
+  "loopError": 0.0000042851994948023275,
+  "mismatch": []
+}

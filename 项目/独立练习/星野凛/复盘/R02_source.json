@@ -1,0 +1,106 @@
+{
+  "Hand \u2022 R": {
+    "vertices": 1775,
+    "loose_vertices": [
+      79
+    ],
+    "faces_in_each_edge_connected_component": [
+      1772
+    ],
+    "triangles": 3544,
+    "nonmanifold_edges": 0,
+    "intersecting_pairs_no_common_vertex": 42,
+    "affected_polygons": [
+      253,
+      324,
+      325,
+      399,
+      400,
+      401,
+      402,
+      501,
+      502,
+      508,
+      530,
+      532,
+      535,
+      537,
+      538,
+      539,
+      540,
+      561,
+      562,
+      566,
+      567,
+      568,
+      571,
+      593,
+      596
+    ]
+  },
+  "Hand \u2022 L": {
+    "vertices": 1775,
+    "loose_vertices": [
+      79
+    ],
+    "faces_in_each_edge_connected_component": [
+      1772
+    ],
+    "triangles": 3544,
+    "nonmanifold_edges": 0,
+    "intersecting_pairs_no_common_vertex": 42,
+    "affected_polygons": [
+      255,
+      324,
+      327,
+      397,
+      400,
+      402,
+      403,
+      502,
+      503,
+      508,
+      530,
+      532,
+      533,
+      537,
+      538,
+      539,
+      540,
+      562,
+      563,
+      565,
+      566,
+      568,
+      569,
+      595,
+      596
+    ]
+  },
+  "Face": {
+    "scale": 0.4005,
+    "angles": [
+      90.000009,
+      -0.0,
+      0.0
+    ],
+    "location": [
+      0.0,
+      -4.008900165557861,
+      1.5770800113677979
+    ]
+  },
+  "Hand": {
+    "scale": 0.21538,
+    "angles": [
+      86.000005,
+      -5e-06,
+      56.000007
+    ],
+    "location": [
+      3.55015230178833,
+      -2.2420029640197754,
+      1.185045838356018
+    ]
+  }
+}

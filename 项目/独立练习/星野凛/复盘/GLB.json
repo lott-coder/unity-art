@@ -1,0 +1,179 @@
+{
+  "交付/Rin.glb": {
+    "sha256": "2524a51ab6c3845584b4b85667b22bd07cef6f318d2870dd1b8713e368cef317",
+    "meshes": {
+      "Rin_Frame": {
+        "triangles": 2340,
+        "split_vertices": 1524
+      },
+      "Rin_Hair": {
+        "triangles": 16080,
+        "split_vertices": 12022
+      },
+      "Rin_Lens": {
+        "triangles": 320,
+        "split_vertices": 246
+      },
+      "Rin_Uniform": {
+        "triangles": 39390,
+        "split_vertices": 26281
+      }
+    },
+    "hands": {
+      "L": {
+        "triangles": 3544,
+        "crossing_pairs": 51,
+        "examples_zero_based_in_skin": [
+          [
+            4492,
+            10953
+          ],
+          [
+            4495,
+            4760
+          ],
+          [
+            4495,
+            4763
+          ]
+        ]
+      },
+      "R": {
+        "triangles": 3544,
+        "crossing_pairs": 51,
+        "examples_zero_based_in_skin": [
+          [
+            2721,
+            2959
+          ],
+          [
+            2721,
+            2988
+          ],
+          [
+            2792,
+            9213
+          ]
+        ]
+      }
+    }
+  },
+  "R02/交付/Rin.glb": {
+    "sha256": "4bd0e247e87eafb65b376201f6c30247deb200b74488448760c052534eafdfc6",
+    "meshes": {
+      "Rin_Frame": {
+        "triangles": 3100,
+        "split_vertices": 2046
+      },
+      "Rin_Hair": {
+        "triangles": 21496,
+        "split_vertices": 15876
+      },
+      "Rin_Lens": {
+        "triangles": 384,
+        "split_vertices": 294
+      },
+      "Rin_Uniform": {
+        "triangles": 41134,
+        "split_vertices": 27536
+      }
+    },
+    "hands": {
+      "L": {
+        "triangles": 3544,
+        "crossing_pairs": 35,
+        "examples_zero_based_in_skin": [
+          [
+            4635,
+            4920
+          ],
+          [
+            4635,
+            11283
+          ],
+          [
+            4635,
+            11284
+          ]
+        ]
+      },
+      "R": {
+        "triangles": 3544,
+        "crossing_pairs": 35,
+        "examples_zero_based_in_skin": [
+          [
+            2932,
+            9509
+          ],
+          [
+            2933,
+            3174
+          ],
+          [
+            2933,
+            3176
+          ]
+        ]
+      }
+    }
+  },
+  "R02/交付/Rin_Portrait.glb": {
+    "sha256": "351d31d7dc3833252f08c2aa45e930a9051b29730b05538b92062814da349ea5",
+    "meshes": {
+      "Rin_Frame": {
+        "triangles": 3100,
+        "split_vertices": 2119
+      },
+      "Rin_Hair": {
+        "triangles": 21496,
+        "split_vertices": 15998
+      },
+      "Rin_Lens": {
+        "triangles": 384,
+        "split_vertices": 294
+      },
+      "Rin_Uniform": {
+        "triangles": 41134,
+        "split_vertices": 27788
+      }
+    },
+    "hands": {
+      "L": {
+        "triangles": 3544,
+        "crossing_pairs": 35,
+        "examples_zero_based_in_skin": [
+          [
+            4635,
+            4920
+          ],
+          [
+            4635,
+            11283
+          ],
+          [
+            4635,
+            11284
+          ]
+        ]
+      },
+      "R": {
+        "triangles": 3544,
+        "crossing_pairs": 35,
+        "examples_zero_based_in_skin": [
+          [
+            2932,
+            9509
+          ],
+          [
+            2933,
+            3174
+          ],
+          [
+            2933,
+            3176
+          ]
+        ]
+      }
+    }
+  }
+}

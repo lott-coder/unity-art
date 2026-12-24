@@ -1,0 +1,131 @@
+{
+  "info": {
+    "triangles": 66114,
+    "objects": 4,
+    "min": [
+      -0.288990318775177,
+      -0.16366049647331238,
+      0.0
+    ],
+    "max": [
+      0.2889902889728546,
+      0.15972764790058136,
+      1.7518466711044312
+    ],
+    "images": [
+      [
+        "Rin_Color",
+        [
+          2048,
+          2048
+        ]
+      ]
+    ],
+    "textures": [
+      [
+        "Rin / Acetate",
+        1
+      ],
+      [
+        "Rin / Alloy",
+        1
+      ],
+      [
+        "Rin / Cloth",
+        1
+      ],
+      [
+        "Rin / Crystal",
+        1
+      ],
+      [
+        "Rin / Hair",
+        1
+      ],
+      [
+        "Rin / Ink",
+        1
+      ],
+      [
+        "Rin / Lens",
+        1
+      ],
+      [
+        "Rin / Skin",
+        1
+      ]
+    ],
+    "scale": [
+      [
+        "Rin_Frame",
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      [
+        "Rin_Hair",
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      [
+        "Rin_Lens",
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      [
+        "Rin_Uniform",
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    ]
+  },
+  "parts": {
+    "Rin_Frame": {
+      "v": 2046,
+      "t": 3100,
+      "islands": 71,
+      "nonmanifold": 850,
+      "duplicate": 0,
+      "degenerate": 0,
+      "uv": 1
+    },
+    "Rin_Hair": {
+      "v": 15876,
+      "t": 21496,
+      "islands": 1074,
+      "nonmanifold": 8108,
+      "duplicate": 0,
+      "degenerate": 0,
+      "uv": 1
+    },
+    "Rin_Lens": {
+      "v": 294,
+      "t": 384,
+      "islands": 2,
+      "nonmanifold": 200,
+      "duplicate": 0,
+      "degenerate": 0,
+      "uv": 1
+    },
+    "Rin_Uniform": {
+      "v": 27536,
+      "t": 41134,
+      "islands": 1133,
+      "nonmanifold": 11694,
+      "duplicate": 0,
+      "degenerate": 0,
+      "uv": 1
+    }
+  }
+}

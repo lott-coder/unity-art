@@ -1,0 +1,11 @@
+{
+  "samples": 513,
+  "maxUnchangedBoneDelta": 0,
+  "maxGripOffset": 0,
+  "minTipForward": 195.45606884758223,
+  "forearmToBlade": [
+    55.58119791323702,
+    65.56849306035885
+  ],
+  "loopEndsMaxDelta": 0.00004561400564284668
+}

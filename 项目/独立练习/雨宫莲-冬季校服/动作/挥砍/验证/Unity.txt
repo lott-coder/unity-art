@@ -1,0 +1,10 @@
+Film.log  HEM 1 found 146/146 affected 185 | Center: (0.00, 0.00, 0.90), Extents: (0.85, 0.19, 0.90) first (0.015166, -0.118433, 1.574323)
+Film.log  HEM 2 found 146/146 affected 185 | Center: (0.00, 0.00, 0.90), Extents: (0.85, 0.19, 0.90) first (0.015166, -0.118433, 1.574323)
+Film.log  RUNDEPS Assets/RenSlash/Ren_Frames.asset,Assets/RenSlash/Ren_FaceSDF.png,Assets/RenSlash/Ren_Tartan.png,Assets/RenSlash/Nightthorn.mat,Assets/RenSlash/Steel.shader,Assets/RenSlash/Ren_Slash.prefab,Assets/RenSlash/Ren_Palm.png,Assets/RenSlash/Ren_Lenses.asset,Assets/RenSlash/Slash.controller,Assets/RenSlash/Glass.mat,Assets/RenSlash/Ren_Atlas.png,Assets/RenSlash/RenInk.shader,Assets/RenSlash/Tartan.mat,Assets/RenSlash/Nightthorn.asset,Assets/RenSlash/Ink.mat,Assets/RenSlash/RenClear.shader,Assets/RenSlash/Ren_Slash.anim,Assets/RenSlash/Ren_Body.asset
+Film.log  RUNQA 2021.3.53f1 | 1.6 s, 120 fps | curves 241 | loop True | max deviation 1.82312522E-06 m | Intel(R) UHD Graphics 730
+Film.log  BLADE maxTipDeviation 4.483046E-06 m
+Film.log  Exiting without the bug reporter. Application will terminate with return code 0
+Check.log  RUNQA 2021.3.53f1 | 1.6 s, 120 fps | curves 241 | loop True | max deviation 1.82312522E-06 m | Null Device
+Check.log  BLADE maxTipDeviation 4.483046E-06 m
+Check.log  CONTROLLER 2.999991 loops, max deviation 2.48878841E-05 m
+Check.log  Exiting without the bug reporter. Application will terminate with return code 0

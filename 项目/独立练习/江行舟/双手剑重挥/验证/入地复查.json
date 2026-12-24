@@ -1,0 +1,35 @@
+{
+  "fps": 60,
+  "frames": 150,
+  "substeps": 16,
+  "samples": 2401,
+  "gripError": 0,
+  "leftWristError": 0.07079686729300368,
+  "elbowError": 0.18967763138266694,
+  "rearToeError": 0.02961593171568208,
+  "frontSupportError": 0.0073811236183945325,
+  "tipClearance": -58.563818298442925,
+  "tipHeight": 712.1635583281084,
+  "tipTravelPerFrame": 364.35583843915816,
+  "bladeLengthError": 0.00002068674160682349,
+  "maxTipTrajectoryError": 1.1157650674134616,
+  "frontHeelOrToe": -0.005659894787303443,
+  "clippedBladeMinY": 0,
+  "frameOriginError": 0.0002745983741816147,
+  "angleErrorDeg": 0.00012746905474614323,
+  "syError": 0.00009539053839058287,
+  "firstContact": [
+    617.2064186644104,
+    -0.004864729649511901
+  ],
+  "strikeTip": [
+    606.1141773380311,
+    -58.561143040650364
+  ],
+  "pinnedTipDrift": 0.00468567785316969,
+  "slotMinX": 500.4584028915935,
+  "slotMaxX": 500.524641430584,
+  "exitClearance": 11.38572533512118,
+  "loopError": 0,
+  "mismatch": []
+}

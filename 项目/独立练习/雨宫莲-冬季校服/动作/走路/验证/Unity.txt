@@ -1,0 +1,12 @@
+Film.log  HEM 1 found 106/106 affected 133 | Center: (0.00, 0.00, 0.90), Extents: (0.85, 0.19, 0.90) first (0.015166, -0.118433, 1.574323)
+Film.log  HEM 2 found 106/106 affected 133 | Center: (0.00, 0.00, 0.90), Extents: (0.85, 0.19, 0.90) first (0.015166, -0.118433, 1.574323)
+Film.log  RUNDEPS Assets/RenWalk/Tartan.mat,Assets/RenWalk/Walk.controller,Assets/RenWalk/Ren_Atlas.png,Assets/RenWalk/Ren_Walk.prefab,Assets/RenWalk/Ren_Frames.asset,Assets/RenWalk/Ren_Walk.anim,Assets/RenWalk/RenInk.shader,Assets/RenWalk/Ren_Tartan.png,Assets/RenWalk/Ren_FaceSDF.png,Assets/RenWalk/Ren_Lenses.asset,Assets/RenWalk/RenClear.shader,Assets/RenWalk/Ren_Body.asset,Assets/RenWalk/Ren_Palm.png,Assets/RenWalk/Ink.mat,Assets/RenWalk/Glass.mat
+Film.log  RUNQA 2021.3.53f1 | 1 s, 60 fps | curves 241 | loop True | max deviation 8.43233238E-07 m | Intel(R) UHD Graphics 730
+Film.log  Exiting without the bug reporter. Application will terminate with return code 0
+Reopen.log  RUNQA 2021.3.53f1 | 1 s, 60 fps | curves 241 | loop True | max deviation 8.43233238E-07 m | Null Device
+Reopen.log  CONTROLLER 2.999998 loops, max deviation 7.239401E-06 m
+Reopen.log  Exiting without the bug reporter. Application will terminate with return code 0
+Coexist.log  RUNQA 2021.3.53f1 | 1 s, 60 fps | curves 241 | loop True | max deviation 8.43233238E-07 m | Null Device
+Coexist.log  CONTROLLER 2.999998 loops, max deviation 7.239401E-06 m
+Coexist.log  RUNNER Missing bindings 0 maxBoneError 8.12386645E-07 peakHem_R 37.1
+Coexist.log  Exiting without the bug reporter. Application will terminate with return code 0

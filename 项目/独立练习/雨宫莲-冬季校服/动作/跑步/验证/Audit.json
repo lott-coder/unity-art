@@ -1,0 +1,89 @@
+{
+  "sample_fps": 240,
+  "samples_inclusive": 161,
+  "overlap_counts_per_side_sample": {
+    "nonAdjacentHandSelf": 0,
+    "handWaistBlazerLegs": 0,
+    "blazerLeg": 0
+  },
+  "L": {
+    "heel_0_2": {
+      "max_XY_mm": 0.1741,
+      "range_Z_mm": [
+        -1.1035,
+        6e-05
+      ],
+      "total_XY_mm": 0.5851
+    },
+    "sole_2_5": {
+      "max_XY_mm": 0.2183,
+      "range_Z_mm": [
+        -0.57311,
+        0.09363
+      ],
+      "total_XY_mm": 1.1177
+    },
+    "ball_5_11": {
+      "max_XY_mm": 0.3865,
+      "range_Z_mm": [
+        -1.18116,
+        0.10049
+      ],
+      "total_XY_mm": 4.0027
+    },
+    "minmaxGround_mm": [
+      -1.18116,
+      0.10049
+    ],
+    "knee_min_max": [
+      53.802,
+      158.268
+    ],
+    "elbow_min_max": [
+      72.675,
+      106.337
+    ]
+  },
+  "R": {
+    "heel_0_2": {
+      "max_XY_mm": 0.1804,
+      "range_Z_mm": [
+        -1.10687,
+        0.0001
+      ],
+      "total_XY_mm": 0.6099
+    },
+    "sole_2_5": {
+      "max_XY_mm": 0.2171,
+      "range_Z_mm": [
+        -0.57734,
+        0.09358
+      ],
+      "total_XY_mm": 1.1329
+    },
+    "ball_5_11": {
+      "max_XY_mm": 0.3879,
+      "range_Z_mm": [
+        -1.1621,
+        0.10059
+      ],
+      "total_XY_mm": 4.0213
+    },
+    "minmaxGround_mm": [
+      -1.1621,
+      0.10059
+    ],
+    "knee_min_max": [
+      54.229,
+      157.925
+    ],
+    "elbow_min_max": [
+      70.723,
+      104.378
+    ]
+  },
+  "hip_min_max_m": [
+    0.824586,
+    0.898494
+  ]
+}

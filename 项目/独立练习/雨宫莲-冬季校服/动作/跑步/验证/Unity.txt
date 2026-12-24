@@ -1,0 +1,8 @@
+HEM 1 found 106/106 affected 133 | Center: (0.00, 0.00, 0.90), Extents: (0.85, 0.19, 0.90) first (0.015166, -0.118433, 1.574323)
+HEM 2 found 106/106 affected 133 | Center: (0.00, 0.00, 0.90), Extents: (0.85, 0.19, 0.90) first (0.015166, -0.118433, 1.574323)
+RUNDEPS Assets/RenMotion/Ren_Tartan.png,Assets/RenMotion/Run.controller,Assets/RenMotion/Ren_Run.anim,Assets/RenMotion/Ren_FaceSDF.png,Assets/RenMotion/RenClear.shader,Assets/RenMotion/Ink.mat,Assets/RenMotion/Tartan.mat,Assets/RenMotion/Ren_Run.prefab,Assets/RenMotion/Ren_Palm.png,Assets/RenMotion/Ren_Lenses.asset,Assets/RenMotion/Ren_Atlas.png,Assets/RenMotion/Glass.mat,Assets/RenMotion/Ren_Frames.asset,Assets/RenMotion/RenInk.shader,Assets/RenMotion/Ren_Body.asset
+RUNQA 2021.3.53f1 | 0.6666667 s, 60 fps | curves 240 | loop True | max deviation 1.21277515E-06 m | Intel(R) UHD Graphics 730
+Exiting without the bug reporter. Application will terminate with return code 0
+RUNQA 2021.3.53f1 | 0.6666667 s, 60 fps | curves 240 | loop True | max deviation 1.21277515E-06 m | Null Device
+CONTROLLER 3.000002 loops, max deviation 6.93171933E-06 m
+Exiting without the bug reporter. Application will terminate with return code 0

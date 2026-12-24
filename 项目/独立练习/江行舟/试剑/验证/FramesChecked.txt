@@ -1,0 +1,14 @@
+Unity 2021.3.53f1
+JiangXingzhou / prefab sprite animation review
+36 sprites / 768 x 544 / pivot (384,44) / 240 PPU / all PNGs match source
+Idle / 74 ticks @60 Hz / loop / all matched
+Run / 32 ticks @60 Hz / loop / all matched
+Jump / 45 ticks @60 Hz / once / all matched
+Rise / 18 ticks @60 Hz / once / all matched
+Fall / 18 ticks @60 Hz / once / all matched
+Land / 5 ticks @60 Hz / once / all matched
+Slash / 26 ticks @60 Hz / once / all matched
+AirSlash / 23 ticks @60 Hz / once / all matched
+RunAway / 32 ticks @60 Hz / loop / all matched
+RunNear / 32 ticks @60 Hz / loop / all matched
+Matched 305 ticks, 10 clips, SpriteRenderer and Animator. No gameplay scripts.

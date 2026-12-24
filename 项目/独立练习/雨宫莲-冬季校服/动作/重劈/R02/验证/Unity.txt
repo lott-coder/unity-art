@@ -1,0 +1,10 @@
+Film  HEM peak weight 208.5306
+Film  RUNQA 2021.3.53f1 | 3 s, 120 fps | curves 241 | loop True | max deviation 6.237735E-06 m | Intel(R) UHD Graphics 730
+Film  BLADE maxTipDeviation 1.556013E-05 m
+Film  Exiting without the bug reporter. Application will terminate with return code 0
+Check  HEM peak weight 208.5306
+Check  RUNQA 2021.3.53f1 | 3 s, 120 fps | curves 241 | loop True | max deviation 6.237735E-06 m | Null Device
+Check  BLADE maxTipDeviation 1.50965825E-05 m
+Check  CONTROLLER 3.000024 loops, max deviation 0.000848229 m
+Check  SYNC max phase offset 7.081032E-05 s | max aligned bone 1.206494E-05 m | max aligned tip 3.073211E-05 m
+Check  Exiting without the bug reporter. Application will terminate with return code 0

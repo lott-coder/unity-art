@@ -1,0 +1,290 @@
+{
+  "Head \u2022 Rin": {
+    "v": 1920,
+    "t": 3580,
+    "islands": 3,
+    "nonmanifold": 256,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Neck": {
+    "v": 182,
+    "t": 360,
+    "islands": 1,
+    "nonmanifold": 0,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Ears": {
+    "v": 692,
+    "t": 1208,
+    "islands": 8,
+    "nonmanifold": 160,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Eyes \u2022 amber": {
+    "v": 740,
+    "t": 996,
+    "islands": 10,
+    "nonmanifold": 464,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Brows": {
+    "v": 64,
+    "t": 60,
+    "islands": 2,
+    "nonmanifold": 64,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Wellington \u2022 Frame": {
+    "v": 1184,
+    "t": 2340,
+    "islands": 9,
+    "nonmanifold": 0,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Lens \u2022 clear": {
+    "v": 240,
+    "t": 320,
+    "islands": 2,
+    "nonmanifold": 160,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Undercut": {
+    "v": 320,
+    "t": 636,
+    "islands": 1,
+    "nonmanifold": 0,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Nape \u2022 feather": {
+    "v": 810,
+    "t": 1560,
+    "islands": 15,
+    "nonmanifold": 0,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Crown \u2022 plum": {
+    "v": 858,
+    "t": 1664,
+    "islands": 13,
+    "nonmanifold": 0,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Temple \u2022 waves": {
+    "v": 2520,
+    "t": 4936,
+    "islands": 26,
+    "nonmanifold": 0,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Fringe \u2022 waves": {
+    "v": 1848,
+    "t": 3636,
+    "islands": 15,
+    "nonmanifold": 0,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Cowlick \u2022 wisps": {
+    "v": 624,
+    "t": 1224,
+    "islands": 6,
+    "nonmanifold": 0,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Loose locks": {
+    "v": 1266,
+    "t": 2424,
+    "islands": 27,
+    "nonmanifold": 0,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Pullover": {
+    "v": 672,
+    "t": 1336,
+    "islands": 2,
+    "nonmanifold": 0,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Gakuran \u2022 open front": {
+    "v": 1139,
+    "t": 1904,
+    "islands": 5,
+    "nonmanifold": 364,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Sleeves": {
+    "v": 960,
+    "t": 1904,
+    "islands": 4,
+    "nonmanifold": 0,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Uniform \u2022 crease": {
+    "v": 907,
+    "t": 1736,
+    "islands": 3,
+    "nonmanifold": 72,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Sneakers": {
+    "v": 912,
+    "t": 1808,
+    "islands": 4,
+    "nonmanifold": 0,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Hood \u2022 folded": {
+    "v": 1318,
+    "t": 2608,
+    "islands": 7,
+    "nonmanifold": 0,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Hand \u2022 R": {
+    "v": 1775,
+    "t": 3544,
+    "islands": 2,
+    "nonmanifold": 0,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Hand \u2022 L": {
+    "v": 1775,
+    "t": 3544,
+    "islands": 2,
+    "nonmanifold": 0,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Polaris \u2022 lapel pin": {
+    "v": 469,
+    "t": 814,
+    "islands": 28,
+    "nonmanifold": 72,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Five brass buttons": {
+    "v": 1080,
+    "t": 1740,
+    "islands": 90,
+    "nonmanifold": 240,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Drawstrings": {
+    "v": 284,
+    "t": 556,
+    "islands": 4,
+    "nonmanifold": 0,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Collar \u2022 stand": {
+    "v": 124,
+    "t": 200,
+    "islands": 6,
+    "nonmanifold": 28,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Jacket \u2022 welts": {
+    "v": 590,
+    "t": 1100,
+    "islands": 12,
+    "nonmanifold": 44,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Pullover \u2022 pocket": {
+    "v": 514,
+    "t": 960,
+    "islands": 6,
+    "nonmanifold": 46,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Press seams": {
+    "v": 644,
+    "t": 1260,
+    "islands": 8,
+    "nonmanifold": 0,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Back vent": {
+    "v": 78,
+    "t": 152,
+    "islands": 1,
+    "nonmanifold": 0,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Sneakers \u2022 panels": {
+    "v": 2558,
+    "t": 4568,
+    "islands": 48,
+    "nonmanifold": 424,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  },
+  "Sneakers \u2022 laces": {
+    "v": 1778,
+    "t": 3452,
+    "islands": 50,
+    "nonmanifold": 0,
+    "duplicate": 0,
+    "degenerate": 0,
+    "uv": 1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "Blender": {
+    "frames": 193,
+    "bones": 58,
+    "maxBoneError_m": 0.0,
+    "maxWeightError": 0.0,
+    "maxTipError_m": 0.0,
+    "maxEdgeOrientationError_deg": 0.0
+  },
+  "GLB": {
+    "frames": 193,
+    "bones": 58,
+    "maxBoneError_m": 6.873713277013099e-07,
+    "maxWeightError": 0.0,
+    "maxTipError_m": 8.633286714140505e-07,
+    "maxEdgeOrientationError_deg": 2.3922635783158934e-05
+  },
+  "Unity": {
+    "changedAssets": [
+      "Assets/RenSlash/Ren_Slash.anim"
+    ],
+    "sameGUIDs": true,
+    "paths": 20,
+    "animSHA256": "e7f70821e8881da9c89e4623b7a9ef12f3cd40155d62614152536f8aaf220e20"
+  }
+}

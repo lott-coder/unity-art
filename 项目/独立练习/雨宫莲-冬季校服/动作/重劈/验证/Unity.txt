@@ -1,0 +1,16 @@
+Film  HEM peak weight 146
+Film  RUNQA 2021.3.53f1 | 2.2 s, 120 fps | curves 241 | loop True | max deviation 2.627352E-06 m | Intel(R) UHD Graphics 730
+Film  BLADE maxTipDeviation 5.076713E-06 m
+Film  Exiting without the bug reporter. Application will terminate with return code 0
+Check  HEM peak weight 146
+Check  RUNQA 2021.3.53f1 | 2.2 s, 120 fps | curves 241 | loop True | max deviation 2.627352E-06 m | Null Device
+Check  BLADE maxTipDeviation 5.076713E-06 m
+Check  CONTROLLER 3.000029 loops, max deviation 0.000304955349 m
+Check  Exception: Controller mismatch
+Check  Exiting without the bug reporter. Application will terminate with return code 1
+Aligned  HEM peak weight 146
+Aligned  RUNQA 2021.3.53f1 | 2.2 s, 120 fps | curves 241 | loop True | max deviation 2.627352E-06 m | Null Device
+Aligned  BLADE maxTipDeviation 5.076713E-06 m
+Aligned  CONTROLLER 3.000029 loops, max deviation 0.000304955349 m
+Aligned  SYNC max phase offset 6.308556E-05 s | max aligned bone 6.237894E-06 m | max aligned tip 1.863082E-05 m
+Aligned  Exiting without the bug reporter. Application will terminate with return code 0

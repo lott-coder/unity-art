@@ -1,0 +1,2622 @@
+{
+ "v": {
+  "format": "json",
+  "editable": true,
+  "spine": "4.1.24",
+  "fps": 60,
+  "boneCount": 26,
+  "slotCount": 25,
+  "skins": [
+   "default"
+  ],
+  "animations": [
+   {
+    "name": "Run",
+    "frames": 32,
+    "seconds": 0.53333,
+    "tracks": 32
+   }
+  ],
+  "validation": {
+   "keyCount": 1125,
+   "animationsChecked": 1
+  },
+  "path": "Xingzhou_Run.spineproj",
+  "revision": "ce0e35fdb81a8f1b600e84754608aa539589c1f5bbed04479bc0e7451987add4",
+  "ok": true,
+  "command": "validate"
+ },
+ "sum": {
+  "format": "json",
+  "editable": true,
+  "spine": "4.1.24",
+  "fps": 60,
+  "boneCount": 26,
+  "slotCount": 25,
+  "skins": [
+   "default"
+  ],
+  "animations": [
+   {
+    "name": "Run",
+    "frames": 32,
+    "seconds": 0.53333,
+    "tracks": 32
+   }
+  ],
+  "pages": [
+   "Xingzhou.png"
+  ],
+  "path": "Xingzhou_Run.spineproj",
+  "revision": "ce0e35fdb81a8f1b600e84754608aa539589c1f5bbed04479bc0e7451987add4",
+  "ok": true,
+  "command": "inspect"
+ },
+ "samples": [
+  {
+   "animation": "Run",
+   "frame": 0,
+   "skin": "default",
+   "bones": [
+    {
+     "name": "nearBoot",
+     "active": true,
+     "local": {
+      "x": 0,
+      "y": -103,
+      "rotation": 12.1902,
+      "scaleX": 1,
+      "scaleY": 1,
+      "shearX": 0,
+      "shearY": 0
+     },
+     "world": {
+      "x": 32.413242,
+      "y": 21.464966,
+      "rotation": -3.9998994,
+      "a": 0.9975641,
+      "b": 0.069754586,
+      "c": -0.06975472,
+      "d": 0.99756426
+     }
+    }
+   ],
+   "slots": [
+    {
+     "name": "backCoat",
+     "bone": "backCoat",
+     "attachment": "backCoat_00",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftArm",
+     "bone": "leftArm",
+     "attachment": "leftArm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftForearm",
+     "bone": "leftForearm",
+     "attachment": "leftForearm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftSleeve",
+     "bone": "leftSleeve",
+     "attachment": "leftSleeve",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "fist",
+     "bone": "fist",
+     "attachment": "fist",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farBoot",
+     "bone": "farBoot",
+     "attachment": "farBoot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farShin",
+     "bone": "farShin",
+     "attachment": "farShin",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farThigh",
+     "bone": "farThigh",
+     "attachment": "farThigh",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "hip",
+     "bone": "hip",
+     "attachment": "hip",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearBoot",
+     "bone": "nearBoot",
+     "attachment": "nearBoot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearShin",
+     "bone": "nearShin",
+     "attachment": "nearShin",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearThigh",
+     "bone": "nearThigh",
+     "attachment": "nearThigh",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "torso",
+     "bone": "torso",
+     "attachment": "torso",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "coat",
+     "bone": "coat",
+     "attachment": "coat_00",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "belt",
+     "bone": "belt",
+     "attachment": "belt",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "jade",
+     "bone": "jade",
+     "attachment": "jade",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "queue",
+     "bone": "queue",
+     "attachment": "queue_00",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "head",
+     "bone": "head",
+     "attachment": "head",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "scarf",
+     "bone": "scarf",
+     "attachment": "scarf_00",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "knot",
+     "bone": "knot",
+     "attachment": "knot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightArm",
+     "bone": "rightArm",
+     "attachment": "rightArm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightForearm",
+     "bone": "rightForearm",
+     "attachment": "rightForearm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightSleeve",
+     "bone": "rightSleeve",
+     "attachment": "rightSleeve",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "jian",
+     "bone": "jian",
+     "attachment": "jian",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "grip",
+     "bone": "grip",
+     "attachment": "grip",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    }
+   ],
+   "path": "Xingzhou_Run.spineproj",
+   "revision": "ce0e35fdb81a8f1b600e84754608aa539589c1f5bbed04479bc0e7451987add4",
+   "ok": true,
+   "command": "sample"
+  },
+  {
+   "animation": "Run",
+   "frame": 4,
+   "skin": "default",
+   "bones": [
+    {
+     "name": "nearBoot",
+     "active": true,
+     "local": {
+      "x": 0,
+      "y": -103,
+      "rotation": 42.5737,
+      "scaleX": 1,
+      "scaleY": 1,
+      "shearX": 0,
+      "shearY": 0
+     },
+     "world": {
+      "x": -33,
+      "y": 19.000015,
+      "rotation": 0,
+      "a": 1,
+      "b": -1.4901161e-7,
+      "c": 0,
+      "d": 0.99999994
+     }
+    }
+   ],
+   "slots": [
+    {
+     "name": "backCoat",
+     "bone": "backCoat",
+     "attachment": "backCoat_04",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftArm",
+     "bone": "leftArm",
+     "attachment": "leftArm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftForearm",
+     "bone": "leftForearm",
+     "attachment": "leftForearm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftSleeve",
+     "bone": "leftSleeve",
+     "attachment": "leftSleeve",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "fist",
+     "bone": "fist",
+     "attachment": "fist",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farBoot",
+     "bone": "farBoot",
+     "attachment": "farBoot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farShin",
+     "bone": "farShin",
+     "attachment": "farShin",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farThigh",
+     "bone": "farThigh",
+     "attachment": "farThigh",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "hip",
+     "bone": "hip",
+     "attachment": "hip",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearBoot",
+     "bone": "nearBoot",
+     "attachment": "nearBoot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearShin",
+     "bone": "nearShin",
+     "attachment": "nearShin",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearThigh",
+     "bone": "nearThigh",
+     "attachment": "nearThigh",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "torso",
+     "bone": "torso",
+     "attachment": "torso",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "coat",
+     "bone": "coat",
+     "attachment": "coat_04",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "belt",
+     "bone": "belt",
+     "attachment": "belt",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "jade",
+     "bone": "jade",
+     "attachment": "jade",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "queue",
+     "bone": "queue",
+     "attachment": "queue_04",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "head",
+     "bone": "head",
+     "attachment": "head",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "scarf",
+     "bone": "scarf",
+     "attachment": "scarf_04",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "knot",
+     "bone": "knot",
+     "attachment": "knot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightArm",
+     "bone": "rightArm",
+     "attachment": "rightArm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightForearm",
+     "bone": "rightForearm",
+     "attachment": "rightForearm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightSleeve",
+     "bone": "rightSleeve",
+     "attachment": "rightSleeve",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "jian",
+     "bone": "jian",
+     "attachment": "jian",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "grip",
+     "bone": "grip",
+     "attachment": "grip",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    }
+   ],
+   "path": "Xingzhou_Run.spineproj",
+   "revision": "ce0e35fdb81a8f1b600e84754608aa539589c1f5bbed04479bc0e7451987add4",
+   "ok": true,
+   "command": "sample"
+  },
+  {
+   "animation": "Run",
+   "frame": 10,
+   "skin": "default",
+   "bones": [
+    {
+     "name": "nearBoot",
+     "active": true,
+     "local": {
+      "x": 0,
+      "y": -103,
+      "rotation": -8.2515,
+      "scaleX": 1,
+      "scaleY": 1,
+      "shearX": 0,
+      "shearY": 0
+     },
+     "world": {
+      "x": -100.1916,
+      "y": 40.06598,
+      "rotation": -51.999992,
+      "a": 0.61566156,
+      "b": 0.78801066,
+      "c": -0.7880107,
+      "d": 0.6156615
+     }
+    }
+   ],
+   "slots": [
+    {
+     "name": "backCoat",
+     "bone": "backCoat",
+     "attachment": "backCoat_10",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftArm",
+     "bone": "leftArm",
+     "attachment": "leftArm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftForearm",
+     "bone": "leftForearm",
+     "attachment": "leftForearm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftSleeve",
+     "bone": "leftSleeve",
+     "attachment": "leftSleeve",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "fist",
+     "bone": "fist",
+     "attachment": "fist",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farBoot",
+     "bone": "farBoot",
+     "attachment": "farBoot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farShin",
+     "bone": "farShin",
+     "attachment": "farShin",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farThigh",
+     "bone": "farThigh",
+     "attachment": "farThigh",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "hip",
+     "bone": "hip",
+     "attachment": "hip",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearBoot",
+     "bone": "nearBoot",
+     "attachment": "nearBoot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearShin",
+     "bone": "nearShin",
+     "attachment": "nearShin",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearThigh",
+     "bone": "nearThigh",
+     "attachment": "nearThigh",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "torso",
+     "bone": "torso",
+     "attachment": "torso",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "coat",
+     "bone": "coat",
+     "attachment": "coat_10",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "belt",
+     "bone": "belt",
+     "attachment": "belt",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "jade",
+     "bone": "jade",
+     "attachment": "jade",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "queue",
+     "bone": "queue",
+     "attachment": "queue_10",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "head",
+     "bone": "head",
+     "attachment": "head",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "scarf",
+     "bone": "scarf",
+     "attachment": "scarf_10",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "knot",
+     "bone": "knot",
+     "attachment": "knot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightArm",
+     "bone": "rightArm",
+     "attachment": "rightArm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightForearm",
+     "bone": "rightForearm",
+     "attachment": "rightForearm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightSleeve",
+     "bone": "rightSleeve",
+     "attachment": "rightSleeve",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "jian",
+     "bone": "jian",
+     "attachment": "jian",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "grip",
+     "bone": "grip",
+     "attachment": "grip",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    }
+   ],
+   "path": "Xingzhou_Run.spineproj",
+   "revision": "ce0e35fdb81a8f1b600e84754608aa539589c1f5bbed04479bc0e7451987add4",
+   "ok": true,
+   "command": "sample"
+  },
+  {
+   "animation": "Run",
+   "frame": 12,
+   "skin": "default",
+   "bones": [
+    {
+     "name": "nearBoot",
+     "active": true,
+     "local": {
+      "x": 0,
+      "y": -103,
+      "rotation": -22.320099,
+      "scaleX": 1,
+      "scaleY": 1,
+      "shearX": 0,
+      "shearY": 0
+     },
+     "world": {
+      "x": -122.26972,
+      "y": 61.036507,
+      "rotation": -73.999985,
+      "a": 0.27563754,
+      "b": 0.96126163,
+      "c": -0.9612617,
+      "d": 0.2756374
+     }
+    }
+   ],
+   "slots": [
+    {
+     "name": "backCoat",
+     "bone": "backCoat",
+     "attachment": "backCoat_12",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftArm",
+     "bone": "leftArm",
+     "attachment": "leftArm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftForearm",
+     "bone": "leftForearm",
+     "attachment": "leftForearm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftSleeve",
+     "bone": "leftSleeve",
+     "attachment": "leftSleeve",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "fist",
+     "bone": "fist",
+     "attachment": "fist",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farBoot",
+     "bone": "farBoot",
+     "attachment": "farBoot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farShin",
+     "bone": "farShin",
+     "attachment": "farShin",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farThigh",
+     "bone": "farThigh",
+     "attachment": "farThigh",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "hip",
+     "bone": "hip",
+     "attachment": "hip",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearBoot",
+     "bone": "nearBoot",
+     "attachment": "nearBoot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearShin",
+     "bone": "nearShin",
+     "attachment": "nearShin",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearThigh",
+     "bone": "nearThigh",
+     "attachment": "nearThigh",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "torso",
+     "bone": "torso",
+     "attachment": "torso",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "coat",
+     "bone": "coat",
+     "attachment": "coat_12",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "belt",
+     "bone": "belt",
+     "attachment": "belt",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "jade",
+     "bone": "jade",
+     "attachment": "jade",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "queue",
+     "bone": "queue",
+     "attachment": "queue_12",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "head",
+     "bone": "head",
+     "attachment": "head",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "scarf",
+     "bone": "scarf",
+     "attachment": "scarf_12",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "knot",
+     "bone": "knot",
+     "attachment": "knot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightArm",
+     "bone": "rightArm",
+     "attachment": "rightArm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightForearm",
+     "bone": "rightForearm",
+     "attachment": "rightForearm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightSleeve",
+     "bone": "rightSleeve",
+     "attachment": "rightSleeve",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "jian",
+     "bone": "jian",
+     "attachment": "jian",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "grip",
+     "bone": "grip",
+     "attachment": "grip",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    }
+   ],
+   "path": "Xingzhou_Run.spineproj",
+   "revision": "ce0e35fdb81a8f1b600e84754608aa539589c1f5bbed04479bc0e7451987add4",
+   "ok": true,
+   "command": "sample"
+  },
+  {
+   "animation": "Run",
+   "frame": 16,
+   "skin": "default",
+   "bones": [
+    {
+     "name": "nearBoot",
+     "active": true,
+     "local": {
+      "x": 0,
+      "y": -103,
+      "rotation": -0.6043997,
+      "scaleX": 1,
+      "scaleY": 1,
+      "shearX": 0,
+      "shearY": 0
+     },
+     "world": {
+      "x": -126.786064,
+      "y": 121.109,
+      "rotation": -98.56798,
+      "a": -0.14898284,
+      "b": 0.9888398,
+      "c": -0.9888398,
+      "d": -0.14898297
+     }
+    }
+   ],
+   "slots": [
+    {
+     "name": "backCoat",
+     "bone": "backCoat",
+     "attachment": "backCoat_16",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftArm",
+     "bone": "leftArm",
+     "attachment": "leftArm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftForearm",
+     "bone": "leftForearm",
+     "attachment": "leftForearm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftSleeve",
+     "bone": "leftSleeve",
+     "attachment": "leftSleeve",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "fist",
+     "bone": "fist",
+     "attachment": "fist",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farBoot",
+     "bone": "farBoot",
+     "attachment": "farBoot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farShin",
+     "bone": "farShin",
+     "attachment": "farShin",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farThigh",
+     "bone": "farThigh",
+     "attachment": "farThigh",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "hip",
+     "bone": "hip",
+     "attachment": "hip",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearBoot",
+     "bone": "nearBoot",
+     "attachment": "nearBoot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearShin",
+     "bone": "nearShin",
+     "attachment": "nearShin",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearThigh",
+     "bone": "nearThigh",
+     "attachment": "nearThigh",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "torso",
+     "bone": "torso",
+     "attachment": "torso",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "coat",
+     "bone": "coat",
+     "attachment": "coat_16",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "belt",
+     "bone": "belt",
+     "attachment": "belt",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "jade",
+     "bone": "jade",
+     "attachment": "jade",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "queue",
+     "bone": "queue",
+     "attachment": "queue_16",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "head",
+     "bone": "head",
+     "attachment": "head",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "scarf",
+     "bone": "scarf",
+     "attachment": "scarf_16",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "knot",
+     "bone": "knot",
+     "attachment": "knot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightArm",
+     "bone": "rightArm",
+     "attachment": "rightArm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightForearm",
+     "bone": "rightForearm",
+     "attachment": "rightForearm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightSleeve",
+     "bone": "rightSleeve",
+     "attachment": "rightSleeve",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "jian",
+     "bone": "jian",
+     "attachment": "jian",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "grip",
+     "bone": "grip",
+     "attachment": "grip",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    }
+   ],
+   "path": "Xingzhou_Run.spineproj",
+   "revision": "ce0e35fdb81a8f1b600e84754608aa539589c1f5bbed04479bc0e7451987add4",
+   "ok": true,
+   "command": "sample"
+  },
+  {
+   "animation": "Run",
+   "frame": 20,
+   "skin": "default",
+   "bones": [
+    {
+     "name": "nearBoot",
+     "active": true,
+     "local": {
+      "x": 0,
+      "y": -103,
+      "rotation": 20.4417,
+      "scaleX": 1,
+      "scaleY": 1,
+      "shearX": 0,
+      "shearY": 0
+     },
+     "world": {
+      "x": -74.380714,
+      "y": 139.27008,
+      "rotation": -95.972786,
+      "a": -0.10405621,
+      "b": 0.99457145,
+      "c": -0.99457145,
+      "d": -0.10405636
+     }
+    }
+   ],
+   "slots": [
+    {
+     "name": "backCoat",
+     "bone": "backCoat",
+     "attachment": "backCoat_20",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftArm",
+     "bone": "leftArm",
+     "attachment": "leftArm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftForearm",
+     "bone": "leftForearm",
+     "attachment": "leftForearm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftSleeve",
+     "bone": "leftSleeve",
+     "attachment": "leftSleeve",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "fist",
+     "bone": "fist",
+     "attachment": "fist",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farBoot",
+     "bone": "farBoot",
+     "attachment": "farBoot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farShin",
+     "bone": "farShin",
+     "attachment": "farShin",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farThigh",
+     "bone": "farThigh",
+     "attachment": "farThigh",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "hip",
+     "bone": "hip",
+     "attachment": "hip",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearBoot",
+     "bone": "nearBoot",
+     "attachment": "nearBoot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearShin",
+     "bone": "nearShin",
+     "attachment": "nearShin",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearThigh",
+     "bone": "nearThigh",
+     "attachment": "nearThigh",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "torso",
+     "bone": "torso",
+     "attachment": "torso",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "coat",
+     "bone": "coat",
+     "attachment": "coat_20",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "belt",
+     "bone": "belt",
+     "attachment": "belt",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "jade",
+     "bone": "jade",
+     "attachment": "jade",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "queue",
+     "bone": "queue",
+     "attachment": "queue_20",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "head",
+     "bone": "head",
+     "attachment": "head",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "scarf",
+     "bone": "scarf",
+     "attachment": "scarf_20",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "knot",
+     "bone": "knot",
+     "attachment": "knot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightArm",
+     "bone": "rightArm",
+     "attachment": "rightArm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightForearm",
+     "bone": "rightForearm",
+     "attachment": "rightForearm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightSleeve",
+     "bone": "rightSleeve",
+     "attachment": "rightSleeve",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "jian",
+     "bone": "jian",
+     "attachment": "jian",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "grip",
+     "bone": "grip",
+     "attachment": "grip",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    }
+   ],
+   "path": "Xingzhou_Run.spineproj",
+   "revision": "ce0e35fdb81a8f1b600e84754608aa539589c1f5bbed04479bc0e7451987add4",
+   "ok": true,
+   "command": "sample"
+  },
+  {
+   "animation": "Run",
+   "frame": 26,
+   "skin": "default",
+   "bones": [
+    {
+     "name": "nearBoot",
+     "active": true,
+     "local": {
+      "x": 0,
+      "y": -103,
+      "rotation": 13.6314,
+      "scaleX": 1,
+      "scaleY": 1,
+      "shearX": 0,
+      "shearY": 0
+     },
+     "world": {
+      "x": 43.478825,
+      "y": 97.344,
+      "rotation": -21.000101,
+      "a": 0.9335798,
+      "b": 0.35836944,
+      "c": -0.35836962,
+      "d": 0.9335798
+     }
+    }
+   ],
+   "slots": [
+    {
+     "name": "backCoat",
+     "bone": "backCoat",
+     "attachment": "backCoat_26",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftArm",
+     "bone": "leftArm",
+     "attachment": "leftArm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftForearm",
+     "bone": "leftForearm",
+     "attachment": "leftForearm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftSleeve",
+     "bone": "leftSleeve",
+     "attachment": "leftSleeve",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "fist",
+     "bone": "fist",
+     "attachment": "fist",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farBoot",
+     "bone": "farBoot",
+     "attachment": "farBoot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farShin",
+     "bone": "farShin",
+     "attachment": "farShin",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farThigh",
+     "bone": "farThigh",
+     "attachment": "farThigh",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "hip",
+     "bone": "hip",
+     "attachment": "hip",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearBoot",
+     "bone": "nearBoot",
+     "attachment": "nearBoot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearShin",
+     "bone": "nearShin",
+     "attachment": "nearShin",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearThigh",
+     "bone": "nearThigh",
+     "attachment": "nearThigh",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "torso",
+     "bone": "torso",
+     "attachment": "torso",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "coat",
+     "bone": "coat",
+     "attachment": "coat_26",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "belt",
+     "bone": "belt",
+     "attachment": "belt",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "jade",
+     "bone": "jade",
+     "attachment": "jade",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "queue",
+     "bone": "queue",
+     "attachment": "queue_26",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "head",
+     "bone": "head",
+     "attachment": "head",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "scarf",
+     "bone": "scarf",
+     "attachment": "scarf_26",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "knot",
+     "bone": "knot",
+     "attachment": "knot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightArm",
+     "bone": "rightArm",
+     "attachment": "rightArm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightForearm",
+     "bone": "rightForearm",
+     "attachment": "rightForearm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightSleeve",
+     "bone": "rightSleeve",
+     "attachment": "rightSleeve",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "jian",
+     "bone": "jian",
+     "attachment": "jian",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "grip",
+     "bone": "grip",
+     "attachment": "grip",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    }
+   ],
+   "path": "Xingzhou_Run.spineproj",
+   "revision": "ce0e35fdb81a8f1b600e84754608aa539589c1f5bbed04479bc0e7451987add4",
+   "ok": true,
+   "command": "sample"
+  },
+  {
+   "animation": "Run",
+   "frame": 28,
+   "skin": "default",
+   "bones": [
+    {
+     "name": "nearBoot",
+     "active": true,
+     "local": {
+      "x": 0,
+      "y": -103,
+      "rotation": 14.059999,
+      "scaleX": 1,
+      "scaleY": 1,
+      "shearX": 0,
+      "shearY": 0
+     },
+     "world": {
+      "x": 79.5666,
+      "y": 64.296524,
+      "rotation": 5.102302,
+      "a": 0.9960374,
+      "b": -0.08893427,
+      "c": 0.08893432,
+      "d": 0.99603754
+     }
+    }
+   ],
+   "slots": [
+    {
+     "name": "backCoat",
+     "bone": "backCoat",
+     "attachment": "backCoat_28",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftArm",
+     "bone": "leftArm",
+     "attachment": "leftArm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftForearm",
+     "bone": "leftForearm",
+     "attachment": "leftForearm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftSleeve",
+     "bone": "leftSleeve",
+     "attachment": "leftSleeve",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "fist",
+     "bone": "fist",
+     "attachment": "fist",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farBoot",
+     "bone": "farBoot",
+     "attachment": "farBoot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farShin",
+     "bone": "farShin",
+     "attachment": "farShin",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farThigh",
+     "bone": "farThigh",
+     "attachment": "farThigh",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "hip",
+     "bone": "hip",
+     "attachment": "hip",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearBoot",
+     "bone": "nearBoot",
+     "attachment": "nearBoot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearShin",
+     "bone": "nearShin",
+     "attachment": "nearShin",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearThigh",
+     "bone": "nearThigh",
+     "attachment": "nearThigh",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "torso",
+     "bone": "torso",
+     "attachment": "torso",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "coat",
+     "bone": "coat",
+     "attachment": "coat_28",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "belt",
+     "bone": "belt",
+     "attachment": "belt",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "jade",
+     "bone": "jade",
+     "attachment": "jade",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "queue",
+     "bone": "queue",
+     "attachment": "queue_28",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "head",
+     "bone": "head",
+     "attachment": "head",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "scarf",
+     "bone": "scarf",
+     "attachment": "scarf_28",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "knot",
+     "bone": "knot",
+     "attachment": "knot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightArm",
+     "bone": "rightArm",
+     "attachment": "rightArm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightForearm",
+     "bone": "rightForearm",
+     "attachment": "rightForearm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightSleeve",
+     "bone": "rightSleeve",
+     "attachment": "rightSleeve",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "jian",
+     "bone": "jian",
+     "attachment": "jian",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "grip",
+     "bone": "grip",
+     "attachment": "grip",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    }
+   ],
+   "path": "Xingzhou_Run.spineproj",
+   "revision": "ce0e35fdb81a8f1b600e84754608aa539589c1f5bbed04479bc0e7451987add4",
+   "ok": true,
+   "command": "sample"
+  },
+  {
+   "animation": "Run",
+   "frame": 32,
+   "skin": "default",
+   "bones": [
+    {
+     "name": "nearBoot",
+     "active": true,
+     "local": {
+      "x": 0,
+      "y": -103,
+      "rotation": 12.1902,
+      "scaleX": 1,
+      "scaleY": 1,
+      "shearX": 0,
+      "shearY": 0
+     },
+     "world": {
+      "x": 32.413242,
+      "y": 21.464966,
+      "rotation": -3.9998994,
+      "a": 0.9975641,
+      "b": 0.069754586,
+      "c": -0.06975472,
+      "d": 0.99756426
+     }
+    }
+   ],
+   "slots": [
+    {
+     "name": "backCoat",
+     "bone": "backCoat",
+     "attachment": "backCoat_00",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftArm",
+     "bone": "leftArm",
+     "attachment": "leftArm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftForearm",
+     "bone": "leftForearm",
+     "attachment": "leftForearm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "leftSleeve",
+     "bone": "leftSleeve",
+     "attachment": "leftSleeve",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "fist",
+     "bone": "fist",
+     "attachment": "fist",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farBoot",
+     "bone": "farBoot",
+     "attachment": "farBoot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farShin",
+     "bone": "farShin",
+     "attachment": "farShin",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "farThigh",
+     "bone": "farThigh",
+     "attachment": "farThigh",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "hip",
+     "bone": "hip",
+     "attachment": "hip",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearBoot",
+     "bone": "nearBoot",
+     "attachment": "nearBoot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearShin",
+     "bone": "nearShin",
+     "attachment": "nearShin",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "nearThigh",
+     "bone": "nearThigh",
+     "attachment": "nearThigh",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "torso",
+     "bone": "torso",
+     "attachment": "torso",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "coat",
+     "bone": "coat",
+     "attachment": "coat_00",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "belt",
+     "bone": "belt",
+     "attachment": "belt",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "jade",
+     "bone": "jade",
+     "attachment": "jade",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "queue",
+     "bone": "queue",
+     "attachment": "queue_00",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "head",
+     "bone": "head",
+     "attachment": "head",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "scarf",
+     "bone": "scarf",
+     "attachment": "scarf_00",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "knot",
+     "bone": "knot",
+     "attachment": "knot",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightArm",
+     "bone": "rightArm",
+     "attachment": "rightArm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightForearm",
+     "bone": "rightForearm",
+     "attachment": "rightForearm",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "rightSleeve",
+     "bone": "rightSleeve",
+     "attachment": "rightSleeve",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "jian",
+     "bone": "jian",
+     "attachment": "jian",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    },
+    {
+     "name": "grip",
+     "bone": "grip",
+     "attachment": "grip",
+     "color": "FFFFFFFF",
+     "alpha": 1,
+     "dark": null,
+     "blend": "normal",
+     "attachmentColor": "FFFFFFFF"
+    }
+   ],
+   "path": "Xingzhou_Run.spineproj",
+   "revision": "ce0e35fdb81a8f1b600e84754608aa539589c1f5bbed04479bc0e7451987add4",
+   "ok": true,
+   "command": "sample"
+  }
+ ]
+}

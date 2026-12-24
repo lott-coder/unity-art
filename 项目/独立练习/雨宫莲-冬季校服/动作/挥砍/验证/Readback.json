@@ -1,0 +1,25 @@
+{
+  "GLB": {
+    "fps": 120,
+    "frames": 193,
+    "bones": 58,
+    "maxBoneError_m": 1.222712691093143e-06,
+    "maxWeightError": 0.0,
+    "maxTipError_m": 2.1123939927422225e-06,
+    "packedImages": []
+  },
+  "Blender": {
+    "fps": 60,
+    "frames": 193,
+    "bones": 58,
+    "maxBoneError_m": 0.0,
+    "maxWeightError": 0.0,
+    "maxTipError_m": 0.0,
+    "packedImages": [
+      "Ren_Atlas",
+      "Ren_FaceSDF",
+      "Ren_Palm",
+      "Ren_Tartan"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+Film  RUNQA 2021.3.53f1 | 1.6 s, 120 fps | curves 241 | loop True | max deviation 1.92271182E-06 m | Intel(R) UHD Graphics 730
+Film  BLADE maxTipDeviation 4.418414E-06 m
+Film  Exiting without the bug reporter. Application will terminate with return code 0
+Check  RUNQA 2021.3.53f1 | 1.6 s, 120 fps | curves 241 | loop True | max deviation 1.92271182E-06 m | Null Device
+Check  BLADE maxTipDeviation 4.418414E-06 m
+Check  CONTROLLER 2.999991 loops, max deviation 2.468018E-05 m
+Check  Exiting without the bug reporter. Application will terminate with return code 0

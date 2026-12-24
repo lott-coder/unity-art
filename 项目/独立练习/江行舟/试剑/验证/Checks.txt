@@ -1,0 +1,14 @@
+159.0.8154.108
+Diagonal X/Z normalized, moves away and back, XYZ overlay on
+Jump apex 167.87 while retaining Z, landing OK
+Wrong depth rejected
+Post 1 intact during windup, contact with blade on frame 19
+Post 2, left-facing hit on far lane
+Grounded slash cannot hit lantern
+Aerial contact with lantern on frame 25, all targets cleared
+Next round loaded and positions changed
+Mute, pause, resume, reset OK
+All four movement limits checked
+844x390 touch joystick plus jump and sword
+390x844 portrait layout inspected
+No external requests or script errors

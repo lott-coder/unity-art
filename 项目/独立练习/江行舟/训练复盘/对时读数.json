@@ -1,0 +1,77 @@
+{
+  "Hz": 60,
+  "stepFrames": 0.015625,
+  "runtime": "@esotericsoftware/spine-core 4.1.56",
+  "units": "original px, +Y up, t in frames unless specified",
+  "clips": [
+    {
+      "name": "Cleave",
+      "frames": 100,
+      "footPlant": 40,
+      "lowBlade": 51,
+      "minHipFrame": 50,
+      "minHip": 143.99999999999997,
+      "hipAtLow": 144.27700042724607,
+      "tipAtLow": 14.299639433850729,
+      "descend300": 45.11764196430439,
+      "descend50": 47.92705067472117,
+      "durationMs": 46.82347850694637,
+      "meanVerticalPxPerFrame": 88.98669640805375,
+      "maxGripOffset": 0,
+      "maxForearmGap": 0.0717014423239242,
+      "maxIntFrameCsvDelta": 0.0016173755830092675,
+      "coatWrongFrameWithPlus1eMinus7": [],
+      "coatWrongFrameWithFloat32": []
+    },
+    {
+      "name": "GroundBreak",
+      "frames": 150,
+      "footPlant": 58,
+      "lowBlade": 65,
+      "minHipFrame": 69,
+      "minHip": 116.99999999999997,
+      "hipAtLow": 124.82749938964841,
+      "tipAtLow": -58.561143040650364,
+      "descend300": 61.862900560760295,
+      "descend50": 62.653992993889716,
+      "durationMs": 13.184873885490353,
+      "meanVerticalPxPerFrame": 316.01869709591887,
+      "maxGripOffset": 0,
+      "maxForearmGap": 0.07079686729300368,
+      "maxIntFrameCsvDelta": 0.00006525756144465124,
+      "coatWrongFrameWithPlus1eMinus7": [
+        128,
+        143
+      ],
+      "coatWrongFrameWithFloat32": [],
+      "maxPinDrift": 0.00468567785316969,
+      "slit": [
+        500.4584028915935,
+        500.524641430584
+      ],
+      "tipAtContact": -0.004864729649511901,
+      "tipAfterPull": 11.38572533512118
+    }
+  ],
+  "files": {
+    "跑步练习/源件/Xingzhou_Run.spineproj": "ce0e35fdb81a8f1b600e84754608aa539589c1f5bbed04479bc0e7451987add4",
+    "跑步练习/正握/源件/Xingzhou_Run.spineproj": "a87bffc3bb41aae58d815f09fa1e30a3de96de9f9c1b7a69df2d815f89ca18bc",
+    "跑步练习/验证/补点前.json": "aa05e5e8c22243839b89438d0f8c1c02d3bbaad81a6098a11363ceb96124c16f",
+    "跑步练习/验证/补点后.json": "a9a05eba5ed1852047d9506a2f45636bc7b0658b12b1a2fed97fcc1fb97eae24",
+    "跑步练习/正握/验证/握点检查.json": "2e391d6b8175c53bd22a08d9001437bf39dc0fa0436c6da3241e815a970f437c",
+    "跑步练习/正握/验证/逐帧轨迹.csv": "c9082af436a5977aa8b0572deea661b90cdb508912ac135dd84cef11a672bcb1",
+    "跑步练习/正握/验证/手腕与剑尖.csv": "45bec111f802a7d5f69d940c46ae0bf3f9f3d19fdf67753e705b88aad2bc2d9e",
+    "跑步练习/验证/摆臂对照.jpg": "f8a9ad74fd87a80a92076e0e4b7cd468d009e5bdcc8220b0cdfe2ec9a2dcead2",
+    "跑步练习/正握/验证/同帧对照.jpg": "a8ec23f0b898629af9a1802d20fe733823ce4f7ef780eb2af87fdc2091a24254",
+    "双手剑挥砍/验证/举剑与落剑修订.png": "c76d56336ce5b2af116b42c3dfac14499087c193007bc96cca12ac93158e324e",
+    "双手剑重挥/两招同尺对照.png": "86203e91c9db3cdad07f84d72d1aa922ef522386c5030c3a28fd5194b3f4111e",
+    "双手剑挥砍/源件/Xingzhou_Cleave.spineproj": "60f53a2e688a3ce34498e9018c9a933a75e6552f9a2ecd5991bf69b73b0c887c",
+    "双手剑挥砍/导出/SpineUnity41.zip": "69e107ddb7ba55d5560ab847bb9865aef5c6c43e85b7e876a9e9d37aa9a8d5d1",
+    "双手剑挥砍/导出/CleanPNG.zip": "8a73a7c4dec965466275af96c1b09b4f7fae9167b40aedca6a020328d6b3b1f7",
+    "双手剑挥砍/验证/握点及剑路.csv": "c00f58ce2290d1613fce24fb78da425c56ca4a9dae4261769310b7580350f747",
+    "双手剑重挥/源件/Xingzhou_GroundBreak.spineproj": "2aae1d2eb8409656e48dfd9fd719b11e802cac2d1efdfb44835bc62afca0acb6",
+    "双手剑重挥/导出/SpineUnity41.zip": "09805fd13a76484ef4a54409e7bc8a2fad1d1ebdd34f79667ee903752921cee8",
+    "双手剑重挥/导出/CleanPNG.zip": "6a4b91fb2268a647e24c027a2e6f2cfd8867163d7882596ddf1224fbac21c93a",
+    "双手剑重挥/验证/握点及剑路.csv": "db8c8d65163972fa82cb17ccb30c36d96bdcf690909895d6166d1a7afe0e8d86"
+  }
+}
