@@ -157,6 +157,22 @@ def task_words(task, labels):
     return set(re.findall(pattern, compact)) if pattern else set()
 
 
+def gameplay_actor_2d(compact, words):
+    """A request for a game actor can imply movement even without the word 动画."""
+    if not re.search(r"2d|二维", compact):
+        return False
+    # Showing a character on a menu or depicting one in an icon is a different job.
+    if re.search(r"静态|盘点|菜单|立绘|头像|图标|三视图|设定图|肖像|首领舞台|血条|界面|hud|ui", compact):
+        return False
+    action = words & {"动作", "动画", "走跑", "跑步", "走路", "连击动作", "2d动作", "2d动画"}
+    if not action and re.search(r"音效|特效|拖尾|配音|原画|分件|贴图|背景|场景画", compact):
+        return False
+    if re.search(r"主角|玩家角色|2d玩家|敌人|敌方|小怪|小兵|怪物|精英怪|首领|boss|队友|友军|npc|路人", compact):
+        return True
+    return bool(re.search(r"人物|角色", compact) and
+                (action or re.search(r"游戏|实机|场内|可控|可操控|可操作|可操纵|可玩|移动|战斗|攻击|受击", compact)))
+
+
 def matched_words(table, task):
     common = [n for key, names, _ in table if key == SKILL for n in names]
     labels = [n for key, names, _ in table if key != SKILL for n in names]
@@ -171,6 +187,8 @@ def matched_words(table, task):
     deform = "静态" not in compact and re.search(r"局部形变|局部变形", compact)
     if (artwork and (motion or deform)) or (bake and (artwork or "2d" in words)):
         words.add("2d混合动画")
+    if gameplay_actor_2d(compact, words):
+        words.update({"2d实机角色动作", "2d混合动画"})
     return words
 
 

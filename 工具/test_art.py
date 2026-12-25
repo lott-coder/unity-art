@@ -694,6 +694,31 @@ class SearchCommands(unittest.TestCase):
         self.assertIn("unity-art-animation/", out)
         self.assertIn("unity-art-audio/", out)
 
+    def test_2d_gameplay_actors_share_a_production_default(self):
+        for task in ("可控制的 2D 角色（包括敌人，其实就是 2D 游戏中的实机人物）",
+                     "2D游戏中的实机人物", "做一个可操控的2D角色", "做一批 2D 敌人",
+                     "给 2D 游戏的敌人做攻击和受击动作", "2D 精英怪", "2D 首领",
+                     "2D BOSS", "2D 队友和场内 NPC", "二维游戏里的小怪", "2D 游戏中的角色",
+                     "制作一个 2D 游戏里的路人", "2D 敌方单位", "2D 游戏里的小兵",
+                     "2D 玩家", "2D 角色的走路和待机", "2D 角色的八向移动", "2D 战斗动画"):
+            with self.subTest(task=task):
+                out = self.cli("context", "--task", task)
+                for item in ("unity-art-2d/SKILL.md", "unity-art-animation/SKILL.md",
+                             "· 2D 实机角色的默认制作方案", "· 2D 角色动作选型"):
+                    self.assertEqual(out.count(item), 1)
+                self.assertNotIn("Spine 分件与播放", out)
+                self.assertNotIn("江行舟持剑动作复盘", out)
+
+    def test_2d_actor_mentions_can_have_other_deliverables(self):
+        for task in ("2D 敌人静态立绘", "2D 主角菜单待机", "2D 游戏中的首领血条",
+                     "2D 敌人受击音效", "只做 2D 首领的出招特效", "2D 角色三视图",
+                     "2D NPC 对话头像", "2D 敌人只盘点", "2D 首领舞台", "3D 玩家角色跑步"):
+            with self.subTest(task=task):
+                self.assertNotIn("· 2D 实机角色的默认制作方案", self.cli("context", "--task", task))
+        out = self.cli("context", "--task", "2D 敌人攻击动作和命中特效")
+        self.assertIn("· 2D 实机角色的默认制作方案", out)
+        self.assertIn("unity-art-vfx/SKILL.md", out)
+
     def test_2d_hybrid_animation_routes_follow_the_artwork_and_playback(self):
         guide = "· 2D 混合动画与 Unity 原生播放"
         for task in ("我现在让你做2D动作，你会怎么做？",
