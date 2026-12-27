@@ -1,4 +1,4 @@
 interface:
   display_name: "Unity 角色动作与绑定"
-  short_description: "制作与复查 2D 混合动画、Unity 原生播放、Spine 和逐帧动作，定位步态与衔接问题"
-  default_prompt: "使用 $unity-art-animation 定位角色跑步脚滑最早出现在哪个播放环节。"
+  short_description: "接手 2D 分件与 3D 绑定，制作角色动作，复查试姿、回导和实播衔接"
+  default_prompt: "使用 $unity-art-animation 按本作分工复现同版试姿，制作动作时先验代表片段，再用玩家镜头原速复查衔接。"

@@ -1,4 +1,4 @@
-"""Unity 美术工作台的本地文档工具。检索只更新可重建缓存，new 写入在制资料。"""
+"""Unity 美术工作台的本地工具。检索只更新可重建缓存，new 写入在制资料，SVG 预检只读。"""
 
 import argparse
 from functools import cache
@@ -19,6 +19,7 @@ TEMPLATES = {
     "材质": "设计/材质与贴图.md",
     "动作": "设计/动作与绑定.md",
     "特效": "设计/特效.md",
+    "声音": "设计/声音.md",
     "盘点": "资产盘点.md",
     "核对": "交付核对.md",
 }
@@ -112,7 +113,9 @@ def documents(root):
 
     yield root / "README.md"
     yield root / "AGENTS.md"
-    yield from skill_paths(root)
+    for skill in skill_paths(root):
+        yield skill
+        yield skill.with_name("tasks.md")
     yield root / "工具/README.md"
     yield root / "项目/README.md"
     yield from (root / "项目").glob("*/项目卡.md")
@@ -122,21 +125,20 @@ def documents(root):
         yield from (root / folder).rglob("*.md")
 
 
-def local_links(root, document, body, issues, notices=None, resolve=Path.resolve, anchors=None):
+def local_links(root, document, body, issues, notices=None, resolve=Path.resolve, anchors=None,
+                markdown_only=False):
     """Inspect ordinary relative Markdown links, including #L12-L15 anchors."""
-    fenced = False
-    for number, line in enumerate(body.splitlines(), 1):
-        if line.lstrip().startswith(("```", "~~~")):
-            fenced = not fenced
-            continue
-        if fenced:
-            continue
-        line = re.sub(r"`[^`]*`", "", line)
-        for ref in LINK.findall(line):
+    from art_search import link_lines
+
+    for number, refs in link_lines(body):
+        for _, ref in refs:
             url, _, fragment = ref.strip().partition("#")
             if re.match(r"^[A-Za-z][\w+.-]*:|^[/\\]", url):
                 continue
-            target = resolve(document.parent / unquote(url)) if url else document
+            url = unquote(url)
+            if markdown_only and not url.lower().endswith(".md"):
+                continue
+            target = resolve(document.parent / url) if url else document
             if not target.is_relative_to(root):
                 continue
             location = f"{document.relative_to(root)}:{number}"
@@ -162,33 +164,46 @@ def local_links(root, document, body, issues, notices=None, resolve=Path.resolve
             yield target
 
 
-def context_documents(root, project):
+def context_documents(root, project, include_experience=False):
     """Limit context to sources that can appear on its reading list."""
     yield from (root / "规范").rglob("*.md")
-    yield from (root / "knowledge/工作台").rglob("*.md")
+    if include_experience:
+        yield from (root / "knowledge/工作台").rglob("*.md")
     if project:
         yield root / "项目" / project / "项目卡.md"
         for folder in LAYERS:
+            if folder == "knowledge" and not include_experience:
+                continue
             yield from (root / folder / project).rglob("*.md")
 
 
+def handoff_root(root, page):
+    parts = page.relative_to(root).parts
+    if len(parts) == 3 and (parts[0] == "spec" or (parts[0] == "项目" and parts[2] == "项目卡.md")):
+        return root / "项目" / parts[1]
+
+
+def handoffs(folder, targets):
+    """One hop, only to documents of the same project. Also used by check."""
+    return (t for t in targets if t.suffix.lower() == ".md" and t.is_relative_to(folder))
+
+
 def search_documents(root, pages=None):
-    """Add only Markdown handoffs directly referenced by a card in its project."""
+    """Follow direct handoffs without crawling production or asset directories."""
     resolve = cache(Path.resolve)
     if pages is None:
         pages = documents(root)
     for path in pages:
         yield path
-        if (path.name == "项目卡.md" and path.parent.parent == root / "项目"
-                and path.is_file() and resolve(path) == path):
+        folder = handoff_root(root, path)
+        if folder and path.is_file() and resolve(path) == path:
             body = path.read_text(encoding="utf-8-sig")
-            for target in local_links(root, path, body, [], resolve=resolve):
-                if target.suffix == ".md" and target.is_relative_to(path.parent):
-                    yield target
+            yield from handoffs(folder, local_links(root, path, body, [], resolve=resolve, markdown_only=True))
 
 
 def check(root, notices=None):
-    from art_search import SKILL, headings, routes, skill_paths, slug
+    from art_search import SKILL, headings, routes, sections, skill_paths, slug
+    from art_stages import check_declarations
 
     issues, graph = [], {}
     anchors = {}
@@ -203,6 +218,7 @@ def check(root, notices=None):
     resolve = cache(Path.resolve)
     pending = sorted(set(documents(root)), reverse=True)
     guides = {p for p in pending if p.is_relative_to(root / "规范")}
+    guide_sections = {}
     while pending:
         path = pending.pop()
         if path in graph:
@@ -213,9 +229,14 @@ def check(root, notices=None):
         body = path.read_text(encoding="utf-8-sig")
         graph[path] = set(local_links(root, path, body, issues, notices, resolve, anchor_set))
         rel = path.relative_to(root)
+        if path in guides:
+            guide_sections[rel.as_posix()] = list(sections(body))
         if rel.parts[:2] == (".agents", "skills") and path.name == "SKILL.md":
             if f"name: {path.parent.name}" not in body.splitlines():
                 issues.append(f"{rel} 技能名与目录不符")
+            if path.with_name("tasks.md") not in graph[path]:
+                issues.append(f"{rel} 缺少同目录任务表入口")
+        if rel.parts[:2] == (".agents", "skills") and path.name == "tasks.md":
             try:
                 table = list(routes(body))
                 targets = (resolve(path.parent / unquote(ref.split("#")[0]))
@@ -229,10 +250,9 @@ def check(root, notices=None):
                 if not any(ref.startswith(("../../规范/", "../../工具/", "../../AGENTS.md"))
                            for ref in LINK.findall(section)):
                     issues.append(f"{rel} {number} 缺少对应执行入口")
-        if rel.parts[0] == "项目" and path.name == "项目卡.md":
-            # Inspect the handoff documents linked by the card without crawling asset trees.
-            pending.extend(sorted(t for t in graph[path]
-                                  if t.name == "README.md" and t.is_relative_to(path.parent)))
+        folder = handoff_root(root, path)
+        if folder:
+            pending.extend(sorted(handoffs(folder, graph[path])))
         if rel.parts[0] not in LAYERS or len(rel.parts) < 3:
             continue
         if PLACEHOLDER.search(body):
@@ -245,6 +265,7 @@ def check(root, notices=None):
                                and t.suffix == ".md" for t in graph[path]):
                 issues.append(f"{rel} 缺少同项目变更链接")
 
+    issues.extend(check_declarations(root, skill_paths(root), guide_sections))
     home = root / SKILL
     for path in skill_paths(root):
         if path == home:
@@ -278,6 +299,8 @@ def main():
     drafts.add_argument("subject", metavar="主题")
     drafts.add_argument("kinds", nargs="+", choices=TEMPLATES, help="可选多个模板")
     commands.add_parser("check", help="只读检查文档和档案导航")
+    inspect_svg_cmd = commands.add_parser("inspect-svg", help="只读预检指定 SVG 源稿的矢量与图像结构")
+    inspect_svg_cmd.add_argument("files", metavar="源稿.svg", nargs="+", type=Path)
     for command, help_text in (("find", "按关键词找章节"), ("context", "列出任务阅读路径"),
                                ("recent", "按日期查变更")):
         lookup = commands.add_parser(command, help=help_text)
@@ -285,6 +308,8 @@ def main():
         lookup.add_argument("--no-cache", action="store_true", help="不读写缓存")
         if command == "context":
             lookup.add_argument("--task", dest="query", required=True, help="任务名，可组合")
+            lookup.add_argument("--experience", choices=("auto", "on", "off"), default="auto",
+                                help="经验线索：自动按任务判断、主动查阅或关闭。保留本项目依据。")
         else:
             if command == "find":
                 lookup.add_argument("query", metavar="关键词")
@@ -294,17 +319,32 @@ def main():
             lookup.add_argument("--sha256", action="store_true", help="附文件原始字节的 SHA256")
     options = parser.parse_args()
     try:
+        if options.command == "inspect-svg":
+            from art_svg import inspect_svg
+
+            failed = False
+            for path in options.files:
+                try:
+                    print(inspect_svg(path))
+                except (ValueError, OSError) as error:
+                    print(f"{path} 预检失败，{error}", file=sys.stderr)
+                    failed = True
+            print("仅核查结构。重开源稿试改关键轮廓，用实际导出件回拼并复查极限姿势。")
+            return int(failed)
         if options.command == "new":
             path = new(ROOT, options.project, options.subject, options.kinds)
             print(f"已新建 {path}。新项目填写项目卡后，在项目/README.md 增加入口。")
             return 0
         if options.command != "check":
-            from art_search import permissions, query
+            from art_search import experience_request, permissions, query
 
             if options.project is not None:
                 options.project = resolve_project(ROOT, options.project)
             options.project, rule = permissions(ROOT, options.project)
-            pages = context_documents(ROOT, options.project) if options.command == "context" else None
+            pages = None
+            if options.command == "context":
+                pages = context_documents(ROOT, options.project, bool(
+                    experience_request(options.query, options.experience)))
             for line in query(ROOT, search_documents(ROOT, pages), options, rule):
                 print(line)
             return 0
