@@ -1,0 +1,7 @@
+# Reproducible model intermediates, previous import iterations, duplicate CLI captures.
+OW*.json
+clone/
+First/
+Final/
+*.log
+

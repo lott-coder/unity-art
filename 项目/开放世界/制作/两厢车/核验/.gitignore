@@ -1,0 +1,25 @@
+# Private import project, duplicate captures and regenerable intermediate meshes.
+Studio~/
+StudioProof/
+clone/
+CheckCar.cs
+parts.json
+Draft48/
+Finish2/
+Finish3/
+Interface/
+Final/
+Draft36/*
+!Draft36/ortho_left.png
+!Draft36/front.png
+!Draft36/rear.png
+Finish1/*
+!Finish1/chase_brake.png
+撤回的旧方向.png
+轮廓.fbx
+二次.jpg
+出车与路口.jpg
+复验夜间.jpg
+副本复验.jpg
+雨刷实测.jpg
+
