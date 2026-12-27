@@ -1,0 +1,6 @@
+.review-*/
+.studio-*/
+__pycache__/
+# Rebuildable staging only. The installed Unity assets and the readback evidence are authoritative.
+/Export/
+/Pilot/
