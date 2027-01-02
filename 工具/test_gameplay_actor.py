@@ -6,13 +6,13 @@ import art
 import art_search as search
 
 
-CONCEPT = "规范/制作与验收.md#2d-人物概念图验收"
+CONCEPT = "规范/2D原画与精灵/人物设计与精绘.md#2d-人物概念图验收"
 ORDER = ["概念设计图", "概念图自验", "SVG 精细绘制", "分件回拼", "批量制作前"]
-STAGES = "规范/制作与验收.md#2d-实机角色阶段检查"
-DEFAULT = "规范/角色动作设计与验收.md#2d-实机角色的默认制作方案"
-SPINE = "规范/角色动作设计与验收.md#spine-分件与播放"
-LAYERS = "规范/制作与验收.md#2d-原画精灵和地图"
-PICTURE = "规范/画面设计与动态验收.md"
+STAGES = "规范/2D原画与精灵/人物设计与精绘.md#2d-实机角色阶段检查"
+DEFAULT = "规范/角色动作与绑定/2D动画与Spine.md#2d-实机角色的默认制作方案"
+SPINE = "规范/角色动作与绑定/2D动画与Spine.md#spine-分件与播放"
+LAYERS = "规范/2D原画与精灵/人物设计与精绘.md#2d-原画精灵和地图"
+PICTURE = "规范/通用/画面设计与动态验收.md"
 
 
 class GameplayActor(TestCase):

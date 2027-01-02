@@ -27,7 +27,9 @@ def declaration(body):
     lines = [s for s in body.splitlines() if s.startswith("阶段检查：")]
     if not lines:
         return None
-    row = re.fullmatch(r"阶段检查：\[([^\]]+)\]\(\.\./\.\./\.\./(规范/[^/#]+\.md)#([^)]+)\) · (.+)", lines[0])
+    # Only ordinary guide names below 规范 are valid. Never accept path traversal.
+    row = re.fullmatch(r"阶段检查：\[([^\]]+)\]\(\.\./\.\./\.\./"
+                       r"(规范/(?:[\w-][\w -]*/)*[\w-][\w -]*\.md)#([^)]+)\) · (.+)", lines[0])
     if len(lines) != 1 or not row:
         raise ValueError("阶段检查声明重复或格式错误")
     title, guide, anchor, order = row.groups()

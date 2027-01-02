@@ -1,10 +1,12 @@
 """Unity 美术工作台的本地工具。检索只更新可重建缓存，new 写入在制资料，SVG 预检只读。"""
 
 import argparse
+from dataclasses import dataclass
 from functools import cache
 import os
 from pathlib import Path
 import re
+import subprocess
 import sys
 from urllib.parse import unquote
 
@@ -103,8 +105,60 @@ def new(root, project, subject, kinds):
 
 LINK = re.compile(r"\[[^\]\n]*\]\(([^)\n]+)\)")
 LINES = re.compile(r"L(\d+)(?:-L?(\d+))?")
+LINE_SOURCES = {".md", ".txt", ".xml", ".py", ".cs", ".sha256", ".tsv", ".csv",
+                ".json", ".html", ".shader", ".prefab", ".anim"}
+CACHE_DIRS = {".git", ".vector-index", ".task-index", "__pycache__", ".pytest_cache"}
 RULE = re.compile(r"^## (R[1-9]\d*)\b", re.M)
 PLACEHOLDER = re.compile("【[^】\n]+】")
+
+
+@dataclass
+class CheckStats:
+    workbench: int = 0
+    links: int = 0
+
+
+def repository_markdown(root, notices=None):
+    """Inventory existing Markdown in this checkout, independent of the search index."""
+    if (root / ".git").exists():
+        try:
+            listing = subprocess.run(
+                ["git", "--no-optional-locks", "ls-files", "--cached", "--others",
+                 "--exclude-standard", "-z", "--", ":(icase)*.md"],
+                cwd=root, capture_output=True, check=True,
+            )
+        except FileNotFoundError:
+            if notices is not None:
+                notices.add("找不到 Git，改用目录扫描，可能包括被 Git 忽略的资料。")
+        except subprocess.CalledProcessError as error:
+            reason = error.stderr.decode("utf-8", errors="replace").strip()
+            raise ValueError(f"无法读取仓库文档清单，{reason}") from error
+        else:
+            # Deleted paths can still be in the Git index. Validate the live worktree.
+            for name in listing.stdout.decode("utf-8").split("\0"):
+                if not name:
+                    continue
+                rel = Path(name)
+                if rel.is_absolute() or ".." in rel.parts or CACHE_DIRS.intersection(rel.parts):
+                    continue
+                path = root / rel
+                if path.is_file() and not path.is_symlink() and path.resolve() == path:
+                    yield path
+            return
+
+    # Exported workspaces and test fixtures can lack Git metadata.
+    def fail(error):
+        raise error
+
+    for folder, dirs, files in os.walk(root, onerror=fail, followlinks=False):
+        parent = Path(folder)
+        dirs[:] = [name for name in dirs if name not in CACHE_DIRS
+                   and not (parent / name).is_symlink() and (parent / name).resolve() == parent / name]
+        for name in files:
+            if name.lower().endswith(".md") and not name.startswith("~$"):
+                path = parent / name
+                if path.is_file() and not path.is_symlink() and path.resolve() == path:
+                    yield path
 
 
 def documents(root):
@@ -126,21 +180,24 @@ def documents(root):
 
 
 def local_links(root, document, body, issues, notices=None, resolve=Path.resolve, anchors=None,
-                markdown_only=False):
+                markdown_only=False, stats=None):
     """Inspect ordinary relative Markdown links, including #L12-L15 anchors."""
     from art_search import link_lines
 
     for number, refs in link_lines(body):
         for _, ref in refs:
             url, _, fragment = ref.strip().partition("#")
+            url = unquote(url.partition("?")[0])
+            fragment = unquote(fragment)
             if re.match(r"^[A-Za-z][\w+.-]*:|^[/\\]", url):
                 continue
-            url = unquote(url)
             if markdown_only and not url.lower().endswith(".md"):
                 continue
             target = resolve(document.parent / url) if url else document
             if not target.is_relative_to(root):
                 continue
+            if stats is not None:
+                stats.links += 1
             location = f"{document.relative_to(root)}:{number}"
             if not target.exists():
                 if target == root / ".codex/config.toml" and (root / ".codex/config.example.toml").is_file():
@@ -152,14 +209,14 @@ def local_links(root, document, body, issues, notices=None, resolve=Path.resolve
             if target.suffix.lower() == ".log":
                 issues.append(f"{location} 运行日志不会随仓库交付，请改用可复查的摘录 {ref}")
             match = LINES.fullmatch(fragment)
-            if match and target.is_file() and target.suffix.lower() in (".md", ".txt", ".xml", ".py", ".cs"):
+            if match and target.is_file() and target.suffix.lower() in LINE_SOURCES:
                 start, end = match.groups()
-                with target.open(encoding="utf-8-sig") as source:
+                with target.open("rb") as source:
                     length = sum(1 for _ in source)
                 if not 1 <= int(start) <= int(end or start) <= length:
                     issues.append(f"{location} 行号越界 {ref}")
-            elif (anchors and fragment and not match and target.suffix == ".md"
-                  and target.is_file() and unquote(fragment) not in anchors(target)):
+            elif (anchors and fragment and not match and target.suffix.lower() == ".md"
+                  and target.is_file() and fragment not in anchors(target)):
                 issues.append(f"{location} 缺少 Markdown 章节 {ref}")
             yield target
 
@@ -184,7 +241,7 @@ def handoff_root(root, page):
 
 
 def handoffs(folder, targets):
-    """One hop, only to documents of the same project. Also used by check."""
+    """Keep structural checks and lookup scoped to direct handoffs of the same project."""
     return (t for t in targets if t.suffix.lower() == ".md" and t.is_relative_to(folder))
 
 
@@ -201,21 +258,34 @@ def search_documents(root, pages=None):
             yield from handoffs(folder, local_links(root, path, body, [], resolve=resolve, markdown_only=True))
 
 
-def check(root, notices=None):
+def check(root, notices=None, *, stats=None):
+    """Check workbench structure and all repository links. Leave search scope unchanged."""
     from art_search import SKILL, headings, routes, sections, skill_paths, slug
     from art_stages import check_declarations
 
     issues, graph = [], {}
-    anchors = {}
+    if stats is None:
+        stats = CheckStats()
+    stats.links = 0
 
+    @cache
+    def read_page(path):
+        try:
+            return path.read_text(encoding="utf-8-sig")
+        except (OSError, UnicodeError) as error:
+            issues.append(f"{path.relative_to(root)} 无法读取 UTF-8 文档，{error}")
+            return ""
+
+    @cache
     def anchor_set(path):
-        if path not in anchors:
-            content = path.read_text(encoding="utf-8-sig")
-            anchors[path] = {slug(title) for _, title in headings(content)}
-        return anchors[path]
+        return {slug(title) for _, title in headings(read_page(path))}
 
     # Shared references recur across documents. Re-resolve them on the next check.
     resolve = cache(Path.resolve)
+
+    def check_links(path):
+        return set(local_links(root, path, read_page(path), issues, notices, resolve, anchor_set, stats=stats))
+
     pending = sorted(set(documents(root)), reverse=True)
     guides = {p for p in pending if p.is_relative_to(root / "规范")}
     guide_sections = {}
@@ -226,8 +296,8 @@ def check(root, notices=None):
         if not path.is_file() or not resolve(path).is_relative_to(root):
             issues.append(f"缺少工作台文档或路径越界 {path.relative_to(root)}")
             continue
-        body = path.read_text(encoding="utf-8-sig")
-        graph[path] = set(local_links(root, path, body, issues, notices, resolve, anchor_set))
+        body = read_page(path)
+        graph[path] = check_links(path)
         rel = path.relative_to(root)
         if path in guides:
             guide_sections[rel.as_posix()] = list(sections(body))
@@ -275,6 +345,15 @@ def check(root, notices=None):
         if home not in graph.get(path, ()):
             issues.append(f"{path.relative_to(root)} 缺少共用流程入口")
 
+    # The catalogue is a direct map of all guides, including cross-specialty topics.
+    catalog = root / "规范/README.md"
+    if catalog in guides or any(p.parent != catalog.parent for p in guides):
+        if catalog not in graph:
+            issues.append("缺少规范目录 规范/README.md")
+        else:
+            for page in sorted(guides - {catalog} - graph[catalog]):
+                issues.append(f"{page.relative_to(root)} 未从规范目录直接导航到")
+
     # A module index may link to its own subpages. Cycles do not hide orphans.
     for layer in LAYERS:
         folder = root / layer
@@ -288,7 +367,12 @@ def check(root, notices=None):
         for page in sorted(graph.keys() - seen):
             if page.is_relative_to(folder):
                 issues.append(f"{page.relative_to(root)} 未从本层 README 导航到")
-    return len(graph), issues
+    # Check every other document once, without treating drafts as formal archive entries.
+    stats.workbench = len(graph)
+    extra = set(repository_markdown(root, notices)) - graph.keys()
+    for path in sorted(extra):
+        check_links(path)
+    return stats.workbench + len(extra), issues
 
 
 def main():
@@ -298,7 +382,7 @@ def main():
     drafts.add_argument("project", metavar="代号")
     drafts.add_argument("subject", metavar="主题")
     drafts.add_argument("kinds", nargs="+", choices=TEMPLATES, help="可选多个模板")
-    commands.add_parser("check", help="只读检查文档和档案导航")
+    commands.add_parser("check", help="只读检查工作台结构与全仓库 Markdown 本地链接")
     inspect_svg_cmd = commands.add_parser("inspect-svg", help="只读预检指定 SVG 源稿的矢量与图像结构")
     inspect_svg_cmd.add_argument("files", metavar="源稿.svg", nargs="+", type=Path)
     for command, help_text in (("find", "按关键词找章节"), ("context", "列出任务阅读路径"),
@@ -349,12 +433,14 @@ def main():
                 print(line)
             return 0
         notices = set()
-        count, issues = check(ROOT, notices)
+        stats = CheckStats()
+        count, issues = check(ROOT, notices, stats=stats)
         for notice in sorted(notices):
             print(notice)
         for issue in issues:
             print(issue, file=sys.stderr)
-        print(f"已检查 {count} 份文档，发现 {len(issues)} 个结构问题。")
+        print(f"全仓库已检查 {count} 份 Markdown、{stats.links} 个本地引用，"
+              f"其中 {stats.workbench} 份纳入工作台结构检查。共发现 {len(issues)} 个问题。")
         return int(bool(issues))
     except (ValueError, OSError) as error:
         print(error, file=sys.stderr)

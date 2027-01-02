@@ -77,8 +77,8 @@ class NewDrafts(LocalFixture):
             for term in ("默认优先", "SVG", "Spine", "局部逐帧重绘"):
                 self.assertIn(term, default)
         for kind in ("2D", "动作", "核对"):
-            self.assertIn("制作与验收.md#2d-实机角色阶段检查", drafts[kind])
-            self.assertIn("制作与验收.md#2d-人物概念图验收", drafts[kind])
+            self.assertIn("人物设计与精绘.md#2d-实机角色阶段检查", drafts[kind])
+            self.assertIn("人物设计与精绘.md#2d-人物概念图验收", drafts[kind])
             for evidence in ("概念图", "自验", "版本", "精绘"):
                 self.assertIn(evidence, drafts[kind])
             self.assertIn("回拼", drafts[kind])
@@ -92,22 +92,24 @@ class NewDrafts(LocalFixture):
         self.assertIn("复现试姿", drafts["动作"])
 
     def test_design_links_from_generated_scene(self):
-        for name in ("规范/3D关卡空间设计与验收.md", "规范/制作与验收.md",
-                     "规范/3D设计图验收.md", "示例/云腹货场空间推演.md"):
-            self.write(name, "# 参考")
+        shutil.copytree(art.ROOT / "规范", self.root / "规范")
+        self.write("示例/云腹货场空间推演.md", "# 参考")
         folder = art.new(self.root, "远山", "高架货场", ["场景", "3D", "核对"])
         issues = []
         for name in ("场景与灯光.md", "3D角色与道具.md"):
             page = folder / name
             links = set(art.local_links(self.root, page, page.read_text(encoding="utf-8"), issues))
-            self.assertIn(self.root / "规范/制作与验收.md", links)
-            self.assertIn(self.root / "规范/3D设计图验收.md", links)
+            self.assertIn(self.root / "规范/3D模型与材质/设计图验收.md", links)
             if name == "场景与灯光.md":
-                self.assertIn(self.root / "规范/3D关卡空间设计与验收.md", links)
+                self.assertIn(self.root / "规范/场景与灯光/关卡空间设计与验收.md", links)
+                self.assertIn(self.root / "规范/场景与灯光/环境与灯光.md", links)
                 self.assertNotIn(self.root / "示例/云腹货场空间推演.md", links)
             else:
-                for section in ("建模取舍与复查", "成品是否忠实于设计稿", "整件面数与材质开销"):
-                    self.assertIn("制作与验收.md#" + section, page.read_text(encoding="utf-8"))
+                self.assertIn(self.root / "规范/通用/制作与验收.md", links)
+                self.assertIn(self.root / "规范/3D模型与材质/道具与硬表面建模.md", links)
+                for ref in ("拓扑优化与导出.md#建模取舍与复查", "制作与验收.md#成品是否忠实于设计稿",
+                            "拓扑优化与导出.md#整件面数与材质开销"):
+                    self.assertIn(ref, page.read_text(encoding="utf-8"))
         self.assertFalse(issues, issues)
 
     def test_new_drafts_separate_production_targets_from_experiments(self):
@@ -123,8 +125,10 @@ class NewDrafts(LocalFixture):
                 self.assertIn(term, body)
 
     def test_motion_draft_links_to_workflow_without_a_prescribed_example(self):
-        references = {self.write(name, "reference") for name in
-                      ("规范/角色动作设计与验收.md", "规范/制作与验收.md")}
+        shutil.copytree(art.ROOT / "规范", self.root / "规范")
+        references = {self.root / "规范/角色动作与绑定" / name for name in
+                      ("动作设计与验收.md", "2D动画与Spine.md", "3D绑定与重定向.md")}
+        references.add(self.root / "规范/2D原画与精灵/人物设计与精绘.md")
         folder = art.new(self.root, "远山", "信使跑步", ["动作", "核对"])
         page = folder / "动作与绑定.md"
         issues = []
@@ -134,8 +138,8 @@ class NewDrafts(LocalFixture):
         self.assertNotIn("同速跑步对照", page.read_text(encoding="utf-8"))
 
     def test_pair_and_solo_strike_drafts_share_the_workbench_review(self):
-        guide = self.write("规范/制作与验收.md", "### 动作与特效按同一招制作")
-        self.write("规范/角色动作设计与验收.md", "reference")
+        shutil.copytree(art.ROOT / "规范", self.root / "规范")
+        guide = self.root / "规范/特效/战斗特效.md"
         self.write("示例/同速跑步对照.html", "example")
         for kinds in (["特效"], ["动作", "特效"]):
             folder = art.new(self.root, "远山", "与".join(kinds), kinds)
@@ -144,7 +148,7 @@ class NewDrafts(LocalFixture):
                 issues = []
                 self.assertIn(guide, set(art.local_links(self.root, page, body, issues)))
                 self.assertFalse(issues, issues)
-                self.assertIn("制作与验收.md#动作与特效按同一招制作", body)
+                self.assertIn("战斗特效.md#动作与特效按同一招制作", body)
 
     def test_previous_project_name_reuses_current_card(self):
         self.write("项目/README.md", "| [远山](远山/项目卡.md) | 原 `Old`、`Hill` | 说明 |")
@@ -231,8 +235,17 @@ class ArchiveCheck(LocalFixture):
     def test_valid_archive(self):
         self.assertEqual(art.check(self.root)[1], [])
 
+    def test_catalog_covers_each_specialty_directly(self):
+        self.write("规范/专项/独立页.md", "# 独立页")
+        self.assertIn("缺少规范目录 规范/README.md", art.check(self.root)[1])
+        self.write("规范/README.md", "[通用](通用.md)")
+        self.assertTrue(any("独立页.md 未从规范目录" in issue for issue in art.check(self.root)[1]))
+        self.write("规范/README.md", "[通用](通用.md) [独立页](专项/独立页.md)")
+        self.assertFalse(art.check(self.root)[1])
+
     def test_missing_or_reordered_actor_stage_is_reported(self):
-        guide, heading = "规范/制作与验收.md", "2D 实机角色阶段检查"
+        guide, heading = "规范/2D原画与精灵/人物设计与精绘.md", "2D 实机角色阶段检查"
+        self.write("规范/README.md", "[通用](通用.md) [人物](2D原画与精灵/人物设计与精绘.md)")
         title = "### " + heading
         skill = Path(art_search.SKILL)
         link = f"[{heading}](../../../{guide}#2d-实机角色阶段检查)"
@@ -253,14 +266,14 @@ class ArchiveCheck(LocalFixture):
 
     def test_actor_stages_linked_from_entrypoints(self):
         for path in ("AGENTS.md", art_search.SKILL, ".agents/skills/unity-art-2d/SKILL.md",
-                     ".agents/skills/unity-art-animation/SKILL.md", "规范/角色动作设计与验收.md",
-                     "规范/美术工作.md", ".agents/skills/unity-art-2d/tasks.md"):
+                     ".agents/skills/unity-art-animation/SKILL.md", "规范/角色动作与绑定/2D动画与Spine.md",
+                     "规范/通用/美术工作.md", ".agents/skills/unity-art-2d/tasks.md"):
             with self.subTest(path=path):
                 body = (art.ROOT / path).read_text(encoding="utf-8")
-                self.assertIn("制作与验收.md#2d-实机角色阶段检查", body)
-                self.assertIn("制作与验收.md#2d-人物概念图验收", body)
+                self.assertIn("人物设计与精绘.md#2d-实机角色阶段检查", body)
+                self.assertIn("人物设计与精绘.md#2d-人物概念图验收", body)
 
-    def test_check_and_search_share_direct_handoffs_from_spec_and_card(self):
+    def test_check_covers_unlisted_documents_but_search_stays_scoped(self):
         self.write("项目/远山/项目卡.md", "[交付](制作/路牌/接入.md)")
         self.write("spec/远山/路牌.md", "[新件](../../项目/远山/制作/新件.md) [他岗](../../项目/海岸/其他.md)")
         self.write("spec/README.md", "[路牌](远山/路牌.md) [图标](远山/图标.md)")
@@ -269,24 +282,131 @@ class ArchiveCheck(LocalFixture):
         card = self.write("项目/远山/制作/路牌/接入.md", "[证据](缺失.log)")
         spec = self.write("项目/远山/制作/新件.md", "[在制](草稿.md) [材料](缺失.txt)")
         problems = art.check(self.root)[1]
-        self.assertEqual(len(problems), 2, problems)
-        self.assertTrue(any("缺失.log" in issue for issue in problems))
-        self.assertTrue(any("缺失.txt" in issue for issue in problems))
+        self.assertEqual(len(problems), 4, problems)
+        for page, target in (("路牌/接入.md", "缺失.log"), ("新件.md", "缺失.txt"),
+                             ("远山/制作/草稿.md", "未入库.md"), ("海岸/其他.md", "未入库.md")):
+            self.assertTrue(any(f"{page}:1" in line.replace("\\", "/") and target in line
+                                for line in problems), problems)
         pages = art.context_documents(self.root, "远山")
         handoffs = {p for p in art.search_documents(self.root, pages) if p.name != "项目卡.md"
                     and p.is_relative_to(self.root / "项目")}
         self.assertEqual(handoffs, {card, spec})
 
-    def test_only_card_linked_handoffs_checked_for_transient_logs(self):
+    def test_handoffs_and_nested_drafts_checked_for_transient_logs(self):
         self.write("项目/远山/项目卡.md", "[交付](制作/路牌/README.md)")
         self.write("项目/远山/制作/路牌/README.md", "[证据](Editor.log) [动画](Preview.cs#L1-L2)")
         self.write("项目/远山/制作/路牌/Editor.log", "本地文件")
         self.write("项目/远山/制作/路牌/Preview.cs", "// 一行")
         self.write("项目/远山/制作/练习/README.md", "[在制](未交付.md)")
         _, issues = art.check(self.root)
-        self.assertEqual(len(issues), 2, issues)
+        self.assertEqual(len(issues), 3, issues)
+        self.assertTrue(any("未交付.md" in issue for issue in issues))
         self.assertTrue(any("运行日志" in issue for issue in issues))
         self.assertTrue(any("行号越界" in issue for issue in issues))
+
+    def test_history_move_and_repair_reruns_cli_without_cache(self):
+        self.write("项目/远山/制作/菜单/报告.sha256", "abc  导出.png\n")
+        self.write("项目/远山/制作/菜单/说明.md", "## 界面与图标\n")
+        old = self.write("项目/远山/制作/菜单/接入.md",
+                         "# 交接\n[画面](说明.md#界面与图标) [证据](报告.sha256#L1)\n")
+        self.assertFalse(art.check(self.root)[1])
+        moved = old.parent / "历史/01站前/接入.md"
+        moved.parent.mkdir(parents=True)
+        old.rename(moved)
+
+        def cli():
+            stdout, stderr = StringIO(), StringIO()
+            with patch.object(art, "ROOT", self.root), patch.object(sys, "argv", ["art.py", "check"]), \
+                    redirect_stdout(stdout), redirect_stderr(stderr):
+                result = art.main()
+            return result, stdout.getvalue(), stderr.getvalue().replace("\\", "/")
+
+        code, output, errors = cli()
+        self.assertEqual(code, 1)
+        self.assertEqual(errors.count("历史/01站前/接入.md:2"), 2)
+        self.assertIn("说明.md#界面与图标", errors)
+        self.assertIn("报告.sha256#L1", errors)
+        moved.write_text("[画面](../../说明.md#未定义) [证据](../../报告.sha256#L2)", encoding="utf8")
+        code, _, errors = cli()
+        self.assertEqual(code, 1)
+        self.assertIn("缺少 Markdown 章节", errors)
+        self.assertIn("行号越界", errors)
+        moved.write_text("[画面](../../说明.md#界面与图标) [证据](../../报告.sha256#L1)", encoding="utf8")
+        code, output, errors = cli()
+        self.assertEqual((code, errors), (0, ""))
+        self.assertIn("全仓库", output)
+        self.assertIn("本地引用", output)
+        self.assertFalse((self.root / ".vector-index").exists())
+
+    def test_unlinked_documents_skip_examples_and_do_not_become_archive_pages(self):
+        self.write("未归档/样例.MD", "【待填】\n```\n[示例](假资料.md)\n```\n"
+                   "`[示例](假资料.md)` [站外](https://example.org/a)\n"
+                   "![截图](图%20片.png) [章节](#标题)\n# 标题")
+        self.write("未归档/图 片.png", "preview")
+        for folder in (".vector-index", ".task-index", "__pycache__"):
+            self.write(f"{folder}/缓存.md", "[不检查](404.md)")
+        start, issues = art.check(self.root)
+        self.assertFalse(issues, issues)
+        self.write("未归档/另一个目录/草图.md", "[遗漏](缺图.png)")
+        end, issues = art.check(self.root)
+        self.assertEqual(end - start, 1)
+        self.assertEqual(len(issues), 1)
+        self.assertIn("缺图.png", issues[0])
+
+    @unittest.skipUnless(shutil.which("git"), "需要 Git 创建隔离仓库")
+    def test_git_inventory_untracked_ignored_removed_and_temporary_files(self):
+        def git(*args):
+            subprocess.run(["git", *args], cwd=self.root, check=True, capture_output=True)
+
+        git("init", "-q")
+        removed = self.write("历史/已移走.md", "[旧](旧.png)")
+        self.write("历史/已登记.md", "[引用](登记.png)")
+        git("add", "-f", "--", "历史/已移走.md", "历史/已登记.md")
+        removed.unlink()
+        self.write(".gitignore", "临时/\n历史/已登记.md\n")
+        self.write("临时/略过.md", "[忽略](忽略.png)")
+        self.write("历史/新 建.MD", "[新](新增.png)")
+        _, issues = art.check(self.root)
+        self.assertEqual(len(issues), 2, issues)
+        self.assertTrue(any("登记.png" in line for line in issues))
+        self.assertTrue(any("新增.png" in line for line in issues))
+
+    def test_extra_pages_count_link_occurrences_once_per_source(self):
+        self.write("项目/远山/项目卡.md", "[交接](制作/接入.md)")
+        self.write("项目/远山/制作/接入.md", "[引用](图.png)")
+        self.write("项目/远山/制作/图.png", "preview")
+        stats = art.CheckStats()
+        base, issues = art.check(self.root, stats=stats)
+        self.assertFalse(issues)
+        self.assertEqual(stats.workbench, base)
+        initial = stats.links
+        self.write("项目/远山/制作/历史/旧版.md", "[A](../图.png) [B](../图.png) [C](../图.png)")
+        now, issues = art.check(self.root, stats=stats)
+        self.assertFalse(issues)
+        self.assertEqual((stats.workbench, now, stats.links), (base, base + 1, initial + 3))
+
+    def test_invalid_utf8_and_malformed_links_do_not_hide_other_problems(self):
+        self.write("快照/损坏.md", "").write_bytes(b"\xff")
+        self.write("快照/完好.md", "[表格](测量.tsv#L1-L3) [丢失](目录/路径.md)\n")
+        self.write("快照/测量.tsv", "原文\n数据\n")
+        _, issues = art.check(self.root)
+        self.assertEqual(len(issues), 3, issues)
+        self.assertTrue(any("损坏.md" in i and "UTF-8" in i for i in issues))
+        self.assertTrue(any("行号越界" in i for i in issues))
+        self.assertTrue(any("目录/路径.md" in i for i in issues))
+
+    def test_git_missing_falls_back_but_git_error_cannot_silently_pass(self):
+        (self.root / ".git").mkdir()
+        self.write("资料/历史.md", "[缺失](找不到.png)")
+        notices = set()
+        with patch.object(art.subprocess, "run", side_effect=FileNotFoundError):
+            _, issues = art.check(self.root, notices)
+        self.assertTrue(any("目录扫描" in n for n in notices))
+        self.assertTrue(any("找不到.png" in i for i in issues))
+        error = subprocess.CalledProcessError(1, "git", stderr=b"listing failed")
+        with patch.object(art.subprocess, "run", side_effect=error):
+            with self.assertRaisesRegex(ValueError, "listing failed"):
+                art.check(self.root)
 
     def test_local_config_optional_only_when_example_exists(self):
         self.write("README.md", "[本机](.codex/config.toml) [其他](私有/.codex/config.toml)")
@@ -486,14 +606,14 @@ class SearchCommands(unittest.TestCase):
                 out = self.cli("context", "--project", "驮春记", "--task", query)
                 self.assertIn("spec/驮春记/人物与信物.md", out)
                 self.assertIn("青禾倒地贴合.md", out)
-                self.assertIn("角色动作设计与验收.md", out)
+                self.assertIn("角色动作与绑定/动作设计与验收.md", out)
                 self.assertNotIn("spec/驮春记/原声.md", out)
                 self.assertNotIn("spec/驮春记/界面.md", out)
-                self.assertNotIn("UI动效与转场.md", out)
+                self.assertNotIn("UI与动效/动效与转场.md", out)
 
     def test_cardless_projects_are_scoped_to_the_correct_exception(self):
         out = self.cli("context", "--project", "灰钟挽歌", "--task", "菜单 待机循环 盘点")
-        for expected in ("_ricca", "明确同意", "角色动作设计与验收.md", "按类别核实来源"):
+        for expected in ("_ricca", "明确同意", "角色动作与绑定/动作设计与验收.md", "按类别核实来源"):
             self.assertIn(expected, out)
         other = self.cli("context", "--project", "2dtest", "--task", "UI按钮小改")
         self.assertIn("折影邮差", other)
@@ -513,11 +633,11 @@ class SearchCommands(unittest.TestCase):
         for task in ("制作游戏UI", "武学界面", "菜单翻页和返回直接利落", "按钮反馈"):
             with self.subTest(task=task):
                 out = self.cli("context", "--task", task)
-                self.assertEqual(out.count("UI动效与转场.md"), 1)
-        self.assertNotIn("UI动效与转场.md", self.cli("context", "--task", "静态图标"))
+                self.assertEqual(out.count("UI与动效/动效与转场.md"), 1)
+        self.assertNotIn("UI与动效/动效与转场.md", self.cli("context", "--task", "静态图标"))
 
     def test_reference_standard_applies_across_art_tasks(self):
-        guide = "规范/美术工作.md"
+        guide = "规范/通用/美术工作.md"
         title = "参考选择标准"
         self.assertIn("### " + title, (art.ROOT / guide).read_text(encoding="utf-8-sig").splitlines())
         practices = art_search.practice_notes(art.ROOT)
@@ -546,7 +666,7 @@ class SearchCommands(unittest.TestCase):
 
     def test_specific_routes_and_combined_topics(self):
         ui = self.cli("context", "--task", "UI 转场")
-        self.assertEqual(ui.count("UI动效与转场.md"), 1)
+        self.assertEqual(ui.count("UI与动效/动效与转场.md"), 1)
         self.assertIn("画面设计与动态验收.md", ui)
         self.assertNotIn("霁翎", ui)
         self.assertNotIn("夜巡电台", ui)
@@ -554,7 +674,7 @@ class SearchCommands(unittest.TestCase):
         model = self.cli("context", "--task", "高精度模型")
         self.assertNotIn("霁翎", model)
         self.assertIn("高精度模型验收", model)
-        self.assertIn("3D设计图验收.md", model)
+        self.assertIn("3D模型与材质/设计图验收.md", model)
         vfx = self.cli("context", "--task", "战斗特效", "--project", "3dtest1")
         self.assertIn("spec/潮痕放映社/战斗特效.md", vfx)
         self.assertIn("分层选型", vfx)
@@ -587,9 +707,9 @@ class SearchCommands(unittest.TestCase):
                 targets = [line.split(" · ")[1] for line in out.splitlines() if line.startswith("专项 · ")]
                 self.assertEqual(len(targets), len(set(targets)))
                 if task == "静态 UI 图标":
-                    self.assertNotIn("UI动效与转场.md", out)
+                    self.assertNotIn("UI与动效/动效与转场.md", out)
                 if "2D 关卡" in task:
-                    self.assertNotIn("3D关卡空间设计与验收.md", out)
+                    self.assertNotIn("场景与灯光/关卡空间设计与验收.md", out)
 
     def test_render_style_guides(self):
         for task in ("深入研究一下PBR和NPR", "pbr 材质", "NPR", "卡通分色", "混合渲染"):
@@ -621,7 +741,7 @@ class SearchCommands(unittest.TestCase):
         study = self.cli("context", "--task", "完成一个动画化日式街道场景建模（不需要大规模，这只是测试）",
                          "--experience", "on")
         self.assertIn("日式三渲二街景的色块与投影", study)
-        self.assertNotIn("角色动作设计与验收.md", out)
+        self.assertNotIn("角色动作与绑定/动作设计与验收.md", out)
         self.assertNotIn("汐见坂", out)
         for task in ("街景", "道口动画", "信号灯被挡", "场景循环"):
             self.assertIn("街景视线与分时遮挡", self.cli("context", "--task", task))
@@ -905,12 +1025,12 @@ class SearchCommands(unittest.TestCase):
         inventory = self.cli("context", "--project", "灰钟挽歌", "--task", "只盘点菜单中角色待机和出现特效")
         for item in ("_ricca", "模板/资产盘点.md", "unity-art-animation/", "unity-art-vfx/", "unity-art-ui/"):
             self.assertIn(item, inventory)
-        self.assertNotIn("UI动效与转场.md", inventory)
+        self.assertNotIn("UI与动效/动效与转场.md", inventory)
         static = self.cli("context", "--project", "2DTest", "--task", "只要静态背包 UI 图标和精灵小样")
         for item in ("原创", "unity-art-2d/", "unity-art-ui/"):
             self.assertIn(item, static)
-        self.assertNotIn("UI动效与转场.md", static)
-        self.assertIn("UI动效与转场.md", self.cli("context", "--task", "静态图标和菜单翻页"))
+        self.assertNotIn("UI与动效/动效与转场.md", static)
+        self.assertIn("UI与动效/动效与转场.md", self.cli("context", "--task", "静态图标和菜单翻页"))
 
     def test_combat_readability_follows_each_module_back_to_its_own_sources(self):
         out = self.cli("context", "--project", "反拍街区", "--task", "多人同拍时来不及读招，想知道从哪里排查")

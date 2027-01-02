@@ -39,8 +39,29 @@ class StageGuides(TestCase):
                         for term in ("分发权限", "同场混音", "真人试听", "离线"):
                             self.assertIn(term, body)
                 self.assertIn(ref.removeprefix("规范/"),
-                              (art.ROOT / "规范/美术工作.md").read_text(encoding="utf-8-sig"))
+                              (art.ROOT / "规范/通用/美术工作.md").read_text(encoding="utf-8-sig"))
             self.assertEqual(found, templates.keys())
+
+    def test_skills_and_task_tables_both_reach_their_specialty_guides(self):
+        folders = {"2d": "2D原画与精灵", "3d": "3D模型与材质", "animation": "角色动作与绑定",
+                   "environment": "场景与灯光", "ui": "UI与动效", "vfx": "特效", "audio": "声音"}
+        for role, folder in folders.items():
+            guides = set((art.ROOT / "规范" / folder).glob("*.md"))
+            self.assertTrue(guides, folder)
+            for name in ("SKILL.md", "tasks.md"):
+                with self.subTest(role=role, page=name):
+                    page = art.ROOT / ".agents/skills" / f"unity-art-{role}" / name
+                    issues = []
+                    linked = set(art.local_links(art.ROOT, page, page.read_text(encoding="utf-8"), issues))
+                    self.assertFalse(issues)
+                    self.assertFalse(guides - linked, guides - linked)
+
+    def test_nested_guides_stay_within_the_registered_directory(self):
+        marker = "阶段检查：[样件阶段检查](../../../规范/角色动作与绑定/样件.md#样件阶段检查) · 试装"
+        self.assertEqual(declaration(marker).guide, "规范/角色动作与绑定/样件.md")
+        for bad in ("../其他", "岗位/../../其他", "岗位//其他", r"岗位\..\其他", "岗位/./其他", "%2e%2e"):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                declaration(marker.replace("角色动作与绑定", bad))
 
     def test_every_stage_rejects_corrupt_order_and_headings(self):
         for path in search.skill_paths(art.ROOT):

@@ -52,9 +52,9 @@ class ExperienceScope(TestCase):
     def test_no_knowledge_does_not_hide_project_or_permissions(self):
         for task, project, expected in (
             ("新项目 2D 主角", "2DTest", ("原创", "2D 实机角色的默认制作方案", "Spine 分件与播放")),
-            ("新项目 角色动画", "灰钟挽歌", ("_ricca", "明确同意", "角色动作设计与验收")),
+            ("新项目 角色动画", "灰钟挽歌", ("_ricca", "明确同意", "角色动作与绑定/动作设计与验收")),
             ("界面", "OW", ("现行 · spec/开放世界/界面.md", "原件入口 · ", "相关变更 · ")),
-            ("新项目 3D 角色建模", "试验海岸", ("未找到项目卡", "3D设计图验收")),
+            ("新项目 3D 角色建模", "试验海岸", ("未找到项目卡", "3D模型与材质/设计图验收")),
         ):
             with self.subTest(task=task, project=project):
                 out = self.context(task, "--project", project)
@@ -96,12 +96,12 @@ class ExperienceScope(TestCase):
                         "knowledge/反拍街区/从三版到RC5的美术复盘.md", "knowledge/工作台/非规则菜单构图.md"):
             self.assertIn(art.ROOT / example, selected)
         for folder in ("规范", "模板/设计"):
-            for path in (art.ROOT / folder).glob("*.md"):
+            for path in (art.ROOT / folder).rglob("*.md"):
                 with self.subTest(path=path.name):
                     for _, refs in art_search.link_lines(path.read_text(encoding="utf-8-sig")):
                         for _, url in refs:
                             self.assertNotRegex(url, r"/(?:知识|示例|项目/独立练习|knowledge/(?!README\.md))")
-        text = (art.ROOT / "规范/美术工作.md").read_text(encoding="utf-8-sig")
+        text = (art.ROOT / "规范/通用/美术工作.md").read_text(encoding="utf-8-sig")
         for standard in ("用途与条件可比", "风格相符", "完成度不低于目标", "证据能复核",
                          "未达目标就返修复验", "不得拿练习或技术样例补位"):
             self.assertIn(standard, text)

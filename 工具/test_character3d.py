@@ -64,6 +64,76 @@ class CharacterScope(TestCase):
                         self.assertNotIn(label, out)
                 self.assertNotIn(MOTION, out)
 
+    def test_outfit_sheet_is_a_design_deliverable_or_a_model_reference(self):
+        sheet = "换装角色的装备拆分图"
+        for task in ("只画3D主角的装备拆分图", "给三维角色补装备分件设计图，建模另岗",
+                     "3D角色概念图和装备拆分图", "给可换装的3D角色做全套设计图"):
+            with self.subTest(task=task):
+                out = self.context(task, ORDER[:2])
+                self.assertIn("· " + sheet, out)
+                self.assertNotIn("网格与材质", out)
+                self.assertNotIn("3D 绑定交接复验", out)
+        for task in ("按装备拆分图制作3D角色模型", "新建支持换装的3D人形角色模型"):
+            with self.subTest(task=task):
+                out = self.context(task, ORDER)
+                self.assertIn("· " + sheet, out)
+                self.assertIn("3D 绑定交接复验", out)
+
+    def test_outfit_sheet_respects_scope(self):
+        for task, stages in (("只画可换装3D角色概念图", ORDER[:1]),
+                             ("给可换装的3D人物只画三视图", ORDER[:2]),
+                             ("固定造型3D角色设计图", ORDER[:2]),
+                             ("可换装3D主角设计图，不需要装备拆分图", ORDER[:2]),
+                             ("3D主角换装穿模返修", [ORDER[3], *ORDER[5:]]),
+                             ("只画2D角色的装备分件图", []), ("保留装备拆分图，只做声音", [])):
+            with self.subTest(task=task):
+                self.assertNotIn("· 换装角色的装备拆分图", self.context(task, stages))
+
+    def test_playable_3d_humanoids_plan_for_equipment_by_default(self):
+        for task in ("做一个可操控的3D人形角色", "新项目，制作三维人形队友，玩家可切换操控",
+                     "可操控的3D人形角色首版只有一套外观", "可操控的3D人形角色暂未提出换装需求"):
+            with self.subTest(task=task):
+                out = self.context(task, ORDER)
+                self.assertIn("· 换装角色的装备拆分图", out)
+                self.assertIn("· 换装角色的装备拆分\n", out + "\n")
+        for task in ("给玩家控制的三维人形角色画设计图", "给需要分部位换装的3D人形NPC画设计图"):
+            with self.subTest(task=task):
+                self.assertIn("· 换装角色的装备拆分图", self.context(task, ORDER[:2]))
+
+    def test_playable_default_does_not_expand_other_deliverables(self):
+        for task, stages in (("不可操控的3D人形角色设计图", ORDER[:2]),
+                             ("画一个可操控的3D非人形角色设计图", ORDER[:2]),
+                             ("做一名可操控的3D人形角色，固定造型", ORDER),
+                             ("可操控的3D人形角色设计图，仅换武器", ORDER[:2]),
+                             ("可操控的3D人形角色设计图，只换配色", ORDER[:2]),
+                             ("只画可操控3D人形角色概念图", ORDER[:1]),
+                             ("给可操控的3D人形角色只画三视图", ORDER[:2]),
+                             ("可操控的3D人形角色只改权重", ORDER[4:]),
+                             ("做一个可操控的2D人形角色", [])):
+            with self.subTest(task=task):
+                self.assertNotIn("· 换装角色的装备拆分", self.context(task, stages))
+
+    def test_pose_follows_the_requested_deliverable(self):
+        for task, stages in (("新建人形角色，先画 T-Pose 三视图", ORDER[:2]),
+                             ("3D主角，按已有A-Pose骨架只画三视图", ORDER[:2]),
+                             ("按绑定姿势画人形角色三视图", ORDER[:2]),
+                             ("新建人形角色，先按T姿势建模", ORDER),
+                             ("用 TPose 做一个 3D 主角", ORDER),
+                             ("按A-Pose骨架做3D人形模型", ORDER)):
+            with self.subTest(task=task):
+                out = self.context(task, stages)
+                prompt = next(x for x in out.splitlines() if x.startswith("自检 · 建模前 · "))
+                for term in ("人形", "默认", "T-Pose", "目标骨架", "绑定姿势", "正、侧、背"):
+                    self.assertIn(term, prompt)
+                self.assertIn("建模前校图", out)
+                self.assertNotIn(MOTION, out)
+        for task in ("只修3D角色T-Pose下的肩膀权重", "Unity Humanoid Avatar 的 T-Pose 校正"):
+            with self.subTest(task=task):
+                out = self.context(task, ORDER[4:])
+                self.assertIn("3D 绑定交接复验", out)
+                self.assertNotIn("建模前校图", out)
+        self.assertNotIn("unity-art-3d/", self.context("只画2D角色T姿势三视图", []))
+
     def test_static_and_unbound_still_have_modelling_checks(self):
         for task in ("3D静态人物模型", "3D角色只交未绑定的模型，绑定和动作另岗",
                      "做一批3D实机人物，绑定和动作另岗", "3D人物只交模型，不绑骨"):
@@ -71,6 +141,20 @@ class CharacterScope(TestCase):
                 out = self.context(task, ORDER[:4] + ORDER[5:])
                 self.assertNotIn(MOTION, out)
                 self.assertIn("分阶段渲染对照", out)
+
+    def test_character_form_including_stylized_static_and_repair(self):
+        for task, stages in (("人物建模，肩膀不要像拼装玩具", ORDER),
+                             ("先交3D生物粗模", ORDER[:3]),
+                             ("制作一组3D四足动物模型", ORDER),
+                             ("做一个Q版低模3D主角，静态展示", ORDER[:4] + ORDER[5:]),
+                             ("3D主角，只补肩颈", [ORDER[3], *ORDER[5:]]),
+                             ("只修3D角色的肩颈造型", [ORDER[3], *ORDER[5:]])):
+            with self.subTest(task=task):
+                out = self.context(task, stages)
+                self.assertIn("按结构塑形", out)
+                self.assertNotIn(MOTION, out)
+        for task, stages in (("3D人物只交概念图", ORDER[:1]), ("3D角色只修蒙皮权重", ORDER[4:])):
+            self.assertNotIn("按结构塑形", self.context(task, stages))
 
     def test_rig_is_not_a_request_for_animation_or_redesign(self):
         for task in ("3D人物蒙皮", "只修肩膀权重", "主角FBX导入后骨架错位", "3D骨架映射",
@@ -82,6 +166,78 @@ class CharacterScope(TestCase):
                 self.assertIn("3D 绑定交接复验", out)
                 self.assertNotIn(MOTION, out)
                 self.assertNotIn("分阶段渲染对照", out)
+
+    def test_realistic_head_selection_before_fitting_and_projection(self):
+        guide = "写实人物的基础头模"
+        request = ("把这个做法也沉淀一下，以后制作写实人物时优先找合适的高质量基础头模，"
+                   "再根据原画调整骨相和五官")
+        self.assertIn(guide, self.context(request, []))
+        for task, stages in (("写实人物建模", ORDER), ("做一组3D写实人形敌人", ORDER),
+                             ("写实3D主角只交灰模", ORDER[:3]),
+                             ("3D写实角色只修脸型", [ORDER[3], *ORDER[5:]])):
+            with self.subTest(task=task):
+                out = self.context(task, stages)
+                self.assertIn(guide, out)
+                self.assertIn("人物无贴图还原度检查", out)
+                self.assertNotIn(MOTION, out)
+
+    def test_realistic_head_scope_does_not_expand_other_tasks(self):
+        for task, stages in (("只画2D写实人物立绘", []), ("3D写实人物只做概念设计", ORDER[:1]),
+                             ("写实3D人物只修眼睑权重", ORDER[4:]),
+                             ("写实3D角色只改头模贴图", [ORDER[3], *ORDER[5:]]),
+                             ("写实3D角色只修肩甲", [ORDER[3], *ORDER[5:]]),
+                             ("3D写实动物建模", ORDER), ("做一个3D卡通人物", ORDER)):
+            with self.subTest(task=task):
+                self.assertNotIn("写实人物的基础头模", self.context(task, stages))
+
+    def test_check_untextured_likeness_before_projecting_the_portrait(self):
+        guide = "人物无贴图还原度检查"
+        request = ("把这点也沉淀一下，以后人物建模要保证去掉贴图后依然神似原画，"
+                   "再通过原画投影进一步提高还原度，不能靠贴图掩盖建模上的不足")
+        for task in (request, "新项目做3D敌人", "人物建模"):
+            with self.subTest(task=task):
+                out = self.context(task, ORDER)
+                self.assertIn(guide, out)
+                self.assertIn("无贴图粗模", out)
+                self.assertIn("面部表情与原画投影", out)
+                self.assertNotIn(MOTION, out)
+                self.assertNotIn("unity-art-2d/", out)
+        for task, stages in (("3D人物，先交白模", ORDER[:3]),
+                             ("3D静态人物模型", ORDER[:4] + ORDER[5:]),
+                             ("3D角色只修脸型", [ORDER[3], *ORDER[5:]]),
+                             ("去掉贴图后不像原画", [])):
+            self.assertIn(guide, self.context(task, stages))
+        for task, stages in (("只画2D角色原画", []), ("3D人物只交概念图", ORDER[:1]),
+                             ("3D人物只修肩膀权重", ORDER[4:]),
+                             ("只修一把3D长剑的贴图", [])):
+            self.assertNotIn(guide, self.context(task, stages))
+
+    def test_preserve_portrait_and_plan_expressions_before_detailing(self):
+        guide = "面部表情与原画投影"
+        self.assertIn(guide, self.context("把这点也沉淀一下，以后做人物时要考虑表情变化，同时保留原画投影的还原度", []))
+        for task in ("做一个3D人物", "新项目做3D敌人，按原画投影，动画另岗", "三维主角建模"):
+            with self.subTest(task=task):
+                out = self.context(task, ORDER)
+                self.assertIn(guide, out)
+                self.assertIn("从设计时就考虑表情变化", out)
+                self.assertNotIn(MOTION, out)
+        for task, stages in (("3D静态人物模型", ORDER[:4] + ORDER[5:]),
+                             ("3D角色只修面部贴图", [ORDER[3], *ORDER[5:]]),
+                             ("3D人物只修面部绑定", ORDER[4:])):
+            with self.subTest(task=task):
+                out = self.context(task, stages)
+                self.assertIn(guide, out)
+                self.assertNotIn(MOTION, out)
+
+    def test_expression_guidance_respects_other_deliverables(self):
+        for task, stages in (("做一个2D实机角色，表情变化", []), ("2D立绘，表情变化", []),
+                             ("3D角色只修肩甲", [ORDER[3], *ORDER[5:]]),
+                             ("3D角色只修蒙皮权重", ORDER[4:])):
+            self.assertNotIn("面部表情与原画投影", self.context(task, stages))
+        for task in ("3D主角，口型同步，模型和绑定不动", "三维角色，面部表演"):
+            out = self.context(task, [])
+            self.assertIn(MOTION, out)
+            self.assertNotIn("面部表情与原画投影", out)
 
     def test_binding_and_animation_can_be_requested_separately_or_together(self):
         for task, stages in (("沿用现有骨架做3D主角跑步动画", []),

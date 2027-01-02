@@ -10,7 +10,8 @@ from tempfile import NamedTemporaryFile
 from unicodedata import normalize
 from urllib.parse import unquote
 
-from art_scope import MOTION, PERSON, Delivery, specialty
+from art_scope import (DESIGN, FIXED_OUTFIT, HUMAN_FORM, MODEL_POSE, MOTION,
+                       PERSON, PLAYER_CONTROL, Delivery, specialty)
 from art_stages import stage_lines
 
 SKILL = ".agents/skills/unity-art/SKILL.md"
@@ -207,7 +208,7 @@ SIDE_VIEW = re.compile(r"横版|横板|侧视|横向卷轴")
 OTHER_DIMENSION = re.compile(r"3d|三维|2[.·]5d|三渲二|建模|blender")
 PLAYABLE = re.compile(r"实机|场内|实战|战斗|可控|可操控|可操作|可操纵|可玩|移动|攻击|受击")
 ACTOR_BODY = re.compile(r"本体|分件|拆件|交给?动作岗|动作岗.{0,6}(?:接|用)")
-OTHER_OUTPUT = re.compile(r"音效|脚步声|配音|特效|刀光|剑光|拖尾|背景|场景画")
+OTHER_OUTPUT = re.compile(r"音效|声效|脚步声|配音|拟音|对白录音|特效|刀光|剑光|拖尾|背景|场景画")
 JOINT_OUTPUT = re.compile(r"(?:动作|动画|跑步|走跑|本体|分件|角色|人物|主角|敌人)(?:以及|和|与|加上|[+、])")
 ROLE_NOUN = re.compile("人设|" + PERSON.pattern + "|" + GAME_ROLES.pattern)
 ONLY_RELATED = re.compile(
@@ -225,7 +226,22 @@ ART_RECIPIENT = re.compile(r"(?:用于|方便|供|交给?|给|是为)(?:后续|�
 
 def continues_actor(subject, part):
     """Join omitted subjects such as '自验通过后，再做 SVG 和分件' to this actor only."""
-    if not ROLE_NOUN.search(subject) or OTHER_DIMENSION.search(subject):
+    if not ROLE_NOUN.search(subject):
+        return False
+    # A bare "3D主角，口型同步" names the actor of the performance, not a second modelling job.
+    if (re.fullmatch(r"(?:3d|三维)(?:实机)?(?:" + PERSON.pattern + r")", subject)
+            and re.fullmatch(r"(?:口[型形]同步|表情动画|面部表演)", part)):
+        return True
+    # Keep short control and wardrobe qualifiers local to the preceding character.
+    if (HUMAN_FORM.search(subject) and not re.search(r"2d|二维|spine", subject)
+            and (PLAYER_CONTROL.fullmatch(part) or FIXED_OUTFIT.fullmatch(part))):
+        return True
+    # Keep “先画 T-Pose 三视图” with its subject, including when it already specifies 3D.
+    if (MODEL_POSE.search(part) and not ROLE_NOUN.search(part)
+            and (DESIGN.search(part) or re.search(r"建模|模型", part))
+            and not re.search(r"另|同时|道具|武器|场景|界面|图标|2d|二维", part)):
+        return True
+    if OTHER_DIMENSION.search(subject):
         return False
     if re.match(r"^(?:含|包含|包括)", part) and GAME_ROLES.search(part):
         return True
@@ -340,7 +356,7 @@ def select_routes(table, words, limited=False):
             continue
         if limited:
             links = [(label, ref) for label, ref in links
-                     if not ref.startswith("../../../规范/UI动效与转场.md")]
+                     if not ref.startswith("../../../规范/UI与动效/动效与转场.md")]
             # A static character alone doesn't imply a request for skeletal animation.
             if hits <= {"2d角色", "2d人物"}:
                 links = [(label, ref) for label, ref in links if not ref.endswith("#2d-角色动作选型")]
@@ -356,7 +372,9 @@ NO_EDIT = re.compile(
 KEEP = re.compile(r"^(?:请|先)?保留|(?:保持原样|维持原样|沿用原版|照旧|不变|原样保留)$")
 EXCLUDE = re.compile(r"^(?:不要|无需|不需要|不含|不包含)(.+)$")
 INVENTORY = re.compile(r"[只仅](?:需|要)?(?:做|进行)?盘点")
-ART_JOB = r"(?:完整)?(?:概念设计图|概念图|(?:svg)?(?:精细绘制|精绘|分件)|拆件|动作|动画|刀光|特效|音效|配音|声音|绑定|蒙皮|建模|模型|场景|界面|ui)"
+ART_JOB = (r"(?:完整)?(?:(?:2d|3d|二维|三维)?(?:人物|角色|生物))?"
+           r"(?:概念设计图|概念图|(?:svg)?(?:精细绘制|精绘|分件)|拆件|动作|(?:表情|对话)?动画|刀光|特效|音效|配音|拟音|声音|"
+           r"环境声|环境音|配乐|绑定|蒙皮|建模|模型|场景|界面|ui)")
 JOB_LIST = ART_JOB + r"(?:(?:和|与|及|、)(?:跟招|随招)?" + ART_JOB + r")*"
 DELEGATED = re.compile(
     r"^(?:后续|正式|跟招|随招)*" + JOB_LIST +
@@ -372,7 +390,8 @@ NEW_REQUEST = r"(?:再|另(?:外)?|同时|还|并且)(?:做|制作|修|改|调�
 TASK_BREAK = re.compile(r"[，,。；;！!？?\n)）]+|[(（](?!保持|维持|不变)|(?=" +
                         NEW_REQUEST + r"|(?<!本次)(?<!这次)(?<!我)[只仅](?:修|改))")
 OBJECT_BREAK = re.compile(
-    r"(?:以及|和|与|加上|[+＋、])\s*(?=菜单|界面|静态|立绘|头像|图标|精灵|2D|二维|3D|三维|2[.．]5D|横版|(?:HUD|UI)(?![a-z]))", re.I
+    r"(?:以及|和|与|加上|[+＋、])\s*(?=菜单|界面|静态|立绘|头像|图标|精灵|2D|二维|3D|三维|2[.．]5D|横版|(?:HUD|UI)(?![a-z]))"
+    r"|(?<=图标)\s*(?:以及|和|与|加上|[+＋、])\s*(?=音效|特效|配音|声音)", re.I
 )
 
 
@@ -404,9 +423,9 @@ def task_scope(table, phrase, requests=None):
             active[-1] += "，" + part
         elif active and (re.match(r"(?:我|本次|这次)?[只仅](?:做|要|交)?(?:静态|画|绘制)", part)
                          or (re.search(r"人物|角色|主角|敌人|首领|模型|场景|关卡|街景", active[-1])
-                             and (ONLY_RELATED.match(part)
+                             and (ONLY_RELATED.match(part) or part in {"静态展示", "仅展示"}
                                   or re.match(r"^(?:后续)?(?:交给?|由)?动作岗|先交(?:白模|粗模|灰模)"
-                                              r"|(?:本次|这次|我|先)?[只仅](?:需|新增|修|改|换|调|做|交|要|盘点)", part)))):
+                                              r"|(?:本次|这次|我|先)?[只仅](?:需|新增|修|改|换|调|补|做|交|要|盘点)", part)))):
             # Keep a narrowing qualifier or a handoff next to its subject.
             active[-1] += "，" + part
         else:
@@ -664,7 +683,9 @@ def project_routes(root, local, card, rules, phrase):
     for name in sorted(names, key=len, reverse=True):
         if folded(name) not in matches:
             continue
-        for spec, anchor in names[name]:
+        # A character design module and a chapter of the action guide can share a name.
+        # List the module first, preserving the other handoff and the order of distinct names.
+        for spec, anchor in sorted(names[name], key=lambda entry: Path(entry[0]).stem != name):
             if not anchor and any(key == spec for key, _ in direct):
                 continue
             if anchor:
@@ -851,7 +872,7 @@ def context(root, index, project, rule, phrase, table, order, experience="auto")
         yield "未识别到需要制作的部分，请按原委托核对。"
         return
 
-    yield "开工 · 核对项目要求、工程原件和授权。按 规范/美术工作.md#参考选择标准 选质量标杆。"
+    yield "开工 · 核对项目要求、工程原件和授权。按 规范/通用/美术工作.md#参考选择标准 选质量标杆。"
     yield "对标 · 优先筛选外部成熟作品，核对用途、风格、完成度、原件与多人反馈。练习只供排错，缺少合格标杆时注明缺口。"
     if "盘点" in words:
         yield "盘点 · 模板/资产盘点.md · 分列候选、依赖、许可、差距和待试装项，按委托范围止步。"
