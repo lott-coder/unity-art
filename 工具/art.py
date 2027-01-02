@@ -116,6 +116,7 @@ PLACEHOLDER = re.compile("【[^】\n]+】")
 class CheckStats:
     workbench: int = 0
     links: int = 0
+    local_only: int = 0
 
 
 def repository_markdown(root, notices=None):
@@ -180,7 +181,7 @@ def documents(root):
 
 
 def local_links(root, document, body, issues, notices=None, resolve=Path.resolve, anchors=None,
-                markdown_only=False, stats=None):
+                markdown_only=False, stats=None, catalog=()):
     """Inspect ordinary relative Markdown links, including #L12-L15 anchors."""
     from art_search import link_lines
 
@@ -200,6 +201,10 @@ def local_links(root, document, body, issues, notices=None, resolve=Path.resolve
                 stats.links += 1
             location = f"{document.relative_to(root)}:{number}"
             if not target.exists():
+                if target in catalog:
+                    if stats is not None:
+                        stats.local_only += 1
+                    continue
                 if target == root / ".codex/config.toml" and (root / ".codex/config.example.toml").is_file():
                     if notices is not None:
                         notices.add("未配置本机 MCP。需要时请参考 .codex/config.example.toml。")
@@ -258,7 +263,7 @@ def search_documents(root, pages=None):
             yield from handoffs(folder, local_links(root, path, body, [], resolve=resolve, markdown_only=True))
 
 
-def check(root, notices=None, *, stats=None):
+def check(root, notices=None, *, stats=None, docs_only=False):
     """Check workbench structure and all repository links. Leave search scope unchanged."""
     from art_search import SKILL, headings, routes, sections, skill_paths, slug
     from art_stages import check_declarations
@@ -267,6 +272,11 @@ def check(root, notices=None, *, stats=None):
     if stats is None:
         stats = CheckStats()
     stats.links = 0
+    stats.local_only = 0
+    local_assets = set()
+    if docs_only:
+        from art_archive import read_catalog
+        local_assets = read_catalog(root)
 
     @cache
     def read_page(path):
@@ -284,7 +294,8 @@ def check(root, notices=None, *, stats=None):
     resolve = cache(Path.resolve)
 
     def check_links(path):
-        return set(local_links(root, path, read_page(path), issues, notices, resolve, anchor_set, stats=stats))
+        return set(local_links(root, path, read_page(path), issues, notices, resolve, anchor_set,
+                               stats=stats, catalog=local_assets))
 
     pending = sorted(set(documents(root)), reverse=True)
     guides = {p for p in pending if p.is_relative_to(root / "规范")}
@@ -382,7 +393,8 @@ def main():
     drafts.add_argument("project", metavar="代号")
     drafts.add_argument("subject", metavar="主题")
     drafts.add_argument("kinds", nargs="+", choices=TEMPLATES, help="可选多个模板")
-    commands.add_parser("check", help="只读检查工作台结构与全仓库 Markdown 本地链接")
+    checks = commands.add_parser("check", help="只读检查工作台结构与全仓库 Markdown 本地链接")
+    checks.add_argument("--docs-only", action="store_true", help="仅核对文档，缺失的本地原件须列入清单")
     inspect_svg_cmd = commands.add_parser("inspect-svg", help="只读预检指定 SVG 源稿的矢量与图像结构")
     inspect_svg_cmd.add_argument("files", metavar="源稿.svg", nargs="+", type=Path)
     for command, help_text in (("find", "按关键词找章节"), ("context", "列出任务阅读路径"),
@@ -434,7 +446,9 @@ def main():
             return 0
         notices = set()
         stats = CheckStats()
-        count, issues = check(ROOT, notices, stats=stats)
+        count, issues = check(ROOT, notices, stats=stats, docs_only=options.docs_only)
+        if options.docs_only:
+            print(f"仅检查文档。{stats.local_only} 处引用仅核对清单，未验证对应本地原件及行号。")
         for notice in sorted(notices):
             print(notice)
         for issue in issues:

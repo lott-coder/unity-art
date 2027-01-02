@@ -4,6 +4,8 @@
 
 [岗位约定](AGENTS.md) · [规范目录](规范/README.md) · [任务与品类](.agents/skills/unity-art/SKILL.md) · [项目索引](项目/README.md)
 
+**从 Git 克隆后**，可直接查规范、项目卡、制作记录和复盘。部分链接指向本机美术原件，网页或仅有文档的副本无法打开。按[原件清单](项目/本地原件.tsv)在本机恢复相对路径，或先做[纯文档检查](工具/README.md#本地原件清单)。提交前读[归档范围](规范/通用/归档.md#git-与本地原件)。
+
 ## 按交付物选专项
 
 直接描述需求即可。`$unity-art` 保留统一入口，负责范围、对标、合景复查和归档。也可点名[原画与精灵](.agents/skills/unity-art-2d/SKILL.md)、[模型与材质](.agents/skills/unity-art-3d/SKILL.md)、[场景与灯光](.agents/skills/unity-art-environment/SKILL.md)、[界面与动效](.agents/skills/unity-art-ui/SKILL.md)、[角色动作、2D 混合动画与 Spine](.agents/skills/unity-art-animation/SKILL.md)、[特效](.agents/skills/unity-art-vfx/SKILL.md)或[声音](.agents/skills/unity-art-audio/SKILL.md)。宿主未显示专项时，可沿链接直接读取。
