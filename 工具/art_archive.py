@@ -7,7 +7,14 @@ import subprocess
 import sys
 
 CATALOG = Path("项目/本地原件.tsv")
-HEADER = "项目相对路径\t字节数\tSHA-256"
+HEADER = "工作区相对路径\t字节数\tSHA-256"
+
+
+LOCAL_DEMOS = frozenset(Path("示例", name + ".mp4") for name in ("潮汐来信", "逆潮", "夜巡电台"))
+
+
+def local_path(rel):
+    return (len(rel.parts) >= 3 and rel.parts[0] == "项目") or rel in LOCAL_DEMOS
 
 
 def read_catalog(root):
@@ -19,16 +26,17 @@ def parse_catalog(root, lines):
     if not lines or lines[0] != HEADER:
         raise ValueError(f"{CATALOG} 表头错误")
     targets = set()
-    base = root / "项目"
     for number, line in enumerate(lines[1:], 2):
         name, size, digest = line.split("\t")
-        path = base / name
+        rel = Path(name)
+        path = root / rel
         folder = name.endswith("/")
         valid = (size == digest == "-") if folder else (
             size.isdecimal() and len(digest) == 64 and all(c in "0123456789abcdef" for c in digest))
-        if (not valid or not path.is_relative_to(base) or len(path.relative_to(base).parts) < 2
-                or ".." in path.parts or path.suffix.lower() in {".md", ".log"}
-                or path in targets or path.relative_to(base).as_posix() + ("/" if folder else "") != name):
+        if (not valid or rel.is_absolute() or not local_path(rel)
+                or ".." in rel.parts or ":" in name or rel.suffix.lower() in {".md", ".log"}
+                or (rel in LOCAL_DEMOS and folder)
+                or path in targets or rel.as_posix() + ("/" if folder else "") != name):
             raise ValueError(f"{CATALOG}:{number} 原件条目无效或重复")
         targets.add(path)
     return targets
@@ -38,20 +46,20 @@ def entries(root):
     from art import local_links, repository_markdown
 
     # Exclude tracked files and all directories present in a fresh checkout.
-    listing = subprocess.check_output(["git", "ls-files", "-z", "--", "项目"], cwd=root)
+    listing = subprocess.check_output(["git", "ls-files", "-z", "--", "项目", "示例"], cwd=root)
     tracked = {root / name for name in listing.decode().split("\0") if name}
     tracked.update({parent for path in tracked for parent in path.parents})
     issues, targets = [], set()
     resolve = cache(Path.resolve)
     for page in repository_markdown(root):
         links = local_links(root, page, page.read_text(encoding="utf-8-sig"), issues, resolve=resolve)
-        targets.update(p for p in links if p.is_relative_to(root / "项目") and p not in tracked
+        targets.update(p for p in links if local_path(p.relative_to(root)) and p not in tracked
                        and p.suffix.lower() != ".md" and p != root / CATALOG)
     if issues:
         raise ValueError(f"发现 {len(issues)} 个问题，请先运行 art.py check。\n" + "\n".join(issues[:5]))
     yield HEADER
     for path in sorted(targets, key=lambda p: p.as_posix()):
-        name = path.relative_to(root / "项目").as_posix()
+        name = path.relative_to(root).as_posix()
         if path.is_dir():
             yield f"{name}/\t-\t-"
             continue

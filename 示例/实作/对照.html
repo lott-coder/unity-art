@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>七组制作对照 · Unity 美术工作台</title>
+<style>
+:root{color-scheme:dark;--ink:#f6f1e5;--muted:#c3c0b4;--rule:#393c38;--accent:#efb56f;--base:#151714}
+*{box-sizing:border-box}body{margin:0;background:var(--base);color:var(--ink);font:16px/1.75 "Microsoft YaHei",sans-serif}
+header,section,footer,nav div{width:min(94%,1370px);margin:auto}header{padding:54px 0 30px}
+header span,small{font:600 13px/1.5 Consolas,monospace;letter-spacing:.1em;color:var(--accent)}
+h1,h2{font-family:"Noto Serif SC","Songti SC",SimSun,serif;line-height:1.25;font-weight:600;text-wrap:balance}
+h1{font-size:clamp(38px,5vw,66px);margin:8px 0}h2{font-size:clamp(25px,3vw,39px);margin:10px 0}
+p{margin:8px 0 16px;max-width:56em;color:var(--muted)}b{color:var(--ink)}
+nav{background:#151714fa;border-block:1px solid var(--rule);position:sticky;top:0;z-index:10}
+nav div{display:flex;gap:clamp(12px,2vw,38px);overflow:auto;white-space:nowrap}
+nav a{text-decoration:none;padding:13px 0;color:var(--muted);font-size:14px}a{color:var(--accent);text-underline-offset:4px}
+nav a:hover,nav a[aria-current]{color:var(--accent);box-shadow:inset 0 -2px currentColor}
+section{padding:48px 0 54px;border-bottom:1px solid var(--rule);scroll-margin-top:54px}
+footer{padding:38px 0;color:var(--muted)}figure{margin:0}figcaption,.note{font-size:14px;color:var(--muted);padding:8px 0}
+img,video{display:block;width:100%;height:auto;background:#0d0d0d}video{max-height:76vh}img{cursor:zoom-in}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.grid.four{grid-template-columns:repeat(4,1fr)}
+.tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:16px 0}
+button{font:inherit;font-size:14px;color:var(--ink);background:#242823;border:1px solid #50564b;padding:6px 12px;cursor:pointer;border-radius:3px}
+button:hover,button[aria-pressed=true]{color:#151714;background:var(--accent);border-color:var(--accent)}
+.pair{position:relative;overflow:hidden;--pos:50%;isolation:isolate}.pair img+img{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.pair:after{content:"";position:absolute;top:0;bottom:0;left:var(--pos);width:2px;background:#f7e4bf;pointer-events:none;box-shadow:0 0 3px #17130e}
+.pair input{position:absolute;inset:0;width:100%;height:100%;margin:0;cursor:ew-resize;opacity:0}
+.pair:focus-within{outline:2px solid var(--accent)}.pair:before{content:"◀　▶";position:absolute;z-index:1;bottom:6%;left:var(--pos);transform:translateX(-50%);background:#191912e6;color:#f7e4bf;font-size:10px;white-space:nowrap;padding:7px;pointer-events:none}
+.narrow{max-width:780px;margin:auto}.labels{display:flex;justify-content:space-between;gap:24px;align-items:center;padding:8px 0;font-size:14px}
+.mark{position:relative}.mark i{width:14px;height:14px;background:#ffb45a;border-radius:50%;outline:2px solid #111;position:absolute;transform:translate(-50%,-50%);pointer-events:none}
+.mark i+i{background:#6ff5e9}.off i{display:none}dialog{padding:0;border:0;max-width:98vw;max-height:97vh;overflow:auto;background:#151714}dialog::backdrop{background:#060805ed}dialog img{width:auto;max-width:none;cursor:zoom-out}
+@media(max-width:720px){body{font-size:15px}.grid{grid-template-columns:1fr}.grid.four{grid-template-columns:1fr 1fr}.labels{gap:10px}section{padding:32px 0}header{padding:30px 0 18px}button{padding:6px 9px}}
+</style>
+<header><span>UNITY　／　美术工作台　　01 — 07</span><h1>七组制作对照</h1>
+<p>先看原速，再看停格。拖动分界线比较同一机位，点击静帧查看原尺寸。每组末尾可查版本、反馈和规范。</p></header>
+<nav><div><a href="#head">01　换头</a><a href="#face">02　面部投影</a><a href="#sword">03　人先剑后</a><a href="#idle">04　四态待机</a><a href="#hit">05　接触感</a><a href="#street">06　汐见坂</a><a href="#garden">07　篁影小庭</a></div></nav>
+<main>
+<section id="head"><small>01　群星　／　写实角色</small><h2>换一张底网，哪些地方要重新塑形？</h2>
+<p>每组三列依次是原画、上版和本次实模。先对齐正面的眉峰和唇线，再切到侧面看鼻底、下巴和肩甲遮挡。近景改善同时涉及面色、眼神和肩甲。</p>
+<img src="正侧对照.png" alt="授剑剑士两版与原画正侧同尺对照">
+<details><summary>展开素模，检查眼窝到颧下的连续转折</summary><img loading="lazy" src="48_FormThree.png" alt="三分之四素模"></details>
+<a href="README.md#剑士换头">基础头模与四张不同的脸 ↗</a></section>
+<section id="face"><small>02　群星　／　铎恩</small><h2>眼神来自底色，还是法线？</h2>
+<p>右边固定为完整材质，切换左边的条件。盯住瞳孔和下眼睑，再换斜侧面看鼻梁与白须。这里只替换固定表情的面部选区。</p>
+<div class="narrow"><div class="tools" id="angles"><button data-view="front" aria-pressed="true">正面</button><button data-view="turn" aria-pressed="false">斜侧</button></div>
+<div class="tools" id="mats"><button data-mat="shape" aria-pressed="false">均色</button><button data-mat="normal" aria-pressed="true">均色＋法线</button><button data-mat="color" aria-pressed="false">原画底色</button></div>
+<div class="pair" id="portrait"><img src="front-full.png" alt="完整材质"><img src="front-normal.png" alt="均色加法线"><input type="range" min="0" max="100" value="50" aria-label="面部材质分界线"></div>
+<div class="labels"><a href="front-normal.png">均色＋法线</a><span>拖动比较</span><a href="front-full.png">完整材质</a></div></div>
+<a href="README.md#铎恩面部投影">投影、素模与表情的验证边界 ↗</a></section>
+<section id="sword"><small>03　群星　／　双手大剑　　60 FPS</small><h2>脚接住重量时，剑还在哪里？</h2>
+<p><b>左为上版，右为返修。</b> 看身体能否先转，双手再把刃尖送出去。第 197 帧切到侧面。停在第 218 帧，比较前脚与剑身的方向。</p>
+<video src="双斩.mp4" controls playsinline loop preload="metadata"></video>
+<div class="tools" data-rate="60"><button data-frame="0">从头原速</button><button data-frame="21">首刀 · 21</button><button data-frame="80">次刀 · 80</button><button data-frame="218">侧面 · 218</button></div>
+<div class="grid" id="marks"><figure class="mark"><img loading="lazy" src="首刀.jpg" alt="首刀的局部第21帧"><i style="left:46.301719%;top:62.579694%"></i><i style="left:50.572135%;top:59.939333%"></i></figure>
+<figure class="mark"><img loading="lazy" src="次刀.jpg" alt="次刀的局部第21帧"><i style="left:51.164750%;top:62.128944%"></i><i style="left:47.120370%;top:54.950287%"></i></figure></div>
+<div class="tools"><button id="pins" aria-pressed="true">实机投影标记</button><span>两刀各自的第 21 帧　<b style="color:#ffb45a">● 胸口</b>　<b style="color:#6ff5e9">● 双手中点</b></span></div>
+<a href="README.md#大剑人先剑后">从低位反挑、左右对斩到人先剑后 ↗</a></section>
+<section id="idle"><small>04　开放都市　／　站前缓行　　48 FPS</small><h2>人物缩到左下角，还能接上这一步吗？</h2>
+<p>四个原速片段之间有剪切。第三段内部保留调时、取消、再次调时和返回，跟住鞋底，再看肩膀和织带。跳转后按播放键续看。</p>
+<video src="四态.mp4" controls playsinline preload="metadata" poster="Roam.png"></video>
+<div class="tools" data-rate="48"><button data-frame="0">从头原速</button><button data-frame="144">街区缓步</button><button data-frame="288">调时与接步</button><button data-frame="648">枕臂小憩</button></div>
+<div class="grid four"><img loading="lazy" src="Roam.png" alt="浮沉"><img loading="lazy" src="District.png" alt="缓步"><img loading="lazy" src="Time.png" alt="调时"><img loading="lazy" src="Controls.png" alt="小憩"></div>
+<a href="README.md#站前缓行四态待机">检查进度连续时漏掉的图集重帧 ↗</a></section>
+<section id="hit"><small>05　反拍街区　／　三版至 RC5</small><h2>全场停住像掉帧，局部又不够有力</h2>
+<p>让旁人继续行动。先看棒头咬住时鞋有没有支撑，再看挨打者的帽檐和前轮。最后恢复全层，检查接触点是否被亮芯盖住。三张图使用不同场次。</p>
+<div class="tools" id="layers"><button data-src="棒头与支撑.png" aria-pressed="true">出手与支撑</button><button data-src="贴身满蓄复查.png" aria-pressed="false">受击轮廓</button><button data-src="接触与通过.jpg" aria-pressed="false">恢复全层</button></div>
+<img src="棒头与支撑.png" alt="出手与支撑" loading="lazy" id="evidence" style="max-height:78vh;object-fit:contain">
+<a href="README.md#反拍街区打击感">帧号、受力范围与完整复盘 ↗</a></section>
+<section id="street"><small>06　汐见坂　／　日式三渲二　　24 FPS</small><h2>列车通过，哪盏灯消失了？</h2>
+<p>先看海面和车窗经过信号灯时的明暗，再看试验组。镜子移远后遮住第 65 帧的外灯，到了第 73 帧内灯仍亮。只看车身居中的一帧会漏掉问题。</p>
+<div class="grid"><video src="汐见坂.mp4" controls playsinline loop preload="metadata" poster="汐见坂.png"></video><img src="海景.png" alt="空轨与海面" loading="lazy"></div>
+<div class="tools" id="signals"><button data-key="65" aria-pressed="true">第 65 帧 · 外灯</button><button data-key="73" aria-pressed="false">第 73 帧 · 内灯</button><button id="zoom" aria-pressed="false">放大道口</button></div>
+<div class="grid"><figure><div class="window"><img id="original" src="F65_base.png" loading="lazy" alt="交付位置"></div><figcaption>交付位置</figcaption></figure>
+<figure><div class="window"><img id="moved" src="F65_shift.png" loading="lazy" alt="反光镜移远试验"></div><figcaption>反光镜移远试验</figcaption></figure></div>
+<a href="README.md#汐见坂三渲二">核对取样窗口与光位 ↗</a></section>
+<section id="garden"><small>07　篁影小庭　／　中式庭院写实</small><h2>让门后竹林退远，前景还要站得住</h2>
+<p>拖动分界线，让它先经过月洞门，再移到左侧近竹。远竹明度差从 153.2 降到 112.9，近竹从 75.0 变为 75.1。</p>
+<div class="pair"><img loading="lazy" src="局部雾.png" alt="后山薄雾开启"><img loading="lazy" src="无雾.png" alt="无雾"><input type="range" min="0" max="100" value="50" aria-label="薄雾分界线"></div>
+<div class="labels"><a href="无雾.png">无雾</a><span>同机位 · 同曝光</span><a href="局部雾.png">后山薄雾</a></div>
+<div class="grid"><figure><img loading="lazy" src="入庭.png" alt="入庭"><figcaption>入庭 · 湖石在门内右侧</figcaption></figure><figure><img loading="lazy" src="檐下.png" alt="檐下"><figcaption>檐下 · 湖石让出洞口，石径仍通入竹林</figcaption></figure></div>
+<a href="README.md#篁影小庭写实庭院">查看复算条件与风格范围 ↗</a></section>
+</main>
+<footer><a href="README.md">七组完整导读</a>　／　<a href="原件对照.tsv">原件与取帧清单</a>　／　<a href="#head">回到开头 ↑</a></footer>
+<dialog aria-label="原图，点击或按 Esc 关闭"><img alt="原图"></dialog>
+<script>
+const one=s=>document.querySelector(s),all=s=>document.querySelectorAll(s);
+function choices(selector,fn){const group=all(selector);group.forEach(b=>b.onclick=()=>{group.forEach(x=>x.setAttribute('aria-pressed',x===b));fn(b)})}
+all('.pair input').forEach(i=>i.oninput=()=>i.parentElement.style.setProperty('--pos',i.value+'%'));
+function face(){
+ const angle=one('#angles [aria-pressed=true]').dataset.view,b=one('#mats [aria-pressed=true]');
+ const links=all('#portrait + .labels a'),imgs=all('#portrait img');
+ imgs[0].src=links[1].href=angle+'-full.png';
+ imgs[1].src=links[0].href=angle+'-'+b.dataset.mat+'.png';
+ imgs[1].alt=links[0].textContent=b.textContent;
+}
+choices('#angles button',face);choices('#mats button',face);
+choices('#layers button',b=>{one('#evidence').src=b.dataset.src;one('#evidence').alt=b.textContent});
+all('[data-frame]').forEach(b=>b.onclick=()=>{
+ const video=b.parentElement.previousElementSibling,f=Number(b.dataset.frame);
+ video.pause();video.currentTime=f?(f+.15)/Number(b.parentElement.dataset.rate):0;
+ if(!f){video.playbackRate=1;video.play()}
+});
+one('#pins').onclick=e=>e.currentTarget.setAttribute('aria-pressed',!one('#marks').classList.toggle('off'));
+choices('#signals [data-key]',b=>{one('#original').src='F'+b.dataset.key+'_base.png';one('#moved').src='F'+b.dataset.key+'_shift.png'});
+one('#zoom').onclick=e=>{
+ const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);
+ all('.window').forEach(w=>{w.style.overflow='hidden';w.firstElementChild.style.transform=on?'scale(4) translate(-14.8%,-5%)':''})
+};
+const dialog=one('dialog');
+all('main img:not(.pair img)').forEach(i=>{i.tabIndex=0;i.setAttribute('role','button');i.onclick=()=>{dialog.firstElementChild.src=i.src;dialog.firstElementChild.alt=i.alt;dialog.showModal();dialog.scrollTo(0,0)};i.onkeydown=e=>{if(e.key==='Enter')i.click()}});
+dialog.onclick=()=>dialog.close();
+all('video').forEach(v=>v.onplay=()=>all('video').forEach(u=>{if(u!==v)u.pause()}));
+function active(){let id='head';all('section').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.36)id=s.id});all('nav a').forEach(a=>{if(a.hash==='#'+id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})}
+active();addEventListener('scroll',active,{passive:true});
+</script>
+</html>
